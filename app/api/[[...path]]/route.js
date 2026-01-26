@@ -405,6 +405,83 @@ async function handleRoute(request, { params }) {
       }))
     }
 
+    // POST /api/properties/[id]/upload-doc - Upload document with file data
+    if (route.match(/^\/properties\/[^/]+\/upload-doc$/) && method === 'POST') {
+      let user = null
+      
+      if (isSupabaseConfigured()) {
+        const supabase = createSupabaseServer()
+        const { data: { user: authUser } } = await supabase.auth.getUser()
+        if (authUser) {
+          user = await db.collection('users').findOne({ email: authUser.email })
+        }
+      } else {
+        user = await getDemoUser(cookieStore)
+      }
+
+      if (!user) {
+        return handleCORS(NextResponse.json(
+          { error: 'Unauthorized' },
+          { status: 401 }
+        ))
+      }
+
+      const propertyId = path[1]
+      const property = await db.collection('properties').findOne({ id: propertyId, agent_id: user.id })
+      
+      if (!property) {
+        return handleCORS(NextResponse.json(
+          { error: 'Property not found or unauthorized' },
+          { status: 404 }
+        ))
+      }
+
+      const body = await request.json()
+      const { docType, fileName, fileData, fileSize, mimeType } = body
+
+      if (!docType || !fileData) {
+        return handleCORS(NextResponse.json(
+          { error: 'Document type and file data are required' },
+          { status: 400 }
+        ))
+      }
+
+      // Update the document in the property
+      const updatedDocs = property.docs.map(doc => {
+        if (doc.type === docType) {
+          return {
+            ...doc,
+            uploaded: true,
+            verified: false,
+            flagged: false,
+            fileName: fileName,
+            fileData: fileData, // Base64 encoded file
+            fileSize: fileSize,
+            mimeType: mimeType,
+            uploadedAt: new Date(),
+            uploadedBy: user.id
+          }
+        }
+        return doc
+      })
+
+      await db.collection('properties').updateOne(
+        { id: propertyId },
+        { 
+          $set: { 
+            docs: updatedDocs,
+            verification_status: 'pending',
+            updated_at: new Date()
+          } 
+        }
+      )
+
+      return handleCORS(NextResponse.json({ 
+        success: true,
+        message: 'Document uploaded successfully'
+      }))
+    }
+
     // GET /api/properties/[id]/public - Get property for public view
     if (route.match(/^\/properties\/[^/]+\/public$/) && method === 'GET') {
       const propertyId = path[1]
