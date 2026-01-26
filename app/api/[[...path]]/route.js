@@ -447,6 +447,245 @@ async function handleRoute(request, { params }) {
       }))
     }
 
+    // ============= ADMIN ROUTES =============
+
+    const ADMIN_SESSION_COOKIE = 'propertypass_admin_session'
+    const ADMIN_EMAIL = 'admin@propertypass.in'
+    const ADMIN_PASSWORD = 'admin123'
+
+    // Helper to check admin auth
+    async function getAdminSession() {
+      const adminCookie = cookieStore.get(ADMIN_SESSION_COOKIE)
+      if (!adminCookie) return null
+      try {
+        const session = JSON.parse(adminCookie.value)
+        if (session.isAdmin && session.email === ADMIN_EMAIL) {
+          return session
+        }
+      } catch (e) {}
+      return null
+    }
+
+    // POST /api/admin/login
+    if (route === '/admin/login' && method === 'POST') {
+      const body = await request.json()
+      const { email, password } = body
+
+      if (email === ADMIN_EMAIL && password === ADMIN_PASSWORD) {
+        cookieStore.set(ADMIN_SESSION_COOKIE, JSON.stringify({ 
+          isAdmin: true, 
+          email: ADMIN_EMAIL,
+          loginAt: new Date().toISOString()
+        }), {
+          httpOnly: true,
+          secure: process.env.NODE_ENV === 'production',
+          sameSite: 'lax',
+          maxAge: 60 * 60 * 24 // 1 day
+        })
+        return handleCORS(NextResponse.json({ success: true, message: 'Admin logged in' }))
+      }
+
+      return handleCORS(NextResponse.json(
+        { error: 'Invalid admin credentials' },
+        { status: 401 }
+      ))
+    }
+
+    // GET /api/admin/auth - Check admin authentication
+    if (route === '/admin/auth' && method === 'GET') {
+      const session = await getAdminSession()
+      if (!session) {
+        return handleCORS(NextResponse.json(
+          { error: 'Not authenticated' },
+          { status: 401 }
+        ))
+      }
+      return handleCORS(NextResponse.json({ authenticated: true }))
+    }
+
+    // POST /api/admin/logout
+    if (route === '/admin/logout' && method === 'POST') {
+      cookieStore.delete(ADMIN_SESSION_COOKIE)
+      return handleCORS(NextResponse.json({ success: true }))
+    }
+
+    // GET /api/admin/stats
+    if (route === '/admin/stats' && method === 'GET') {
+      const session = await getAdminSession()
+      if (!session) {
+        return handleCORS(NextResponse.json({ error: 'Unauthorized' }, { status: 401 }))
+      }
+
+      const totalAgents = await db.collection('users').countDocuments()
+      const totalProperties = await db.collection('properties').countDocuments()
+      const pendingProperties = await db.collection('properties').countDocuments({ verification_status: 'pending' })
+      const verifiedProperties = await db.collection('properties').countDocuments({ verification_status: 'verified' })
+      const activeSubscriptions = await db.collection('users').countDocuments({ subscription_status: 'active' })
+
+      return handleCORS(NextResponse.json({
+        totalAgents,
+        totalProperties,
+        pendingProperties,
+        verifiedProperties,
+        activeSubscriptions
+      }))
+    }
+
+    // GET /api/admin/agents
+    if (route === '/admin/agents' && method === 'GET') {
+      const session = await getAdminSession()
+      if (!session) {
+        return handleCORS(NextResponse.json({ error: 'Unauthorized' }, { status: 401 }))
+      }
+
+      const agents = await db.collection('users').find({}).sort({ created_at: -1 }).toArray()
+      
+      // Get property count for each agent
+      const agentsWithCounts = await Promise.all(agents.map(async (agent) => {
+        const propertyCount = await db.collection('properties').countDocuments({ agent_id: agent.id })
+        const { _id, password_hash, ...safeAgent } = agent
+        return { ...safeAgent, property_count: propertyCount }
+      }))
+
+      return handleCORS(NextResponse.json({ agents: agentsWithCounts }))
+    }
+
+    // POST /api/admin/agents/[id]/activate
+    if (route.match(/^\/admin\/agents\/[^/]+\/activate$/) && method === 'POST') {
+      const session = await getAdminSession()
+      if (!session) {
+        return handleCORS(NextResponse.json({ error: 'Unauthorized' }, { status: 401 }))
+      }
+
+      const agentId = path[2]
+      await db.collection('users').updateOne(
+        { id: agentId },
+        { $set: { subscription_status: 'active' } }
+      )
+      return handleCORS(NextResponse.json({ success: true }))
+    }
+
+    // POST /api/admin/agents/[id]/deactivate
+    if (route.match(/^\/admin\/agents\/[^/]+\/deactivate$/) && method === 'POST') {
+      const session = await getAdminSession()
+      if (!session) {
+        return handleCORS(NextResponse.json({ error: 'Unauthorized' }, { status: 401 }))
+      }
+
+      const agentId = path[2]
+      await db.collection('users').updateOne(
+        { id: agentId },
+        { $set: { subscription_status: 'expired' } }
+      )
+      return handleCORS(NextResponse.json({ success: true }))
+    }
+
+    // GET /api/admin/properties
+    if (route === '/admin/properties' && method === 'GET') {
+      const session = await getAdminSession()
+      if (!session) {
+        return handleCORS(NextResponse.json({ error: 'Unauthorized' }, { status: 401 }))
+      }
+
+      const properties = await db.collection('properties').find({}).sort({ created_at: -1 }).toArray()
+      
+      // Get agent names
+      const propertiesWithAgents = await Promise.all(properties.map(async (prop) => {
+        const agent = await db.collection('users').findOne({ id: prop.agent_id })
+        const { _id, ...cleanProp } = prop
+        return { ...cleanProp, agent_name: agent?.name || 'Unknown' }
+      }))
+
+      return handleCORS(NextResponse.json({ properties: propertiesWithAgents }))
+    }
+
+    // GET /api/admin/properties/[id]
+    if (route.match(/^\/admin\/properties\/[^/]+$/) && method === 'GET') {
+      const session = await getAdminSession()
+      if (!session) {
+        return handleCORS(NextResponse.json({ error: 'Unauthorized' }, { status: 401 }))
+      }
+
+      const propertyId = path[2]
+      const property = await db.collection('properties').findOne({ id: propertyId })
+      
+      if (!property) {
+        return handleCORS(NextResponse.json({ error: 'Property not found' }, { status: 404 }))
+      }
+
+      const agent = await db.collection('users').findOne({ id: property.agent_id })
+      const { _id, ...cleanProp } = property
+
+      return handleCORS(NextResponse.json({ 
+        property: { ...cleanProp, agent_name: agent?.name || 'Unknown' }
+      }))
+    }
+
+    // POST /api/admin/properties/[id]/verify - Admin verify property
+    if (route.match(/^\/admin\/properties\/[^/]+\/verify$/) && method === 'POST') {
+      const session = await getAdminSession()
+      if (!session) {
+        return handleCORS(NextResponse.json({ error: 'Unauthorized' }, { status: 401 }))
+      }
+
+      const propertyId = path[2]
+      const body = await request.json()
+      const { status } = body // 'verified' or 'rejected'
+
+      await db.collection('properties').updateOne(
+        { id: propertyId },
+        { 
+          $set: { 
+            verification_status: status,
+            verified_by_admin: true,
+            verified_at: new Date(),
+            updated_at: new Date()
+          } 
+        }
+      )
+
+      return handleCORS(NextResponse.json({ success: true, status }))
+    }
+
+    // POST /api/admin/properties/[id]/verify-doc - Verify individual document
+    if (route.match(/^\/admin\/properties\/[^/]+\/verify-doc$/) && method === 'POST') {
+      const session = await getAdminSession()
+      if (!session) {
+        return handleCORS(NextResponse.json({ error: 'Unauthorized' }, { status: 401 }))
+      }
+
+      const propertyId = path[2]
+      const body = await request.json()
+      const { docType, verified } = body
+
+      const property = await db.collection('properties').findOne({ id: propertyId })
+      if (!property) {
+        return handleCORS(NextResponse.json({ error: 'Property not found' }, { status: 404 }))
+      }
+
+      // Update the specific document's verified status
+      const updatedDocs = property.docs.map(doc => 
+        doc.type === docType ? { ...doc, verified } : doc
+      )
+
+      // Check if property should be auto-verified (3+ docs verified)
+      const verifiedDocsCount = updatedDocs.filter(d => d.verified).length
+      const newStatus = verifiedDocsCount >= 3 ? 'verified' : property.verification_status
+
+      await db.collection('properties').updateOne(
+        { id: propertyId },
+        { 
+          $set: { 
+            docs: updatedDocs,
+            verification_status: newStatus,
+            updated_at: new Date()
+          } 
+        }
+      )
+
+      return handleCORS(NextResponse.json({ success: true, verifiedDocsCount }))
+    }
+
     // ============= ROOT ROUTES =============
     
     if (route === '/' && method === 'GET') {
