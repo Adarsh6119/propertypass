@@ -750,21 +750,39 @@ async function handleRoute(request, { params }) {
 
       const propertyId = path[2]
       const body = await request.json()
-      const { docType, verified } = body
+      const { docType, verified, flagged, flagReason, adminNotes } = body
 
       const property = await db.collection('properties').findOne({ id: propertyId })
       if (!property) {
         return handleCORS(NextResponse.json({ error: 'Property not found' }, { status: 404 }))
       }
 
-      // Update the specific document's verified status
-      const updatedDocs = property.docs.map(doc => 
-        doc.type === docType ? { ...doc, verified } : doc
-      )
+      // Update the specific document's status
+      const updatedDocs = property.docs.map(doc => {
+        if (doc.type === docType) {
+          return { 
+            ...doc, 
+            verified: verified || false,
+            flagged: flagged || false,
+            flagReason: flagReason || null,
+            adminNotes: adminNotes || doc.adminNotes || null,
+            reviewedAt: new Date(),
+            reviewedBy: 'admin'
+          }
+        }
+        return doc
+      })
 
-      // Check if property should be auto-verified (3+ docs verified)
+      // Check verification status
       const verifiedDocsCount = updatedDocs.filter(d => d.verified).length
-      const newStatus = verifiedDocsCount >= 3 ? 'verified' : property.verification_status
+      const flaggedDocsCount = updatedDocs.filter(d => d.flagged).length
+      
+      let newStatus = property.verification_status
+      if (flaggedDocsCount > 0) {
+        newStatus = 'flagged'
+      } else if (verifiedDocsCount >= 3) {
+        newStatus = 'verified'
+      }
 
       await db.collection('properties').updateOne(
         { id: propertyId },
@@ -777,7 +795,130 @@ async function handleRoute(request, { params }) {
         }
       )
 
-      return handleCORS(NextResponse.json({ success: true, verifiedDocsCount }))
+      return handleCORS(NextResponse.json({ 
+        success: true, 
+        verifiedDocsCount,
+        flaggedDocsCount,
+        newStatus
+      }))
+    }
+
+    // POST /api/admin/properties/[id]/flag-doc - Flag a document as suspicious
+    if (route.match(/^\/admin\/properties\/[^/]+\/flag-doc$/) && method === 'POST') {
+      const session = await getAdminSession()
+      if (!session) {
+        return handleCORS(NextResponse.json({ error: 'Unauthorized' }, { status: 401 }))
+      }
+
+      const propertyId = path[2]
+      const body = await request.json()
+      const { docType, flagReason, severity } = body // severity: 'low', 'medium', 'high', 'critical'
+
+      const property = await db.collection('properties').findOne({ id: propertyId })
+      if (!property) {
+        return handleCORS(NextResponse.json({ error: 'Property not found' }, { status: 404 }))
+      }
+
+      // Update the document with flag
+      const updatedDocs = property.docs.map(doc => {
+        if (doc.type === docType) {
+          return { 
+            ...doc, 
+            verified: false,
+            flagged: true,
+            flagReason: flagReason,
+            flagSeverity: severity || 'medium',
+            flaggedAt: new Date(),
+            flaggedBy: 'admin'
+          }
+        }
+        return doc
+      })
+
+      // Log the flag action
+      const flagLog = {
+        id: uuidv4(),
+        propertyId,
+        docType,
+        flagReason,
+        severity: severity || 'medium',
+        flaggedAt: new Date(),
+        flaggedBy: 'admin'
+      }
+      await db.collection('flag_logs').insertOne(flagLog)
+
+      await db.collection('properties').updateOne(
+        { id: propertyId },
+        { 
+          $set: { 
+            docs: updatedDocs,
+            verification_status: 'flagged',
+            updated_at: new Date()
+          } 
+        }
+      )
+
+      return handleCORS(NextResponse.json({ success: true, message: 'Document flagged' }))
+    }
+
+    // GET /api/admin/flagged-properties - Get all flagged properties
+    if (route === '/admin/flagged-properties' && method === 'GET') {
+      const session = await getAdminSession()
+      if (!session) {
+        return handleCORS(NextResponse.json({ error: 'Unauthorized' }, { status: 401 }))
+      }
+
+      const flaggedProperties = await db.collection('properties')
+        .find({ verification_status: 'flagged' })
+        .sort({ updated_at: -1 })
+        .toArray()
+
+      const propertiesWithAgents = await Promise.all(flaggedProperties.map(async (prop) => {
+        const agent = await db.collection('users').findOne({ id: prop.agent_id })
+        const { _id, ...cleanProp } = prop
+        // Remove fileData from docs to reduce payload
+        const docsWithoutData = cleanProp.docs?.map(d => ({ ...d, fileData: undefined }))
+        return { ...cleanProp, docs: docsWithoutData, agent_name: agent?.name || 'Unknown' }
+      }))
+
+      return handleCORS(NextResponse.json({ properties: propertiesWithAgents }))
+    }
+
+    // GET /api/admin/properties/[id]/doc/[docType] - Get document file data
+    if (route.match(/^\/admin\/properties\/[^/]+\/doc\/[^/]+$/) && method === 'GET') {
+      const session = await getAdminSession()
+      if (!session) {
+        return handleCORS(NextResponse.json({ error: 'Unauthorized' }, { status: 401 }))
+      }
+
+      const propertyId = path[2]
+      const docType = path[4]
+
+      const property = await db.collection('properties').findOne({ id: propertyId })
+      if (!property) {
+        return handleCORS(NextResponse.json({ error: 'Property not found' }, { status: 404 }))
+      }
+
+      const doc = property.docs?.find(d => d.type === docType)
+      if (!doc || !doc.uploaded) {
+        return handleCORS(NextResponse.json({ error: 'Document not found' }, { status: 404 }))
+      }
+
+      return handleCORS(NextResponse.json({ 
+        document: {
+          type: doc.type,
+          name: doc.name,
+          fileName: doc.fileName,
+          fileData: doc.fileData,
+          fileSize: doc.fileSize,
+          mimeType: doc.mimeType,
+          uploadedAt: doc.uploadedAt,
+          verified: doc.verified,
+          flagged: doc.flagged,
+          flagReason: doc.flagReason,
+          adminNotes: doc.adminNotes
+        }
+      }))
     }
 
     // ============= ROOT ROUTES =============
