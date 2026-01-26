@@ -9,7 +9,8 @@ import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs'
 import { 
   Shield, Users, Building2, FileText, CheckCircle2, Clock, XCircle,
   LogOut, TrendingUp, IndianRupee, AlertCircle, Eye, Check, X,
-  Search, Filter, MoreVertical, Mail, Phone, Calendar, MapPin
+  Search, Filter, MoreVertical, Mail, Phone, Calendar, MapPin,
+  Flag, AlertTriangle, FileWarning, Download, ExternalLink, Loader2
 } from 'lucide-react'
 import {
   Table,
@@ -20,6 +21,7 @@ import {
   TableRow,
 } from "@/components/ui/table"
 import { Input } from '@/components/ui/input'
+import { Textarea } from '@/components/ui/textarea'
 import {
   DropdownMenu,
   DropdownMenuContent,
@@ -32,7 +34,15 @@ import {
   DialogDescription,
   DialogHeader,
   DialogTitle,
+  DialogFooter,
 } from "@/components/ui/dialog"
+import {
+  Select,
+  SelectContent,
+  SelectItem,
+  SelectTrigger,
+  SelectValue,
+} from "@/components/ui/select"
 
 export default function AdminDashboardPage() {
   const router = useRouter()
@@ -40,9 +50,16 @@ export default function AdminDashboardPage() {
   const [stats, setStats] = useState(null)
   const [agents, setAgents] = useState([])
   const [properties, setProperties] = useState([])
+  const [flaggedProperties, setFlaggedProperties] = useState([])
   const [searchTerm, setSearchTerm] = useState('')
   const [selectedProperty, setSelectedProperty] = useState(null)
   const [activeTab, setActiveTab] = useState('overview')
+  const [documentViewer, setDocumentViewer] = useState(null)
+  const [loadingDoc, setLoadingDoc] = useState(false)
+  const [flagDialog, setFlagDialog] = useState(null)
+  const [flagReason, setFlagReason] = useState('')
+  const [flagSeverity, setFlagSeverity] = useState('medium')
+  const [adminNotes, setAdminNotes] = useState('')
 
   useEffect(() => {
     checkAdminAuth()
@@ -63,10 +80,11 @@ export default function AdminDashboardPage() {
 
   const loadDashboardData = async () => {
     try {
-      const [statsRes, agentsRes, propertiesRes] = await Promise.all([
+      const [statsRes, agentsRes, propertiesRes, flaggedRes] = await Promise.all([
         fetch('/api/admin/stats'),
         fetch('/api/admin/agents'),
-        fetch('/api/admin/properties')
+        fetch('/api/admin/properties'),
+        fetch('/api/admin/flagged-properties')
       ])
 
       if (statsRes.ok) {
@@ -80,6 +98,10 @@ export default function AdminDashboardPage() {
       if (propertiesRes.ok) {
         const propertiesData = await propertiesRes.json()
         setProperties(propertiesData.properties || [])
+      }
+      if (flaggedRes.ok) {
+        const flaggedData = await flaggedRes.json()
+        setFlaggedProperties(flaggedData.properties || [])
       }
     } catch (err) {
       console.error('Failed to load data:', err)
@@ -127,18 +149,15 @@ export default function AdminDashboardPage() {
       const res = await fetch(`/api/admin/properties/${propertyId}/verify-doc`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ docType, verified })
+        body: JSON.stringify({ docType, verified, adminNotes })
       })
       if (res.ok) {
         loadDashboardData()
         // Refresh selected property
-        const updated = properties.find(p => p.id === propertyId)
-        if (updated) {
-          const propRes = await fetch(`/api/admin/properties/${propertyId}`)
-          if (propRes.ok) {
-            const data = await propRes.json()
-            setSelectedProperty(data.property)
-          }
+        const propRes = await fetch(`/api/admin/properties/${propertyId}`)
+        if (propRes.ok) {
+          const data = await propRes.json()
+          setSelectedProperty(data.property)
         }
       }
     } catch (err) {
@@ -146,11 +165,60 @@ export default function AdminDashboardPage() {
     }
   }
 
+  const handleFlagDocument = async () => {
+    if (!flagDialog || !flagReason) return
+    
+    try {
+      const res = await fetch(`/api/admin/properties/${flagDialog.propertyId}/flag-doc`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ 
+          docType: flagDialog.docType, 
+          flagReason,
+          severity: flagSeverity
+        })
+      })
+      if (res.ok) {
+        loadDashboardData()
+        setFlagDialog(null)
+        setFlagReason('')
+        setFlagSeverity('medium')
+        if (selectedProperty) {
+          const propRes = await fetch(`/api/admin/properties/${flagDialog.propertyId}`)
+          if (propRes.ok) {
+            const data = await propRes.json()
+            setSelectedProperty(data.property)
+          }
+        }
+      }
+    } catch (err) {
+      console.error('Flag failed:', err)
+    }
+  }
+
+  const viewDocument = async (propertyId, docType) => {
+    setLoadingDoc(true)
+    try {
+      const res = await fetch(`/api/admin/properties/${propertyId}/doc/${docType}`)
+      if (res.ok) {
+        const data = await res.json()
+        setDocumentViewer(data.document)
+      }
+    } catch (err) {
+      console.error('Failed to load document:', err)
+    } finally {
+      setLoadingDoc(false)
+    }
+  }
+
   const formatDate = (date) => {
+    if (!date) return 'N/A'
     return new Date(date).toLocaleDateString('en-IN', {
       day: '2-digit',
       month: 'short',
-      year: 'numeric'
+      year: 'numeric',
+      hour: '2-digit',
+      minute: '2-digit'
     })
   }
 
@@ -168,6 +236,8 @@ export default function AdminDashboardPage() {
         return <Badge className="bg-yellow-500 text-white"><Clock className="h-3 w-3 mr-1" />Pending</Badge>
       case 'rejected':
         return <Badge className="bg-red-500 text-white"><XCircle className="h-3 w-3 mr-1" />Rejected</Badge>
+      case 'flagged':
+        return <Badge className="bg-orange-500 text-white"><AlertTriangle className="h-3 w-3 mr-1" />Flagged</Badge>
       default:
         return <Badge variant="secondary">{status}</Badge>
     }
@@ -186,6 +256,21 @@ export default function AdminDashboardPage() {
     }
   }
 
+  const getSeverityBadge = (severity) => {
+    switch (severity) {
+      case 'critical':
+        return <Badge className="bg-red-600 text-white">Critical</Badge>
+      case 'high':
+        return <Badge className="bg-orange-500 text-white">High</Badge>
+      case 'medium':
+        return <Badge className="bg-yellow-500 text-white">Medium</Badge>
+      case 'low':
+        return <Badge className="bg-blue-500 text-white">Low</Badge>
+      default:
+        return <Badge variant="secondary">{severity}</Badge>
+    }
+  }
+
   const filteredAgents = agents.filter(agent => 
     agent.name?.toLowerCase().includes(searchTerm.toLowerCase()) ||
     agent.email?.toLowerCase().includes(searchTerm.toLowerCase())
@@ -195,6 +280,8 @@ export default function AdminDashboardPage() {
     prop.title?.toLowerCase().includes(searchTerm.toLowerCase()) ||
     prop.location?.toLowerCase().includes(searchTerm.toLowerCase())
   )
+
+  const pendingProperties = properties.filter(p => p.verification_status === 'pending')
 
   if (loading) {
     return (
@@ -216,20 +303,28 @@ export default function AdminDashboardPage() {
               </div>
               <div>
                 <h1 className="text-xl font-bold text-white">PropertyPass Admin</h1>
-                <p className="text-xs text-gray-400">Varanasi Management Portal</p>
+                <p className="text-xs text-gray-400">Document Verification Portal</p>
               </div>
             </div>
-            <Button variant="outline" className="border-gray-600 text-gray-300 hover:bg-gray-700" onClick={handleLogout}>
-              <LogOut className="h-4 w-4 mr-2" />
-              Logout
-            </Button>
+            <div className="flex items-center gap-4">
+              {flaggedProperties.length > 0 && (
+                <Badge className="bg-orange-500 text-white animate-pulse">
+                  <AlertTriangle className="h-3 w-3 mr-1" />
+                  {flaggedProperties.length} Flagged
+                </Badge>
+              )}
+              <Button variant="outline" className="border-gray-600 text-gray-300 hover:bg-gray-700" onClick={handleLogout}>
+                <LogOut className="h-4 w-4 mr-2" />
+                Logout
+              </Button>
+            </div>
           </div>
         </div>
       </header>
 
       <main className="container mx-auto px-4 py-8">
         {/* Stats Cards */}
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mb-8">
+        <div className="grid grid-cols-2 md:grid-cols-5 gap-4 mb-8">
           <Card className="bg-gray-800 border-gray-700">
             <CardContent className="pt-6">
               <div className="flex items-center justify-between">
@@ -274,15 +369,41 @@ export default function AdminDashboardPage() {
               </div>
             </CardContent>
           </Card>
+          <Card className="bg-gray-800 border-gray-700 border-orange-500/50">
+            <CardContent className="pt-6">
+              <div className="flex items-center justify-between">
+                <div>
+                  <p className="text-sm text-orange-400">Flagged</p>
+                  <p className="text-3xl font-bold text-orange-500">{flaggedProperties.length}</p>
+                </div>
+                <AlertTriangle className="h-10 w-10 text-orange-500" />
+              </div>
+            </CardContent>
+          </Card>
         </div>
 
         {/* Tabs */}
         <Tabs value={activeTab} onValueChange={setActiveTab} className="space-y-6">
           <TabsList className="bg-gray-800 border border-gray-700">
             <TabsTrigger value="overview" className="data-[state=active]:bg-green-600">Overview</TabsTrigger>
+            <TabsTrigger value="verification" className="data-[state=active]:bg-green-600">
+              Verification Queue
+              {pendingProperties.length > 0 && (
+                <span className="ml-2 bg-yellow-500 text-white text-xs px-2 py-0.5 rounded-full">
+                  {pendingProperties.length}
+                </span>
+              )}
+            </TabsTrigger>
+            <TabsTrigger value="flagged" className="data-[state=active]:bg-orange-600">
+              Flagged
+              {flaggedProperties.length > 0 && (
+                <span className="ml-2 bg-orange-500 text-white text-xs px-2 py-0.5 rounded-full">
+                  {flaggedProperties.length}
+                </span>
+              )}
+            </TabsTrigger>
             <TabsTrigger value="agents" className="data-[state=active]:bg-green-600">Agents</TabsTrigger>
-            <TabsTrigger value="properties" className="data-[state=active]:bg-green-600">Properties</TabsTrigger>
-            <TabsTrigger value="verification" className="data-[state=active]:bg-green-600">Verification Queue</TabsTrigger>
+            <TabsTrigger value="properties" className="data-[state=active]:bg-green-600">All Properties</TabsTrigger>
           </TabsList>
 
           {/* Overview Tab */}
@@ -326,7 +447,7 @@ export default function AdminDashboardPage() {
                 </CardHeader>
                 <CardContent>
                   <div className="space-y-4">
-                    {properties.filter(p => p.verification_status === 'pending').slice(0, 5).map(prop => (
+                    {pendingProperties.slice(0, 5).map(prop => (
                       <div key={prop.id} className="flex items-center justify-between p-3 bg-gray-700/50 rounded-lg">
                         <div>
                           <p className="font-medium text-white">{prop.title}</p>
@@ -344,13 +465,306 @@ export default function AdminDashboardPage() {
                         </Button>
                       </div>
                     ))}
-                    {properties.filter(p => p.verification_status === 'pending').length === 0 && (
+                    {pendingProperties.length === 0 && (
                       <p className="text-gray-500 text-center py-4">No pending verifications</p>
                     )}
                   </div>
                 </CardContent>
               </Card>
             </div>
+
+            {/* Flagged Alert */}
+            {flaggedProperties.length > 0 && (
+              <Card className="bg-orange-500/10 border-orange-500">
+                <CardHeader>
+                  <CardTitle className="text-orange-400 flex items-center gap-2">
+                    <AlertTriangle className="h-5 w-5" />
+                    Flagged Properties Require Attention
+                  </CardTitle>
+                </CardHeader>
+                <CardContent>
+                  <div className="space-y-3">
+                    {flaggedProperties.slice(0, 3).map(prop => (
+                      <div key={prop.id} className="flex items-center justify-between p-3 bg-gray-800 rounded-lg">
+                        <div>
+                          <p className="font-medium text-white">{prop.title}</p>
+                          <div className="flex items-center gap-2 mt-1">
+                            {prop.docs?.filter(d => d.flagged).map(d => (
+                              <Badge key={d.type} variant="outline" className="text-orange-400 border-orange-400 text-xs">
+                                {d.name}: {d.flagReason}
+                              </Badge>
+                            ))}
+                          </div>
+                        </div>
+                        <Button 
+                          size="sm" 
+                          variant="outline"
+                          className="border-orange-500 text-orange-400 hover:bg-orange-500/20"
+                          onClick={() => {
+                            setSelectedProperty(prop)
+                            setActiveTab('flagged')
+                          }}
+                        >
+                          Review
+                        </Button>
+                      </div>
+                    ))}
+                  </div>
+                </CardContent>
+              </Card>
+            )}
+          </TabsContent>
+
+          {/* Verification Queue Tab */}
+          <TabsContent value="verification">
+            <Card className="bg-gray-800 border-gray-700">
+              <CardHeader>
+                <CardTitle className="text-white flex items-center gap-2">
+                  <FileText className="h-5 w-5 text-yellow-500" />
+                  Document Verification Queue
+                </CardTitle>
+                <CardDescription className="text-gray-400">
+                  Review and verify property documents. Click on a document to view it.
+                </CardDescription>
+              </CardHeader>
+              <CardContent>
+                <div className="space-y-6">
+                  {pendingProperties.map(prop => (
+                    <div key={prop.id} className="bg-gray-700/50 rounded-xl p-6">
+                      <div className="flex items-start justify-between mb-4">
+                        <div>
+                          <h3 className="text-lg font-bold text-white">{prop.title}</h3>
+                          <p className="text-gray-400 flex items-center gap-1">
+                            <MapPin className="h-4 w-4" />{prop.location}
+                          </p>
+                          <p className="text-green-500 font-medium mt-1">{formatPrice(prop.price)}</p>
+                        </div>
+                        <div className="text-right">
+                          <p className="text-gray-400 text-sm">Agent: {prop.agent_name || 'Unknown'}</p>
+                          <p className="text-gray-500 text-xs">{formatDate(prop.created_at)}</p>
+                        </div>
+                      </div>
+                      
+                      {/* Documents Grid */}
+                      <div className="grid md:grid-cols-5 gap-3 mb-4">
+                        {prop.docs?.map((doc, i) => (
+                          <div 
+                            key={i} 
+                            className={`p-4 rounded-lg border-2 transition-all ${
+                              doc.flagged 
+                                ? 'bg-orange-500/20 border-orange-500' 
+                                : doc.verified 
+                                  ? 'bg-green-500/20 border-green-500' 
+                                  : doc.uploaded 
+                                    ? 'bg-yellow-500/20 border-yellow-500 cursor-pointer hover:border-yellow-300' 
+                                    : 'bg-gray-600/50 border-gray-600'
+                            }`}
+                            onClick={() => doc.uploaded && viewDocument(prop.id, doc.type)}
+                          >
+                            <div className="flex items-center justify-between mb-2">
+                              <span className="text-xs text-gray-300 font-medium">{doc.name}</span>
+                              {doc.flagged ? (
+                                <AlertTriangle className="h-4 w-4 text-orange-500" />
+                              ) : doc.verified ? (
+                                <CheckCircle2 className="h-4 w-4 text-green-500" />
+                              ) : doc.uploaded ? (
+                                <Clock className="h-4 w-4 text-yellow-500" />
+                              ) : (
+                                <XCircle className="h-4 w-4 text-gray-500" />
+                              )}
+                            </div>
+                            
+                            {doc.uploaded && (
+                              <p className="text-xs text-gray-400 mb-2 truncate">
+                                {doc.fileName || 'Uploaded'}
+                              </p>
+                            )}
+
+                            {doc.flagged && doc.flagReason && (
+                              <p className="text-xs text-orange-400 mb-2">{doc.flagReason}</p>
+                            )}
+
+                            {doc.uploaded && !doc.verified && !doc.flagged && (
+                              <div className="flex gap-1 mt-2">
+                                <Button 
+                                  size="sm" 
+                                  className="flex-1 h-8 text-xs bg-green-600 hover:bg-green-700"
+                                  onClick={(e) => {
+                                    e.stopPropagation()
+                                    handleDocVerification(prop.id, doc.type, true)
+                                  }}
+                                >
+                                  <Check className="h-3 w-3" />
+                                </Button>
+                                <Button 
+                                  size="sm" 
+                                  variant="outline"
+                                  className="flex-1 h-8 text-xs border-orange-500 text-orange-400 hover:bg-orange-500/20"
+                                  onClick={(e) => {
+                                    e.stopPropagation()
+                                    setFlagDialog({ propertyId: prop.id, docType: doc.type, docName: doc.name })
+                                  }}
+                                >
+                                  <Flag className="h-3 w-3" />
+                                </Button>
+                              </div>
+                            )}
+
+                            {doc.uploaded && (
+                              <Button
+                                size="sm"
+                                variant="ghost"
+                                className="w-full h-7 text-xs text-gray-400 hover:text-white mt-1"
+                                onClick={(e) => {
+                                  e.stopPropagation()
+                                  viewDocument(prop.id, doc.type)
+                                }}
+                              >
+                                <Eye className="h-3 w-3 mr-1" /> View Doc
+                              </Button>
+                            )}
+                          </div>
+                        ))}
+                      </div>
+
+                      <div className="flex gap-3 pt-4 border-t border-gray-600">
+                        <Button 
+                          className="bg-green-600 hover:bg-green-700"
+                          onClick={() => handlePropertyVerification(prop.id, 'verified')}
+                          disabled={prop.docs?.filter(d => d.verified).length < 3}
+                        >
+                          <CheckCircle2 className="h-4 w-4 mr-2" />
+                          Approve Property
+                        </Button>
+                        <Button 
+                          variant="destructive"
+                          onClick={() => handlePropertyVerification(prop.id, 'rejected')}
+                        >
+                          <XCircle className="h-4 w-4 mr-2" />
+                          Reject Property
+                        </Button>
+                        <Button 
+                          variant="outline"
+                          className="border-gray-600 text-gray-300 hover:bg-gray-700"
+                          onClick={() => setSelectedProperty(prop)}
+                        >
+                          <Eye className="h-4 w-4 mr-2" />
+                          View Details
+                        </Button>
+                      </div>
+                    </div>
+                  ))}
+                  {pendingProperties.length === 0 && (
+                    <div className="text-center py-12">
+                      <CheckCircle2 className="h-16 w-16 text-green-500 mx-auto mb-4" />
+                      <h3 className="text-xl font-bold text-white mb-2">All Caught Up!</h3>
+                      <p className="text-gray-400">No properties pending verification</p>
+                    </div>
+                  )}
+                </div>
+              </CardContent>
+            </Card>
+          </TabsContent>
+
+          {/* Flagged Tab */}
+          <TabsContent value="flagged">
+            <Card className="bg-gray-800 border-orange-500/50">
+              <CardHeader>
+                <CardTitle className="text-orange-400 flex items-center gap-2">
+                  <AlertTriangle className="h-5 w-5" />
+                  Flagged Properties
+                </CardTitle>
+                <CardDescription className="text-gray-400">
+                  Properties with suspicious or problematic documents requiring attention
+                </CardDescription>
+              </CardHeader>
+              <CardContent>
+                <div className="space-y-6">
+                  {flaggedProperties.map(prop => (
+                    <div key={prop.id} className="bg-orange-500/10 border border-orange-500/30 rounded-xl p-6">
+                      <div className="flex items-start justify-between mb-4">
+                        <div>
+                          <div className="flex items-center gap-2">
+                            <h3 className="text-lg font-bold text-white">{prop.title}</h3>
+                            <Badge className="bg-orange-500 text-white">FLAGGED</Badge>
+                          </div>
+                          <p className="text-gray-400 flex items-center gap-1">
+                            <MapPin className="h-4 w-4" />{prop.location}
+                          </p>
+                        </div>
+                        <div className="text-right">
+                          <p className="text-gray-400 text-sm">Agent: {prop.agent_name}</p>
+                        </div>
+                      </div>
+
+                      {/* Flagged Documents */}
+                      <div className="space-y-3 mb-4">
+                        {prop.docs?.filter(d => d.flagged).map((doc, i) => (
+                          <div key={i} className="bg-gray-800 p-4 rounded-lg border border-orange-500/50">
+                            <div className="flex items-center justify-between">
+                              <div>
+                                <div className="flex items-center gap-2">
+                                  <FileWarning className="h-5 w-5 text-orange-500" />
+                                  <span className="font-medium text-white">{doc.name}</span>
+                                  {doc.flagSeverity && getSeverityBadge(doc.flagSeverity)}
+                                </div>
+                                <p className="text-orange-400 text-sm mt-1">
+                                  Reason: {doc.flagReason || 'Not specified'}
+                                </p>
+                                <p className="text-gray-500 text-xs mt-1">
+                                  Flagged: {formatDate(doc.flaggedAt)}
+                                </p>
+                              </div>
+                              <div className="flex gap-2">
+                                <Button 
+                                  size="sm"
+                                  variant="outline"
+                                  className="border-gray-600 text-gray-300"
+                                  onClick={() => viewDocument(prop.id, doc.type)}
+                                >
+                                  <Eye className="h-4 w-4 mr-1" /> View
+                                </Button>
+                                <Button 
+                                  size="sm"
+                                  className="bg-green-600 hover:bg-green-700"
+                                  onClick={() => handleDocVerification(prop.id, doc.type, true)}
+                                >
+                                  <Check className="h-4 w-4 mr-1" /> Clear Flag
+                                </Button>
+                              </div>
+                            </div>
+                          </div>
+                        ))}
+                      </div>
+
+                      <div className="flex gap-3">
+                        <Button 
+                          variant="destructive"
+                          onClick={() => handlePropertyVerification(prop.id, 'rejected')}
+                        >
+                          <XCircle className="h-4 w-4 mr-2" />
+                          Reject Property
+                        </Button>
+                        <Button 
+                          variant="outline"
+                          className="border-gray-600 text-gray-300"
+                          onClick={() => setSelectedProperty(prop)}
+                        >
+                          View All Docs
+                        </Button>
+                      </div>
+                    </div>
+                  ))}
+                  {flaggedProperties.length === 0 && (
+                    <div className="text-center py-12">
+                      <CheckCircle2 className="h-16 w-16 text-green-500 mx-auto mb-4" />
+                      <h3 className="text-xl font-bold text-white mb-2">No Flagged Properties</h3>
+                      <p className="text-gray-400">All clear - no suspicious documents found</p>
+                    </div>
+                  )}
+                </div>
+              </CardContent>
+            </Card>
           </TabsContent>
 
           {/* Agents Tab */}
@@ -397,11 +811,9 @@ export default function AdminDashboardPage() {
                           </div>
                         </TableCell>
                         <TableCell>
-                          <div className="text-sm">
-                            <p className="text-gray-300 flex items-center gap-1">
-                              <Phone className="h-3 w-3" />{agent.phone || 'N/A'}
-                            </p>
-                          </div>
+                          <p className="text-gray-300 flex items-center gap-1">
+                            <Phone className="h-3 w-3" />{agent.phone || 'N/A'}
+                          </p>
                         </TableCell>
                         <TableCell>
                           <span className="text-white font-medium">{agent.property_count || 0}</span>
@@ -410,9 +822,7 @@ export default function AdminDashboardPage() {
                           {getSubscriptionBadge(agent.subscription_status)}
                         </TableCell>
                         <TableCell>
-                          <span className="text-gray-400 text-sm">
-                            {formatDate(agent.created_at)}
-                          </span>
+                          <span className="text-gray-400 text-sm">{formatDate(agent.created_at)}</span>
                         </TableCell>
                         <TableCell>
                           <DropdownMenu>
@@ -427,7 +837,7 @@ export default function AdminDashboardPage() {
                                 onClick={() => handleAgentAction(agent.id, 'activate')}
                               >
                                 <CheckCircle2 className="h-4 w-4 mr-2 text-green-500" />
-                                Activate Subscription
+                                Activate
                               </DropdownMenuItem>
                               <DropdownMenuItem 
                                 className="text-gray-300 focus:bg-gray-700"
@@ -447,7 +857,7 @@ export default function AdminDashboardPage() {
             </Card>
           </TabsContent>
 
-          {/* Properties Tab */}
+          {/* All Properties Tab */}
           <TabsContent value="properties">
             <Card className="bg-gray-800 border-gray-700">
               <CardHeader>
@@ -494,9 +904,22 @@ export default function AdminDashboardPage() {
                           <span className="text-green-500 font-medium">{formatPrice(prop.price)}</span>
                         </TableCell>
                         <TableCell>
-                          <span className="text-gray-300">
-                            {prop.docs?.filter(d => d.uploaded).length || 0}/{prop.docs?.length || 5}
-                          </span>
+                          <div className="flex items-center gap-1">
+                            <span className="text-gray-300">
+                              {prop.docs?.filter(d => d.verified).length || 0}
+                            </span>
+                            <span className="text-gray-500">/</span>
+                            <span className="text-gray-300">
+                              {prop.docs?.filter(d => d.uploaded).length || 0}
+                            </span>
+                            <span className="text-gray-500">/</span>
+                            <span className="text-gray-400">
+                              {prop.docs?.length || 5}
+                            </span>
+                            {prop.docs?.some(d => d.flagged) && (
+                              <AlertTriangle className="h-4 w-4 text-orange-500 ml-1" />
+                            )}
+                          </div>
                         </TableCell>
                         <TableCell>
                           {getStatusBadge(prop.verification_status)}
@@ -519,127 +942,17 @@ export default function AdminDashboardPage() {
               </CardContent>
             </Card>
           </TabsContent>
-
-          {/* Verification Queue Tab */}
-          <TabsContent value="verification">
-            <Card className="bg-gray-800 border-gray-700">
-              <CardHeader>
-                <CardTitle className="text-white flex items-center gap-2">
-                  <FileText className="h-5 w-5 text-yellow-500" />
-                  Document Verification Queue
-                </CardTitle>
-                <CardDescription className="text-gray-400">
-                  Review and verify property documents submitted by agents
-                </CardDescription>
-              </CardHeader>
-              <CardContent>
-                <div className="space-y-4">
-                  {properties.filter(p => p.verification_status === 'pending').map(prop => (
-                    <div key={prop.id} className="bg-gray-700/50 rounded-xl p-6">
-                      <div className="flex items-start justify-between mb-4">
-                        <div>
-                          <h3 className="text-lg font-bold text-white">{prop.title}</h3>
-                          <p className="text-gray-400 flex items-center gap-1">
-                            <MapPin className="h-4 w-4" />{prop.location}
-                          </p>
-                          <p className="text-green-500 font-medium mt-1">{formatPrice(prop.price)}</p>
-                        </div>
-                        <div className="text-right">
-                          <p className="text-gray-400 text-sm">Agent: {prop.agent_name || 'Unknown'}</p>
-                          <p className="text-gray-500 text-xs">{formatDate(prop.created_at)}</p>
-                        </div>
-                      </div>
-                      
-                      <div className="grid md:grid-cols-5 gap-3 mb-4">
-                        {prop.docs?.map((doc, i) => (
-                          <div 
-                            key={i} 
-                            className={`p-3 rounded-lg border ${
-                              doc.verified 
-                                ? 'bg-green-500/20 border-green-500' 
-                                : doc.uploaded 
-                                  ? 'bg-yellow-500/20 border-yellow-500' 
-                                  : 'bg-gray-600/50 border-gray-600'
-                            }`}
-                          >
-                            <div className="flex items-center justify-between mb-2">
-                              <span className="text-xs text-gray-300 truncate">{doc.name}</span>
-                              {doc.verified ? (
-                                <CheckCircle2 className="h-4 w-4 text-green-500" />
-                              ) : doc.uploaded ? (
-                                <Clock className="h-4 w-4 text-yellow-500" />
-                              ) : (
-                                <XCircle className="h-4 w-4 text-gray-500" />
-                              )}
-                            </div>
-                            {doc.uploaded && !doc.verified && (
-                              <div className="flex gap-1">
-                                <Button 
-                                  size="sm" 
-                                  className="flex-1 h-7 text-xs bg-green-600 hover:bg-green-700"
-                                  onClick={() => handleDocVerification(prop.id, doc.type, true)}
-                                >
-                                  <Check className="h-3 w-3" />
-                                </Button>
-                                <Button 
-                                  size="sm" 
-                                  variant="destructive"
-                                  className="flex-1 h-7 text-xs"
-                                  onClick={() => handleDocVerification(prop.id, doc.type, false)}
-                                >
-                                  <X className="h-3 w-3" />
-                                </Button>
-                              </div>
-                            )}
-                          </div>
-                        ))}
-                      </div>
-
-                      <div className="flex gap-3">
-                        <Button 
-                          className="bg-green-600 hover:bg-green-700"
-                          onClick={() => handlePropertyVerification(prop.id, 'verified')}
-                        >
-                          <CheckCircle2 className="h-4 w-4 mr-2" />
-                          Approve Property
-                        </Button>
-                        <Button 
-                          variant="destructive"
-                          onClick={() => handlePropertyVerification(prop.id, 'rejected')}
-                        >
-                          <XCircle className="h-4 w-4 mr-2" />
-                          Reject Property
-                        </Button>
-                        <Button 
-                          variant="outline"
-                          className="border-gray-600 text-gray-300 hover:bg-gray-700"
-                          onClick={() => setSelectedProperty(prop)}
-                        >
-                          <Eye className="h-4 w-4 mr-2" />
-                          View Details
-                        </Button>
-                      </div>
-                    </div>
-                  ))}
-                  {properties.filter(p => p.verification_status === 'pending').length === 0 && (
-                    <div className="text-center py-12">
-                      <CheckCircle2 className="h-16 w-16 text-green-500 mx-auto mb-4" />
-                      <h3 className="text-xl font-bold text-white mb-2">All Caught Up!</h3>
-                      <p className="text-gray-400">No properties pending verification</p>
-                    </div>
-                  )}
-                </div>
-              </CardContent>
-            </Card>
-          </TabsContent>
         </Tabs>
       </main>
 
       {/* Property Detail Dialog */}
       <Dialog open={!!selectedProperty} onOpenChange={() => setSelectedProperty(null)}>
-        <DialogContent className="bg-gray-800 border-gray-700 text-white max-w-2xl">
+        <DialogContent className="bg-gray-800 border-gray-700 text-white max-w-3xl max-h-[90vh] overflow-y-auto">
           <DialogHeader>
-            <DialogTitle>{selectedProperty?.title}</DialogTitle>
+            <DialogTitle className="flex items-center gap-2">
+              {selectedProperty?.title}
+              {getStatusBadge(selectedProperty?.verification_status)}
+            </DialogTitle>
             <DialogDescription className="text-gray-400">
               {selectedProperty?.location} • {formatPrice(selectedProperty?.price)}
             </DialogDescription>
@@ -649,16 +962,15 @@ export default function AdminDashboardPage() {
             {/* Property Info */}
             <div className="grid grid-cols-2 gap-4">
               <div className="p-4 bg-gray-700/50 rounded-lg">
-                <p className="text-sm text-gray-400">Status</p>
-                <div className="mt-1">{getStatusBadge(selectedProperty?.verification_status)}</div>
-              </div>
-              <div className="p-4 bg-gray-700/50 rounded-lg">
                 <p className="text-sm text-gray-400">Agent</p>
                 <p className="font-medium">{selectedProperty?.agent_name || 'Unknown'}</p>
               </div>
+              <div className="p-4 bg-gray-700/50 rounded-lg">
+                <p className="text-sm text-gray-400">Created</p>
+                <p className="font-medium">{formatDate(selectedProperty?.created_at)}</p>
+              </div>
             </div>
 
-            {/* Description */}
             {selectedProperty?.description && (
               <div>
                 <p className="text-sm text-gray-400 mb-2">Description</p>
@@ -669,20 +981,24 @@ export default function AdminDashboardPage() {
             {/* Documents */}
             <div>
               <p className="text-sm text-gray-400 mb-3">Documents</p>
-              <div className="space-y-2">
+              <div className="space-y-3">
                 {selectedProperty?.docs?.map((doc, i) => (
                   <div 
                     key={i} 
-                    className={`flex items-center justify-between p-3 rounded-lg ${
-                      doc.verified 
-                        ? 'bg-green-500/20' 
-                        : doc.uploaded 
-                          ? 'bg-yellow-500/20' 
-                          : 'bg-gray-700/50'
+                    className={`flex items-center justify-between p-4 rounded-lg border ${
+                      doc.flagged 
+                        ? 'bg-orange-500/20 border-orange-500' 
+                        : doc.verified 
+                          ? 'bg-green-500/20 border-green-500' 
+                          : doc.uploaded 
+                            ? 'bg-yellow-500/20 border-yellow-500' 
+                            : 'bg-gray-700/50 border-gray-600'
                     }`}
                   >
                     <div className="flex items-center gap-3">
-                      {doc.verified ? (
+                      {doc.flagged ? (
+                        <AlertTriangle className="h-5 w-5 text-orange-500" />
+                      ) : doc.verified ? (
                         <CheckCircle2 className="h-5 w-5 text-green-500" />
                       ) : doc.uploaded ? (
                         <Clock className="h-5 w-5 text-yellow-500" />
@@ -692,28 +1008,56 @@ export default function AdminDashboardPage() {
                       <div>
                         <p className="font-medium">{doc.name}</p>
                         <p className="text-xs text-gray-400">
-                          {doc.verified ? 'Verified' : doc.uploaded ? 'Pending Review' : 'Not Uploaded'}
+                          {doc.flagged 
+                            ? `Flagged: ${doc.flagReason}` 
+                            : doc.verified 
+                              ? 'Verified' 
+                              : doc.uploaded 
+                                ? `Uploaded: ${doc.fileName || 'File'}` 
+                                : 'Not Uploaded'}
                         </p>
+                        {doc.uploadedAt && (
+                          <p className="text-xs text-gray-500">{formatDate(doc.uploadedAt)}</p>
+                        )}
                       </div>
                     </div>
-                    {doc.uploaded && !doc.verified && (
-                      <div className="flex gap-2">
+                    <div className="flex gap-2">
+                      {doc.uploaded && (
                         <Button 
-                          size="sm" 
-                          className="bg-green-600 hover:bg-green-700"
-                          onClick={() => handleDocVerification(selectedProperty.id, doc.type, true)}
+                          size="sm"
+                          variant="outline"
+                          className="border-gray-600 text-gray-300"
+                          onClick={() => viewDocument(selectedProperty.id, doc.type)}
                         >
-                          <Check className="h-4 w-4 mr-1" /> Verify
+                          <Eye className="h-4 w-4 mr-1" /> View
                         </Button>
-                        <Button 
-                          size="sm" 
-                          variant="destructive"
-                          onClick={() => handleDocVerification(selectedProperty.id, doc.type, false)}
-                        >
-                          <X className="h-4 w-4 mr-1" /> Reject
-                        </Button>
-                      </div>
-                    )}
+                      )}
+                      {doc.uploaded && !doc.verified && (
+                        <>
+                          <Button 
+                            size="sm" 
+                            className="bg-green-600 hover:bg-green-700"
+                            onClick={() => handleDocVerification(selectedProperty.id, doc.type, true)}
+                          >
+                            <Check className="h-4 w-4" />
+                          </Button>
+                          {!doc.flagged && (
+                            <Button 
+                              size="sm" 
+                              variant="outline"
+                              className="border-orange-500 text-orange-400 hover:bg-orange-500/20"
+                              onClick={() => setFlagDialog({ 
+                                propertyId: selectedProperty.id, 
+                                docType: doc.type, 
+                                docName: doc.name 
+                              })}
+                            >
+                              <Flag className="h-4 w-4" />
+                            </Button>
+                          )}
+                        </>
+                      )}
+                    </div>
                   </div>
                 ))}
               </div>
@@ -724,6 +1068,7 @@ export default function AdminDashboardPage() {
               <Button 
                 className="flex-1 bg-green-600 hover:bg-green-700"
                 onClick={() => handlePropertyVerification(selectedProperty?.id, 'verified')}
+                disabled={selectedProperty?.docs?.filter(d => d.verified).length < 3}
               >
                 <CheckCircle2 className="h-4 w-4 mr-2" />
                 Approve Property
@@ -738,6 +1083,167 @@ export default function AdminDashboardPage() {
               </Button>
             </div>
           </div>
+        </DialogContent>
+      </Dialog>
+
+      {/* Document Viewer Dialog */}
+      <Dialog open={!!documentViewer} onOpenChange={() => setDocumentViewer(null)}>
+        <DialogContent className="bg-gray-800 border-gray-700 text-white max-w-4xl max-h-[90vh]">
+          <DialogHeader>
+            <DialogTitle className="flex items-center gap-2">
+              <FileText className="h-5 w-5" />
+              {documentViewer?.name} - {documentViewer?.fileName}
+            </DialogTitle>
+            <DialogDescription className="text-gray-400">
+              Uploaded: {formatDate(documentViewer?.uploadedAt)} • 
+              Size: {documentViewer?.fileSize ? `${(documentViewer.fileSize / 1024).toFixed(1)} KB` : 'Unknown'}
+            </DialogDescription>
+          </DialogHeader>
+          
+          <div className="space-y-4">
+            {/* Document Status */}
+            <div className="flex items-center gap-4">
+              {documentViewer?.verified ? (
+                <Badge className="bg-green-500"><CheckCircle2 className="h-3 w-3 mr-1" />Verified</Badge>
+              ) : documentViewer?.flagged ? (
+                <Badge className="bg-orange-500"><AlertTriangle className="h-3 w-3 mr-1" />Flagged: {documentViewer.flagReason}</Badge>
+              ) : (
+                <Badge className="bg-yellow-500"><Clock className="h-3 w-3 mr-1" />Pending Review</Badge>
+              )}
+            </div>
+
+            {/* Document Preview */}
+            <div className="bg-gray-900 rounded-lg p-4 min-h-[400px] flex items-center justify-center">
+              {loadingDoc ? (
+                <Loader2 className="h-8 w-8 animate-spin text-gray-500" />
+              ) : documentViewer?.fileData ? (
+                documentViewer.mimeType?.startsWith('image/') ? (
+                  <img 
+                    src={documentViewer.fileData} 
+                    alt={documentViewer.name}
+                    className="max-h-[500px] max-w-full object-contain rounded"
+                  />
+                ) : documentViewer.mimeType === 'application/pdf' ? (
+                  <iframe
+                    src={documentViewer.fileData}
+                    className="w-full h-[500px] rounded"
+                    title={documentViewer.name}
+                  />
+                ) : (
+                  <div className="text-center">
+                    <FileText className="h-16 w-16 text-gray-500 mx-auto mb-4" />
+                    <p className="text-gray-400">Preview not available for this file type</p>
+                    <p className="text-gray-500 text-sm">{documentViewer.mimeType}</p>
+                    <Button 
+                      className="mt-4"
+                      onClick={() => {
+                        const link = document.createElement('a')
+                        link.href = documentViewer.fileData
+                        link.download = documentViewer.fileName
+                        link.click()
+                      }}
+                    >
+                      <Download className="h-4 w-4 mr-2" /> Download File
+                    </Button>
+                  </div>
+                )
+              ) : (
+                <div className="text-center">
+                  <FileWarning className="h-16 w-16 text-gray-500 mx-auto mb-4" />
+                  <p className="text-gray-400">No file data available</p>
+                  <p className="text-gray-500 text-sm">Document metadata exists but file was not uploaded</p>
+                </div>
+              )}
+            </div>
+
+            {/* Admin Notes */}
+            <div>
+              <p className="text-sm text-gray-400 mb-2">Admin Notes</p>
+              <Textarea
+                placeholder="Add notes about this document..."
+                className="bg-gray-700 border-gray-600 text-white"
+                value={adminNotes}
+                onChange={(e) => setAdminNotes(e.target.value)}
+              />
+            </div>
+          </div>
+
+          <DialogFooter className="gap-2">
+            <Button variant="outline" className="border-gray-600" onClick={() => setDocumentViewer(null)}>
+              Close
+            </Button>
+            {documentViewer?.fileData && (
+              <Button 
+                variant="outline"
+                className="border-gray-600"
+                onClick={() => {
+                  const link = document.createElement('a')
+                  link.href = documentViewer.fileData
+                  link.download = documentViewer.fileName || 'document'
+                  link.click()
+                }}
+              >
+                <Download className="h-4 w-4 mr-2" /> Download
+              </Button>
+            )}
+          </DialogFooter>
+        </DialogContent>
+      </Dialog>
+
+      {/* Flag Document Dialog */}
+      <Dialog open={!!flagDialog} onOpenChange={() => setFlagDialog(null)}>
+        <DialogContent className="bg-gray-800 border-gray-700 text-white">
+          <DialogHeader>
+            <DialogTitle className="flex items-center gap-2 text-orange-400">
+              <Flag className="h-5 w-5" />
+              Flag Document: {flagDialog?.docName}
+            </DialogTitle>
+            <DialogDescription className="text-gray-400">
+              Flag this document as suspicious or problematic
+            </DialogDescription>
+          </DialogHeader>
+          
+          <div className="space-y-4">
+            <div>
+              <p className="text-sm text-gray-400 mb-2">Severity</p>
+              <Select value={flagSeverity} onValueChange={setFlagSeverity}>
+                <SelectTrigger className="bg-gray-700 border-gray-600 text-white">
+                  <SelectValue />
+                </SelectTrigger>
+                <SelectContent className="bg-gray-800 border-gray-700">
+                  <SelectItem value="low">Low - Minor Issue</SelectItem>
+                  <SelectItem value="medium">Medium - Needs Review</SelectItem>
+                  <SelectItem value="high">High - Suspicious</SelectItem>
+                  <SelectItem value="critical">Critical - Potential Fraud</SelectItem>
+                </SelectContent>
+              </Select>
+            </div>
+
+            <div>
+              <p className="text-sm text-gray-400 mb-2">Reason for Flagging *</p>
+              <Textarea
+                placeholder="Describe why this document is being flagged..."
+                className="bg-gray-700 border-gray-600 text-white"
+                value={flagReason}
+                onChange={(e) => setFlagReason(e.target.value)}
+                rows={4}
+              />
+            </div>
+          </div>
+
+          <DialogFooter className="gap-2">
+            <Button variant="outline" className="border-gray-600" onClick={() => setFlagDialog(null)}>
+              Cancel
+            </Button>
+            <Button 
+              className="bg-orange-600 hover:bg-orange-700"
+              onClick={handleFlagDocument}
+              disabled={!flagReason}
+            >
+              <Flag className="h-4 w-4 mr-2" />
+              Flag Document
+            </Button>
+          </DialogFooter>
         </DialogContent>
       </Dialog>
     </div>
