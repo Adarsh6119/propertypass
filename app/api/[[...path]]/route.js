@@ -614,6 +614,8 @@ async function handleRoute(request, { params }) {
       const totalProperties = await db.collection('properties').countDocuments()
       const pendingProperties = await db.collection('properties').countDocuments({ verification_status: 'pending' })
       const verifiedProperties = await db.collection('properties').countDocuments({ verification_status: 'verified' })
+      const flaggedProperties = await db.collection('properties').countDocuments({ verification_status: 'flagged' })
+      const rejectedProperties = await db.collection('properties').countDocuments({ verification_status: 'rejected' })
       const activeSubscriptions = await db.collection('users').countDocuments({ subscription_status: 'active' })
 
       return handleCORS(NextResponse.json({
@@ -621,6 +623,8 @@ async function handleRoute(request, { params }) {
         totalProperties,
         pendingProperties,
         verifiedProperties,
+        flaggedProperties,
+        rejectedProperties,
         activeSubscriptions
       }))
     }
