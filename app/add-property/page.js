@@ -10,15 +10,15 @@ import { Label } from '@/components/ui/label'
 import { Textarea } from '@/components/ui/textarea'
 import { 
   Shield, ArrowLeft, Upload, CheckCircle2, FileText, 
-  MapPin, IndianRupee, Building2, AlertCircle, Loader2
+  MapPin, IndianRupee, Building2, AlertCircle, Loader2, X, Eye
 } from 'lucide-react'
 
 const DOCUMENT_TYPES = [
-  { id: 'sale_deed', name: 'Sale Deed', description: 'Original sale deed document' },
-  { id: 'property_tax', name: 'Property Tax Receipt', description: 'Latest property tax payment receipt' },
-  { id: 'encumbrance', name: 'Encumbrance Certificate', description: 'EC from sub-registrar office' },
-  { id: 'khata', name: 'Khata Certificate', description: 'Khata extract from municipal office' },
-  { id: 'rera', name: 'RERA Registration', description: 'RERA registration (if applicable)' }
+  { id: 'sale_deed', name: 'Sale Deed', description: 'Original sale deed document', required: true },
+  { id: 'property_tax', name: 'Property Tax Receipt', description: 'Latest property tax payment receipt', required: true },
+  { id: 'encumbrance', name: 'Encumbrance Certificate', description: 'EC from sub-registrar office', required: true },
+  { id: 'khata', name: 'Khata Certificate', description: 'Khata extract from municipal office', required: false },
+  { id: 'rera', name: 'RERA Registration', description: 'RERA registration (if applicable)', required: false }
 ]
 
 export default function AddPropertyPage() {
@@ -28,6 +28,7 @@ export default function AddPropertyPage() {
   const [error, setError] = useState('')
   const [success, setSuccess] = useState(false)
   const [createdPropertyId, setCreatedPropertyId] = useState(null)
+  const [uploadingDoc, setUploadingDoc] = useState(null)
   
   const [formData, setFormData] = useState({
     title: '',
@@ -37,7 +38,14 @@ export default function AddPropertyPage() {
   })
   
   const [documents, setDocuments] = useState(
-    DOCUMENT_TYPES.map(doc => ({ ...doc, uploaded: false, file: null }))
+    DOCUMENT_TYPES.map(doc => ({ 
+      ...doc, 
+      uploaded: false, 
+      file: null,
+      fileData: null,
+      fileSize: null,
+      mimeType: null
+    }))
   )
 
   useEffect(() => {
@@ -63,17 +71,66 @@ export default function AddPropertyPage() {
     }
   }
 
-  const handleDocumentUpload = (docId, e) => {
+  const handleDocumentUpload = async (docId, e) => {
     const file = e.target.files?.[0]
-    if (file) {
-      setDocuments(docs => 
-        docs.map(doc => 
-          doc.id === docId 
-            ? { ...doc, uploaded: true, file: file.name }
-            : doc
-        )
-      )
+    if (!file) return
+
+    // Validate file
+    const maxSize = 10 * 1024 * 1024 // 10MB
+    if (file.size > maxSize) {
+      setError(`File too large. Maximum size is 10MB`)
+      return
     }
+
+    const allowedTypes = ['application/pdf', 'image/jpeg', 'image/png', 'image/jpg']
+    if (!allowedTypes.includes(file.type)) {
+      setError('Invalid file type. Only PDF, JPG, and PNG are allowed.')
+      return
+    }
+
+    setUploadingDoc(docId)
+    setError('')
+
+    try {
+      // Convert to base64
+      const reader = new FileReader()
+      reader.onload = () => {
+        const base64 = reader.result
+        setDocuments(docs => 
+          docs.map(doc => 
+            doc.id === docId 
+              ? { 
+                  ...doc, 
+                  uploaded: true, 
+                  file: file.name,
+                  fileData: base64,
+                  fileSize: file.size,
+                  mimeType: file.type
+                }
+              : doc
+          )
+        )
+        setUploadingDoc(null)
+      }
+      reader.onerror = () => {
+        setError('Failed to read file')
+        setUploadingDoc(null)
+      }
+      reader.readAsDataURL(file)
+    } catch (err) {
+      setError('Failed to process file')
+      setUploadingDoc(null)
+    }
+  }
+
+  const removeDocument = (docId) => {
+    setDocuments(docs => 
+      docs.map(doc => 
+        doc.id === docId 
+          ? { ...doc, uploaded: false, file: null, fileData: null, fileSize: null, mimeType: null }
+          : doc
+      )
+    )
   }
 
   const handleSubmit = async (e) => {
@@ -88,11 +145,17 @@ export default function AddPropertyPage() {
       }
 
       const uploadedDocs = documents.filter(d => d.uploaded)
+      const requiredDocs = documents.filter(d => d.required && !d.uploaded)
+      
       if (uploadedDocs.length < 3) {
-        throw new Error('Please upload at least 3 documents')
+        throw new Error('Please upload at least 3 documents for verification')
       }
 
-      // Submit property
+      if (requiredDocs.length > 0) {
+        throw new Error(`Please upload required documents: ${requiredDocs.map(d => d.name).join(', ')}`)
+      }
+
+      // Create property first
       const res = await fetch('/api/properties', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
@@ -105,7 +168,8 @@ export default function AddPropertyPage() {
             type: d.id,
             name: d.name,
             uploaded: d.uploaded,
-            file: d.file
+            verified: false,
+            flagged: false
           }))
         })
       })
@@ -116,19 +180,37 @@ export default function AddPropertyPage() {
         throw new Error(data.error || 'Failed to create property')
       }
 
-      setSuccess(true)
-      setCreatedPropertyId(data.property.id)
+      const propertyId = data.property.id
 
-      // Verify the property
-      await fetch(`/api/properties/${data.property.id}/verify`, {
-        method: 'POST'
-      })
+      // Upload each document with file data
+      for (const doc of uploadedDocs) {
+        await fetch(`/api/properties/${propertyId}/upload-doc`, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            docType: doc.id,
+            fileName: doc.file,
+            fileData: doc.fileData,
+            fileSize: doc.fileSize,
+            mimeType: doc.mimeType
+          })
+        })
+      }
+
+      setSuccess(true)
+      setCreatedPropertyId(propertyId)
 
     } catch (err) {
       setError(err.message)
     } finally {
       setLoading(false)
     }
+  }
+
+  const formatFileSize = (bytes) => {
+    if (bytes < 1024) return `${bytes} B`
+    if (bytes < 1024 * 1024) return `${(bytes / 1024).toFixed(1)} KB`
+    return `${(bytes / (1024 * 1024)).toFixed(1)} MB`
   }
 
   if (checking) {
@@ -147,11 +229,12 @@ export default function AddPropertyPage() {
             <div className="w-20 h-20 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-4">
               <CheckCircle2 className="h-10 w-10 text-green-600" />
             </div>
-            <h2 className="text-2xl font-bold text-gray-900 mb-2">Property Added!</h2>
+            <h2 className="text-2xl font-bold text-gray-900 mb-2">Property Submitted!</h2>
             <p className="text-gray-600 mb-6">
-              Your property has been submitted for verification. 
-              You'll receive the verified badge once documents are reviewed.
+              Your property and documents have been submitted for verification. 
+              Admin will review and verify each document before approval.
             </p>
+            <Badge className="bg-yellow-500 text-white mb-4">Pending Admin Review</Badge>
             <div className="flex gap-3">
               <Button 
                 variant="outline" 
@@ -262,33 +345,75 @@ export default function AddPropertyPage() {
             <CardHeader>
               <CardTitle className="flex items-center gap-2">
                 <FileText className="h-5 w-5 text-green-600" />
-                Document Verification
+                Document Upload
               </CardTitle>
               <CardDescription>
-                Upload at least 3 documents to get verified. More documents = higher trust score.
+                Upload property documents for verification. All documents will be manually reviewed by admin.
+                <br />
+                <span className="text-orange-600 font-medium">* Required documents must be uploaded</span>
               </CardDescription>
             </CardHeader>
             <CardContent>
-              <div className="space-y-3">
+              <div className="space-y-4">
                 {documents.map((doc) => (
                   <div 
                     key={doc.id}
-                    className={`border rounded-lg p-4 transition-colors ${
-                      doc.uploaded ? 'border-green-500 bg-green-50' : 'border-gray-200'
+                    className={`border-2 rounded-lg p-4 transition-colors ${
+                      doc.uploaded 
+                        ? 'border-green-500 bg-green-50' 
+                        : doc.required 
+                          ? 'border-orange-300 bg-orange-50' 
+                          : 'border-gray-200'
                     }`}
                   >
-                    <div className="flex items-center justify-between">
-                      <div className="flex items-center gap-3">
+                    <div className="flex items-start justify-between">
+                      <div className="flex items-start gap-3 flex-1">
                         {doc.uploaded ? (
-                          <CheckCircle2 className="h-6 w-6 text-green-600" />
+                          <CheckCircle2 className="h-6 w-6 text-green-600 mt-0.5" />
+                        ) : uploadingDoc === doc.id ? (
+                          <Loader2 className="h-6 w-6 text-blue-600 animate-spin mt-0.5" />
                         ) : (
-                          <div className="h-6 w-6 border-2 border-gray-300 rounded-full" />
+                          <div className={`h-6 w-6 border-2 rounded-full mt-0.5 ${
+                            doc.required ? 'border-orange-400' : 'border-gray-300'
+                          }`} />
                         )}
-                        <div>
-                          <p className="font-medium text-gray-900">{doc.name}</p>
+                        <div className="flex-1">
+                          <div className="flex items-center gap-2">
+                            <p className="font-medium text-gray-900">{doc.name}</p>
+                            {doc.required && (
+                              <Badge variant="outline" className="text-orange-600 border-orange-600 text-xs">Required</Badge>
+                            )}
+                          </div>
                           <p className="text-sm text-gray-500">{doc.description}</p>
-                          {doc.file && (
-                            <p className="text-xs text-green-600 mt-1">{doc.file}</p>
+                          
+                          {doc.uploaded && doc.file && (
+                            <div className="mt-2 flex items-center gap-2">
+                              <Badge className="bg-green-100 text-green-700">
+                                {doc.file}
+                              </Badge>
+                              <span className="text-xs text-gray-500">
+                                {doc.fileSize && formatFileSize(doc.fileSize)}
+                              </span>
+                              <Button
+                                type="button"
+                                variant="ghost"
+                                size="sm"
+                                className="h-6 w-6 p-0 text-gray-400 hover:text-red-500"
+                                onClick={() => removeDocument(doc.id)}
+                              >
+                                <X className="h-4 w-4" />
+                              </Button>
+                            </div>
+                          )}
+
+                          {doc.uploaded && doc.fileData && doc.mimeType?.startsWith('image/') && (
+                            <div className="mt-2">
+                              <img 
+                                src={doc.fileData} 
+                                alt={doc.name}
+                                className="max-w-[200px] max-h-[100px] object-contain rounded border"
+                              />
+                            </div>
                           )}
                         </div>
                       </div>
@@ -299,20 +424,38 @@ export default function AddPropertyPage() {
                           className="hidden"
                           accept=".pdf,.jpg,.jpeg,.png"
                           onChange={(e) => handleDocumentUpload(doc.id, e)}
+                          disabled={uploadingDoc !== null}
                         />
                         <Button
                           type="button"
                           variant={doc.uploaded ? "outline" : "secondary"}
                           size="sm"
                           onClick={() => document.getElementById(`file-${doc.id}`).click()}
+                          disabled={uploadingDoc !== null}
                         >
-                          <Upload className="h-4 w-4 mr-2" />
-                          {doc.uploaded ? 'Replace' : 'Upload'}
+                          {uploadingDoc === doc.id ? (
+                            <Loader2 className="h-4 w-4 animate-spin" />
+                          ) : (
+                            <>
+                              <Upload className="h-4 w-4 mr-2" />
+                              {doc.uploaded ? 'Replace' : 'Upload'}
+                            </>
+                          )}
                         </Button>
                       </div>
                     </div>
                   </div>
                 ))}
+              </div>
+              
+              <div className="mt-4 p-4 bg-gray-100 rounded-lg">
+                <h4 className="font-medium text-gray-900 mb-2">Upload Guidelines:</h4>
+                <ul className="text-sm text-gray-600 space-y-1">
+                  <li>• Accepted formats: PDF, JPG, PNG</li>
+                  <li>• Maximum file size: 10MB per document</li>
+                  <li>• Ensure documents are clear and readable</li>
+                  <li>• All pages of multi-page documents should be included</li>
+                </ul>
               </div>
               
               <div className="mt-4 flex items-center gap-2 text-sm">
@@ -322,6 +465,11 @@ export default function AddPropertyPage() {
                 {documents.filter(d => d.uploaded).length >= 5 && (
                   <Badge className="bg-green-500 text-white">All documents uploaded!</Badge>
                 )}
+                {documents.filter(d => d.required && !d.uploaded).length > 0 && (
+                  <Badge variant="outline" className="text-orange-600 border-orange-600">
+                    {documents.filter(d => d.required && !d.uploaded).length} required docs missing
+                  </Badge>
+                )}
               </div>
             </CardContent>
           </Card>
@@ -329,7 +477,7 @@ export default function AddPropertyPage() {
           {/* Error Message */}
           {error && (
             <div className="bg-red-50 border border-red-200 text-red-600 p-4 rounded-lg flex items-center gap-2">
-              <AlertCircle className="h-5 w-5" />
+              <AlertCircle className="h-5 w-5 flex-shrink-0" />
               {error}
             </div>
           )}
@@ -347,10 +495,10 @@ export default function AddPropertyPage() {
             <Button 
               type="submit" 
               className="flex-1 bg-green-600 hover:bg-green-700"
-              disabled={loading}
+              disabled={loading || uploadingDoc !== null}
             >
               {loading ? (
-                <><Loader2 className="h-4 w-4 mr-2 animate-spin" />Processing...</>
+                <><Loader2 className="h-4 w-4 mr-2 animate-spin" />Submitting...</>
               ) : (
                 <>Submit for Verification</>  
               )}
