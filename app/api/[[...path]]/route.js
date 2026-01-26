@@ -112,16 +112,33 @@ export async function OPTIONS() {
   return handleCORS(new NextResponse(null, { status: 200 }))
 }
 
-// Verify property function
+// Verify property function - STRICT verification
 function verifyProperty(docs) {
   const uploadedDocs = docs?.filter(d => d.uploaded) || []
-  // Property is verified if at least 3 documents are uploaded
-  if (uploadedDocs.length >= 3) {
+  const verifiedDocs = docs?.filter(d => d.verified) || []
+  const flaggedDocs = docs?.filter(d => d.flagged) || []
+  
+  // If any document is flagged, property cannot be verified
+  if (flaggedDocs.length > 0) {
+    return 'flagged'
+  }
+  
+  // Property is verified ONLY if admin has verified at least 3 documents
+  if (verifiedDocs.length >= 3) {
     return 'verified'
   } else if (uploadedDocs.length > 0) {
     return 'pending'
   }
   return 'pending'
+}
+
+// Document verification rules
+const DOCUMENT_RULES = {
+  sale_deed: { required: true, minSize: 10000, maxSize: 10000000 },
+  property_tax: { required: true, minSize: 5000, maxSize: 5000000 },
+  encumbrance: { required: true, minSize: 5000, maxSize: 5000000 },
+  khata: { required: false, minSize: 5000, maxSize: 5000000 },
+  rera: { required: false, minSize: 5000, maxSize: 5000000 }
 }
 
 // Route handler function
