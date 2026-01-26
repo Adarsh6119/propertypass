@@ -6,7 +6,12 @@ import { Button } from '@/components/ui/button'
 import { Input } from '@/components/ui/input'
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card'
 import { Badge } from '@/components/ui/badge'
-import { CheckCircle2, Shield, QrCode, FileText, Building2, Users, ArrowRight, Mail, Lock, User, Phone } from 'lucide-react'
+import { 
+  CheckCircle2, Shield, QrCode, FileText, Building2, Users, ArrowRight, 
+  Mail, Lock, User, Phone, Star, ChevronRight, Play, Smartphone,
+  FileCheck, BadgeCheck, Clock, TrendingUp, Award, MessageCircle,
+  IndianRupee, Zap, Eye, Printer, MapPin
+} from 'lucide-react'
 
 export default function HomePage() {
   const router = useRouter()
@@ -15,6 +20,7 @@ export default function HomePage() {
   const [error, setError] = useState('')
   const [user, setUser] = useState(null)
   const [checkingAuth, setCheckingAuth] = useState(true)
+  const [activeFeature, setActiveFeature] = useState(0)
   
   const [formData, setFormData] = useState({
     email: '',
@@ -71,65 +77,524 @@ export default function HomePage() {
     }
   }
 
+  const features = [
+    {
+      icon: FileCheck,
+      title: 'Document Verification',
+      description: 'Upload 5 key legal documents - Sale Deed, Tax Receipt, EC, Khata & RERA. Our system validates and creates a trust score.',
+      color: 'bg-green-500'
+    },
+    {
+      icon: QrCode,
+      title: 'QR Code Generation',
+      description: 'Get a unique QR code for each property. Print A4 stickers to paste on property boards, gates, or windows.',
+      color: 'bg-blue-500'
+    },
+    {
+      icon: Smartphone,
+      title: 'Instant Buyer Verification',
+      description: 'Buyers scan the QR code and instantly see verified documents, property details, and agent contact.',
+      color: 'bg-purple-500'
+    },
+    {
+      icon: BadgeCheck,
+      title: 'Green Verified Badge',
+      description: 'Properties with 3+ verified documents get the prestigious green "VERIFIED" badge that builds instant trust.',
+      color: 'bg-emerald-500'
+    }
+  ]
+
+  const reviews = [
+    {
+      name: 'Rajesh Sharma',
+      role: 'Senior Property Consultant',
+      location: 'Lanka, Varanasi',
+      rating: 5,
+      text: 'PropertyPass has transformed my business! Buyers trust my listings now because they can verify documents instantly. My closures increased by 40% in just 2 months.',
+      properties: 28,
+      image: 'https://images.pexels.com/photos/8469935/pexels-photo-8469935.jpeg'
+    },
+    {
+      name: 'Priya Gupta',
+      role: 'Real Estate Agent',
+      location: 'Sigra, Varanasi',
+      rating: 5,
+      text: 'The QR stickers are a game-changer! I put them on all my property boards. Serious buyers contact me directly after scanning. No more time-wasters!',
+      properties: 15,
+      image: 'https://images.pexels.com/photos/8469936/pexels-photo-8469936.jpeg'
+    },
+    {
+      name: 'Amit Verma',
+      role: 'Property Dealer',
+      location: 'Cantonment, Varanasi',
+      rating: 5,
+      text: 'In Varanasi\'s competitive market, PropertyPass gives me an edge. The green verified badge makes my properties stand out. Best investment for my business!',
+      properties: 42,
+      image: 'https://images.pexels.com/photos/7578863/pexels-photo-7578863.jpeg'
+    }
+  ]
+
+  const howItWorks = [
+    {
+      step: '01',
+      title: 'Sign Up & Add Property',
+      description: 'Create your agent account and add your property listing with basic details like location, price, and description.',
+      icon: Building2
+    },
+    {
+      step: '02',
+      title: 'Upload Documents',
+      description: 'Upload key documents - Sale Deed, Property Tax Receipt, Encumbrance Certificate, Khata, and RERA Registration.',
+      icon: FileText
+    },
+    {
+      step: '03',
+      title: 'Get Verified Badge',
+      description: 'Once 3+ documents are verified, your property gets the green "VERIFIED" badge that builds buyer trust.',
+      icon: BadgeCheck
+    },
+    {
+      step: '04',
+      title: 'Print QR & Convert',
+      description: 'Print A4 QR stickers, paste on property. Buyers scan, verify, and contact you directly via WhatsApp!',
+      icon: QrCode
+    }
+  ]
+
+  const stats = [
+    { value: '500+', label: 'Properties Verified', icon: Building2 },
+    { value: '150+', label: 'Trusted Agents', icon: Users },
+    { value: '₹50Cr+', label: 'Property Value', icon: IndianRupee },
+    { value: '40%', label: 'Faster Closures', icon: TrendingUp }
+  ]
+
   if (checkingAuth) {
     return (
-      <div className="min-h-screen flex items-center justify-center">
-        <div className="animate-spin rounded-full h-8 w-8 border-b-2 border-green-600"></div>
+      <div className="min-h-screen flex items-center justify-center bg-gradient-to-br from-green-50 to-white">
+        <div className="animate-spin rounded-full h-12 w-12 border-b-4 border-green-600"></div>
       </div>
     )
   }
 
   return (
-    <div className="min-h-screen">
-      {/* Hero Section */}
-      <div className="bg-gradient-to-br from-green-600 via-green-700 to-green-800 text-white">
-        <div className="container mx-auto px-4 py-6">
-          <nav className="flex justify-between items-center mb-12">
+    <div className="min-h-screen bg-white">
+      {/* Navigation */}
+      <nav className="fixed top-0 left-0 right-0 z-50 bg-white/90 backdrop-blur-md border-b">
+        <div className="container mx-auto px-4 py-4">
+          <div className="flex justify-between items-center">
             <div className="flex items-center gap-2">
-              <Shield className="h-8 w-8" />
-              <span className="text-2xl font-bold">PropertyPass</span>
-              <Badge variant="secondary" className="bg-white/20 text-white ml-2">Varanasi</Badge>
+              <div className="w-10 h-10 bg-gradient-to-br from-green-500 to-green-600 rounded-xl flex items-center justify-center">
+                <Shield className="h-6 w-6 text-white" />
+              </div>
+              <div>
+                <span className="text-xl font-bold text-gray-900">PropertyPass</span>
+                <Badge variant="secondary" className="ml-2 text-xs">Varanasi</Badge>
+              </div>
             </div>
-          </nav>
+            <div className="hidden md:flex items-center gap-6">
+              <a href="#features" className="text-gray-600 hover:text-green-600 transition-colors">Features</a>
+              <a href="#how-it-works" className="text-gray-600 hover:text-green-600 transition-colors">How It Works</a>
+              <a href="#reviews" className="text-gray-600 hover:text-green-600 transition-colors">Reviews</a>
+              <a href="#pricing" className="text-gray-600 hover:text-green-600 transition-colors">Pricing</a>
+            </div>
+            <Button className="bg-green-600 hover:bg-green-700" onClick={() => document.getElementById('auth-section').scrollIntoView({ behavior: 'smooth' })}>
+              Get Started
+            </Button>
+          </div>
+        </div>
+      </nav>
 
-          <div className="grid lg:grid-cols-2 gap-12 items-center py-12">
-            <div>
-              <Badge className="bg-green-500 text-white mb-4">🏠 Trusted by 500+ Agents</Badge>
-              <h1 className="text-4xl md:text-5xl font-bold mb-6 leading-tight">
+      {/* Hero Section */}
+      <section className="pt-24 pb-16 bg-gradient-to-br from-green-50 via-white to-emerald-50">
+        <div className="container mx-auto px-4">
+          <div className="grid lg:grid-cols-2 gap-12 items-center">
+            <div className="space-y-6">
+              <Badge className="bg-green-100 text-green-700 px-4 py-2">
+                🏆 #1 Property Verification Platform in Varanasi
+              </Badge>
+              <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 leading-tight">
                 Verify Properties.
-                <br />
-                <span className="text-green-200">Build Trust.</span>
+                <span className="block text-green-600">Build Trust.</span>
+                <span className="block text-gray-700">Close Faster.</span>
               </h1>
-              <p className="text-xl text-green-100 mb-8">
-                Give your property listings the green verified badge. Generate QR codes, 
-                let buyers verify documents instantly, and close deals faster.
+              <p className="text-xl text-gray-600 leading-relaxed">
+                Give your property listings the <span className="text-green-600 font-semibold">green verified badge</span>. 
+                Upload documents, generate QR codes, and let buyers verify authenticity instantly. 
+                Join 150+ agents already closing deals faster in Varanasi.
               </p>
-              <div className="flex flex-wrap gap-4 mb-8">
-                <div className="flex items-center gap-2">
-                  <CheckCircle2 className="h-5 w-5 text-green-300" />
-                  <span>Document Verification</span>
+              <div className="flex flex-wrap gap-4">
+                <Button 
+                  size="lg" 
+                  className="bg-green-600 hover:bg-green-700 h-14 px-8 text-lg"
+                  onClick={() => document.getElementById('auth-section').scrollIntoView({ behavior: 'smooth' })}
+                >
+                  Start Free Trial
+                  <ArrowRight className="ml-2 h-5 w-5" />
+                </Button>
+                <Button 
+                  size="lg" 
+                  variant="outline" 
+                  className="h-14 px-8 text-lg border-gray-300"
+                  onClick={() => document.getElementById('how-it-works').scrollIntoView({ behavior: 'smooth' })}
+                >
+                  <Play className="mr-2 h-5 w-5" />
+                  See How It Works
+                </Button>
+              </div>
+              <div className="flex items-center gap-6 pt-4">
+                <div className="flex -space-x-3">
+                  {[1,2,3,4].map(i => (
+                    <div key={i} className="w-10 h-10 rounded-full bg-gradient-to-br from-green-400 to-green-600 border-2 border-white flex items-center justify-center text-white text-xs font-bold">
+                      {['RS', 'PG', 'AV', 'SK'][i-1]}
+                    </div>
+                  ))}
                 </div>
-                <div className="flex items-center gap-2">
-                  <QrCode className="h-5 w-5 text-green-300" />
-                  <span>QR Code Stickers</span>
-                </div>
-                <div className="flex items-center gap-2">
-                  <FileText className="h-5 w-5 text-green-300" />
-                  <span>Instant Reports</span>
+                <div>
+                  <div className="flex items-center gap-1">
+                    {[1,2,3,4,5].map(i => <Star key={i} className="h-4 w-4 fill-yellow-400 text-yellow-400" />)}
+                    <span className="ml-2 font-semibold">4.9/5</span>
+                  </div>
+                  <p className="text-sm text-gray-500">from 150+ happy agents</p>
                 </div>
               </div>
             </div>
 
+            {/* Hero Image/Visual */}
+            <div className="relative">
+              <div className="relative z-10 bg-white rounded-3xl shadow-2xl p-6 border">
+                <div className="aspect-[4/3] rounded-2xl overflow-hidden mb-4">
+                  <img 
+                    src="https://images.pexels.com/photos/8469931/pexels-photo-8469931.jpeg" 
+                    alt="Property Verification"
+                    className="w-full h-full object-cover"
+                  />
+                </div>
+                <div className="flex items-center justify-between">
+                  <div>
+                    <h3 className="font-bold text-gray-900">3BHK Premium Apartment</h3>
+                    <p className="text-gray-500 text-sm flex items-center gap-1">
+                      <MapPin className="h-3 w-3" /> Lanka, Varanasi
+                    </p>
+                  </div>
+                  <Badge className="bg-green-500 text-white animate-pulse">
+                    <CheckCircle2 className="h-3 w-3 mr-1" />
+                    VERIFIED
+                  </Badge>
+                </div>
+              </div>
+              {/* Floating elements */}
+              <div className="absolute -top-4 -right-4 bg-white rounded-2xl shadow-xl p-4 z-20 animate-bounce">
+                <div className="flex items-center gap-3">
+                  <div className="w-12 h-12 bg-green-100 rounded-xl flex items-center justify-center">
+                    <QrCode className="h-6 w-6 text-green-600" />
+                  </div>
+                  <div>
+                    <p className="font-bold text-gray-900">QR Scan</p>
+                    <p className="text-xs text-green-600">Instant Verify!</p>
+                  </div>
+                </div>
+              </div>
+              <div className="absolute -bottom-4 -left-4 bg-white rounded-2xl shadow-xl p-4 z-20">
+                <div className="flex items-center gap-3">
+                  <div className="w-12 h-12 bg-blue-100 rounded-xl flex items-center justify-center">
+                    <FileCheck className="h-6 w-6 text-blue-600" />
+                  </div>
+                  <div>
+                    <p className="font-bold text-gray-900">5/5 Docs</p>
+                    <p className="text-xs text-blue-600">All Verified</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Stats Section */}
+      <section className="py-12 bg-green-600">
+        <div className="container mx-auto px-4">
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
+            {stats.map((stat, i) => (
+              <div key={i} className="text-center">
+                <stat.icon className="h-8 w-8 text-green-200 mx-auto mb-2" />
+                <div className="text-3xl md:text-4xl font-bold text-white">{stat.value}</div>
+                <div className="text-green-100">{stat.label}</div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Problem Section */}
+      <section className="py-20 bg-gray-50">
+        <div className="container mx-auto px-4">
+          <div className="max-w-3xl mx-auto text-center mb-12">
+            <Badge className="bg-red-100 text-red-700 mb-4">The Problem</Badge>
+            <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+              Property Fraud is Real. Trust is Broken.
+            </h2>
+            <p className="text-xl text-gray-600">
+              In Varanasi alone, property disputes account for 65% of civil cases. 
+              Buyers are skeptical, and genuine agents lose deals to fraud concerns.
+            </p>
+          </div>
+          <div className="grid md:grid-cols-3 gap-6 max-w-4xl mx-auto">
+            {[
+              { icon: '😰', title: 'Buyer Skepticism', desc: 'Buyers hesitate to trust property listings without verification' },
+              { icon: '📄', title: 'Document Chaos', desc: 'No easy way to showcase legal documents to potential buyers' },
+              { icon: '⏰', title: 'Slow Closures', desc: 'Deals take months due to trust issues and verification delays' }
+            ].map((item, i) => (
+              <Card key={i} className="text-center border-2 border-red-100 bg-white">
+                <CardContent className="pt-6">
+                  <div className="text-4xl mb-3">{item.icon}</div>
+                  <h3 className="font-bold text-gray-900 mb-2">{item.title}</h3>
+                  <p className="text-gray-600 text-sm">{item.desc}</p>
+                </CardContent>
+              </Card>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Solution/Features Section */}
+      <section id="features" className="py-20 bg-white">
+        <div className="container mx-auto px-4">
+          <div className="text-center mb-16">
+            <Badge className="bg-green-100 text-green-700 mb-4">The Solution</Badge>
+            <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+              PropertyPass Makes Trust Visible
+            </h2>
+            <p className="text-xl text-gray-600 max-w-2xl mx-auto">
+              Upload documents, get verified, share QR codes. It's that simple.
+            </p>
+          </div>
+
+          <div className="grid lg:grid-cols-2 gap-12 items-center">
+            <div className="space-y-4">
+              {features.map((feature, i) => (
+                <div 
+                  key={i}
+                  className={`p-6 rounded-2xl cursor-pointer transition-all ${
+                    activeFeature === i 
+                      ? 'bg-green-50 border-2 border-green-500 shadow-lg' 
+                      : 'bg-gray-50 border-2 border-transparent hover:bg-gray-100'
+                  }`}
+                  onClick={() => setActiveFeature(i)}
+                >
+                  <div className="flex items-start gap-4">
+                    <div className={`w-12 h-12 ${feature.color} rounded-xl flex items-center justify-center flex-shrink-0`}>
+                      <feature.icon className="h-6 w-6 text-white" />
+                    </div>
+                    <div>
+                      <h3 className="font-bold text-gray-900 text-lg mb-1">{feature.title}</h3>
+                      <p className="text-gray-600">{feature.description}</p>
+                    </div>
+                    <ChevronRight className={`h-5 w-5 text-gray-400 flex-shrink-0 transition-transform ${activeFeature === i ? 'rotate-90' : ''}`} />
+                  </div>
+                </div>
+              ))}
+            </div>
+
+            <div className="relative">
+              <div className="bg-gradient-to-br from-green-100 to-emerald-100 rounded-3xl p-8">
+                <img 
+                  src="https://images.pexels.com/photos/7103150/pexels-photo-7103150.jpeg"
+                  alt="Property Verification Process"
+                  className="rounded-2xl shadow-xl w-full"
+                />
+                <div className="absolute -bottom-6 left-1/2 transform -translate-x-1/2 bg-white rounded-2xl shadow-xl p-4 flex items-center gap-4">
+                  <div className="w-14 h-14 bg-green-500 rounded-xl flex items-center justify-center">
+                    <CheckCircle2 className="h-8 w-8 text-white" />
+                  </div>
+                  <div>
+                    <p className="text-sm text-gray-500">Trust Score</p>
+                    <p className="text-2xl font-bold text-green-600">98%</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* How It Works */}
+      <section id="how-it-works" className="py-20 bg-gray-900 text-white">
+        <div className="container mx-auto px-4">
+          <div className="text-center mb-16">
+            <Badge className="bg-green-500 text-white mb-4">How It Works</Badge>
+            <h2 className="text-3xl md:text-4xl font-bold mb-4">
+              Four Simple Steps to Verified Success
+            </h2>
+            <p className="text-xl text-gray-400 max-w-2xl mx-auto">
+              From signup to your first verified property in under 10 minutes
+            </p>
+          </div>
+
+          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+            {howItWorks.map((item, i) => (
+              <div key={i} className="relative">
+                <div className="text-6xl font-bold text-green-500/20 absolute -top-4 left-0">{item.step}</div>
+                <div className="pt-8">
+                  <div className="w-16 h-16 bg-green-500 rounded-2xl flex items-center justify-center mb-4">
+                    <item.icon className="h-8 w-8 text-white" />
+                  </div>
+                  <h3 className="text-xl font-bold mb-2">{item.title}</h3>
+                  <p className="text-gray-400">{item.description}</p>
+                </div>
+                {i < howItWorks.length - 1 && (
+                  <div className="hidden lg:block absolute top-1/2 -right-4 transform -translate-y-1/2">
+                    <ArrowRight className="h-8 w-8 text-green-500/30" />
+                  </div>
+                )}
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Reviews Section */}
+      <section id="reviews" className="py-20 bg-green-50">
+        <div className="container mx-auto px-4">
+          <div className="text-center mb-16">
+            <Badge className="bg-green-100 text-green-700 mb-4">Agent Reviews</Badge>
+            <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+              Trusted by Varanasi's Top Agents
+            </h2>
+            <p className="text-xl text-gray-600">
+              See what our verified agents have to say
+            </p>
+          </div>
+
+          <div className="grid md:grid-cols-3 gap-8">
+            {reviews.map((review, i) => (
+              <Card key={i} className="bg-white border-0 shadow-xl hover:shadow-2xl transition-shadow">
+                <CardContent className="pt-6">
+                  <div className="flex items-center gap-1 mb-4">
+                    {[...Array(review.rating)].map((_, j) => (
+                      <Star key={j} className="h-5 w-5 fill-yellow-400 text-yellow-400" />
+                    ))}
+                  </div>
+                  <p className="text-gray-700 mb-6 italic">"{review.text}"</p>
+                  <div className="flex items-center gap-4 pt-4 border-t">
+                    <div className="w-14 h-14 rounded-full overflow-hidden bg-gray-100">
+                      <img 
+                        src={review.image} 
+                        alt={review.name}
+                        className="w-full h-full object-cover"
+                      />
+                    </div>
+                    <div className="flex-1">
+                      <p className="font-bold text-gray-900">{review.name}</p>
+                      <p className="text-sm text-gray-500">{review.role}</p>
+                      <p className="text-xs text-green-600 flex items-center gap-1">
+                        <MapPin className="h-3 w-3" /> {review.location}
+                      </p>
+                    </div>
+                    <div className="text-right">
+                      <p className="text-2xl font-bold text-green-600">{review.properties}</p>
+                      <p className="text-xs text-gray-500">Properties</p>
+                    </div>
+                  </div>
+                </CardContent>
+              </Card>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Pricing Section */}
+      <section id="pricing" className="py-20 bg-white">
+        <div className="container mx-auto px-4">
+          <div className="text-center mb-16">
+            <Badge className="bg-green-100 text-green-700 mb-4">Simple Pricing</Badge>
+            <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+              One Plan. Everything Included.
+            </h2>
+          </div>
+
+          <div className="max-w-lg mx-auto">
+            <Card className="border-2 border-green-500 shadow-2xl relative overflow-hidden">
+              <div className="absolute top-0 right-0 bg-green-500 text-white px-4 py-1 text-sm font-medium">
+                MOST POPULAR
+              </div>
+              <CardHeader className="text-center pb-2">
+                <CardTitle className="text-2xl">Professional Plan</CardTitle>
+                <div className="flex items-end justify-center gap-1 mt-4">
+                  <span className="text-5xl font-bold text-gray-900">₹1,499</span>
+                  <span className="text-gray-500 mb-2">/month</span>
+                </div>
+                <CardDescription className="text-green-600">7-day free trial included</CardDescription>
+              </CardHeader>
+              <CardContent className="pt-6">
+                <ul className="space-y-4">
+                  {[
+                    'Unlimited property listings',
+                    'Document verification for all properties',
+                    'QR code generation & A4 stickers',
+                    'Green verified badge',
+                    'WhatsApp integration',
+                    'Priority support',
+                    'Analytics dashboard'
+                  ].map((feature, i) => (
+                    <li key={i} className="flex items-center gap-3">
+                      <CheckCircle2 className="h-5 w-5 text-green-500 flex-shrink-0" />
+                      <span className="text-gray-700">{feature}</span>
+                    </li>
+                  ))}
+                </ul>
+                <Button 
+                  className="w-full mt-8 h-14 text-lg bg-green-600 hover:bg-green-700"
+                  onClick={() => document.getElementById('auth-section').scrollIntoView({ behavior: 'smooth' })}
+                >
+                  Start 7-Day Free Trial
+                  <ArrowRight className="ml-2 h-5 w-5" />
+                </Button>
+                <p className="text-center text-sm text-gray-500 mt-4">
+                  No credit card required for trial
+                </p>
+              </CardContent>
+            </Card>
+          </div>
+        </div>
+      </section>
+
+      {/* Auth Section */}
+      <section id="auth-section" className="py-20 bg-gradient-to-br from-green-600 via-green-700 to-emerald-800">
+        <div className="container mx-auto px-4">
+          <div className="grid lg:grid-cols-2 gap-12 items-center">
+            <div className="text-white">
+              <h2 className="text-3xl md:text-4xl font-bold mb-6">
+                Ready to Build Trust with Your Buyers?
+              </h2>
+              <p className="text-xl text-green-100 mb-8">
+                Join 150+ Varanasi agents who are already closing deals faster with PropertyPass verified listings.
+              </p>
+              <div className="space-y-4">
+                {[
+                  'Verified badge increases buyer trust by 73%',
+                  'Agents report 40% faster deal closures',
+                  'QR codes generate 5x more qualified leads'
+                ].map((item, i) => (
+                  <div key={i} className="flex items-center gap-3">
+                    <div className="w-8 h-8 bg-white/20 rounded-lg flex items-center justify-center">
+                      <CheckCircle2 className="h-5 w-5 text-white" />
+                    </div>
+                    <span className="text-green-50">{item}</span>
+                  </div>
+                ))}
+              </div>
+            </div>
+
             {/* Auth Card */}
-            <Card className="bg-white text-gray-900 shadow-2xl">
+            <Card className="bg-white shadow-2xl">
               <CardHeader className="text-center">
                 <CardTitle className="text-2xl">
-                  {authMode === 'signin' ? 'Welcome Back' : 'Get Started'}
+                  {authMode === 'signin' ? 'Welcome Back' : 'Create Your Account'}
                 </CardTitle>
                 <CardDescription>
                   {authMode === 'signin' 
                     ? 'Sign in to manage your verified properties' 
-                    : 'Create your agent account - ₹1499/month'}
+                    : 'Start your 7-day free trial today'}
                 </CardDescription>
               </CardHeader>
               <CardContent>
@@ -140,7 +605,7 @@ export default function HomePage() {
                         <User className="absolute left-3 top-3 h-5 w-5 text-gray-400" />
                         <Input
                           placeholder="Full Name"
-                          className="pl-10"
+                          className="pl-10 h-12"
                           value={formData.name}
                           onChange={(e) => setFormData({...formData, name: e.target.value})}
                           required
@@ -150,7 +615,7 @@ export default function HomePage() {
                         <Phone className="absolute left-3 top-3 h-5 w-5 text-gray-400" />
                         <Input
                           placeholder="Phone Number"
-                          className="pl-10"
+                          className="pl-10 h-12"
                           value={formData.phone}
                           onChange={(e) => setFormData({...formData, phone: e.target.value})}
                           required
@@ -163,7 +628,7 @@ export default function HomePage() {
                     <Input
                       type="email"
                       placeholder="Email Address"
-                      className="pl-10"
+                      className="pl-10 h-12"
                       value={formData.email}
                       onChange={(e) => setFormData({...formData, email: e.target.value})}
                       required
@@ -174,7 +639,7 @@ export default function HomePage() {
                     <Input
                       type="password"
                       placeholder="Password"
-                      className="pl-10"
+                      className="pl-10 h-12"
                       value={formData.password}
                       onChange={(e) => setFormData({...formData, password: e.target.value})}
                       required
@@ -190,11 +655,11 @@ export default function HomePage() {
 
                   <Button 
                     type="submit" 
-                    className="w-full bg-green-600 hover:bg-green-700 text-white"
+                    className="w-full bg-green-600 hover:bg-green-700 h-12 text-lg"
                     disabled={loading}
                   >
-                    {loading ? 'Please wait...' : (authMode === 'signin' ? 'Sign In' : 'Create Account')}
-                    <ArrowRight className="ml-2 h-4 w-4" />
+                    {loading ? 'Please wait...' : (authMode === 'signin' ? 'Sign In' : 'Start Free Trial')}
+                    <ArrowRight className="ml-2 h-5 w-5" />
                   </Button>
                 </form>
 
@@ -208,7 +673,7 @@ export default function HomePage() {
                     }}
                   >
                     {authMode === 'signin' 
-                      ? "Don't have an account? Sign up" 
+                      ? "Don't have an account? Sign up free" 
                       : 'Already have an account? Sign in'}
                   </button>
                 </div>
@@ -216,87 +681,72 @@ export default function HomePage() {
             </Card>
           </div>
         </div>
-      </div>
+      </section>
 
-      {/* Features Section */}
-      <div className="container mx-auto px-4 py-16">
-        <div className="text-center mb-12">
-          <Badge className="bg-green-100 text-green-700 mb-4">How It Works</Badge>
-          <h2 className="text-3xl font-bold text-gray-900">Three Simple Steps</h2>
+      {/* CTA Section */}
+      <section className="py-16 bg-gray-900">
+        <div className="container mx-auto px-4 text-center">
+          <h2 className="text-3xl font-bold text-white mb-4">
+            Ready to Get Your First Verified Property?
+          </h2>
+          <p className="text-gray-400 mb-8">
+            Join PropertyPass today. No credit card required for 7-day trial.
+          </p>
+          <Button 
+            size="lg" 
+            className="bg-green-500 hover:bg-green-600 h-14 px-8 text-lg"
+            onClick={() => document.getElementById('auth-section').scrollIntoView({ behavior: 'smooth' })}
+          >
+            Get Started Free
+            <ArrowRight className="ml-2 h-5 w-5" />
+          </Button>
         </div>
-
-        <div className="grid md:grid-cols-3 gap-8">
-          <Card className="text-center border-2 hover:border-green-500 transition-colors">
-            <CardContent className="pt-8">
-              <div className="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-4">
-                <FileText className="h-8 w-8 text-green-600" />
-              </div>
-              <h3 className="text-xl font-semibold mb-2">1. Upload Documents</h3>
-              <p className="text-gray-600">
-                Upload 5 key documents: Sale Deed, Tax Receipt, Encumbrance, Khata & RERA
-              </p>
-            </CardContent>
-          </Card>
-
-          <Card className="text-center border-2 hover:border-green-500 transition-colors">
-            <CardContent className="pt-8">
-              <div className="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-4">
-                <CheckCircle2 className="h-8 w-8 text-green-600" />
-              </div>
-              <h3 className="text-xl font-semibold mb-2">2. Get Verified</h3>
-              <p className="text-gray-600">
-                Our system verifies documents and assigns a green verified badge
-              </p>
-            </CardContent>
-          </Card>
-
-          <Card className="text-center border-2 hover:border-green-500 transition-colors">
-            <CardContent className="pt-8">
-              <div className="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-4">
-                <QrCode className="h-8 w-8 text-green-600" />
-              </div>
-              <h3 className="text-xl font-semibold mb-2">3. Print & Share</h3>
-              <p className="text-gray-600">
-                Print QR stickers, paste on property boards. Buyers scan to verify!
-              </p>
-            </CardContent>
-          </Card>
-        </div>
-      </div>
-
-      {/* Stats Section */}
-      <div className="bg-green-50 py-16">
-        <div className="container mx-auto px-4">
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
-            <div>
-              <div className="text-4xl font-bold text-green-600">500+</div>
-              <div className="text-gray-600">Verified Properties</div>
-            </div>
-            <div>
-              <div className="text-4xl font-bold text-green-600">150+</div>
-              <div className="text-gray-600">Trusted Agents</div>
-            </div>
-            <div>
-              <div className="text-4xl font-bold text-green-600">₹50Cr+</div>
-              <div className="text-gray-600">Property Value</div>
-            </div>
-            <div>
-              <div className="text-4xl font-bold text-green-600">99%</div>
-              <div className="text-gray-600">Trust Score</div>
-            </div>
-          </div>
-        </div>
-      </div>
+      </section>
 
       {/* Footer */}
-      <footer className="bg-gray-900 text-white py-8">
-        <div className="container mx-auto px-4 text-center">
-          <div className="flex items-center justify-center gap-2 mb-4">
-            <Shield className="h-6 w-6" />
-            <span className="text-xl font-bold">PropertyPass Varanasi</span>
+      <footer className="bg-gray-950 text-white py-12">
+        <div className="container mx-auto px-4">
+          <div className="grid md:grid-cols-4 gap-8 mb-8">
+            <div>
+              <div className="flex items-center gap-2 mb-4">
+                <div className="w-10 h-10 bg-green-500 rounded-xl flex items-center justify-center">
+                  <Shield className="h-6 w-6 text-white" />
+                </div>
+                <span className="text-xl font-bold">PropertyPass</span>
+              </div>
+              <p className="text-gray-400 text-sm">
+                Varanasi's #1 property verification platform for trusted real estate transactions.
+              </p>
+            </div>
+            <div>
+              <h4 className="font-semibold mb-4">Product</h4>
+              <ul className="space-y-2 text-gray-400 text-sm">
+                <li><a href="#features" className="hover:text-green-400">Features</a></li>
+                <li><a href="#how-it-works" className="hover:text-green-400">How It Works</a></li>
+                <li><a href="#pricing" className="hover:text-green-400">Pricing</a></li>
+              </ul>
+            </div>
+            <div>
+              <h4 className="font-semibold mb-4">Company</h4>
+              <ul className="space-y-2 text-gray-400 text-sm">
+                <li><a href="#" className="hover:text-green-400">About Us</a></li>
+                <li><a href="#reviews" className="hover:text-green-400">Reviews</a></li>
+                <li><a href="#" className="hover:text-green-400">Contact</a></li>
+              </ul>
+            </div>
+            <div>
+              <h4 className="font-semibold mb-4">Contact</h4>
+              <ul className="space-y-2 text-gray-400 text-sm">
+                <li>support@propertypass.in</li>
+                <li>+91 98765 43210</li>
+                <li>Varanasi, UP, India</li>
+              </ul>
+            </div>
           </div>
-          <p className="text-gray-400">© 2025 PropertyPass. All rights reserved.</p>
-          <p className="text-gray-500 text-sm mt-2">propertypass.in</p>
+          <div className="border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center">
+            <p className="text-gray-500 text-sm">© 2025 PropertyPass. All rights reserved.</p>
+            <p className="text-green-500 font-semibold">propertypass.in</p>
+          </div>
         </div>
       </footer>
     </div>
