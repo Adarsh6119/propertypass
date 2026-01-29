@@ -760,79 +760,240 @@ export default function HomePage() {
             <Card className="bg-white shadow-2xl">
               <CardHeader className="text-center">
                 <CardTitle className="text-2xl">
-                  {authMode === 'signin' ? 'Welcome Back' : 'Create Your Account'}
+                  {authMode === 'signin' 
+                    ? 'Welcome Back' 
+                    : otpStep === 'email' 
+                      ? 'Create Your Account' 
+                      : otpStep === 'otp' 
+                        ? 'Verify Your Email' 
+                        : 'Complete Registration'}
                 </CardTitle>
                 <CardDescription>
                   {authMode === 'signin' 
                     ? 'Sign in to manage your verified properties' 
-                    : 'Start your 7-day free trial today'}
+                    : otpStep === 'email'
+                      ? 'Enter your email to get started'
+                      : otpStep === 'otp'
+                        ? 'Enter the 6-digit OTP sent to your email'
+                        : 'Just a few more details to complete signup'}
                 </CardDescription>
               </CardHeader>
               <CardContent>
-                <form onSubmit={handleSubmit} className="space-y-4">
-                  {authMode === 'signup' && (
-                    <>
-                      <div className="relative">
-                        <User className="absolute left-3 top-3 h-5 w-5 text-gray-400" />
-                        <Input
-                          placeholder="Full Name"
-                          className="pl-10 h-12"
-                          value={formData.name}
-                          onChange={(e) => setFormData({...formData, name: e.target.value})}
-                          required
-                        />
-                      </div>
-                      <div className="relative">
-                        <Phone className="absolute left-3 top-3 h-5 w-5 text-gray-400" />
-                        <Input
-                          placeholder="Phone Number"
-                          className="pl-10 h-12"
-                          value={formData.phone}
-                          onChange={(e) => setFormData({...formData, phone: e.target.value})}
-                          required
-                        />
-                      </div>
-                    </>
-                  )}
-                  <div className="relative">
-                    <Mail className="absolute left-3 top-3 h-5 w-5 text-gray-400" />
-                    <Input
-                      type="email"
-                      placeholder="Email Address"
-                      className="pl-10 h-12"
-                      value={formData.email}
-                      onChange={(e) => setFormData({...formData, email: e.target.value})}
-                      required
-                    />
-                  </div>
-                  <div className="relative">
-                    <Lock className="absolute left-3 top-3 h-5 w-5 text-gray-400" />
-                    <Input
-                      type="password"
-                      placeholder="Password"
-                      className="pl-10 h-12"
-                      value={formData.password}
-                      onChange={(e) => setFormData({...formData, password: e.target.value})}
-                      required
-                      minLength={6}
-                    />
-                  </div>
-
-                  {error && (
-                    <div className="bg-red-50 text-red-600 p-3 rounded-lg text-sm">
-                      {error}
+                {/* Sign In Form */}
+                {authMode === 'signin' && (
+                  <form onSubmit={handleSignin} className="space-y-4">
+                    <div className="relative">
+                      <Mail className="absolute left-3 top-3 h-5 w-5 text-gray-400" />
+                      <Input
+                        type="email"
+                        placeholder="Email Address"
+                        className="pl-10 h-12"
+                        value={formData.email}
+                        onChange={(e) => setFormData({...formData, email: e.target.value})}
+                        required
+                      />
                     </div>
-                  )}
+                    <div className="relative">
+                      <Lock className="absolute left-3 top-3 h-5 w-5 text-gray-400" />
+                      <Input
+                        type="password"
+                        placeholder="Password"
+                        className="pl-10 h-12"
+                        value={formData.password}
+                        onChange={(e) => setFormData({...formData, password: e.target.value})}
+                        required
+                        minLength={6}
+                      />
+                    </div>
 
-                  <Button 
-                    type="submit" 
-                    className="w-full bg-green-600 hover:bg-green-700 h-12 text-lg"
-                    disabled={loading}
-                  >
-                    {loading ? 'Please wait...' : (authMode === 'signin' ? 'Sign In' : 'Start Free Trial')}
-                    <ArrowRight className="ml-2 h-5 w-5" />
-                  </Button>
-                </form>
+                    {error && (
+                      <div className="bg-red-50 text-red-600 p-3 rounded-lg text-sm">
+                        {error}
+                      </div>
+                    )}
+
+                    <Button 
+                      type="submit" 
+                      className="w-full bg-green-600 hover:bg-green-700 h-12 text-lg"
+                      disabled={loading}
+                    >
+                      {loading ? <><Loader2 className="h-5 w-5 animate-spin mr-2" />Please wait...</> : 'Sign In'}
+                      {!loading && <ArrowRight className="ml-2 h-5 w-5" />}
+                    </Button>
+                  </form>
+                )}
+
+                {/* Sign Up - Step 1: Email */}
+                {authMode === 'signup' && otpStep === 'email' && (
+                  <div className="space-y-4">
+                    <div className="relative">
+                      <Mail className="absolute left-3 top-3 h-5 w-5 text-gray-400" />
+                      <Input
+                        type="email"
+                        placeholder="Email Address"
+                        className="pl-10 h-12"
+                        value={formData.email}
+                        onChange={(e) => setFormData({...formData, email: e.target.value})}
+                      />
+                    </div>
+
+                    {error && (
+                      <div className="bg-red-50 text-red-600 p-3 rounded-lg text-sm">
+                        {error}
+                      </div>
+                    )}
+
+                    <Button 
+                      type="button"
+                      className="w-full bg-green-600 hover:bg-green-700 h-12 text-lg"
+                      disabled={loading || !formData.email}
+                      onClick={handleSendOtp}
+                    >
+                      {loading ? <><Loader2 className="h-5 w-5 animate-spin mr-2" />Sending OTP...</> : 'Send OTP'}
+                      {!loading && <ArrowRight className="ml-2 h-5 w-5" />}
+                    </Button>
+
+                    <p className="text-xs text-gray-500 text-center">
+                      We'll send a 6-digit code to verify your email
+                    </p>
+                  </div>
+                )}
+
+                {/* Sign Up - Step 2: OTP Verification */}
+                {authMode === 'signup' && otpStep === 'otp' && (
+                  <div className="space-y-4">
+                    <div className="text-center mb-4">
+                      <div className="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-3">
+                        <KeyRound className="h-8 w-8 text-green-600" />
+                      </div>
+                      <p className="text-gray-600 text-sm">
+                        OTP sent to <strong>{formData.email}</strong>
+                      </p>
+                    </div>
+
+                    {/* MOCKED OTP Display */}
+                    {mockOtp && (
+                      <div className="bg-yellow-50 border border-yellow-300 p-3 rounded-lg text-center">
+                        <p className="text-xs text-yellow-700 mb-1">⚠️ DEMO MODE - OTP shown here:</p>
+                        <p className="text-2xl font-bold text-yellow-800 tracking-widest">{mockOtp}</p>
+                      </div>
+                    )}
+
+                    <div className="relative">
+                      <KeyRound className="absolute left-3 top-3 h-5 w-5 text-gray-400" />
+                      <Input
+                        type="text"
+                        placeholder="Enter 6-digit OTP"
+                        className="pl-10 h-12 text-center text-xl tracking-widest"
+                        value={otp}
+                        onChange={(e) => setOtp(e.target.value.replace(/\D/g, '').slice(0, 6))}
+                        maxLength={6}
+                      />
+                    </div>
+
+                    {error && (
+                      <div className="bg-red-50 text-red-600 p-3 rounded-lg text-sm">
+                        {error}
+                      </div>
+                    )}
+
+                    {success && (
+                      <div className="bg-green-50 text-green-600 p-3 rounded-lg text-sm">
+                        {success}
+                      </div>
+                    )}
+
+                    <Button 
+                      type="button"
+                      className="w-full bg-green-600 hover:bg-green-700 h-12 text-lg"
+                      disabled={loading || otp.length !== 6}
+                      onClick={handleVerifyOtp}
+                    >
+                      {loading ? <><Loader2 className="h-5 w-5 animate-spin mr-2" />Verifying...</> : 'Verify OTP'}
+                      {!loading && <CheckCircle2 className="ml-2 h-5 w-5" />}
+                    </Button>
+
+                    <div className="flex items-center justify-between text-sm">
+                      <button
+                        type="button"
+                        className="text-gray-500 hover:text-gray-700"
+                        onClick={resetSignup}
+                      >
+                        ← Change email
+                      </button>
+                      <button
+                        type="button"
+                        className={`flex items-center gap-1 ${resendTimer > 0 ? 'text-gray-400' : 'text-green-600 hover:text-green-700'}`}
+                        onClick={handleResendOtp}
+                        disabled={resendTimer > 0 || loading}
+                      >
+                        <RefreshCw className="h-4 w-4" />
+                        {resendTimer > 0 ? `Resend in ${resendTimer}s` : 'Resend OTP'}
+                      </button>
+                    </div>
+                  </div>
+                )}
+
+                {/* Sign Up - Step 3: Complete Details */}
+                {authMode === 'signup' && otpStep === 'details' && (
+                  <form onSubmit={handleSignup} className="space-y-4">
+                    <div className="bg-green-50 border border-green-200 p-3 rounded-lg flex items-center gap-2 mb-4">
+                      <CheckCircle2 className="h-5 w-5 text-green-600" />
+                      <div>
+                        <p className="text-sm font-medium text-green-800">Email Verified!</p>
+                        <p className="text-xs text-green-600">{formData.email}</p>
+                      </div>
+                    </div>
+
+                    <div className="relative">
+                      <User className="absolute left-3 top-3 h-5 w-5 text-gray-400" />
+                      <Input
+                        placeholder="Full Name"
+                        className="pl-10 h-12"
+                        value={formData.name}
+                        onChange={(e) => setFormData({...formData, name: e.target.value})}
+                        required
+                      />
+                    </div>
+                    <div className="relative">
+                      <Phone className="absolute left-3 top-3 h-5 w-5 text-gray-400" />
+                      <Input
+                        placeholder="Phone Number"
+                        className="pl-10 h-12"
+                        value={formData.phone}
+                        onChange={(e) => setFormData({...formData, phone: e.target.value})}
+                        required
+                      />
+                    </div>
+                    <div className="relative">
+                      <Lock className="absolute left-3 top-3 h-5 w-5 text-gray-400" />
+                      <Input
+                        type="password"
+                        placeholder="Create Password"
+                        className="pl-10 h-12"
+                        value={formData.password}
+                        onChange={(e) => setFormData({...formData, password: e.target.value})}
+                        required
+                        minLength={6}
+                      />
+                    </div>
+
+                    {error && (
+                      <div className="bg-red-50 text-red-600 p-3 rounded-lg text-sm">
+                        {error}
+                      </div>
+                    )}
+
+                    <Button 
+                      type="submit" 
+                      className="w-full bg-green-600 hover:bg-green-700 h-12 text-lg"
+                      disabled={loading}
+                    >
+                      {loading ? <><Loader2 className="h-5 w-5 animate-spin mr-2" />Creating Account...</> : 'Create Account'}
+                      {!loading && <ArrowRight className="ml-2 h-5 w-5" />}
+                    </Button>
+                  </form>
+                )}
 
                 <div className="mt-6 text-center">
                   <button
@@ -841,6 +1002,8 @@ export default function HomePage() {
                     onClick={() => {
                       setAuthMode(authMode === 'signin' ? 'signup' : 'signin')
                       setError('')
+                      setSuccess('')
+                      resetSignup()
                     }}
                   >
                     {authMode === 'signin' 
