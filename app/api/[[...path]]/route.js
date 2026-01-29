@@ -415,9 +415,13 @@ async function handleRoute(request, { params }) {
           name: name || '',
           phone: phone || '',
           subscription_status: 'trial',
+          email_verified: true,
           created_at: new Date()
         }
         await db.collection('users').insertOne(user)
+
+        // Clean up OTP record
+        await db.collection('otps').deleteOne({ email })
         
         // Set session
         setDemoSession(cookieStore, user.id)
