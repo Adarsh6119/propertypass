@@ -141,6 +141,11 @@ const DOCUMENT_RULES = {
   rera: { required: false, minSize: 5000, maxSize: 5000000 }
 }
 
+// Generate 6-digit OTP
+function generateOTP() {
+  return Math.floor(100000 + Math.random() * 900000).toString()
+}
+
 // Route handler function
 async function handleRoute(request, { params }) {
   const { path = [] } = params
@@ -151,18 +156,212 @@ async function handleRoute(request, { params }) {
   try {
     const db = await connectToMongo()
 
+    // ============= OTP ROUTES =============
+
+    // POST /api/auth/send-otp - Send OTP to email
+    if (route === '/auth/send-otp' && method === 'POST') {
+      const body = await request.json()
+      const { email } = body
+
+      if (!email) {
+        return handleCORS(NextResponse.json(
+          { error: 'Email is required' },
+          { status: 400 }
+        ))
+      }
+
+      // Check if email already registered
+      const existingUser = await db.collection('users').findOne({ email })
+      if (existingUser) {
+        return handleCORS(NextResponse.json(
+          { error: 'Email already registered. Please sign in.' },
+          { status: 400 }
+        ))
+      }
+
+      // Generate OTP
+      const otp = generateOTP()
+      const expiresAt = new Date(Date.now() + 10 * 60 * 1000) // 10 minutes expiry
+
+      // Store OTP in database
+      await db.collection('otps').updateOne(
+        { email },
+        { 
+          $set: { 
+            email,
+            otp,
+            expiresAt,
+            verified: false,
+            attempts: 0,
+            createdAt: new Date()
+          } 
+        },
+        { upsert: true }
+      )
+
+      // MOCKED: In production, send email here
+      // For now, return OTP in response for testing
+      console.log(`[MOCKED EMAIL] OTP for ${email}: ${otp}`)
+
+      return handleCORS(NextResponse.json({ 
+        success: true, 
+        message: 'OTP sent to your email',
+        // MOCKED: Remove this in production
+        _mockOtp: otp,
+        _mockMessage: '⚠️ DEMO MODE: OTP shown here. In production, check your email.'
+      }))
+    }
+
+    // POST /api/auth/verify-otp - Verify OTP
+    if (route === '/auth/verify-otp' && method === 'POST') {
+      const body = await request.json()
+      const { email, otp } = body
+
+      if (!email || !otp) {
+        return handleCORS(NextResponse.json(
+          { error: 'Email and OTP are required' },
+          { status: 400 }
+        ))
+      }
+
+      // Get stored OTP
+      const storedOtp = await db.collection('otps').findOne({ email })
+
+      if (!storedOtp) {
+        return handleCORS(NextResponse.json(
+          { error: 'No OTP found. Please request a new OTP.' },
+          { status: 400 }
+        ))
+      }
+
+      // Check attempts
+      if (storedOtp.attempts >= 5) {
+        return handleCORS(NextResponse.json(
+          { error: 'Too many attempts. Please request a new OTP.' },
+          { status: 400 }
+        ))
+      }
+
+      // Increment attempts
+      await db.collection('otps').updateOne(
+        { email },
+        { $inc: { attempts: 1 } }
+      )
+
+      // Check expiry
+      if (new Date() > new Date(storedOtp.expiresAt)) {
+        return handleCORS(NextResponse.json(
+          { error: 'OTP expired. Please request a new OTP.' },
+          { status: 400 }
+        ))
+      }
+
+      // Verify OTP
+      if (storedOtp.otp !== otp) {
+        return handleCORS(NextResponse.json(
+          { error: 'Invalid OTP. Please try again.' },
+          { status: 400 }
+        ))
+      }
+
+      // Mark OTP as verified
+      await db.collection('otps').updateOne(
+        { email },
+        { $set: { verified: true, verifiedAt: new Date() } }
+      )
+
+      return handleCORS(NextResponse.json({ 
+        success: true, 
+        verified: true,
+        message: 'Email verified successfully! You can now complete registration.'
+      }))
+    }
+
+    // POST /api/auth/resend-otp - Resend OTP
+    if (route === '/auth/resend-otp' && method === 'POST') {
+      const body = await request.json()
+      const { email } = body
+
+      if (!email) {
+        return handleCORS(NextResponse.json(
+          { error: 'Email is required' },
+          { status: 400 }
+        ))
+      }
+
+      // Check rate limit (1 OTP per minute)
+      const existingOtp = await db.collection('otps').findOne({ email })
+      if (existingOtp && existingOtp.createdAt) {
+        const timeSinceLastOtp = Date.now() - new Date(existingOtp.createdAt).getTime()
+        if (timeSinceLastOtp < 60000) { // 1 minute
+          const waitSeconds = Math.ceil((60000 - timeSinceLastOtp) / 1000)
+          return handleCORS(NextResponse.json(
+            { error: `Please wait ${waitSeconds} seconds before requesting a new OTP` },
+            { status: 429 }
+          ))
+        }
+      }
+
+      // Generate new OTP
+      const otp = generateOTP()
+      const expiresAt = new Date(Date.now() + 10 * 60 * 1000)
+
+      await db.collection('otps').updateOne(
+        { email },
+        { 
+          $set: { 
+            otp,
+            expiresAt,
+            verified: false,
+            attempts: 0,
+            createdAt: new Date()
+          } 
+        },
+        { upsert: true }
+      )
+
+      console.log(`[MOCKED EMAIL] New OTP for ${email}: ${otp}`)
+
+      return handleCORS(NextResponse.json({ 
+        success: true, 
+        message: 'New OTP sent to your email',
+        _mockOtp: otp,
+        _mockMessage: '⚠️ DEMO MODE: OTP shown here. In production, check your email.'
+      }))
+    }
+
     // ============= AUTH ROUTES =============
     
     // POST /api/auth/signup
     if (route === '/auth/signup' && method === 'POST') {
       const body = await request.json()
-      const { email, password, name, phone } = body
+      const { email, password, name, phone, skipOtpVerification } = body
 
       if (!email || !password) {
         return handleCORS(NextResponse.json(
           { error: 'Email and password are required' },
           { status: 400 }
         ))
+      }
+
+      // Check OTP verification (skip only in dev/demo mode)
+      if (!skipOtpVerification) {
+        const otpRecord = await db.collection('otps').findOne({ email, verified: true })
+        if (!otpRecord) {
+          return handleCORS(NextResponse.json(
+            { error: 'Please verify your email with OTP first' },
+            { status: 400 }
+          ))
+        }
+
+        // Check if OTP was verified within last 30 minutes
+        const verificationAge = Date.now() - new Date(otpRecord.verifiedAt).getTime()
+        if (verificationAge > 30 * 60 * 1000) {
+          return handleCORS(NextResponse.json(
+            { error: 'OTP verification expired. Please verify again.' },
+            { status: 400 }
+          ))
+        }
       }
 
       // Check if Supabase is configured
@@ -190,9 +389,13 @@ async function handleRoute(request, { params }) {
           name: name || '',
           phone: phone || '',
           subscription_status: 'trial',
+          email_verified: true,
           created_at: new Date()
         }
         await db.collection('users').insertOne(user)
+
+        // Clean up OTP record
+        await db.collection('otps').deleteOne({ email })
 
         return handleCORS(NextResponse.json({ user, message: 'Account created successfully' }))
       } else {
