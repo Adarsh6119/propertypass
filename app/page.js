@@ -1,6 +1,6 @@
 'use client'
 
-import { useState, useEffect } from 'react'
+import { useState, useEffect, useRef } from 'react'
 import { useRouter } from 'next/navigation'
 import { Button } from '@/components/ui/button'
 import { Input } from '@/components/ui/input'
@@ -10,7 +10,7 @@ import {
   CheckCircle2, Shield, QrCode, FileText, Building2, Users, ArrowRight, 
   Mail, Lock, User, Phone, Star, ChevronRight, Play, Smartphone,
   FileCheck, BadgeCheck, Clock, TrendingUp, Award, MessageCircle,
-  IndianRupee, Zap, Eye, Printer, MapPin
+  IndianRupee, Zap, Eye, Printer, MapPin, Loader2, KeyRound, RefreshCw
 } from 'lucide-react'
 
 export default function HomePage() {
@@ -18,9 +18,18 @@ export default function HomePage() {
   const [authMode, setAuthMode] = useState('signin')
   const [loading, setLoading] = useState(false)
   const [error, setError] = useState('')
+  const [success, setSuccess] = useState('')
   const [user, setUser] = useState(null)
   const [checkingAuth, setCheckingAuth] = useState(true)
   const [activeFeature, setActiveFeature] = useState(0)
+  
+  // OTP States
+  const [otpStep, setOtpStep] = useState('email') // 'email', 'otp', 'details'
+  const [otpSent, setOtpSent] = useState(false)
+  const [otpVerified, setOtpVerified] = useState(false)
+  const [otp, setOtp] = useState('')
+  const [mockOtp, setMockOtp] = useState('')
+  const [resendTimer, setResendTimer] = useState(0)
   
   const [formData, setFormData] = useState({
     email: '',
@@ -32,6 +41,14 @@ export default function HomePage() {
   useEffect(() => {
     checkAuth()
   }, [])
+
+  // Resend timer countdown
+  useEffect(() => {
+    if (resendTimer > 0) {
+      const timer = setTimeout(() => setResendTimer(resendTimer - 1), 1000)
+      return () => clearTimeout(timer)
+    }
+  }, [resendTimer])
 
   const checkAuth = async () => {
     try {
@@ -50,14 +67,132 @@ export default function HomePage() {
     }
   }
 
-  const handleSubmit = async (e) => {
-    e.preventDefault()
+  const handleSendOtp = async () => {
+    if (!formData.email) {
+      setError('Please enter your email address')
+      return
+    }
+    
+    setLoading(true)
+    setError('')
+    setSuccess('')
+
+    try {
+      const res = await fetch('/api/auth/send-otp', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ email: formData.email })
+      })
+
+      const data = await res.json()
+
+      if (!res.ok) {
+        throw new Error(data.error || 'Failed to send OTP')
+      }
+
+      setOtpSent(true)
+      setOtpStep('otp')
+      setResendTimer(60)
+      
+      // MOCKED: Show OTP for demo
+      if (data._mockOtp) {
+        setMockOtp(data._mockOtp)
+      }
+      
+      setSuccess('OTP sent to your email!')
+    } catch (err) {
+      setError(err.message)
+    } finally {
+      setLoading(false)
+    }
+  }
+
+  const handleVerifyOtp = async () => {
+    if (!otp || otp.length !== 6) {
+      setError('Please enter a valid 6-digit OTP')
+      return
+    }
+    
+    setLoading(true)
+    setError('')
+    setSuccess('')
+
+    try {
+      const res = await fetch('/api/auth/verify-otp', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ email: formData.email, otp })
+      })
+
+      const data = await res.json()
+
+      if (!res.ok) {
+        throw new Error(data.error || 'OTP verification failed')
+      }
+
+      setOtpVerified(true)
+      setOtpStep('details')
+      setSuccess('Email verified! Complete your registration.')
+      setMockOtp('')
+    } catch (err) {
+      setError(err.message)
+    } finally {
+      setLoading(false)
+    }
+  }
+
+  const handleResendOtp = async () => {
+    if (resendTimer > 0) return
+    
     setLoading(true)
     setError('')
 
     try {
-      const endpoint = authMode === 'signin' ? '/api/auth/signin' : '/api/auth/signup'
-      const res = await fetch(endpoint, {
+      const res = await fetch('/api/auth/resend-otp', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ email: formData.email })
+      })
+
+      const data = await res.json()
+
+      if (!res.ok) {
+        throw new Error(data.error || 'Failed to resend OTP')
+      }
+
+      setResendTimer(60)
+      setOtp('')
+      
+      if (data._mockOtp) {
+        setMockOtp(data._mockOtp)
+      }
+      
+      setSuccess('New OTP sent!')
+    } catch (err) {
+      setError(err.message)
+    } finally {
+      setLoading(false)
+    }
+  }
+
+  const handleSignup = async (e) => {
+    e.preventDefault()
+    
+    if (!formData.name || !formData.phone || !formData.password) {
+      setError('Please fill all fields')
+      return
+    }
+
+    if (formData.password.length < 6) {
+      setError('Password must be at least 6 characters')
+      return
+    }
+    
+    setLoading(true)
+    setError('')
+
+    try {
+      const res = await fetch('/api/auth/signup', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(formData)
@@ -66,7 +201,7 @@ export default function HomePage() {
       const data = await res.json()
 
       if (!res.ok) {
-        throw new Error(data.error || 'Authentication failed')
+        throw new Error(data.error || 'Signup failed')
       }
 
       router.push('/dashboard')
@@ -75,6 +210,42 @@ export default function HomePage() {
     } finally {
       setLoading(false)
     }
+  }
+
+  const handleSignin = async (e) => {
+    e.preventDefault()
+    setLoading(true)
+    setError('')
+
+    try {
+      const res = await fetch('/api/auth/signin', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ email: formData.email, password: formData.password })
+      })
+
+      const data = await res.json()
+
+      if (!res.ok) {
+        throw new Error(data.error || 'Sign in failed')
+      }
+
+      router.push('/dashboard')
+    } catch (err) {
+      setError(err.message)
+    } finally {
+      setLoading(false)
+    }
+  }
+
+  const resetSignup = () => {
+    setOtpStep('email')
+    setOtpSent(false)
+    setOtpVerified(false)
+    setOtp('')
+    setMockOtp('')
+    setError('')
+    setSuccess('')
   }
 
   const features = [
