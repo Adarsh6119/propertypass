@@ -105,14 +105,6 @@ export default function AdminLoginPage() {
               {loading ? 'Signing in...' : 'Sign In to Admin'}
             </Button>
           </form>
-
-          <div className="mt-6 p-4 bg-gray-700/50 rounded-lg">
-            <p className="text-sm text-gray-400 text-center">
-              <strong className="text-green-400">Demo Credentials:</strong><br />
-              Email: admin@propertypass.in<br />
-              Password: admin123
-            </p>
-          </div>
         </CardContent>
       </Card>
     </div>
