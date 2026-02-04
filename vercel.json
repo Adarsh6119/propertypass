@@ -1,5 +1,7 @@
 {
   "functions": {
-    "maxDuration": 30
+    "app/api/**/*.js": {
+      "maxDuration": 30
+    }
   }
 }
