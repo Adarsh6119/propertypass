@@ -6,8 +6,8 @@ import { Button } from '@/components/ui/button'
 import { Input } from '@/components/ui/input'
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card'
 import { Badge } from '@/components/ui/badge'
-import { 
-  CheckCircle2, Shield, QrCode, FileText, Building2, Users, ArrowRight, 
+import {
+  CheckCircle2, Shield, QrCode, FileText, Building2, Users, ArrowRight,
   Mail, Lock, User, Phone, Star, ChevronRight, Play, Smartphone,
   FileCheck, BadgeCheck, Clock, TrendingUp, Award, MessageCircle,
   IndianRupee, Zap, Eye, Printer, MapPin, Loader2, KeyRound, RefreshCw
@@ -22,7 +22,7 @@ export default function HomePage() {
   const [user, setUser] = useState(null)
   const [checkingAuth, setCheckingAuth] = useState(true)
   const [activeFeature, setActiveFeature] = useState(0)
-  
+
   // OTP States
   const [otpStep, setOtpStep] = useState('email') // 'email', 'otp', 'details'
   const [otpSent, setOtpSent] = useState(false)
@@ -30,7 +30,7 @@ export default function HomePage() {
   const [otp, setOtp] = useState('')
   const [mockOtp, setMockOtp] = useState('')
   const [resendTimer, setResendTimer] = useState(0)
-  
+
   const [formData, setFormData] = useState({
     email: '',
     password: '',
@@ -50,12 +50,23 @@ export default function HomePage() {
     }
   }, [resendTimer])
 
+  // Helper function for safe JSON parsing
+  const safeParseJson = async (res) => {
+    const text = await res.text()
+    if (!text) return null
+    try {
+      return JSON.parse(text)
+    } catch {
+      return null
+    }
+  }
+
   const checkAuth = async () => {
     try {
       const res = await fetch('/api/auth/user')
       if (res.ok) {
-        const data = await res.json()
-        if (data.user) {
+        const data = await safeParseJson(res)
+        if (data?.user) {
           setUser(data.user)
           router.push('/dashboard')
         }
@@ -72,7 +83,7 @@ export default function HomePage() {
       setError('Please enter your email address')
       return
     }
-    
+
     setLoading(true)
     setError('')
     setSuccess('')
@@ -84,7 +95,10 @@ export default function HomePage() {
         body: JSON.stringify({ email: formData.email })
       })
 
-      const data = await res.json()
+      const data = await safeParseJson(res)
+      if (!data) {
+        throw new Error('Server returned an empty response. Please try again.')
+      }
 
       if (!res.ok) {
         throw new Error(data.error || 'Failed to send OTP')
@@ -93,12 +107,12 @@ export default function HomePage() {
       setOtpSent(true)
       setOtpStep('otp')
       setResendTimer(60)
-      
+
       // MOCKED: Show OTP for demo
       if (data._mockOtp) {
         setMockOtp(data._mockOtp)
       }
-      
+
       setSuccess('OTP sent to your email!')
     } catch (err) {
       setError(err.message)
@@ -112,7 +126,7 @@ export default function HomePage() {
       setError('Please enter a valid 6-digit OTP')
       return
     }
-    
+
     setLoading(true)
     setError('')
     setSuccess('')
@@ -124,7 +138,10 @@ export default function HomePage() {
         body: JSON.stringify({ email: formData.email, otp })
       })
 
-      const data = await res.json()
+      const data = await safeParseJson(res)
+      if (!data) {
+        throw new Error('Server returned an empty response. Please try again.')
+      }
 
       if (!res.ok) {
         throw new Error(data.error || 'OTP verification failed')
@@ -143,7 +160,7 @@ export default function HomePage() {
 
   const handleResendOtp = async () => {
     if (resendTimer > 0) return
-    
+
     setLoading(true)
     setError('')
 
@@ -154,7 +171,10 @@ export default function HomePage() {
         body: JSON.stringify({ email: formData.email })
       })
 
-      const data = await res.json()
+      const data = await safeParseJson(res)
+      if (!data) {
+        throw new Error('Server returned an empty response. Please try again.')
+      }
 
       if (!res.ok) {
         throw new Error(data.error || 'Failed to resend OTP')
@@ -162,11 +182,11 @@ export default function HomePage() {
 
       setResendTimer(60)
       setOtp('')
-      
+
       if (data._mockOtp) {
         setMockOtp(data._mockOtp)
       }
-      
+
       setSuccess('New OTP sent!')
     } catch (err) {
       setError(err.message)
@@ -177,7 +197,7 @@ export default function HomePage() {
 
   const handleSignup = async (e) => {
     e.preventDefault()
-    
+
     if (!formData.name || !formData.phone || !formData.password) {
       setError('Please fill all fields')
       return
@@ -187,7 +207,7 @@ export default function HomePage() {
       setError('Password must be at least 6 characters')
       return
     }
-    
+
     setLoading(true)
     setError('')
 
@@ -198,7 +218,10 @@ export default function HomePage() {
         body: JSON.stringify(formData)
       })
 
-      const data = await res.json()
+      const data = await safeParseJson(res)
+      if (!data) {
+        throw new Error('Server returned an empty response. Please try again.')
+      }
 
       if (!res.ok) {
         throw new Error(data.error || 'Signup failed')
@@ -224,7 +247,10 @@ export default function HomePage() {
         body: JSON.stringify({ email: formData.email, password: formData.password })
       })
 
-      const data = await res.json()
+      const data = await safeParseJson(res)
+      if (!data) {
+        throw new Error('Server returned an empty response. Please try again.')
+      }
 
       if (!res.ok) {
         throw new Error(data.error || 'Sign in failed')
@@ -389,22 +415,22 @@ export default function HomePage() {
                 <span className="block text-gray-700">Close Faster.</span>
               </h1>
               <p className="text-xl text-gray-600 leading-relaxed">
-                Give your property listings the <span className="text-green-600 font-semibold">green verified badge</span>. 
-                Upload documents, generate QR codes, and let buyers verify authenticity instantly. 
+                Give your property listings the <span className="text-green-600 font-semibold">green verified badge</span>.
+                Upload documents, generate QR codes, and let buyers verify authenticity instantly.
                 Join 150+ agents already closing deals faster in Varanasi.
               </p>
               <div className="flex flex-wrap gap-4">
-                <Button 
-                  size="lg" 
+                <Button
+                  size="lg"
                   className="bg-green-600 hover:bg-green-700 h-14 px-8 text-lg"
                   onClick={() => document.getElementById('auth-section').scrollIntoView({ behavior: 'smooth' })}
                 >
                   Start Free Trial
                   <ArrowRight className="ml-2 h-5 w-5" />
                 </Button>
-                <Button 
-                  size="lg" 
-                  variant="outline" 
+                <Button
+                  size="lg"
+                  variant="outline"
                   className="h-14 px-8 text-lg border-gray-300"
                   onClick={() => document.getElementById('how-it-works').scrollIntoView({ behavior: 'smooth' })}
                 >
@@ -414,15 +440,15 @@ export default function HomePage() {
               </div>
               <div className="flex items-center gap-6 pt-4">
                 <div className="flex -space-x-3">
-                  {[1,2,3,4].map(i => (
+                  {[1, 2, 3, 4].map(i => (
                     <div key={i} className="w-10 h-10 rounded-full bg-gradient-to-br from-green-400 to-green-600 border-2 border-white flex items-center justify-center text-white text-xs font-bold">
-                      {['RS', 'PG', 'AV', 'SK'][i-1]}
+                      {['RS', 'PG', 'AV', 'SK'][i - 1]}
                     </div>
                   ))}
                 </div>
                 <div>
                   <div className="flex items-center gap-1">
-                    {[1,2,3,4,5].map(i => <Star key={i} className="h-4 w-4 fill-yellow-400 text-yellow-400" />)}
+                    {[1, 2, 3, 4, 5].map(i => <Star key={i} className="h-4 w-4 fill-yellow-400 text-yellow-400" />)}
                     <span className="ml-2 font-semibold">4.9/5</span>
                   </div>
                   <p className="text-sm text-gray-500">from 150+ happy agents</p>
@@ -434,8 +460,8 @@ export default function HomePage() {
             <div className="relative">
               <div className="relative z-10 bg-white rounded-3xl shadow-2xl p-6 border">
                 <div className="aspect-[4/3] rounded-2xl overflow-hidden mb-4">
-                  <img 
-                    src="https://images.pexels.com/photos/8469931/pexels-photo-8469931.jpeg" 
+                  <img
+                    src="https://images.pexels.com/photos/8469931/pexels-photo-8469931.jpeg"
                     alt="Property Verification"
                     className="w-full h-full object-cover"
                   />
@@ -505,7 +531,7 @@ export default function HomePage() {
               Property Fraud is Real. Trust is Broken.
             </h2>
             <p className="text-xl text-gray-600">
-              In Varanasi alone, property disputes account for 65% of civil cases. 
+              In Varanasi alone, property disputes account for 65% of civil cases.
               Buyers are skeptical, and genuine agents lose deals to fraud concerns.
             </p>
           </div>
@@ -543,13 +569,12 @@ export default function HomePage() {
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div className="space-y-4">
               {features.map((feature, i) => (
-                <div 
+                <div
                   key={i}
-                  className={`p-6 rounded-2xl cursor-pointer transition-all ${
-                    activeFeature === i 
-                      ? 'bg-green-50 border-2 border-green-500 shadow-lg' 
-                      : 'bg-gray-50 border-2 border-transparent hover:bg-gray-100'
-                  }`}
+                  className={`p-6 rounded-2xl cursor-pointer transition-all ${activeFeature === i
+                    ? 'bg-green-50 border-2 border-green-500 shadow-lg'
+                    : 'bg-gray-50 border-2 border-transparent hover:bg-gray-100'
+                    }`}
                   onClick={() => setActiveFeature(i)}
                 >
                   <div className="flex items-start gap-4">
@@ -568,7 +593,7 @@ export default function HomePage() {
 
             <div className="relative">
               <div className="bg-gradient-to-br from-green-100 to-emerald-100 rounded-3xl p-8">
-                <img 
+                <img
                   src="https://images.pexels.com/photos/7103150/pexels-photo-7103150.jpeg"
                   alt="Property Verification Process"
                   className="rounded-2xl shadow-xl w-full"
@@ -648,8 +673,8 @@ export default function HomePage() {
                   <p className="text-gray-700 mb-6 italic">"{review.text}"</p>
                   <div className="flex items-center gap-4 pt-4 border-t">
                     <div className="w-14 h-14 rounded-full overflow-hidden bg-gray-100">
-                      <img 
-                        src={review.image} 
+                      <img
+                        src={review.image}
                         alt={review.name}
                         className="w-full h-full object-cover"
                       />
@@ -713,7 +738,7 @@ export default function HomePage() {
                     </li>
                   ))}
                 </ul>
-                <Button 
+                <Button
                   className="w-full mt-8 h-14 text-lg bg-green-600 hover:bg-green-700"
                   onClick={() => document.getElementById('auth-section').scrollIntoView({ behavior: 'smooth' })}
                 >
@@ -760,17 +785,17 @@ export default function HomePage() {
             <Card className="bg-white shadow-2xl">
               <CardHeader className="text-center">
                 <CardTitle className="text-2xl">
-                  {authMode === 'signin' 
-                    ? 'Welcome Back' 
-                    : otpStep === 'email' 
-                      ? 'Create Your Account' 
-                      : otpStep === 'otp' 
-                        ? 'Verify Your Email' 
+                  {authMode === 'signin'
+                    ? 'Welcome Back'
+                    : otpStep === 'email'
+                      ? 'Create Your Account'
+                      : otpStep === 'otp'
+                        ? 'Verify Your Email'
                         : 'Complete Registration'}
                 </CardTitle>
                 <CardDescription>
-                  {authMode === 'signin' 
-                    ? 'Sign in to manage your verified properties' 
+                  {authMode === 'signin'
+                    ? 'Sign in to manage your verified properties'
                     : otpStep === 'email'
                       ? 'Enter your email to get started'
                       : otpStep === 'otp'
@@ -789,7 +814,7 @@ export default function HomePage() {
                         placeholder="Email Address"
                         className="pl-10 h-12"
                         value={formData.email}
-                        onChange={(e) => setFormData({...formData, email: e.target.value})}
+                        onChange={(e) => setFormData({ ...formData, email: e.target.value })}
                         required
                       />
                     </div>
@@ -800,7 +825,7 @@ export default function HomePage() {
                         placeholder="Password"
                         className="pl-10 h-12"
                         value={formData.password}
-                        onChange={(e) => setFormData({...formData, password: e.target.value})}
+                        onChange={(e) => setFormData({ ...formData, password: e.target.value })}
                         required
                         minLength={6}
                       />
@@ -812,8 +837,8 @@ export default function HomePage() {
                       </div>
                     )}
 
-                    <Button 
-                      type="submit" 
+                    <Button
+                      type="submit"
                       className="w-full bg-green-600 hover:bg-green-700 h-12 text-lg"
                       disabled={loading}
                     >
@@ -833,7 +858,7 @@ export default function HomePage() {
                         placeholder="Email Address"
                         className="pl-10 h-12"
                         value={formData.email}
-                        onChange={(e) => setFormData({...formData, email: e.target.value})}
+                        onChange={(e) => setFormData({ ...formData, email: e.target.value })}
                       />
                     </div>
 
@@ -843,7 +868,7 @@ export default function HomePage() {
                       </div>
                     )}
 
-                    <Button 
+                    <Button
                       type="button"
                       className="w-full bg-green-600 hover:bg-green-700 h-12 text-lg"
                       disabled={loading || !formData.email}
@@ -903,7 +928,7 @@ export default function HomePage() {
                       </div>
                     )}
 
-                    <Button 
+                    <Button
                       type="button"
                       className="w-full bg-green-600 hover:bg-green-700 h-12 text-lg"
                       disabled={loading || otp.length !== 6}
@@ -951,7 +976,7 @@ export default function HomePage() {
                         placeholder="Full Name"
                         className="pl-10 h-12"
                         value={formData.name}
-                        onChange={(e) => setFormData({...formData, name: e.target.value})}
+                        onChange={(e) => setFormData({ ...formData, name: e.target.value })}
                         required
                       />
                     </div>
@@ -961,7 +986,7 @@ export default function HomePage() {
                         placeholder="Phone Number"
                         className="pl-10 h-12"
                         value={formData.phone}
-                        onChange={(e) => setFormData({...formData, phone: e.target.value})}
+                        onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
                         required
                       />
                     </div>
@@ -972,7 +997,7 @@ export default function HomePage() {
                         placeholder="Create Password"
                         className="pl-10 h-12"
                         value={formData.password}
-                        onChange={(e) => setFormData({...formData, password: e.target.value})}
+                        onChange={(e) => setFormData({ ...formData, password: e.target.value })}
                         required
                         minLength={6}
                       />
@@ -984,8 +1009,8 @@ export default function HomePage() {
                       </div>
                     )}
 
-                    <Button 
-                      type="submit" 
+                    <Button
+                      type="submit"
                       className="w-full bg-green-600 hover:bg-green-700 h-12 text-lg"
                       disabled={loading}
                     >
@@ -1006,8 +1031,8 @@ export default function HomePage() {
                       resetSignup()
                     }}
                   >
-                    {authMode === 'signin' 
-                      ? "Don't have an account? Sign up free" 
+                    {authMode === 'signin'
+                      ? "Don't have an account? Sign up free"
                       : 'Already have an account? Sign in'}
                   </button>
                 </div>
@@ -1026,8 +1051,8 @@ export default function HomePage() {
           <p className="text-gray-400 mb-8">
             Join PropertyPass today. No credit card required for 7-day trial.
           </p>
-          <Button 
-            size="lg" 
+          <Button
+            size="lg"
             className="bg-green-500 hover:bg-green-600 h-14 px-8 text-lg"
             onClick={() => document.getElementById('auth-section').scrollIntoView({ behavior: 'smooth' })}
           >

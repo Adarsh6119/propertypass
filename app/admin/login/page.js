@@ -28,7 +28,18 @@ export default function AdminLoginPage() {
         body: JSON.stringify(formData)
       })
 
-      const data = await res.json()
+      // Handle empty or invalid response
+      const text = await res.text()
+      if (!text) {
+        throw new Error('Server returned an empty response. Please try again.')
+      }
+
+      let data
+      try {
+        data = JSON.parse(text)
+      } catch (parseError) {
+        throw new Error('Invalid server response. Please try again.')
+      }
 
       if (!res.ok) {
         throw new Error(data.error || 'Login failed')
@@ -63,7 +74,7 @@ export default function AdminLoginPage() {
                 placeholder="Admin Email"
                 className="pl-10 h-12 bg-gray-700 border-gray-600 text-white placeholder:text-gray-500"
                 value={formData.email}
-                onChange={(e) => setFormData({...formData, email: e.target.value})}
+                onChange={(e) => setFormData({ ...formData, email: e.target.value })}
                 required
               />
             </div>
@@ -74,7 +85,7 @@ export default function AdminLoginPage() {
                 placeholder="Password"
                 className="pl-10 h-12 bg-gray-700 border-gray-600 text-white placeholder:text-gray-500"
                 value={formData.password}
-                onChange={(e) => setFormData({...formData, password: e.target.value})}
+                onChange={(e) => setFormData({ ...formData, password: e.target.value })}
                 required
               />
             </div>
@@ -86,8 +97,8 @@ export default function AdminLoginPage() {
               </div>
             )}
 
-            <Button 
-              type="submit" 
+            <Button
+              type="submit"
               className="w-full bg-green-600 hover:bg-green-700 h-12"
               disabled={loading}
             >

@@ -6,27 +6,42 @@ import { createServerClient } from '@supabase/ssr'
 
 // ─── MongoDB connection (serverless-safe pooling) ───────────────────────────
 let cachedClient = null
+let cachedDb = null
 
 async function connectToMongo() {
-  if (cachedClient && cachedClient.isConnected && cachedClient.isConnected()) {
-    return cachedClient.db(process.env.DB_NAME)
+  // Return cached connection if available
+  if (cachedDb) {
+    return cachedDb
   }
 
   if (!process.env.MONGO_URL) {
     throw new Error('MONGO_URL environment variable is not defined')
   }
 
-  cachedClient = new MongoClient(process.env.MONGO_URL, {
-    serverSelectionTimeoutMS: 5000,
-    connectTimeoutMS: 5000,
-    socketTimeoutMS: 5000,
-    maxPoolSize: 10,
-    // Prevents hanging connections in serverless cold starts
-    forceServerObjectId: true,
-  })
+  if (!process.env.DB_NAME) {
+    throw new Error('DB_NAME environment variable is not defined')
+  }
 
-  await cachedClient.connect()
-  return cachedClient.db(process.env.DB_NAME)
+  try {
+    if (!cachedClient) {
+      cachedClient = new MongoClient(process.env.MONGO_URL, {
+        serverSelectionTimeoutMS: 10000,
+        connectTimeoutMS: 10000,
+        socketTimeoutMS: 30000,
+        maxPoolSize: 10,
+      })
+      await cachedClient.connect()
+    }
+
+    cachedDb = cachedClient.db(process.env.DB_NAME)
+    return cachedDb
+  } catch (error) {
+    console.error('MongoDB connection error:', error)
+    // Reset cache on error
+    cachedClient = null
+    cachedDb = null
+    throw new Error('Failed to connect to database')
+  }
 }
 
 // ─── Supabase Server Client (created fresh per-request) ─────────────────────
@@ -124,7 +139,7 @@ export async function OPTIONS() {
 function verifyProperty(docs) {
   const uploadedDocs = docs?.filter((d) => d.uploaded) || []
   const verifiedDocs = docs?.filter((d) => d.verified) || []
-  const flaggedDocs  = docs?.filter((d) => d.flagged)  || []
+  const flaggedDocs = docs?.filter((d) => d.flagged) || []
 
   if (flaggedDocs.length > 0) return 'flagged'
   if (verifiedDocs.length >= 3) return 'verified'
@@ -147,8 +162,8 @@ async function safeJson(request) {
 
 // ─── Admin helpers ───────────────────────────────────────────────────────────
 const ADMIN_SESSION_COOKIE = 'propertypass_admin_session'
-const ADMIN_EMAIL          = 'admin@propertypass.in'
-const ADMIN_PASSWORD       = 'admin123'
+const ADMIN_EMAIL = 'admin@propertypass.in'
+const ADMIN_PASSWORD = 'admin123'
 
 function getAdminSession(cookieStore) {
   try {
@@ -184,7 +199,7 @@ async function handleRoute(request, { params }) {
   const cookieStore = await cookies()
 
   // ── safely destructure params (path can be undefined on root) ────────────
-  const path  = params?.path || []
+  const path = params?.path || []
   const route = `/${path.join('/')}`
   const method = request.method
 
@@ -209,7 +224,7 @@ async function handleRoute(request, { params }) {
         ))
       }
 
-      const otp       = generateOTP()
+      const otp = generateOTP()
       const expiresAt = new Date(Date.now() + 10 * 60 * 1000)
 
       await db.collection('otps').updateOne(
@@ -312,7 +327,7 @@ async function handleRoute(request, { params }) {
         }
       }
 
-      const otp       = generateOTP()
+      const otp = generateOTP()
       const expiresAt = new Date(Date.now() + 10 * 60 * 1000)
 
       await db.collection('otps').updateOne(
@@ -536,7 +551,7 @@ async function handleRoute(request, { params }) {
       }
 
       const propertyId = uuidv4()
-      const baseUrl    = process.env.NEXT_PUBLIC_BASE_URL || 'http://localhost:3000'
+      const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || 'http://localhost:3000'
 
       const property = {
         id: propertyId,
@@ -569,7 +584,7 @@ async function handleRoute(request, { params }) {
       }
 
       const propertyId = path[1]
-      const property   = await db.collection('properties').findOne({ id: propertyId, agent_id: user.id })
+      const property = await db.collection('properties').findOne({ id: propertyId, agent_id: user.id })
 
       if (!property) {
         return handleCORS(NextResponse.json(
@@ -616,7 +631,7 @@ async function handleRoute(request, { params }) {
     // GET /api/properties/[id]/public
     if (route.match(/^\/properties\/[^/]+\/public$/) && method === 'GET') {
       const propertyId = path[1]
-      const property   = await db.collection('properties').findOne({ id: propertyId })
+      const property = await db.collection('properties').findOne({ id: propertyId })
 
       if (!property) {
         return handleCORS(NextResponse.json({ error: 'Property not found' }, { status: 404 }))
@@ -637,7 +652,7 @@ async function handleRoute(request, { params }) {
     // POST /api/properties/[id]/verify
     if (route.match(/^\/properties\/[^/]+\/verify$/) && method === 'POST') {
       const propertyId = path[1]
-      const property   = await db.collection('properties').findOne({ id: propertyId })
+      const property = await db.collection('properties').findOne({ id: propertyId })
 
       if (!property) {
         return handleCORS(NextResponse.json({ error: 'Property not found' }, { status: 404 }))
@@ -778,7 +793,7 @@ async function handleRoute(request, { params }) {
 
       const propertiesWithAgents = await Promise.all(
         properties.map(async (prop) => {
-          const agent      = await db.collection('users').findOne({ id: prop.agent_id })
+          const agent = await db.collection('users').findOne({ id: prop.agent_id })
           const { _id, ...cleanProp } = prop
           return { ...cleanProp, agent_name: agent?.name || 'Unknown' }
         })
@@ -795,13 +810,13 @@ async function handleRoute(request, { params }) {
       }
 
       const propertyId = path[2]
-      const property   = await db.collection('properties').findOne({ id: propertyId })
+      const property = await db.collection('properties').findOne({ id: propertyId })
 
       if (!property) {
         return handleCORS(NextResponse.json({ error: 'Property not found' }, { status: 404 }))
       }
 
-      const agent          = await db.collection('users').findOne({ id: property.agent_id })
+      const agent = await db.collection('users').findOne({ id: property.agent_id })
       const { _id, ...cleanProp } = property
 
       return handleCORS(NextResponse.json({
@@ -817,7 +832,7 @@ async function handleRoute(request, { params }) {
       }
 
       const propertyId = path[2]
-      const { status }  = await safeJson(request)
+      const { status } = await safeJson(request)
 
       await db.collection('properties').updateOne(
         { id: propertyId },
@@ -865,10 +880,10 @@ async function handleRoute(request, { params }) {
       })
 
       const verifiedDocsCount = updatedDocs.filter((d) => d.verified).length
-      const flaggedDocsCount  = updatedDocs.filter((d) => d.flagged).length
+      const flaggedDocsCount = updatedDocs.filter((d) => d.flagged).length
 
       let newStatus = property.verification_status
-      if (flaggedDocsCount > 0)       newStatus = 'flagged'
+      if (flaggedDocsCount > 0) newStatus = 'flagged'
       else if (verifiedDocsCount >= 3) newStatus = 'verified'
 
       await db.collection('properties').updateOne(
@@ -941,7 +956,7 @@ async function handleRoute(request, { params }) {
 
       const propertiesWithAgents = await Promise.all(
         flaggedProperties.map(async (prop) => {
-          const agent          = await db.collection('users').findOne({ id: prop.agent_id })
+          const agent = await db.collection('users').findOne({ id: prop.agent_id })
           const { _id, ...cleanProp } = prop
           const docsWithoutData = (cleanProp.docs || []).map(({ fileData, ...d }) => d)
           return { ...cleanProp, docs: docsWithoutData, agent_name: agent?.name || 'Unknown' }
@@ -959,7 +974,7 @@ async function handleRoute(request, { params }) {
       }
 
       const propertyId = path[2]
-      const docType    = path[4]
+      const docType = path[4]
 
       const property = await db.collection('properties').findOne({ id: propertyId })
       if (!property) {
@@ -1010,8 +1025,8 @@ async function handleRoute(request, { params }) {
 }
 
 // ─── Export all HTTP methods ─────────────────────────────────────────────────
-export const GET    = handleRoute
-export const POST   = handleRoute
-export const PUT    = handleRoute
+export const GET = handleRoute
+export const POST = handleRoute
+export const PUT = handleRoute
 export const DELETE = handleRoute
-export const PATCH  = handleRoute
+export const PATCH = handleRoute
