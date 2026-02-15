@@ -701,55 +701,177 @@ export default function HomePage() {
       {/* Pricing Section */}
       <section id="pricing" className="py-20 bg-white">
         <div className="container mx-auto px-4">
-          <div className="text-center mb-16">
-            <Badge className="bg-green-100 text-green-700 mb-4">Simple Pricing</Badge>
-            <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
-              One Plan. Everything Included.
+          <div className="text-center mb-6">
+            <Badge className="bg-green-100 text-green-700 mb-4">Pricing Plans</Badge>
+            <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-3">
+              Verified Plots. Trusted Deals. Faster Closures.
             </h2>
+            <p className="text-lg text-gray-600 max-w-2xl mx-auto">
+              Choose the plan that matches your business size.
+            </p>
           </div>
 
-          <div className="max-w-lg mx-auto">
-            <Card className="border-2 border-green-500 shadow-2xl relative overflow-hidden">
-              <div className="absolute top-0 right-0 bg-green-500 text-white px-4 py-1 text-sm font-medium">
-                MOST POPULAR
+          {/* Launch Special Banner */}
+          <div className="max-w-3xl mx-auto mb-12">
+            <div className="bg-gradient-to-r from-amber-50 to-yellow-50 border-2 border-amber-300 rounded-2xl p-5 text-center relative overflow-hidden">
+              <div className="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-amber-400 via-yellow-400 to-amber-400"></div>
+              <div className="flex items-center justify-center gap-2 mb-1">
+                <span className="text-2xl">🚀</span>
+                <span className="font-bold text-amber-800 text-lg">Launch Special (First 50 Agents Only)</span>
               </div>
+              <p className="text-amber-700 font-medium">
+                → Pehle <span className="font-bold">2 plots FREE</span> + Pehle 3 months <span className="font-bold">₹499/month</span> only!
+              </p>
+            </div>
+          </div>
+
+          {/* Annual Toggle Note */}
+          <div className="text-center mb-10">
+            <Badge className="bg-emerald-100 text-emerald-700 text-sm px-4 py-1.5">💰 Save 25% with Annual Plans</Badge>
+          </div>
+
+          {/* Pricing Cards */}
+          <div className="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+            {/* Starter Plan */}
+            <Card className="border-2 border-gray-200 shadow-lg hover:shadow-xl transition-shadow relative overflow-hidden">
               <CardHeader className="text-center pb-2">
-                <CardTitle className="text-2xl">Professional Plan</CardTitle>
+                <CardTitle className="text-2xl text-gray-900">Starter</CardTitle>
                 <div className="flex items-end justify-center gap-1 mt-4">
-                  <span className="text-5xl font-bold text-gray-900">₹1,499</span>
+                  <span className="text-5xl font-bold text-gray-900">₹599</span>
                   <span className="text-gray-500 mb-2">/month</span>
                 </div>
-                <CardDescription className="text-green-600">7-day free trial included</CardDescription>
+                <CardDescription className="text-green-600 font-medium">First Plot Verification FREE</CardDescription>
               </CardHeader>
               <CardContent className="pt-6">
-                <ul className="space-y-4">
+                <ul className="space-y-3">
                   {[
-                    'Unlimited property listings',
-                    'Document verification for all properties',
-                    'QR code generation & A4 stickers',
-                    'Green verified badge',
-                    'WhatsApp integration',
-                    'Priority support',
-                    'Analytics dashboard'
+                    { text: 'Additional Plot Verification: ₹1,399', highlight: false },
+                    { text: 'Unlimited Verified Plots', highlight: false },
+                    { text: 'QR Code + Document Hosting', highlight: false },
+                    { text: 'Basic Buyer Leads & Analytics', highlight: false },
+                    { text: 'Email Support', highlight: false },
                   ].map((feature, i) => (
-                    <li key={i} className="flex items-center gap-3">
-                      <CheckCircle2 className="h-5 w-5 text-green-500 flex-shrink-0" />
-                      <span className="text-gray-700">{feature}</span>
+                    <li key={i} className="flex items-start gap-3">
+                      <CheckCircle2 className="h-5 w-5 text-green-500 flex-shrink-0 mt-0.5" />
+                      <span className="text-gray-700 text-sm">{feature.text}</span>
                     </li>
                   ))}
                 </ul>
+                <div className="mt-4 pt-4 border-t border-gray-100">
+                  <p className="text-xs text-gray-500 text-center mb-1">Best For</p>
+                  <p className="text-sm text-gray-700 text-center font-medium">New agents • 1–3 plots</p>
+                </div>
                 <Button
-                  className="w-full mt-8 h-14 text-lg bg-green-600 hover:bg-green-700"
+                  className="w-full mt-6 h-12 text-base bg-gray-900 hover:bg-gray-800"
                   onClick={() => document.getElementById('auth-section').scrollIntoView({ behavior: 'smooth' })}
                 >
-                  Start 7-Day Free Trial
-                  <ArrowRight className="ml-2 h-5 w-5" />
+                  Get Started
+                  <ArrowRight className="ml-2 h-4 w-4" />
                 </Button>
-                <p className="text-center text-sm text-gray-500 mt-4">
-                  No credit card required for trial
-                </p>
               </CardContent>
             </Card>
+
+            {/* Growth Plan - Most Popular */}
+            <Card className="border-2 border-green-500 shadow-2xl hover:shadow-3xl transition-shadow relative overflow-hidden scale-[1.03]">
+              <div className="absolute top-0 right-0 bg-green-500 text-white px-4 py-1 text-sm font-medium rounded-bl-lg">
+                MOST POPULAR
+              </div>
+              <CardHeader className="text-center pb-2">
+                <CardTitle className="text-2xl text-gray-900">Growth</CardTitle>
+                <div className="flex items-end justify-center gap-1 mt-4">
+                  <span className="text-5xl font-bold text-gray-900">₹999</span>
+                  <span className="text-gray-500 mb-2">/month</span>
+                </div>
+                <CardDescription className="text-green-600 font-medium">First Plot Verification FREE</CardDescription>
+              </CardHeader>
+              <CardContent className="pt-6">
+                <ul className="space-y-3">
+                  {[
+                    { text: 'Additional Plot Verification: ₹1,099', highlight: false },
+                    { text: 'Unlimited Verified Plots', highlight: false },
+                    { text: 'QR Code + Document Hosting', highlight: false },
+                    { text: 'Advanced Buyer Leads & Analytics', highlight: true },
+                    { text: 'WhatsApp + Call Support', highlight: true },
+                  ].map((feature, i) => (
+                    <li key={i} className="flex items-start gap-3">
+                      <CheckCircle2 className={`h-5 w-5 flex-shrink-0 mt-0.5 ${feature.highlight ? 'text-green-600' : 'text-green-500'}`} />
+                      <span className={`text-sm ${feature.highlight ? 'text-gray-900 font-medium' : 'text-gray-700'}`}>{feature.text}</span>
+                    </li>
+                  ))}
+                </ul>
+                <div className="mt-4 pt-4 border-t border-green-100">
+                  <p className="text-xs text-gray-500 text-center mb-1">Best For</p>
+                  <p className="text-sm text-gray-700 text-center font-medium">Active agents • 4–12 plots</p>
+                </div>
+                <Button
+                  className="w-full mt-6 h-12 text-base bg-green-600 hover:bg-green-700"
+                  onClick={() => document.getElementById('auth-section').scrollIntoView({ behavior: 'smooth' })}
+                >
+                  Get Started
+                  <ArrowRight className="ml-2 h-4 w-4" />
+                </Button>
+              </CardContent>
+            </Card>
+
+            {/* Pro Plan */}
+            <Card className="border-2 border-gray-200 shadow-lg hover:shadow-xl transition-shadow relative overflow-hidden">
+              <div className="absolute top-0 right-0 bg-gradient-to-r from-purple-600 to-indigo-600 text-white px-4 py-1 text-sm font-medium rounded-bl-lg">
+                BEST VALUE
+              </div>
+              <CardHeader className="text-center pb-2">
+                <CardTitle className="text-2xl text-gray-900">Pro</CardTitle>
+                <div className="flex items-end justify-center gap-1 mt-4">
+                  <span className="text-5xl font-bold text-gray-900">₹1,799</span>
+                  <span className="text-gray-500 mb-2">/month</span>
+                </div>
+                <CardDescription className="text-green-600 font-medium">First Plot Verification FREE</CardDescription>
+              </CardHeader>
+              <CardContent className="pt-6">
+                <ul className="space-y-3">
+                  {[
+                    { text: 'Additional Plot Verification: ₹899', highlight: false },
+                    { text: 'Unlimited Verified Plots', highlight: false },
+                    { text: 'QR Code + Document Hosting', highlight: false },
+                    { text: 'Premium Buyer Leads & Analytics', highlight: true },
+                    { text: 'Dedicated Manager Support', highlight: true },
+                  ].map((feature, i) => (
+                    <li key={i} className="flex items-start gap-3">
+                      <CheckCircle2 className={`h-5 w-5 flex-shrink-0 mt-0.5 ${feature.highlight ? 'text-purple-600' : 'text-green-500'}`} />
+                      <span className={`text-sm ${feature.highlight ? 'text-gray-900 font-medium' : 'text-gray-700'}`}>{feature.text}</span>
+                    </li>
+                  ))}
+                </ul>
+                <div className="mt-4 pt-4 border-t border-gray-100">
+                  <p className="text-xs text-gray-500 text-center mb-1">Best For</p>
+                  <p className="text-sm text-gray-700 text-center font-medium">Big agents & teams • 15+ plots</p>
+                </div>
+                <Button
+                  className="w-full mt-6 h-12 text-base bg-gradient-to-r from-purple-600 to-indigo-600 hover:from-purple-700 hover:to-indigo-700"
+                  onClick={() => document.getElementById('auth-section').scrollIntoView({ behavior: 'smooth' })}
+                >
+                  Get Started
+                  <ArrowRight className="ml-2 h-4 w-4" />
+                </Button>
+              </CardContent>
+            </Card>
+          </div>
+
+          {/* Why Agents Love Property Pass */}
+          <div className="max-w-3xl mx-auto mt-16">
+            <h3 className="text-2xl font-bold text-gray-900 text-center mb-8">Why Agents Love Property Pass</h3>
+            <div className="grid sm:grid-cols-2 gap-4">
+              {[
+                { icon: '✅', text: 'Har plot ek baar verify = Lifetime listed (jab tak subscription active hai)' },
+                { icon: '🤝', text: 'Trust built before buyer meets you' },
+                { icon: '⚡', text: '70–80% faster closures' },
+                { icon: '📄', text: 'Zero document tension' },
+              ].map((item, i) => (
+                <div key={i} className="flex items-start gap-3 bg-green-50 rounded-xl p-4">
+                  <span className="text-xl flex-shrink-0">{item.icon}</span>
+                  <span className="text-gray-700 text-sm font-medium">{item.text}</span>
+                </div>
+              ))}
+            </div>
           </div>
         </div>
       </section>
