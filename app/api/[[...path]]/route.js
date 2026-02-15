@@ -3,6 +3,7 @@ import { v4 as uuidv4 } from 'uuid'
 import { NextResponse } from 'next/server'
 import { cookies } from 'next/headers'
 import { createServerClient } from '@supabase/ssr'
+import nodemailer from 'nodemailer'
 
 // ─── MongoDB connection (serverless-safe pooling) ───────────────────────────
 let cachedClient = null
@@ -120,6 +121,63 @@ function hashPassword(password) {
 
 function verifyPassword(password, hash) {
   return hashPassword(password) === hash
+}
+
+// ─── Nodemailer: Welcome Email via Gmail SMTP ────────────────────────────────
+async function sendWelcomeEmail(toEmail, agentName) {
+  try {
+    const gmailUser = process.env.GMAIL_USER
+    const gmailPass = process.env.GMAIL_APP_PASSWORD
+
+    if (!gmailUser || !gmailPass) {
+      console.warn('[EMAIL] GMAIL_USER or GMAIL_APP_PASSWORD not set – skipping welcome email')
+      return
+    }
+
+    const transporter = nodemailer.createTransport({
+      service: 'gmail',
+      auth: {
+        user: gmailUser,
+        pass: gmailPass,
+      },
+    })
+
+    const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || 'http://localhost:3000'
+    const dashboardLink = `${baseUrl}/dashboard`
+
+    const htmlBody = `
+      <div style="font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto; padding: 20px;">
+        <div style="text-align: center; margin-bottom: 30px;">
+          <h1 style="color: #16a34a; margin: 0;">Property Pass</h1>
+          <p style="color: #6b7280; margin-top: 5px;">Verified Plots. Trusted Deals.</p>
+        </div>
+        <p style="font-size: 16px; color: #374151;">Hi <strong>${agentName}</strong>,</p>
+        <p style="font-size: 16px; color: #374151;">Welcome to Property Pass!</p>
+        <p style="font-size: 16px; color: #374151;">Your account is active.</p>
+        <p style="font-size: 16px; color: #374151;">You can now upload plot documents for verification.</p>
+        <div style="background: #f0fdf4; border: 1px solid #bbf7d0; border-radius: 8px; padding: 15px; margin: 20px 0; text-align: center;">
+          <p style="font-size: 18px; font-weight: bold; color: #16a34a; margin: 0;">🎉 First plot is FREE!</p>
+        </div>
+        <div style="text-align: center; margin: 30px 0;">
+          <a href="${dashboardLink}" style="background: #16a34a; color: white; padding: 12px 30px; border-radius: 8px; text-decoration: none; font-size: 16px; font-weight: bold;">Go to Dashboard</a>
+        </div>
+        <hr style="border: none; border-top: 1px solid #e5e7eb; margin: 30px 0;" />
+        <p style="font-size: 14px; color: #6b7280;">Team Property Pass</p>
+        <p style="font-size: 12px; color: #9ca3af;">If you did not create this account, please ignore this email.</p>
+      </div>
+    `
+
+    await transporter.sendMail({
+      from: `"Property Pass" <${gmailUser}>`,
+      to: toEmail,
+      subject: 'Welcome to Property Pass',
+      html: htmlBody,
+    })
+
+    console.log(`[EMAIL] Welcome email sent to ${toEmail}`)
+  } catch (err) {
+    console.error('[EMAIL] Failed to send welcome email:', err.message)
+  }
 }
 
 // ─── CORS ────────────────────────────────────────────────────────────────────
@@ -358,7 +416,7 @@ async function handleRoute(request, { params }) {
 
     // POST /api/auth/signup
     if (route === '/auth/signup' && method === 'POST') {
-      const { email, password, name, phone, skipOtpVerification } = await safeJson(request)
+      const { email, password, name, phone, agency_name, skipOtpVerification } = await safeJson(request)
 
       if (!email || !password) {
         return handleCORS(NextResponse.json(
@@ -402,12 +460,16 @@ async function handleRoute(request, { params }) {
           email,
           name: name || '',
           phone: phone || '',
+          agency_name: agency_name || '',
           subscription_status: 'trial',
           email_verified: true,
           created_at: new Date(),
         }
         await db.collection('users').insertOne(user)
         await db.collection('otps').deleteOne({ email })
+
+        // Send welcome email (non-blocking)
+        sendWelcomeEmail(email, name || 'Agent').catch(() => { })
 
         return handleCORS(NextResponse.json({ user, message: 'Account created successfully' }))
       } else {
@@ -423,12 +485,16 @@ async function handleRoute(request, { params }) {
           password_hash: hashPassword(password),
           name: name || '',
           phone: phone || '',
+          agency_name: agency_name || '',
           subscription_status: 'trial',
           email_verified: true,
           created_at: new Date(),
         }
         await db.collection('users').insertOne(user)
         await db.collection('otps').deleteOne({ email })
+
+        // Send welcome email (non-blocking)
+        sendWelcomeEmail(email, name || 'Agent').catch(() => { })
 
         setDemoSession(cookieStore, user.id)
 

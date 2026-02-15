@@ -8,8 +8,8 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/com
 import { Badge } from '@/components/ui/badge'
 import { Label } from '@/components/ui/label'
 import { Textarea } from '@/components/ui/textarea'
-import { 
-  Shield, ArrowLeft, Upload, CheckCircle2, FileText, 
+import {
+  Shield, ArrowLeft, Upload, CheckCircle2, FileText,
   MapPin, IndianRupee, Building2, AlertCircle, Loader2, X, Eye
 } from 'lucide-react'
 
@@ -29,18 +29,18 @@ export default function AddPropertyPage() {
   const [success, setSuccess] = useState(false)
   const [createdPropertyId, setCreatedPropertyId] = useState(null)
   const [uploadingDoc, setUploadingDoc] = useState(null)
-  
+
   const [formData, setFormData] = useState({
     title: '',
     location: '',
     price: '',
     description: ''
   })
-  
+
   const [documents, setDocuments] = useState(
-    DOCUMENT_TYPES.map(doc => ({ 
-      ...doc, 
-      uploaded: false, 
+    DOCUMENT_TYPES.map(doc => ({
+      ...doc,
+      uploaded: false,
       file: null,
       fileData: null,
       fileSize: null,
@@ -96,17 +96,17 @@ export default function AddPropertyPage() {
       const reader = new FileReader()
       reader.onload = () => {
         const base64 = reader.result
-        setDocuments(docs => 
-          docs.map(doc => 
-            doc.id === docId 
-              ? { 
-                  ...doc, 
-                  uploaded: true, 
-                  file: file.name,
-                  fileData: base64,
-                  fileSize: file.size,
-                  mimeType: file.type
-                }
+        setDocuments(docs =>
+          docs.map(doc =>
+            doc.id === docId
+              ? {
+                ...doc,
+                uploaded: true,
+                file: file.name,
+                fileData: base64,
+                fileSize: file.size,
+                mimeType: file.type
+              }
               : doc
           )
         )
@@ -124,9 +124,9 @@ export default function AddPropertyPage() {
   }
 
   const removeDocument = (docId) => {
-    setDocuments(docs => 
-      docs.map(doc => 
-        doc.id === docId 
+    setDocuments(docs =>
+      docs.map(doc =>
+        doc.id === docId
           ? { ...doc, uploaded: false, file: null, fileData: null, fileSize: null, mimeType: null }
           : doc
       )
@@ -146,7 +146,7 @@ export default function AddPropertyPage() {
 
       const uploadedDocs = documents.filter(d => d.uploaded)
       const requiredDocs = documents.filter(d => d.required && !d.uploaded)
-      
+
       if (uploadedDocs.length < 3) {
         throw new Error('Please upload at least 3 documents for verification')
       }
@@ -223,35 +223,43 @@ export default function AddPropertyPage() {
 
   if (success) {
     return (
-      <div className="min-h-screen bg-gray-50 flex items-center justify-center p-4">
-        <Card className="max-w-md w-full text-center">
-          <CardContent className="pt-8">
-            <div className="w-20 h-20 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-4">
-              <CheckCircle2 className="h-10 w-10 text-green-600" />
-            </div>
-            <h2 className="text-2xl font-bold text-gray-900 mb-2">Property Submitted!</h2>
-            <p className="text-gray-600 mb-6">
-              Your property and documents have been submitted for verification. 
-              Admin will review and verify each document before approval.
+      <div className="min-h-screen bg-gradient-to-br from-green-50 via-white to-emerald-50 flex items-center justify-center p-4">
+        <div className="max-w-lg w-full text-center space-y-6">
+          {/* Large Success Icon */}
+          <div className="w-28 h-28 bg-green-100 rounded-full flex items-center justify-center mx-auto animate-bounce">
+            <CheckCircle2 className="h-16 w-16 text-green-600" />
+          </div>
+
+          {/* Main Message */}
+          <h1 className="text-3xl md:text-4xl font-bold text-gray-900">
+            Thank you for submitting your documents!
+          </h1>
+
+          {/* Sub Messages */}
+          <div className="space-y-3">
+            <p className="text-lg text-gray-600">
+              Our team will verify them.
             </p>
-            <Badge className="bg-yellow-500 text-white mb-4">Pending Admin Review</Badge>
-            <div className="flex gap-3">
-              <Button 
-                variant="outline" 
-                className="flex-1"
-                onClick={() => router.push('/dashboard')}
-              >
-                Go to Dashboard
-              </Button>
-              <Button 
-                className="flex-1 bg-green-600 hover:bg-green-700"
-                onClick={() => router.push(`/verify/${createdPropertyId}`)}
-              >
-                View Property
-              </Button>
+            <div className="bg-amber-50 border border-amber-200 rounded-xl px-6 py-4 inline-block">
+              <p className="text-amber-800 font-semibold text-lg">
+                ⏳ It will take up to 48 hours to approve.
+              </p>
             </div>
-          </CardContent>
-        </Card>
+            <p className="text-lg text-gray-600">
+              You will get <span className="font-semibold text-green-700">email</span> + <span className="font-semibold text-green-700">WhatsApp</span> once approved.
+            </p>
+          </div>
+
+          {/* Action Buttons */}
+          <div className="pt-4">
+            <Button
+              className="bg-green-600 hover:bg-green-700 h-14 px-10 text-lg"
+              onClick={() => router.push('/dashboard')}
+            >
+              Go to Dashboard
+            </Button>
+          </div>
+        </div>
       </div>
     )
   }
@@ -291,11 +299,11 @@ export default function AddPropertyPage() {
                   id="title"
                   placeholder="e.g., 3BHK Apartment in Sigra"
                   value={formData.title}
-                  onChange={(e) => setFormData({...formData, title: e.target.value})}
+                  onChange={(e) => setFormData({ ...formData, title: e.target.value })}
                   required
                 />
               </div>
-              
+
               <div>
                 <Label htmlFor="location">Location *</Label>
                 <div className="relative">
@@ -305,12 +313,12 @@ export default function AddPropertyPage() {
                     className="pl-10"
                     placeholder="e.g., Sigra, Varanasi"
                     value={formData.location}
-                    onChange={(e) => setFormData({...formData, location: e.target.value})}
+                    onChange={(e) => setFormData({ ...formData, location: e.target.value })}
                     required
                   />
                 </div>
               </div>
-              
+
               <div>
                 <Label htmlFor="price">Price (₹) *</Label>
                 <div className="relative">
@@ -321,7 +329,7 @@ export default function AddPropertyPage() {
                     className="pl-10"
                     placeholder="e.g., 5000000"
                     value={formData.price}
-                    onChange={(e) => setFormData({...formData, price: e.target.value})}
+                    onChange={(e) => setFormData({ ...formData, price: e.target.value })}
                     required
                   />
                 </div>
@@ -333,7 +341,7 @@ export default function AddPropertyPage() {
                   id="description"
                   placeholder="Additional details about the property..."
                   value={formData.description}
-                  onChange={(e) => setFormData({...formData, description: e.target.value})}
+                  onChange={(e) => setFormData({ ...formData, description: e.target.value })}
                   rows={3}
                 />
               </div>
@@ -356,15 +364,14 @@ export default function AddPropertyPage() {
             <CardContent>
               <div className="space-y-4">
                 {documents.map((doc) => (
-                  <div 
+                  <div
                     key={doc.id}
-                    className={`border-2 rounded-lg p-4 transition-colors ${
-                      doc.uploaded 
-                        ? 'border-green-500 bg-green-50' 
-                        : doc.required 
-                          ? 'border-orange-300 bg-orange-50' 
+                    className={`border-2 rounded-lg p-4 transition-colors ${doc.uploaded
+                        ? 'border-green-500 bg-green-50'
+                        : doc.required
+                          ? 'border-orange-300 bg-orange-50'
                           : 'border-gray-200'
-                    }`}
+                      }`}
                   >
                     <div className="flex items-start justify-between">
                       <div className="flex items-start gap-3 flex-1">
@@ -373,9 +380,8 @@ export default function AddPropertyPage() {
                         ) : uploadingDoc === doc.id ? (
                           <Loader2 className="h-6 w-6 text-blue-600 animate-spin mt-0.5" />
                         ) : (
-                          <div className={`h-6 w-6 border-2 rounded-full mt-0.5 ${
-                            doc.required ? 'border-orange-400' : 'border-gray-300'
-                          }`} />
+                          <div className={`h-6 w-6 border-2 rounded-full mt-0.5 ${doc.required ? 'border-orange-400' : 'border-gray-300'
+                            }`} />
                         )}
                         <div className="flex-1">
                           <div className="flex items-center gap-2">
@@ -385,7 +391,7 @@ export default function AddPropertyPage() {
                             )}
                           </div>
                           <p className="text-sm text-gray-500">{doc.description}</p>
-                          
+
                           {doc.uploaded && doc.file && (
                             <div className="mt-2 flex items-center gap-2">
                               <Badge className="bg-green-100 text-green-700">
@@ -408,8 +414,8 @@ export default function AddPropertyPage() {
 
                           {doc.uploaded && doc.fileData && doc.mimeType?.startsWith('image/') && (
                             <div className="mt-2">
-                              <img 
-                                src={doc.fileData} 
+                              <img
+                                src={doc.fileData}
                                 alt={doc.name}
                                 className="max-w-[200px] max-h-[100px] object-contain rounded border"
                               />
@@ -447,7 +453,7 @@ export default function AddPropertyPage() {
                   </div>
                 ))}
               </div>
-              
+
               <div className="mt-4 p-4 bg-gray-100 rounded-lg">
                 <h4 className="font-medium text-gray-900 mb-2">Upload Guidelines:</h4>
                 <ul className="text-sm text-gray-600 space-y-1">
@@ -457,7 +463,7 @@ export default function AddPropertyPage() {
                   <li>• All pages of multi-page documents should be included</li>
                 </ul>
               </div>
-              
+
               <div className="mt-4 flex items-center gap-2 text-sm">
                 <Badge variant="secondary">
                   {documents.filter(d => d.uploaded).length}/5 documents uploaded
@@ -484,23 +490,23 @@ export default function AddPropertyPage() {
 
           {/* Submit Button */}
           <div className="flex gap-4">
-            <Button 
-              type="button" 
-              variant="outline" 
+            <Button
+              type="button"
+              variant="outline"
               className="flex-1"
               onClick={() => router.push('/dashboard')}
             >
               Cancel
             </Button>
-            <Button 
-              type="submit" 
+            <Button
+              type="submit"
               className="flex-1 bg-green-600 hover:bg-green-700"
               disabled={loading || uploadingDoc !== null}
             >
               {loading ? (
                 <><Loader2 className="h-4 w-4 mr-2 animate-spin" />Submitting...</>
               ) : (
-                <>Submit for Verification</>  
+                <>Submit for Verification</>
               )}
             </Button>
           </div>

@@ -35,7 +35,8 @@ export default function HomePage() {
     email: '',
     password: '',
     name: '',
-    phone: ''
+    phone: '',
+    agency_name: ''
   })
 
   useEffect(() => {
@@ -198,7 +199,7 @@ export default function HomePage() {
   const handleSignup = async (e) => {
     e.preventDefault()
 
-    if (!formData.name || !formData.phone || !formData.password) {
+    if (!formData.name || !formData.agency_name || !formData.phone || !formData.password) {
       setError('Please fill all fields')
       return
     }
@@ -1099,6 +1100,16 @@ export default function HomePage() {
                         className="pl-10 h-12"
                         value={formData.name}
                         onChange={(e) => setFormData({ ...formData, name: e.target.value })}
+                        required
+                      />
+                    </div>
+                    <div className="relative">
+                      <Building2 className="absolute left-3 top-3 h-5 w-5 text-gray-400" />
+                      <Input
+                        placeholder="Agency Name"
+                        className="pl-10 h-12"
+                        value={formData.agency_name}
+                        onChange={(e) => setFormData({ ...formData, agency_name: e.target.value })}
                         required
                       />
                     </div>
