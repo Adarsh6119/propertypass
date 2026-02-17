@@ -6,6 +6,9 @@ export const metadata = {
   verification: {
     google: 'n-H6FOfw1_ULlkVcZQb5J5v42Nr3BrNjF6ZeGncsILo',
   },
+  other: {
+    'google-site-verification': 'n-H6FOfw1_ULlkVcZQb5J5v42Nr3BrNjF6ZeGncsILo',
+  },
 }
 
 export default function RootLayout({ children }) {
