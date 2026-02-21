@@ -386,7 +386,6 @@ export default function HomePage() {
               </div>
               <div>
                 <span className="text-xl font-bold text-gray-900">PropertyPass</span>
-                <Badge variant="secondary" className="ml-2 text-xs">Varanasi</Badge>
               </div>
             </div>
             <div className="hidden md:flex items-center gap-6">
