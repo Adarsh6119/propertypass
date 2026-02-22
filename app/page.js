@@ -28,7 +28,6 @@ export default function HomePage() {
   const [otpSent, setOtpSent] = useState(false)
   const [otpVerified, setOtpVerified] = useState(false)
   const [otp, setOtp] = useState('')
-  const [mockOtp, setMockOtp] = useState('')
   const [resendTimer, setResendTimer] = useState(0)
 
   const [formData, setFormData] = useState({
@@ -109,11 +108,6 @@ export default function HomePage() {
       setOtpStep('otp')
       setResendTimer(60)
 
-      // MOCKED: Show OTP for demo
-      if (data._mockOtp) {
-        setMockOtp(data._mockOtp)
-      }
-
       setSuccess('OTP sent to your email!')
     } catch (err) {
       setError(err.message)
@@ -151,7 +145,6 @@ export default function HomePage() {
       setOtpVerified(true)
       setOtpStep('details')
       setSuccess('Email verified! Complete your registration.')
-      setMockOtp('')
     } catch (err) {
       setError(err.message)
     } finally {
@@ -183,10 +176,6 @@ export default function HomePage() {
 
       setResendTimer(60)
       setOtp('')
-
-      if (data._mockOtp) {
-        setMockOtp(data._mockOtp)
-      }
 
       setSuccess('New OTP sent!')
     } catch (err) {
@@ -270,7 +259,6 @@ export default function HomePage() {
     setOtpSent(false)
     setOtpVerified(false)
     setOtp('')
-    setMockOtp('')
     setError('')
     setSuccess('')
   }
@@ -1017,14 +1005,6 @@ export default function HomePage() {
                         OTP sent to <strong>{formData.email}</strong>
                       </p>
                     </div>
-
-                    {/* MOCKED OTP Display */}
-                    {mockOtp && (
-                      <div className="bg-yellow-50 border border-yellow-300 p-3 rounded-lg text-center">
-                        <p className="text-xs text-yellow-700 mb-1">⚠️ DEMO MODE - OTP shown here:</p>
-                        <p className="text-2xl font-bold text-yellow-800 tracking-widest">{mockOtp}</p>
-                      </div>
-                    )}
 
                     <div className="relative">
                       <KeyRound className="absolute left-3 top-3 h-5 w-5 text-gray-400" />
