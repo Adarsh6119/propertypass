@@ -57,7 +57,7 @@ export default function RiskSection({ facts, prose, name }) {
 
                         <div className="p-6 bg-blue-50 border border-blue-100 rounded-3xl text-center">
                             <p className="text-blue-900 font-bold text-sm mb-2 uppercase">24/7 Legal Hotline</p>
-                            <p className="text-2xl font-black text-blue-600 mb-2">+91 98765 43210</p>
+                            <p className="text-2xl font-black text-blue-600 mb-2">+91 8400565666</p>
                             <p className="text-blue-700 text-xs">Direct support for {name} title queries</p>
                         </div>
                     </div>
