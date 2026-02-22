@@ -44,7 +44,7 @@ export default function FAQSchema({ faqs, localityName }) {
                         <div className="bg-orange-600 text-white p-10 rounded-[3rem] text-center mt-12 shadow-2xl shadow-orange-600/20">
                             <h3 className="text-3xl font-bold mb-4">Have another question about {localityName}?</h3>
                             <p className="text-xl text-orange-100 mb-8">First verification is FREE. No risk. Only peace of mind.</p>
-                            <a href="https://wa.me/919876543210" className="inline-block bg-white text-orange-600 px-12 py-5 rounded-2xl text-xl font-bold hover:bg-gray-100 transition-transform active:scale-95 shadow-lg">
+                            <a href="https://wa.me/918400565666" className="inline-block bg-white text-orange-600 px-12 py-5 rounded-2xl text-xl font-bold hover:bg-gray-100 transition-transform active:scale-95 shadow-lg">
                                 WhatsApp Us Now – Start Free Check
                             </a>
                         </div>

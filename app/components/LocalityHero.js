@@ -29,7 +29,7 @@ export default function LocalityHero({ locality }) {
 
                 <div className="flex flex-col md:flex-row items-center justify-center gap-4">
                     <a
-                        href="https://wa.me/919876543210"
+                        href="https://wa.me/918400565666"
                         className="w-full md:w-auto bg-orange-600 text-white px-10 py-5 rounded-2xl text-lg font-bold hover:bg-orange-700 transition-all shadow-xl shadow-orange-600/20 active:scale-95 flex items-center justify-center gap-2"
                     >
                         Get {locality.name} Plot Verified – FREE First Check
