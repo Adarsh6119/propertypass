@@ -182,52 +182,48 @@ async function sendWelcomeEmail(toEmail, agentName) {
 
 // ─── Nodemailer: OTP Email via Gmail SMTP ─────────────────────────────────────
 async function sendOtpEmail(toEmail, otp) {
-  try {
-    const gmailUser = process.env.GMAIL_USER
-    const gmailPass = process.env.GMAIL_APP_PASSWORD
+  const gmailUser = process.env.GMAIL_USER
+  const gmailPass = process.env.GMAIL_APP_PASSWORD
 
-    if (!gmailUser || !gmailPass) {
-      console.warn('[EMAIL] GMAIL_USER or GMAIL_APP_PASSWORD not set – cannot send OTP email')
-      return
-    }
-
-    const transporter = nodemailer.createTransport({
-      service: 'gmail',
-      auth: {
-        user: gmailUser,
-        pass: gmailPass,
-      },
-    })
-
-    const htmlBody = `
-      <div style="font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto; padding: 20px;">
-        <div style="text-align: center; margin-bottom: 30px;">
-          <h1 style="color: #16a34a; margin: 0;">PropertyPass</h1>
-          <p style="color: #6b7280; margin-top: 5px;">Verified Plots. Trusted Deals.</p>
-        </div>
-        <p style="font-size: 16px; color: #374151;">Hello,</p>
-        <p style="font-size: 16px; color: #374151;">Your OTP for email verification is:</p>
-        <div style="background: #f0fdf4; border: 2px solid #16a34a; border-radius: 12px; padding: 20px; margin: 20px 0; text-align: center;">
-          <p style="font-size: 36px; font-weight: bold; color: #16a34a; margin: 0; letter-spacing: 8px;">${otp}</p>
-        </div>
-        <p style="font-size: 14px; color: #6b7280;">This OTP is valid for <strong>10 minutes</strong>. Do not share it with anyone.</p>
-        <hr style="border: none; border-top: 1px solid #e5e7eb; margin: 30px 0;" />
-        <p style="font-size: 14px; color: #6b7280;">Team PropertyPass</p>
-        <p style="font-size: 12px; color: #9ca3af;">If you did not request this OTP, please ignore this email.</p>
-      </div>
-    `
-
-    await transporter.sendMail({
-      from: `"PropertyPass" <${gmailUser}>`,
-      to: toEmail,
-      subject: 'Your PropertyPass Verification OTP',
-      html: htmlBody,
-    })
-
-    console.log(`[EMAIL] OTP email sent to ${toEmail}`)
-  } catch (err) {
-    console.error('[EMAIL] Failed to send OTP email:', err.message)
+  if (!gmailUser || !gmailPass) {
+    console.error('[EMAIL] GMAIL_USER or GMAIL_APP_PASSWORD not set')
+    throw new Error('Email service not configured')
   }
+
+  const transporter = nodemailer.createTransport({
+    service: 'gmail',
+    auth: {
+      user: gmailUser,
+      pass: gmailPass,
+    },
+  })
+
+  const htmlBody = `
+    <div style="font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto; padding: 20px;">
+      <div style="text-align: center; margin-bottom: 30px;">
+        <h1 style="color: #16a34a; margin: 0;">PropertyPass</h1>
+        <p style="color: #6b7280; margin-top: 5px;">Verified Plots. Trusted Deals.</p>
+      </div>
+      <p style="font-size: 16px; color: #374151;">Hello,</p>
+      <p style="font-size: 16px; color: #374151;">Your OTP for email verification is:</p>
+      <div style="background: #f0fdf4; border: 2px solid #16a34a; border-radius: 12px; padding: 20px; margin: 20px 0; text-align: center;">
+        <p style="font-size: 36px; font-weight: bold; color: #16a34a; margin: 0; letter-spacing: 8px;">${otp}</p>
+      </div>
+      <p style="font-size: 14px; color: #6b7280;">This OTP is valid for <strong>10 minutes</strong>. Do not share it with anyone.</p>
+      <hr style="border: none; border-top: 1px solid #e5e7eb; margin: 30px 0;" />
+      <p style="font-size: 14px; color: #6b7280;">Team PropertyPass</p>
+      <p style="font-size: 12px; color: #9ca3af;">If you did not request this OTP, please ignore this email.</p>
+    </div>
+  `
+
+  await transporter.sendMail({
+    from: `"PropertyPass" <${gmailUser}>`,
+    to: toEmail,
+    subject: 'Your PropertyPass Verification OTP',
+    html: htmlBody,
+  })
+
+  console.log(`[EMAIL] OTP email sent to ${toEmail}`)
 }
 
 // ─── CORS ────────────────────────────────────────────────────────────────────
@@ -350,8 +346,16 @@ async function handleRoute(request, { params }) {
         { upsert: true }
       )
 
-      // Send OTP via email (non-blocking)
-      sendOtpEmail(email, otp).catch(() => { })
+      // Send OTP via email
+      try {
+        await sendOtpEmail(email, otp)
+      } catch (emailErr) {
+        console.error('[EMAIL] send-otp failed:', emailErr.message)
+        return handleCORS(NextResponse.json(
+          { error: 'Failed to send OTP email. Please try again.' },
+          { status: 500 }
+        ))
+      }
 
       return handleCORS(NextResponse.json({
         success: true,
@@ -451,8 +455,16 @@ async function handleRoute(request, { params }) {
         { upsert: true }
       )
 
-      // Send OTP via email (non-blocking)
-      sendOtpEmail(email, otp).catch(() => { })
+      // Send OTP via email
+      try {
+        await sendOtpEmail(email, otp)
+      } catch (emailErr) {
+        console.error('[EMAIL] resend-otp failed:', emailErr.message)
+        return handleCORS(NextResponse.json(
+          { error: 'Failed to send OTP email. Please try again.' },
+          { status: 500 }
+        ))
+      }
 
       return handleCORS(NextResponse.json({
         success: true,
