@@ -1229,7 +1229,7 @@ export default function HomePage() {
               <h4 className="font-semibold mb-4">Contact</h4>
               <ul className="space-y-2 text-gray-400 text-sm">
                 <li>support@propertypass.in</li>
-                <li>+91 98765 43210</li>
+                <li>+91 84005 65666</li>
                 <li>Varanasi, UP, India</li>
               </ul>
             </div>
