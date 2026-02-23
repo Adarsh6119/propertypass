@@ -380,6 +380,7 @@ export default function HomePage() {
               <a href="#features" className="text-gray-600 hover:text-green-600 transition-colors">Features</a>
               <a href="#how-it-works" className="text-gray-600 hover:text-green-600 transition-colors">How It Works</a>
               <a href="#reviews" className="text-gray-600 hover:text-green-600 transition-colors">Reviews</a>
+              <a href="/blog" className="text-gray-600 hover:text-green-600 transition-colors">Blog</a>
               <a href="#pricing" className="text-gray-600 hover:text-green-600 transition-colors">Pricing</a>
             </div>
             <Button className="bg-green-600 hover:bg-green-700" onClick={() => document.getElementById('auth-section').scrollIntoView({ behavior: 'smooth' })}>
