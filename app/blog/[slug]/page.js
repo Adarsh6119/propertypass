@@ -12,6 +12,7 @@ import {
     Twitter, Linkedin, CheckCircle2, Shield
 } from 'lucide-react'
 import { Skeleton } from '@/components/ui/skeleton'
+import 'react-quill/dist/quill.snow.css'
 
 export default function BlogPostDetail() {
     const { slug } = useParams()
