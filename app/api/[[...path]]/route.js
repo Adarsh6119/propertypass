@@ -1129,6 +1129,117 @@ async function handleRoute(request, { params }) {
       }))
     }
 
+    // ═══════ BLOG ROUTES ══════════════════════════════════════════════════════
+
+    // GET /api/blog/posts (Public listing)
+    if (route === '/blog/posts' && method === 'GET') {
+      const posts = await db.collection('blog_posts')
+        .find({ status: 'published' })
+        .sort({ published_at: -1 })
+        .toArray()
+
+      const cleaned = posts.map(({ _id, ...rest }) => rest)
+      return handleCORS(NextResponse.json({ posts: cleaned }))
+    }
+
+    // GET /api/blog/posts/[slug] (Public detail)
+    if (route.match(/^\/blog\/posts\/[^/]+$/) && method === 'GET') {
+      const slug = path[2]
+      const post = await db.collection('blog_posts').findOne({ slug, status: 'published' })
+
+      if (!post) {
+        return handleCORS(NextResponse.json({ error: 'Post not found' }, { status: 404 }))
+      }
+
+      const { _id, ...cleaned } = post
+      return handleCORS(NextResponse.json({ post: cleaned }))
+    }
+
+    // GET /api/admin/blog/posts (Admin only)
+    if (route === '/admin/blog/posts' && method === 'GET') {
+      const session = getAdminSession(cookieStore)
+      if (!session) {
+        return handleCORS(NextResponse.json({ error: 'Unauthorized' }, { status: 401 }))
+      }
+
+      const posts = await db.collection('blog_posts').find({}).sort({ created_at: -1 }).toArray()
+      const cleaned = posts.map(({ _id, ...rest }) => rest)
+      return handleCORS(NextResponse.json({ posts: cleaned }))
+    }
+
+    // POST /api/admin/blog/posts
+    if (route === '/admin/blog/posts' && method === 'POST') {
+      const session = getAdminSession(cookieStore)
+      if (!session) {
+        return handleCORS(NextResponse.json({ error: 'Unauthorized' }, { status: 401 }))
+      }
+
+      const { title, excerpt, content, coverImage, category, tags, status } = await safeJson(request)
+
+      if (!title || !content) {
+        return handleCORS(NextResponse.json({ error: 'Title and content are required' }, { status: 400 }))
+      }
+
+      const id = uuidv4()
+      const slug = title.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '')
+
+      const post = {
+        id,
+        title,
+        slug,
+        excerpt: excerpt || '',
+        content,
+        coverImage: coverImage || '',
+        category: category || 'General',
+        tags: tags || [],
+        status: status || 'draft',
+        author: 'PropertyPass Team',
+        created_at: new Date(),
+        updated_at: new Date(),
+        published_at: status === 'published' ? new Date() : null
+      }
+
+      await db.collection('blog_posts').insertOne(post)
+      const { _id, ...cleaned } = post
+      return handleCORS(NextResponse.json({ post: cleaned, success: true }))
+    }
+
+    // PUT /api/admin/blog/posts/[id]
+    if (route.match(/^\/admin\/blog\/posts\/[^/]+$/) && method === 'PUT') {
+      const session = getAdminSession(cookieStore)
+      if (!session) {
+        return handleCORS(NextResponse.json({ error: 'Unauthorized' }, { status: 401 }))
+      }
+
+      const id = path[3]
+      const updates = await safeJson(request)
+
+      if (updates.title) {
+        updates.slug = updates.title.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '')
+      }
+
+      if (updates.status === 'published' && !updates.published_at) {
+        updates.published_at = new Date()
+      }
+
+      updates.updated_at = new Date()
+
+      await db.collection('blog_posts').updateOne({ id }, { $set: updates })
+      return handleCORS(NextResponse.json({ success: true }))
+    }
+
+    // DELETE /api/admin/blog/posts/[id]
+    if (route.match(/^\/admin\/blog\/posts\/[^/]+$/) && method === 'DELETE') {
+      const session = getAdminSession(cookieStore)
+      if (!session) {
+        return handleCORS(NextResponse.json({ error: 'Unauthorized' }, { status: 401 }))
+      }
+
+      const id = path[3]
+      await db.collection('blog_posts').deleteOne({ id })
+      return handleCORS(NextResponse.json({ success: true }))
+    }
+
     // ═══════ ROOT ════════════════════════════════════════════════════════════
     if (route === '/' && method === 'GET') {
       return handleCORS(NextResponse.json({

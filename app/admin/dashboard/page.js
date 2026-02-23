@@ -6,11 +6,12 @@ import { Button } from '@/components/ui/button'
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card'
 import { Badge } from '@/components/ui/badge'
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs'
-import { 
+import {
   Shield, Users, Building2, FileText, CheckCircle2, Clock, XCircle,
   LogOut, TrendingUp, IndianRupee, AlertCircle, Eye, Check, X,
   Search, Filter, MoreVertical, Mail, Phone, Calendar, MapPin,
-  Flag, AlertTriangle, FileWarning, Download, ExternalLink, Loader2
+  Flag, AlertTriangle, FileWarning, Download, ExternalLink, Loader2,
+  Plus, Trash2, Edit, FilePlus2, Megaphone
 } from 'lucide-react'
 import {
   Table,
@@ -61,6 +62,21 @@ export default function AdminDashboardPage() {
   const [flagSeverity, setFlagSeverity] = useState('medium')
   const [adminNotes, setAdminNotes] = useState('')
 
+  // Blog states
+  const [blogPosts, setBlogPosts] = useState([])
+  const [blogEditorOpen, setBlogEditorOpen] = useState(false)
+  const [editingPost, setEditingPost] = useState(null)
+  const [blogFormData, setBlogFormData] = useState({
+    title: '',
+    excerpt: '',
+    content: '',
+    coverImage: '',
+    category: 'Property Tips',
+    tags: '',
+    status: 'draft'
+  })
+  const [blogLoading, setBlogLoading] = useState(false)
+
   useEffect(() => {
     checkAdminAuth()
   }, [])
@@ -103,6 +119,9 @@ export default function AdminDashboardPage() {
         const flaggedData = await flaggedRes.json()
         setFlaggedProperties(flaggedData.properties || [])
       }
+
+      // Load blog posts
+      loadBlogPosts()
     } catch (err) {
       console.error('Failed to load data:', err)
     } finally {
@@ -167,13 +186,13 @@ export default function AdminDashboardPage() {
 
   const handleFlagDocument = async () => {
     if (!flagDialog || !flagReason) return
-    
+
     try {
       const res = await fetch(`/api/admin/properties/${flagDialog.propertyId}/flag-doc`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ 
-          docType: flagDialog.docType, 
+        body: JSON.stringify({
+          docType: flagDialog.docType,
           flagReason,
           severity: flagSeverity
         })
@@ -208,6 +227,90 @@ export default function AdminDashboardPage() {
       console.error('Failed to load document:', err)
     } finally {
       setLoadingDoc(false)
+    }
+  }
+
+  const loadBlogPosts = async () => {
+    try {
+      const res = await fetch('/api/admin/blog/posts')
+      if (res.ok) {
+        const data = await res.json()
+        setBlogPosts(data.posts || [])
+      }
+    } catch (err) {
+      console.error('Failed to load blog posts:', err)
+    }
+  }
+
+  const handleOpenBlogEditor = (post = null) => {
+    if (post) {
+      setEditingPost(post)
+      setBlogFormData({
+        title: post.title,
+        excerpt: post.excerpt,
+        content: post.content,
+        coverImage: post.coverImage,
+        category: post.category,
+        tags: post.tags?.join(', '),
+        status: post.status
+      })
+    } else {
+      setEditingPost(null)
+      setBlogFormData({
+        title: '',
+        excerpt: '',
+        content: '',
+        coverImage: '',
+        category: 'Property Tips',
+        tags: '',
+        status: 'draft'
+      })
+    }
+    setBlogEditorOpen(true)
+  }
+
+  const handleSavePost = async (e) => {
+    e.preventDefault()
+    setBlogLoading(true)
+    try {
+      const url = editingPost
+        ? `/api/admin/blog/posts/${editingPost.id}`
+        : '/api/admin/blog/posts'
+      const method = editingPost ? 'PUT' : 'POST'
+
+      const payload = {
+        ...blogFormData,
+        tags: blogFormData.tags.split(',').map(t => t.trim()).filter(t => t)
+      }
+
+      const res = await fetch(url, {
+        method,
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(payload)
+      })
+
+      if (res.ok) {
+        setBlogEditorOpen(false)
+        loadBlogPosts()
+      }
+    } catch (err) {
+      console.error('Failed to save post:', err)
+    } finally {
+      setBlogLoading(false)
+    }
+  }
+
+  const handleDeletePost = async (id) => {
+    if (!confirm('Are you sure you want to delete this post?')) return
+    try {
+      const res = await fetch(`/api/admin/blog/posts/${id}`, {
+        method: 'DELETE'
+      })
+      if (res.ok) {
+        loadBlogPosts()
+      }
+    } catch (err) {
+      console.error('Failed to delete post:', err)
     }
   }
 
@@ -271,7 +374,7 @@ export default function AdminDashboardPage() {
     }
   }
 
-  const filteredAgents = agents.filter(agent => 
+  const filteredAgents = agents.filter(agent =>
     agent.name?.toLowerCase().includes(searchTerm.toLowerCase()) ||
     agent.email?.toLowerCase().includes(searchTerm.toLowerCase())
   )
@@ -380,6 +483,17 @@ export default function AdminDashboardPage() {
               </div>
             </CardContent>
           </Card>
+          <Card className="bg-gray-800 border-gray-700">
+            <CardContent className="pt-6">
+              <div className="flex items-center justify-between">
+                <div>
+                  <p className="text-sm text-gray-400">Blog Posts</p>
+                  <p className="text-3xl font-bold text-white">{blogPosts.length}</p>
+                </div>
+                <FilePlus2 className="h-10 w-10 text-emerald-500" />
+              </div>
+            </CardContent>
+          </Card>
         </div>
 
         {/* Tabs */}
@@ -404,6 +518,7 @@ export default function AdminDashboardPage() {
             </TabsTrigger>
             <TabsTrigger value="agents" className="data-[state=active]:bg-green-600">Agents</TabsTrigger>
             <TabsTrigger value="properties" className="data-[state=active]:bg-green-600">All Properties</TabsTrigger>
+            <TabsTrigger value="blog" className="data-[state=active]:bg-green-600">Blog</TabsTrigger>
           </TabsList>
 
           {/* Overview Tab */}
@@ -455,8 +570,8 @@ export default function AdminDashboardPage() {
                             <MapPin className="h-3 w-3" />{prop.location}
                           </p>
                         </div>
-                        <Button 
-                          size="sm" 
+                        <Button
+                          size="sm"
                           className="bg-green-600 hover:bg-green-700"
                           onClick={() => setSelectedProperty(prop)}
                         >
@@ -496,8 +611,8 @@ export default function AdminDashboardPage() {
                             ))}
                           </div>
                         </div>
-                        <Button 
-                          size="sm" 
+                        <Button
+                          size="sm"
                           variant="outline"
                           className="border-orange-500 text-orange-400 hover:bg-orange-500/20"
                           onClick={() => {
@@ -544,21 +659,20 @@ export default function AdminDashboardPage() {
                           <p className="text-gray-500 text-xs">{formatDate(prop.created_at)}</p>
                         </div>
                       </div>
-                      
+
                       {/* Documents Grid */}
                       <div className="grid md:grid-cols-5 gap-3 mb-4">
                         {prop.docs?.map((doc, i) => (
-                          <div 
-                            key={i} 
-                            className={`p-4 rounded-lg border-2 transition-all ${
-                              doc.flagged 
-                                ? 'bg-orange-500/20 border-orange-500' 
-                                : doc.verified 
-                                  ? 'bg-green-500/20 border-green-500' 
-                                  : doc.uploaded 
-                                    ? 'bg-yellow-500/20 border-yellow-500 cursor-pointer hover:border-yellow-300' 
-                                    : 'bg-gray-600/50 border-gray-600'
-                            }`}
+                          <div
+                            key={i}
+                            className={`p-4 rounded-lg border-2 transition-all ${doc.flagged
+                              ? 'bg-orange-500/20 border-orange-500'
+                              : doc.verified
+                                ? 'bg-green-500/20 border-green-500'
+                                : doc.uploaded
+                                  ? 'bg-yellow-500/20 border-yellow-500 cursor-pointer hover:border-yellow-300'
+                                  : 'bg-gray-600/50 border-gray-600'
+                              }`}
                             onClick={() => doc.uploaded && viewDocument(prop.id, doc.type)}
                           >
                             <div className="flex items-center justify-between mb-2">
@@ -573,7 +687,7 @@ export default function AdminDashboardPage() {
                                 <XCircle className="h-4 w-4 text-gray-500" />
                               )}
                             </div>
-                            
+
                             {doc.uploaded && (
                               <p className="text-xs text-gray-400 mb-2 truncate">
                                 {doc.fileName || 'Uploaded'}
@@ -586,8 +700,8 @@ export default function AdminDashboardPage() {
 
                             {doc.uploaded && !doc.verified && !doc.flagged && (
                               <div className="flex gap-1 mt-2">
-                                <Button 
-                                  size="sm" 
+                                <Button
+                                  size="sm"
                                   className="flex-1 h-8 text-xs bg-green-600 hover:bg-green-700"
                                   onClick={(e) => {
                                     e.stopPropagation()
@@ -596,8 +710,8 @@ export default function AdminDashboardPage() {
                                 >
                                   <Check className="h-3 w-3" />
                                 </Button>
-                                <Button 
-                                  size="sm" 
+                                <Button
+                                  size="sm"
                                   variant="outline"
                                   className="flex-1 h-8 text-xs border-orange-500 text-orange-400 hover:bg-orange-500/20"
                                   onClick={(e) => {
@@ -628,7 +742,7 @@ export default function AdminDashboardPage() {
                       </div>
 
                       <div className="flex gap-3 pt-4 border-t border-gray-600">
-                        <Button 
+                        <Button
                           className="bg-green-600 hover:bg-green-700"
                           onClick={() => handlePropertyVerification(prop.id, 'verified')}
                           disabled={prop.docs?.filter(d => d.verified).length < 3}
@@ -636,14 +750,14 @@ export default function AdminDashboardPage() {
                           <CheckCircle2 className="h-4 w-4 mr-2" />
                           Approve Property
                         </Button>
-                        <Button 
+                        <Button
                           variant="destructive"
                           onClick={() => handlePropertyVerification(prop.id, 'rejected')}
                         >
                           <XCircle className="h-4 w-4 mr-2" />
                           Reject Property
                         </Button>
-                        <Button 
+                        <Button
                           variant="outline"
                           className="border-gray-600 text-gray-300 hover:bg-gray-700"
                           onClick={() => setSelectedProperty(prop)}
@@ -716,7 +830,7 @@ export default function AdminDashboardPage() {
                                 </p>
                               </div>
                               <div className="flex gap-2">
-                                <Button 
+                                <Button
                                   size="sm"
                                   variant="outline"
                                   className="border-gray-600 text-gray-300"
@@ -724,7 +838,7 @@ export default function AdminDashboardPage() {
                                 >
                                   <Eye className="h-4 w-4 mr-1" /> View
                                 </Button>
-                                <Button 
+                                <Button
                                   size="sm"
                                   className="bg-green-600 hover:bg-green-700"
                                   onClick={() => handleDocVerification(prop.id, doc.type, true)}
@@ -738,14 +852,14 @@ export default function AdminDashboardPage() {
                       </div>
 
                       <div className="flex gap-3">
-                        <Button 
+                        <Button
                           variant="destructive"
                           onClick={() => handlePropertyVerification(prop.id, 'rejected')}
                         >
                           <XCircle className="h-4 w-4 mr-2" />
                           Reject Property
                         </Button>
-                        <Button 
+                        <Button
                           variant="outline"
                           className="border-gray-600 text-gray-300"
                           onClick={() => setSelectedProperty(prop)}
@@ -775,8 +889,8 @@ export default function AdminDashboardPage() {
                   <CardTitle className="text-white">Agent Management</CardTitle>
                   <div className="relative w-64">
                     <Search className="absolute left-3 top-3 h-4 w-4 text-gray-500" />
-                    <Input 
-                      placeholder="Search agents..." 
+                    <Input
+                      placeholder="Search agents..."
                       className="pl-9 bg-gray-700 border-gray-600 text-white"
                       value={searchTerm}
                       onChange={(e) => setSearchTerm(e.target.value)}
@@ -832,14 +946,14 @@ export default function AdminDashboardPage() {
                               </Button>
                             </DropdownMenuTrigger>
                             <DropdownMenuContent className="bg-gray-800 border-gray-700">
-                              <DropdownMenuItem 
+                              <DropdownMenuItem
                                 className="text-gray-300 focus:bg-gray-700"
                                 onClick={() => handleAgentAction(agent.id, 'activate')}
                               >
                                 <CheckCircle2 className="h-4 w-4 mr-2 text-green-500" />
                                 Activate
                               </DropdownMenuItem>
-                              <DropdownMenuItem 
+                              <DropdownMenuItem
                                 className="text-gray-300 focus:bg-gray-700"
                                 onClick={() => handleAgentAction(agent.id, 'deactivate')}
                               >
@@ -865,8 +979,8 @@ export default function AdminDashboardPage() {
                   <CardTitle className="text-white">All Properties</CardTitle>
                   <div className="relative w-64">
                     <Search className="absolute left-3 top-3 h-4 w-4 text-gray-500" />
-                    <Input 
-                      placeholder="Search properties..." 
+                    <Input
+                      placeholder="Search properties..."
                       className="pl-9 bg-gray-700 border-gray-600 text-white"
                       value={searchTerm}
                       onChange={(e) => setSearchTerm(e.target.value)}
@@ -925,8 +1039,8 @@ export default function AdminDashboardPage() {
                           {getStatusBadge(prop.verification_status)}
                         </TableCell>
                         <TableCell>
-                          <Button 
-                            size="sm" 
+                          <Button
+                            size="sm"
                             variant="outline"
                             className="border-gray-600 text-gray-300 hover:bg-gray-700"
                             onClick={() => setSelectedProperty(prop)}
@@ -939,6 +1053,98 @@ export default function AdminDashboardPage() {
                     ))}
                   </TableBody>
                 </Table>
+              </CardContent>
+            </Card>
+          </TabsContent>
+
+          {/* Blog Tab */}
+          <TabsContent value="blog">
+            <Card className="bg-gray-800 border-gray-700">
+              <CardHeader>
+                <div className="flex items-center justify-between">
+                  <div>
+                    <CardTitle className="text-white flex items-center gap-2">
+                      <Megaphone className="h-5 w-5 text-emerald-500" />
+                      Blog Management
+                    </CardTitle>
+                    <CardDescription className="text-gray-400">
+                      Create and manage professional blog posts for PropertyPass.
+                    </CardDescription>
+                  </div>
+                  <Button
+                    className="bg-green-600 hover:bg-green-700 font-semibold"
+                    onClick={() => handleOpenBlogEditor()}
+                  >
+                    <Plus className="h-4 w-4 mr-2" />
+                    New Post
+                  </Button>
+                </div>
+              </CardHeader>
+              <CardContent>
+                <div className="space-y-4">
+                  <Table>
+                    <TableHeader>
+                      <TableRow className="border-gray-700">
+                        <TableHead className="text-gray-400">Post Title</TableHead>
+                        <TableHead className="text-gray-400">Category</TableHead>
+                        <TableHead className="text-gray-400">Status</TableHead>
+                        <TableHead className="text-gray-400">Date</TableHead>
+                        <TableHead className="text-gray-400 text-right">Actions</TableHead>
+                      </TableRow>
+                    </TableHeader>
+                    <TableBody>
+                      {blogPosts.map(post => (
+                        <TableRow key={post.id} className="border-gray-700">
+                          <TableCell className="font-medium text-white max-w-[300px] truncate">
+                            {post.title}
+                          </TableCell>
+                          <TableCell>
+                            <Badge variant="outline" className="border-emerald-500 text-emerald-400">
+                              {post.category}
+                            </Badge>
+                          </TableCell>
+                          <TableCell>
+                            {post.status === 'published' ? (
+                              <Badge className="bg-green-500 text-white">Published</Badge>
+                            ) : (
+                              <Badge className="bg-gray-600 text-white">Draft</Badge>
+                            )}
+                          </TableCell>
+                          <TableCell className="text-gray-400 text-sm">
+                            {formatDate(post.created_at)}
+                          </TableCell>
+                          <TableCell className="text-right">
+                            <div className="flex justify-end gap-2">
+                              <Button
+                                size="sm"
+                                variant="outline"
+                                className="border-gray-600 text-gray-300 h-8"
+                                onClick={() => handleOpenBlogEditor(post)}
+                              >
+                                <Edit className="h-3.5 w-3.5 mr-1" /> Edit
+                              </Button>
+                              <Button
+                                size="sm"
+                                variant="outline"
+                                className="border-red-500/50 text-red-400 hover:bg-red-500/10 h-8"
+                                onClick={() => handleDeletePost(post.id)}
+                              >
+                                <Trash2 className="h-3.5 w-3.5 mr-1" /> Delete
+                              </Button>
+                            </div>
+                          </TableCell>
+                        </TableRow>
+                      ))}
+                      {blogPosts.length === 0 && (
+                        <TableRow>
+                          <TableCell colSpan={5} className="text-center py-12 text-gray-500">
+                            No blog posts found. Create your first post!
+                          </TableCell>
+                        </TableRow>
+                      )}
+                    </TableBody>
+                  </Table>
+                </div>
               </CardContent>
             </Card>
           </TabsContent>
@@ -957,7 +1163,7 @@ export default function AdminDashboardPage() {
               {selectedProperty?.location} • {formatPrice(selectedProperty?.price)}
             </DialogDescription>
           </DialogHeader>
-          
+
           <div className="space-y-6">
             {/* Property Info */}
             <div className="grid grid-cols-2 gap-4">
@@ -983,17 +1189,16 @@ export default function AdminDashboardPage() {
               <p className="text-sm text-gray-400 mb-3">Documents</p>
               <div className="space-y-3">
                 {selectedProperty?.docs?.map((doc, i) => (
-                  <div 
-                    key={i} 
-                    className={`flex items-center justify-between p-4 rounded-lg border ${
-                      doc.flagged 
-                        ? 'bg-orange-500/20 border-orange-500' 
-                        : doc.verified 
-                          ? 'bg-green-500/20 border-green-500' 
-                          : doc.uploaded 
-                            ? 'bg-yellow-500/20 border-yellow-500' 
-                            : 'bg-gray-700/50 border-gray-600'
-                    }`}
+                  <div
+                    key={i}
+                    className={`flex items-center justify-between p-4 rounded-lg border ${doc.flagged
+                      ? 'bg-orange-500/20 border-orange-500'
+                      : doc.verified
+                        ? 'bg-green-500/20 border-green-500'
+                        : doc.uploaded
+                          ? 'bg-yellow-500/20 border-yellow-500'
+                          : 'bg-gray-700/50 border-gray-600'
+                      }`}
                   >
                     <div className="flex items-center gap-3">
                       {doc.flagged ? (
@@ -1008,12 +1213,12 @@ export default function AdminDashboardPage() {
                       <div>
                         <p className="font-medium">{doc.name}</p>
                         <p className="text-xs text-gray-400">
-                          {doc.flagged 
-                            ? `Flagged: ${doc.flagReason}` 
-                            : doc.verified 
-                              ? 'Verified' 
-                              : doc.uploaded 
-                                ? `Uploaded: ${doc.fileName || 'File'}` 
+                          {doc.flagged
+                            ? `Flagged: ${doc.flagReason}`
+                            : doc.verified
+                              ? 'Verified'
+                              : doc.uploaded
+                                ? `Uploaded: ${doc.fileName || 'File'}`
                                 : 'Not Uploaded'}
                         </p>
                         {doc.uploadedAt && (
@@ -1023,7 +1228,7 @@ export default function AdminDashboardPage() {
                     </div>
                     <div className="flex gap-2">
                       {doc.uploaded && (
-                        <Button 
+                        <Button
                           size="sm"
                           variant="outline"
                           className="border-gray-600 text-gray-300"
@@ -1034,22 +1239,22 @@ export default function AdminDashboardPage() {
                       )}
                       {doc.uploaded && !doc.verified && (
                         <>
-                          <Button 
-                            size="sm" 
+                          <Button
+                            size="sm"
                             className="bg-green-600 hover:bg-green-700"
                             onClick={() => handleDocVerification(selectedProperty.id, doc.type, true)}
                           >
                             <Check className="h-4 w-4" />
                           </Button>
                           {!doc.flagged && (
-                            <Button 
-                              size="sm" 
+                            <Button
+                              size="sm"
                               variant="outline"
                               className="border-orange-500 text-orange-400 hover:bg-orange-500/20"
-                              onClick={() => setFlagDialog({ 
-                                propertyId: selectedProperty.id, 
-                                docType: doc.type, 
-                                docName: doc.name 
+                              onClick={() => setFlagDialog({
+                                propertyId: selectedProperty.id,
+                                docType: doc.type,
+                                docName: doc.name
                               })}
                             >
                               <Flag className="h-4 w-4" />
@@ -1065,7 +1270,7 @@ export default function AdminDashboardPage() {
 
             {/* Actions */}
             <div className="flex gap-3 pt-4 border-t border-gray-700">
-              <Button 
+              <Button
                 className="flex-1 bg-green-600 hover:bg-green-700"
                 onClick={() => handlePropertyVerification(selectedProperty?.id, 'verified')}
                 disabled={selectedProperty?.docs?.filter(d => d.verified).length < 3}
@@ -1073,7 +1278,7 @@ export default function AdminDashboardPage() {
                 <CheckCircle2 className="h-4 w-4 mr-2" />
                 Approve Property
               </Button>
-              <Button 
+              <Button
                 className="flex-1"
                 variant="destructive"
                 onClick={() => handlePropertyVerification(selectedProperty?.id, 'rejected')}
@@ -1095,11 +1300,11 @@ export default function AdminDashboardPage() {
               {documentViewer?.name} - {documentViewer?.fileName}
             </DialogTitle>
             <DialogDescription className="text-gray-400">
-              Uploaded: {formatDate(documentViewer?.uploadedAt)} • 
+              Uploaded: {formatDate(documentViewer?.uploadedAt)} •
               Size: {documentViewer?.fileSize ? `${(documentViewer.fileSize / 1024).toFixed(1)} KB` : 'Unknown'}
             </DialogDescription>
           </DialogHeader>
-          
+
           <div className="space-y-4">
             {/* Document Status */}
             <div className="flex items-center gap-4">
@@ -1118,8 +1323,8 @@ export default function AdminDashboardPage() {
                 <Loader2 className="h-8 w-8 animate-spin text-gray-500" />
               ) : documentViewer?.fileData ? (
                 documentViewer.mimeType?.startsWith('image/') ? (
-                  <img 
-                    src={documentViewer.fileData} 
+                  <img
+                    src={documentViewer.fileData}
                     alt={documentViewer.name}
                     className="max-h-[500px] max-w-full object-contain rounded"
                   />
@@ -1134,7 +1339,7 @@ export default function AdminDashboardPage() {
                     <FileText className="h-16 w-16 text-gray-500 mx-auto mb-4" />
                     <p className="text-gray-400">Preview not available for this file type</p>
                     <p className="text-gray-500 text-sm">{documentViewer.mimeType}</p>
-                    <Button 
+                    <Button
                       className="mt-4"
                       onClick={() => {
                         const link = document.createElement('a')
@@ -1173,7 +1378,7 @@ export default function AdminDashboardPage() {
               Close
             </Button>
             {documentViewer?.fileData && (
-              <Button 
+              <Button
                 variant="outline"
                 className="border-gray-600"
                 onClick={() => {
@@ -1202,7 +1407,7 @@ export default function AdminDashboardPage() {
               Flag this document as suspicious or problematic
             </DialogDescription>
           </DialogHeader>
-          
+
           <div className="space-y-4">
             <div>
               <p className="text-sm text-gray-400 mb-2">Severity</p>
@@ -1235,7 +1440,7 @@ export default function AdminDashboardPage() {
             <Button variant="outline" className="border-gray-600" onClick={() => setFlagDialog(null)}>
               Cancel
             </Button>
-            <Button 
+            <Button
               className="bg-orange-600 hover:bg-orange-700"
               onClick={handleFlagDocument}
               disabled={!flagReason}
@@ -1244,6 +1449,135 @@ export default function AdminDashboardPage() {
               Flag Document
             </Button>
           </DialogFooter>
+        </DialogContent>
+      </Dialog>
+
+      {/* Blog Editor Dialog */}
+      <Dialog open={blogEditorOpen} onOpenChange={setBlogEditorOpen}>
+        <DialogContent className="bg-gray-800 border-gray-700 text-white max-w-4xl max-h-[90vh] overflow-y-auto">
+          <DialogHeader>
+            <DialogTitle className="flex items-center gap-2">
+              <Megaphone className="h-5 w-5 text-emerald-500" />
+              {editingPost ? 'Edit Blog Post' : 'Create New Blog Post'}
+            </DialogTitle>
+            <DialogDescription className="text-gray-400">
+              {editingPost ? 'Update your existing blog post details.' : 'Fill in the details to publish a new professional blog post.'}
+            </DialogDescription>
+          </DialogHeader>
+
+          <form onSubmit={handleSavePost} className="space-y-6">
+            <div className="grid md:grid-cols-2 gap-6">
+              <div className="space-y-4">
+                <div>
+                  <label className="text-sm text-gray-400 block mb-2">Post Title *</label>
+                  <Input
+                    required
+                    placeholder="Enter a catchy title..."
+                    className="bg-gray-700 border-gray-600 text-white"
+                    value={blogFormData.title}
+                    onChange={(e) => setBlogFormData({ ...blogFormData, title: e.target.value })}
+                  />
+                </div>
+                <div>
+                  <label className="text-sm text-gray-400 block mb-2">Category *</label>
+                  <Select
+                    value={blogFormData.category}
+                    onValueChange={(val) => setBlogFormData({ ...blogFormData, category: val })}
+                  >
+                    <SelectTrigger className="bg-gray-700 border-gray-600 text-white">
+                      <SelectValue />
+                    </SelectTrigger>
+                    <SelectContent className="bg-gray-800 border-gray-700 text-white">
+                      <SelectItem value="Property Tips">Property Tips</SelectItem>
+                      <SelectItem value="Market Updates">Market Updates</SelectItem>
+                      <SelectItem value="Legal Guide">Legal Guide</SelectItem>
+                      <SelectItem value="Investment">Investment</SelectItem>
+                      <SelectItem value="Varanasi Real Estate">Varanasi Real Estate</SelectItem>
+                    </SelectContent>
+                  </Select>
+                </div>
+                <div>
+                  <label className="text-sm text-gray-400 block mb-2">Status</label>
+                  <Select
+                    value={blogFormData.status}
+                    onValueChange={(val) => setBlogFormData({ ...blogFormData, status: val })}
+                  >
+                    <SelectTrigger className="bg-gray-700 border-gray-600 text-white">
+                      <SelectValue />
+                    </SelectTrigger>
+                    <SelectContent className="bg-gray-800 border-gray-700 text-white">
+                      <SelectItem value="draft">Draft</SelectItem>
+                      <SelectItem value="published">Published</SelectItem>
+                    </SelectContent>
+                  </Select>
+                </div>
+                <div>
+                  <label className="text-sm text-gray-400 block mb-2">Tags (comma separated)</label>
+                  <Input
+                    placeholder="e.g. varanasi, real estate, plots"
+                    className="bg-gray-700 border-gray-600 text-white"
+                    value={blogFormData.tags}
+                    onChange={(e) => setBlogFormData({ ...blogFormData, tags: e.target.value })}
+                  />
+                </div>
+              </div>
+
+              <div className="space-y-4">
+                <div>
+                  <label className="text-sm text-gray-400 block mb-2">Cover Image URL</label>
+                  <Input
+                    placeholder="https://images.pexels.com/..."
+                    className="bg-gray-700 border-gray-600 text-white"
+                    value={blogFormData.coverImage}
+                    onChange={(e) => setBlogFormData({ ...blogFormData, coverImage: e.target.value })}
+                  />
+                </div>
+                <div>
+                  <label className="text-sm text-gray-400 block mb-2">Short Excerpt (Search Results/Cards)</label>
+                  <Textarea
+                    placeholder="Briefly describe what this post is about..."
+                    className="bg-gray-700 border-gray-600 text-white h-[124px]"
+                    value={blogFormData.excerpt}
+                    onChange={(e) => setBlogFormData({ ...blogFormData, excerpt: e.target.value })}
+                  />
+                </div>
+              </div>
+            </div>
+
+            <div>
+              <label className="text-sm text-gray-400 block mb-2">Full Content (HTML/Markdown supported) *</label>
+              <Textarea
+                required
+                placeholder="Write your blog post content here..."
+                className="bg-gray-700 border-gray-600 text-white min-h-[300px] font-mono"
+                value={blogFormData.content}
+                onChange={(e) => setBlogFormData({ ...blogFormData, content: e.target.value })}
+              />
+            </div>
+
+            <DialogFooter className="gap-2 pt-4 border-t border-gray-700">
+              <Button
+                type="button"
+                variant="outline"
+                className="border-gray-600"
+                onClick={() => setBlogEditorOpen(false)}
+              >
+                Cancel
+              </Button>
+              <Button
+                type="submit"
+                className="bg-green-600 hover:bg-green-700 min-w-[120px]"
+                disabled={blogLoading}
+              >
+                {blogLoading ? (
+                  <Loader2 className="h-4 w-4 animate-spin mr-2" />
+                ) : (
+                  <CheckCircle2 className="h-4 w-4 mr-2" />
+                )}
+                {editingPost ? 'Update Post' : 'Create Post'}
+              </Button>
+            </DialogFooter>
+          </form>
         </DialogContent>
       </Dialog>
     </div>
