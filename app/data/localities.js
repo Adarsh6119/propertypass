@@ -73,7 +73,7 @@ export const localities = [
         nearby: ["robania-varanasi", "manduadih-varanasi", "paharia-varanasi"]
     },
     {
-        slug: "robania-varanasi",
+        slug: "rohania-varanasi",
         name: "Rohania",
         displayName: "Rohania, Varanasi",
         lat: 25.2456,
@@ -153,7 +153,7 @@ export const localities = [
         nearby: ["chitaipur-varanasi", "rohania-varanasi", "babatpur-varanasi"]
     },
     {
-        slug: "bhelupura-varanasi",
+        slug: "bhelupur-varanasi",
         name: "Bhelupura",
         displayName: "Bhelupura, Varanasi",
         lat: 25.2894,
@@ -393,13 +393,13 @@ export const localities = [
         nearby: ["bhelupura-varanasi", "durgakund-varanasi", "lanka-varanasi"]
     },
     {
-        slug: "miranpur-basahi-varanasi",
-        name: "Miranpur Basahi",
+        slug: "mirapur-basahi-varanasi",
+        name: "Mirapur Basahi",
         displayName: "Miranpur Basahi, Varanasi",
         lat: 25.2678,
         lng: 82.9345,
         verifiedPlots: 38,
-        riskFacts: ["Temple land grabbing in Miranpur Basahi", "Fake encumbrance"],
+        riskFacts: ["Temple land grabbing in Mirapur Basahi", "Fake encumbrance"],
         nearby: ["nagwa-varanasi", "kandwa-varanasi", "jaitpura-varanasi"]
     },
     {
