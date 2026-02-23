@@ -2,6 +2,7 @@
 
 import { useState, useEffect } from 'react'
 import { useRouter } from 'next/navigation'
+import { localities } from '@/app/data/localities'
 import { Button } from '@/components/ui/button'
 import { Input } from '@/components/ui/input'
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card'
@@ -10,7 +11,8 @@ import { Label } from '@/components/ui/label'
 import { Textarea } from '@/components/ui/textarea'
 import {
   Shield, ArrowLeft, Upload, CheckCircle2, FileText,
-  MapPin, IndianRupee, Building2, AlertCircle, Loader2, X, Eye
+  MapPin, IndianRupee, Building2, AlertCircle, Loader2, X, Eye,
+  Image as ImageIcon, Ruler
 } from 'lucide-react'
 
 const DOCUMENT_TYPES = [
@@ -34,7 +36,10 @@ export default function AddPropertyPage() {
     title: '',
     location: '',
     price: '',
-    description: ''
+    description: '',
+    locality: '',
+    size: '',
+    photos: []
   })
 
   const [documents, setDocuments] = useState(
@@ -123,6 +128,56 @@ export default function AddPropertyPage() {
     }
   }
 
+  const handlePhotoUpload = async (e) => {
+    const files = Array.from(e.target.files || [])
+    if (files.length === 0) return
+
+    setLoading(true)
+    setError('')
+
+    try {
+      const newPhotos = await Promise.all(
+        files.map(async (file) => {
+          if (file.size > 5 * 1024 * 1024) {
+            throw new Error(`File ${file.name} is too large. Max 5MB per photo.`)
+          }
+          if (!file.type.startsWith('image/')) {
+            throw new Error(`File ${file.name} is not an image.`)
+          }
+
+          return new Promise((resolve, reject) => {
+            const reader = new FileReader()
+            reader.onload = () => resolve({
+              id: uuidv4(),
+              name: file.name,
+              data: reader.result,
+              size: file.size,
+              type: file.type
+            })
+            reader.onerror = reject
+            reader.readAsDataURL(file)
+          })
+        })
+      )
+
+      setFormData(prev => ({
+        ...prev,
+        photos: [...prev.photos, ...newPhotos]
+      }))
+    } catch (err) {
+      setError(err.message)
+    } finally {
+      setLoading(false)
+    }
+  }
+
+  const removePhoto = (photoId) => {
+    setFormData(prev => ({
+      ...prev,
+      photos: prev.photos.filter(p => p.id !== photoId)
+    }))
+  }
+
   const removeDocument = (docId) => {
     setDocuments(docs =>
       docs.map(doc =>
@@ -164,6 +219,9 @@ export default function AddPropertyPage() {
           location: formData.location,
           price: parseInt(formData.price),
           description: formData.description,
+          locality: formData.locality,
+          size: formData.size,
+          photos: formData.photos.map(p => p.data),
           docs: documents.map(d => ({
             type: d.id,
             name: d.name,
@@ -304,8 +362,43 @@ export default function AddPropertyPage() {
                 />
               </div>
 
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <div>
+                  <Label htmlFor="locality">Locality *</Label>
+                  <select
+                    id="locality"
+                    className="flex h-10 w-full rounded-md border border-input bg-background px-3 py-2 text-sm ring-offset-background file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50"
+                    value={formData.locality}
+                    onChange={(e) => setFormData({ ...formData, locality: e.target.value })}
+                    required
+                  >
+                    <option value="">Select Locality</option>
+                    {localities.map(loc => (
+                      <option key={loc.slug} value={loc.slug}>
+                        {loc.displayName}
+                      </option>
+                    ))}
+                  </select>
+                </div>
+
+                <div>
+                  <Label htmlFor="size">Property Size (sq.ft) *</Label>
+                  <div className="relative">
+                    <Ruler className="absolute left-3 top-3 h-4 w-4 text-gray-400" />
+                    <Input
+                      id="size"
+                      className="pl-10"
+                      placeholder="e.g., 1200"
+                      value={formData.size}
+                      onChange={(e) => setFormData({ ...formData, size: e.target.value })}
+                      required
+                    />
+                  </div>
+                </div>
+              </div>
+
               <div>
-                <Label htmlFor="location">Location *</Label>
+                <Label htmlFor="location">Full Address *</Label>
                 <div className="relative">
                   <MapPin className="absolute left-3 top-3 h-4 w-4 text-gray-400" />
                   <Input
@@ -345,6 +438,37 @@ export default function AddPropertyPage() {
                   rows={3}
                 />
               </div>
+
+              <div>
+                <Label>Property Photos (Max 5MB each)</Label>
+                <div className="mt-2 grid grid-cols-2 md:grid-cols-4 gap-4">
+                  {formData.photos.map((photo) => (
+                    <div key={photo.id} className="relative group aspect-video bg-gray-100 rounded-lg overflow-hidden border">
+                      <img src={photo.data} alt="Property" className="w-full h-full object-cover" />
+                      <button
+                        type="button"
+                        onClick={() => removePhoto(photo.id)}
+                        className="absolute top-1 right-1 bg-red-500 text-white p-1 rounded-full opacity-0 group-hover:opacity-100 transition-opacity"
+                      >
+                        <X className="h-4 w-4" />
+                      </button>
+                    </div>
+                  ))}
+                  {formData.photos.length < 10 && (
+                    <label className="aspect-video flex flex-col items-center justify-center border-2 border-dashed rounded-lg cursor-pointer hover:bg-gray-50 transition-colors">
+                      <ImageIcon className="h-8 w-8 text-gray-400" />
+                      <span className="text-xs text-gray-500 mt-2 font-medium">Add Photos</span>
+                      <input
+                        type="file"
+                        className="hidden"
+                        accept="image/*"
+                        multiple
+                        onChange={handlePhotoUpload}
+                      />
+                    </label>
+                  )}
+                </div>
+              </div>
             </CardContent>
           </Card>
 
@@ -367,10 +491,10 @@ export default function AddPropertyPage() {
                   <div
                     key={doc.id}
                     className={`border-2 rounded-lg p-4 transition-colors ${doc.uploaded
-                        ? 'border-green-500 bg-green-50'
-                        : doc.required
-                          ? 'border-orange-300 bg-orange-50'
-                          : 'border-gray-200'
+                      ? 'border-green-500 bg-green-50'
+                      : doc.required
+                        ? 'border-orange-300 bg-orange-50'
+                        : 'border-gray-200'
                       }`}
                   >
                     <div className="flex items-start justify-between">

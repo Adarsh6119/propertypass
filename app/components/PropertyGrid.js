@@ -1,35 +1,37 @@
-import { MapPin, IndianRupee, Ruler, Eye } from 'lucide-react';
+'use client'
 
-export default function PropertyGrid({ localityName }) {
-    const dummyProperties = [
-        {
-            id: 1,
-            title: `Residential Plot in ${localityName} Extension`,
-            price: "45.5 L",
-            size: "1200 sq.ft",
-            image: "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=800&q=80",
-            type: "Residential",
-            verified: true
-        },
-        {
-            id: 2,
-            title: `Corner Plot near ${localityName} Main Road`,
-            price: "82.0 L",
-            size: "2150 sq.ft",
-            image: "https://images.unsplash.com/photo-1593508512255-86ab42a8e620?auto=format&fit=crop&w=800&q=80",
-            type: "Commercial",
-            verified: true
-        },
-        {
-            id: 3,
-            title: `Investment Land in ${localityName} Phase 2`,
-            price: "28.9 L",
-            size: "800 sq.ft",
-            image: "https://images.unsplash.com/photo-1464226184884-fa280b87c399?auto=format&fit=crop&w=800&q=80",
-            type: "Residential",
-            verified: false
+import { useState, useEffect } from 'react';
+import { MapPin, IndianRupee, Ruler, Eye, Loader2 } from 'lucide-react';
+
+export default function PropertyGrid({ localityName, localitySlug }) {
+    const [properties, setProperties] = useState([]);
+    const [loading, setLoading] = useState(true);
+
+    useEffect(() => {
+        const fetchProperties = async () => {
+            try {
+                const res = await fetch(`/api/properties/public?locality=${localitySlug}`);
+                if (res.ok) {
+                    const data = await res.json();
+                    setProperties(data.properties || []);
+                }
+            } catch (err) {
+                console.error('Failed to fetch properties:', err);
+            } finally {
+                setLoading(false);
+            }
+        };
+
+        if (localitySlug) {
+            fetchProperties();
         }
-    ];
+    }, [localitySlug]);
+
+    const formatPrice = (price) => {
+        if (price >= 10000000) return `${(price / 10000000).toFixed(2)} Cr`
+        if (price >= 100000) return `${(price / 100000).toFixed(2)} L`
+        return price?.toLocaleString('en-IN')
+    }
 
     return (
         <section className="py-16 bg-gray-50">
@@ -45,43 +47,56 @@ export default function PropertyGrid({ localityName }) {
                 </div>
 
                 <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-                    {dummyProperties.map((prop) => (
-                        <div key={prop.id} className="bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all border border-gray-100 group">
-                            <div className="relative h-48 overflow-hidden">
-                                <img
-                                    src={prop.image}
-                                    alt={prop.title}
-                                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                                />
-                                {prop.verified && (
-                                    <div className="absolute top-4 left-4 bg-green-500 text-white text-xs font-bold px-2 py-1 rounded shadow-lg">
-                                        VERIFIED
-                                    </div>
-                                )}
-                                <div className="absolute top-4 right-4 bg-white/90 backdrop-blur px-2 py-1 rounded text-xs font-bold text-gray-900">
-                                    {prop.type}
-                                </div>
-                            </div>
-
-                            <div className="p-5">
-                                <h3 className="font-bold text-gray-900 mb-3 truncate">{prop.title}</h3>
-                                <div className="flex items-center gap-4 text-gray-500 text-sm mb-4">
-                                    <div className="flex items-center gap-1">
-                                        <IndianRupee className="h-4 w-4" /> {prop.price}
-                                    </div>
-                                    <div className="flex items-center gap-1">
-                                        <Ruler className="h-4 w-4" /> {prop.size}
-                                    </div>
-                                </div>
-                                <div className="flex items-center gap-1 text-gray-400 text-xs mb-5">
-                                    <MapPin className="h-3 w-3" /> Varanasi
-                                </div>
-                                <button className="w-full bg-gray-900 text-white py-2 rounded-xl font-semibold hover:bg-gray-800 transition-colors">
-                                    View Details
-                                </button>
-                            </div>
+                    {loading ? (
+                        <div className="col-span-full flex flex-col items-center justify-center py-20 grayscale opacity-50">
+                            <Loader2 className="h-10 w-10 animate-spin text-gray-400 mb-4" />
+                            <p className="text-gray-500 font-medium">Loading verified properties...</p>
                         </div>
-                    ))}
+                    ) : properties.length === 0 ? (
+                        <div className="col-span-full text-center py-20 bg-white rounded-3xl border-2 border-dashed border-gray-200">
+                            <MapPin className="h-12 w-12 text-gray-300 mx-auto mb-4" />
+                            <h3 className="text-xl font-bold text-gray-900 mb-2">No Verified Properties Yet</h3>
+                            <p className="text-gray-500">Be the first agent to list a verified property in {localityName}!</p>
+                        </div>
+                    ) : (
+                        properties.map((prop) => (
+                            <div key={prop.id} className="bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all border border-gray-100 group">
+                                <div className="relative h-48 overflow-hidden">
+                                    <img
+                                        src={prop.photos?.[0] || "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=800&q=80"}
+                                        alt={prop.title}
+                                        className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                                    />
+                                    {prop.verification_status === 'verified' && (
+                                        <div className="absolute top-4 left-4 bg-green-500 text-white text-xs font-bold px-2 py-1 rounded shadow-lg">
+                                            VERIFIED
+                                        </div>
+                                    )}
+                                    <div className="absolute top-4 right-4 bg-white/90 backdrop-blur px-2 py-1 rounded text-xs font-bold text-gray-900">
+                                        Plot
+                                    </div>
+                                </div>
+
+                                <div className="p-5">
+                                    <h3 className="font-bold text-gray-900 mb-3 truncate">{prop.title}</h3>
+                                    <div className="flex items-center gap-4 text-gray-500 text-sm mb-4">
+                                        <div className="flex items-center gap-1">
+                                            <IndianRupee className="h-4 w-4" /> {formatPrice(prop.price)}
+                                        </div>
+                                        <div className="flex items-center gap-1">
+                                            <Ruler className="h-4 w-4" /> {prop.size} {prop.size && 'sq.ft'}
+                                        </div>
+                                    </div>
+                                    <div className="flex items-center gap-1 text-gray-400 text-xs mb-5">
+                                        <MapPin className="h-3 w-3" /> {prop.location || 'Varanasi'}
+                                    </div>
+                                    <button className="w-full bg-gray-900 text-white py-2 rounded-xl font-semibold hover:bg-gray-800 transition-colors">
+                                        View Details
+                                    </button>
+                                </div>
+                            </div>
+                        ))
+                    )}
                 </div>
             </div>
         </section>
