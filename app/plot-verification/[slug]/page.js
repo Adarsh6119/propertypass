@@ -52,7 +52,10 @@ export default function LocalityPage({ params }) {
 
                 <DocumentChecklist localityName={locality.name} />
 
-                <PropertyGrid localityName={locality.name} />
+                <PropertyGrid
+                    localityName={locality.name}
+                    localitySlug={locality.slug}
+                />
 
                 <BuyerStory
                     story={locality.buyerStory}

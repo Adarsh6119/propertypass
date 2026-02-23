@@ -660,6 +660,25 @@ async function handleRoute(request, { params }) {
       return handleCORS(NextResponse.json({ properties: cleaned }))
     }
 
+    // GET /api/properties/public
+    if (route === '/properties/public' && method === 'GET') {
+      const { searchParams } = new URL(request.url)
+      const locality = searchParams.get('locality')
+      
+      let query = { verification_status: 'verified' }
+      if (locality) {
+        query.locality = locality
+      }
+
+      const properties = await db.collection('properties')
+        .find(query)
+        .sort({ created_at: -1 })
+        .toArray()
+
+      const cleaned = properties.map(({ _id, ...rest }) => rest)
+      return handleCORS(NextResponse.json({ properties: cleaned }))
+    }
+
     // POST /api/properties
     if (route === '/properties' && method === 'POST') {
       const user = await resolveUser(cookieStore, db)
@@ -667,7 +686,7 @@ async function handleRoute(request, { params }) {
         return handleCORS(NextResponse.json({ error: 'Unauthorized' }, { status: 401 }))
       }
 
-      const { title, location, price, description, docs } = await safeJson(request)
+      const { title, location, price, description, docs, photos, locality, size } = await safeJson(request)
 
       if (!title || !location || !price) {
         return handleCORS(NextResponse.json(
@@ -687,6 +706,9 @@ async function handleRoute(request, { params }) {
         price: parseInt(price),
         description: description || '',
         docs: docs || [],
+        photos: photos || [],
+        locality: locality || '',
+        size: size || '',
         verification_status: 'pending',
         qr_url: `${baseUrl}/verify/${propertyId}`,
         created_at: new Date(),
