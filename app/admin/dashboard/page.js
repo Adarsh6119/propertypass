@@ -2,6 +2,7 @@
 
 import { useState, useEffect } from 'react'
 import { useRouter } from 'next/navigation'
+import dynamic from 'next/dynamic'
 import { Button } from '@/components/ui/button'
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card'
 import { Badge } from '@/components/ui/badge'
@@ -44,6 +45,13 @@ import {
   SelectTrigger,
   SelectValue,
 } from "@/components/ui/select"
+
+// Import React Quill dynamically to avoid SSR issues
+const ReactQuill = dynamic(() => import('react-quill'), {
+  ssr: false,
+  loading: () => <div className="h-[300px] bg-gray-700 animate-pulse rounded-lg" />
+})
+import 'react-quill/dist/quill.snow.css'
 
 export default function AdminDashboardPage() {
   const router = useRouter()
@@ -298,6 +306,34 @@ export default function AdminDashboardPage() {
     } finally {
       setBlogLoading(false)
     }
+  }
+
+  const handleEditorImageUpload = (e) => {
+    const file = e.target.files[0]
+    if (!file) return
+
+    const reader = new FileReader()
+    reader.onloadend = () => {
+      // In a real app, we would upload to a server/S3
+      // For this demo, we can append it to the content or use base64
+      // BUT base64 makes the DB huge. Let's stick to a prompt for now or simple base64 for small ones.
+      const base64 = reader.result
+      setBlogFormData(prev => ({
+        ...prev,
+        content: prev.content + `<br/><img src="${base64}" style="max-width: 100%; border-radius: 8px;"/><br/>`
+      }))
+    }
+    reader.readAsDataURL(file)
+  }
+
+  const handleCoverImageUpload = (e) => {
+    const file = e.target.files[0]
+    if (!file) return
+    const reader = new FileReader()
+    reader.onloadend = () => {
+      setBlogFormData(prev => ({ ...prev, coverImage: reader.result }))
+    }
+    reader.readAsDataURL(file)
   }
 
   const handleDeletePost = async (id) => {
@@ -1524,19 +1560,50 @@ export default function AdminDashboardPage() {
 
               <div className="space-y-4">
                 <div>
-                  <label className="text-sm text-gray-400 block mb-2">Cover Image URL</label>
-                  <Input
-                    placeholder="https://images.pexels.com/..."
-                    className="bg-gray-700 border-gray-600 text-white"
-                    value={blogFormData.coverImage}
-                    onChange={(e) => setBlogFormData({ ...blogFormData, coverImage: e.target.value })}
-                  />
+                  <label className="text-sm text-gray-400 block mb-2">Cover Image URL / Upload</label>
+                  <div className="flex gap-2">
+                    <Input
+                      placeholder="https://images.pexels.com/..."
+                      className="bg-gray-700 border-gray-600 text-white"
+                      value={blogFormData.coverImage}
+                      onChange={(e) => setBlogFormData({ ...blogFormData, coverImage: e.target.value })}
+                    />
+                    <div className="relative">
+                      <input
+                        type="file"
+                        accept="image/*"
+                        className="hidden"
+                        id="cover-upload"
+                        onChange={handleCoverImageUpload}
+                      />
+                      <Button
+                        type="button"
+                        variant="outline"
+                        className="border-gray-600"
+                        onClick={() => document.getElementById('cover-upload').click()}
+                      >
+                        <FilePlus2 className="h-4 w-4" />
+                      </Button>
+                    </div>
+                  </div>
+                  {blogFormData.coverImage && (
+                    <div className="mt-2 relative group">
+                      <img src={blogFormData.coverImage} className="h-20 w-full object-cover rounded border border-gray-600" />
+                      <button
+                        type="button"
+                        className="absolute top-1 right-1 bg-red-500 rounded-full p-1 opacity-0 group-hover:opacity-100 transition-opacity"
+                        onClick={() => setBlogFormData({ ...blogFormData, coverImage: '' })}
+                      >
+                        <X className="h-3 w-3" />
+                      </button>
+                    </div>
+                  )}
                 </div>
                 <div>
                   <label className="text-sm text-gray-400 block mb-2">Short Excerpt (Search Results/Cards)</label>
                   <Textarea
                     placeholder="Briefly describe what this post is about..."
-                    className="bg-gray-700 border-gray-600 text-white h-[124px]"
+                    className="bg-gray-700 border-gray-600 text-white h-[80px]"
                     value={blogFormData.excerpt}
                     onChange={(e) => setBlogFormData({ ...blogFormData, excerpt: e.target.value })}
                   />
@@ -1544,15 +1611,45 @@ export default function AdminDashboardPage() {
               </div>
             </div>
 
-            <div>
-              <label className="text-sm text-gray-400 block mb-2">Full Content (HTML/Markdown supported) *</label>
-              <Textarea
-                required
-                placeholder="Write your blog post content here..."
-                className="bg-gray-700 border-gray-600 text-white min-h-[300px] font-mono"
-                value={blogFormData.content}
-                onChange={(e) => setBlogFormData({ ...blogFormData, content: e.target.value })}
-              />
+            <div className="space-y-4">
+              <div className="flex items-center justify-between mb-2">
+                <label className="text-sm text-gray-400 block">Full Content (Visual Editor) *</label>
+                <div className="flex gap-2">
+                  <input
+                    type="file"
+                    accept="image/*"
+                    id="editor-image-upload"
+                    className="hidden"
+                    onChange={handleEditorImageUpload}
+                  />
+                  <Button
+                    type="button"
+                    size="sm"
+                    variant="ghost"
+                    className="text-xs text-green-400 hover:text-green-300"
+                    onClick={() => document.getElementById('editor-image-upload').click()}
+                  >
+                    <Plus className="h-3 w-3 mr-1" /> Add Image to Content
+                  </Button>
+                </div>
+              </div>
+              <div className="bg-white rounded-lg overflow-hidden text-gray-900 min-h-[400px]">
+                <ReactQuill
+                  theme="snow"
+                  value={blogFormData.content}
+                  onChange={(val) => setBlogFormData({ ...blogFormData, content: val })}
+                  className="h-[350px]"
+                  modules={{
+                    toolbar: [
+                      [{ 'header': [1, 2, 3, false] }],
+                      ['bold', 'italic', 'underline', 'strike', 'blockquote'],
+                      [{ 'list': 'ordered' }, { 'list': 'bullet' }, { 'indent': '-1' }, { 'indent': '+1' }],
+                      ['link', 'image'],
+                      ['clean']
+                    ],
+                  }}
+                />
+              </div>
             </div>
 
             <DialogFooter className="gap-2 pt-4 border-t border-gray-700">
