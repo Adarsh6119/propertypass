@@ -5,11 +5,13 @@ import { useRouter } from 'next/navigation'
 import { Button } from '@/components/ui/button'
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card'
 import { Badge } from '@/components/ui/badge'
-import { 
-  Shield, Plus, QrCode, Eye, Printer, LogOut, Building2, 
+import {
+  Shield, Plus, QrCode, Eye, Printer, LogOut, Building2,
   MapPin, IndianRupee, CheckCircle2, Clock, AlertCircle, FileText,
   User, Phone, CreditCard
 } from 'lucide-react'
+import Navbar from '@/components/Navbar'
+import Footer from '@/components/Footer'
 
 export default function DashboardPage() {
   const router = useRouter()
@@ -42,7 +44,7 @@ export default function DashboardPage() {
       if (propRes.ok) {
         const propData = await propRes.json()
         setProperties(propData.properties || [])
-        
+
         // Calculate stats
         const verified = propData.properties?.filter(p => p.verification_status === 'verified').length || 0
         const pending = propData.properties?.filter(p => p.verification_status === 'pending').length || 0
@@ -98,28 +100,7 @@ export default function DashboardPage() {
 
   return (
     <div className="min-h-screen bg-gray-50">
-      {/* Header */}
-      <header className="bg-white border-b shadow-sm">
-        <div className="container mx-auto px-4 py-4">
-          <div className="flex justify-between items-center">
-            <div className="flex items-center gap-2">
-              <Shield className="h-8 w-8 text-green-600" />
-              <span className="text-2xl font-bold text-gray-900">PropertyPass</span>
-              <Badge variant="secondary" className="ml-2">Agent Dashboard</Badge>
-            </div>
-            <div className="flex items-center gap-4">
-              <div className="hidden md:flex items-center gap-2 text-sm text-gray-600">
-                <User className="h-4 w-4" />
-                <span>{user?.name || user?.email}</span>
-              </div>
-              <Button variant="outline" size="sm" onClick={handleSignOut}>
-                <LogOut className="h-4 w-4 mr-2" />
-                Sign Out
-              </Button>
-            </div>
-          </div>
-        </div>
-      </header>
+      <Navbar />
 
       <main className="container mx-auto px-4 py-8">
         {/* Stats Cards */}
@@ -175,7 +156,7 @@ export default function DashboardPage() {
         {/* Action Bar */}
         <div className="flex justify-between items-center mb-6">
           <h2 className="text-2xl font-bold text-gray-900">My Properties</h2>
-          <Button 
+          <Button
             className="bg-green-600 hover:bg-green-700"
             onClick={() => router.push('/add-property')}
           >
@@ -191,7 +172,7 @@ export default function DashboardPage() {
               <Building2 className="h-16 w-16 text-gray-300 mx-auto mb-4" />
               <h3 className="text-xl font-semibold text-gray-700 mb-2">No Properties Yet</h3>
               <p className="text-gray-500 mb-4">Start by adding your first property to get verified</p>
-              <Button 
+              <Button
                 className="bg-green-600 hover:bg-green-700"
                 onClick={() => router.push('/add-property')}
               >
@@ -224,7 +205,7 @@ export default function DashboardPage() {
                         {formatPrice(property.price)}
                       </span>
                     </div>
-                    
+
                     <div className="flex items-center justify-between text-sm">
                       <span className="text-gray-600">Documents</span>
                       <span className="font-medium">
@@ -233,9 +214,9 @@ export default function DashboardPage() {
                     </div>
 
                     <div className="flex gap-2 pt-2">
-                      <Button 
-                        variant="outline" 
-                        size="sm" 
+                      <Button
+                        variant="outline"
+                        size="sm"
                         className="flex-1"
                         onClick={() => router.push(`/verify/${property.id}`)}
                       >
@@ -243,9 +224,9 @@ export default function DashboardPage() {
                         View
                       </Button>
                       {property.verification_status === 'verified' && (
-                        <Button 
-                          variant="outline" 
-                          size="sm" 
+                        <Button
+                          variant="outline"
+                          size="sm"
                           className="flex-1"
                           onClick={() => router.push(`/print/${property.id}`)}
                         >
@@ -261,6 +242,7 @@ export default function DashboardPage() {
           </div>
         )}
       </main>
+      <Footer />
     </div>
   )
 }
