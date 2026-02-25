@@ -15,6 +15,8 @@ import {
   MapPin, IndianRupee, Building2, AlertCircle, Loader2, X, Eye,
   Image as ImageIcon, Ruler
 } from 'lucide-react'
+import Navbar from '@/components/Navbar'
+import Footer from '@/components/Footer'
 
 const DOCUMENT_TYPES = [
   { id: 'sale_deed', name: 'Sale Deed', description: 'Original sale deed document', required: true },
@@ -325,20 +327,7 @@ export default function AddPropertyPage() {
 
   return (
     <div className="min-h-screen bg-gray-50">
-      {/* Header */}
-      <header className="bg-white border-b shadow-sm">
-        <div className="container mx-auto px-4 py-4">
-          <div className="flex items-center gap-4">
-            <Button variant="ghost" size="icon" onClick={() => router.push('/dashboard')}>
-              <ArrowLeft className="h-5 w-5" />
-            </Button>
-            <div className="flex items-center gap-2">
-              <Shield className="h-8 w-8 text-green-600" />
-              <span className="text-2xl font-bold text-gray-900">Add Property</span>
-            </div>
-          </div>
-        </div>
-      </header>
+      <Navbar />
 
       <main className="container mx-auto px-4 py-8 max-w-3xl">
         <form onSubmit={handleSubmit} className="space-y-6">
@@ -637,6 +626,7 @@ export default function AddPropertyPage() {
           </div>
         </form>
       </main>
+      <Footer />
     </div>
   )
 }

@@ -12,6 +12,8 @@ import {
   FileCheck, BadgeCheck, Clock, TrendingUp, Award, MessageCircle,
   IndianRupee, Zap, Eye, Printer, MapPin, Loader2, KeyRound, RefreshCw
 } from 'lucide-react'
+import Navbar from '@/components/Navbar'
+import Footer from '@/components/Footer'
 
 export default function HomePage() {
   const router = useRouter()
@@ -364,31 +366,7 @@ export default function HomePage() {
 
   return (
     <div className="min-h-screen bg-white">
-      {/* Navigation */}
-      <nav className="fixed top-0 left-0 right-0 z-50 bg-white/90 backdrop-blur-md border-b">
-        <div className="container mx-auto px-4 py-4">
-          <div className="flex justify-between items-center">
-            <div className="flex items-center gap-2">
-              <div className="w-10 h-10 bg-gradient-to-br from-green-500 to-green-600 rounded-xl flex items-center justify-center">
-                <Shield className="h-6 w-6 text-white" />
-              </div>
-              <div>
-                <span className="text-xl font-bold text-gray-900">PropertyPass</span>
-              </div>
-            </div>
-            <div className="hidden md:flex items-center gap-6">
-              <a href="#features" className="text-gray-600 hover:text-green-600 transition-colors">Features</a>
-              <a href="#how-it-works" className="text-gray-600 hover:text-green-600 transition-colors">How It Works</a>
-              <a href="#reviews" className="text-gray-600 hover:text-green-600 transition-colors">Reviews</a>
-              <a href="/blog" className="text-gray-600 hover:text-green-600 transition-colors">Blog</a>
-              <a href="#pricing" className="text-gray-600 hover:text-green-600 transition-colors">Pricing</a>
-            </div>
-            <Button className="bg-green-600 hover:bg-green-700" onClick={() => document.getElementById('auth-section').scrollIntoView({ behavior: 'smooth' })}>
-              Get Started
-            </Button>
-          </div>
-        </div>
-      </nav>
+      <Navbar />
 
       {/* Hero Section */}
       <section className="pt-24 pb-16 bg-gradient-to-br from-green-50 via-white to-emerald-50">
@@ -1175,52 +1153,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Footer */}
-      <footer className="bg-gray-950 text-white py-12">
-        <div className="container mx-auto px-4">
-          <div className="grid md:grid-cols-4 gap-8 mb-8">
-            <div>
-              <div className="flex items-center gap-2 mb-4">
-                <div className="w-10 h-10 bg-green-500 rounded-xl flex items-center justify-center">
-                  <Shield className="h-6 w-6 text-white" />
-                </div>
-                <span className="text-xl font-bold">PropertyPass</span>
-              </div>
-              <p className="text-gray-400 text-sm">
-                Varanasi's #1 property verification platform for trusted real estate transactions.
-              </p>
-            </div>
-            <div>
-              <h4 className="font-semibold mb-4">Product</h4>
-              <ul className="space-y-2 text-gray-400 text-sm">
-                <li><a href="#features" className="hover:text-green-400">Features</a></li>
-                <li><a href="#how-it-works" className="hover:text-green-400">How It Works</a></li>
-                <li><a href="#pricing" className="hover:text-green-400">Pricing</a></li>
-              </ul>
-            </div>
-            <div>
-              <h4 className="font-semibold mb-4">Company</h4>
-              <ul className="space-y-2 text-gray-400 text-sm">
-                <li><a href="#" className="hover:text-green-400">About Us</a></li>
-                <li><a href="#reviews" className="hover:text-green-400">Reviews</a></li>
-                <li><a href="#" className="hover:text-green-400">Contact</a></li>
-              </ul>
-            </div>
-            <div>
-              <h4 className="font-semibold mb-4">Contact</h4>
-              <ul className="space-y-2 text-gray-400 text-sm">
-                <li>support@propertypass.in</li>
-                <li>+91 84005 65666</li>
-                <li>Varanasi, UP, India</li>
-              </ul>
-            </div>
-          </div>
-          <div className="border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center">
-            <p className="text-gray-500 text-sm">© 2025 PropertyPass. All rights reserved.</p>
-            <p className="text-green-500 font-semibold">propertypass.in</p>
-          </div>
-        </div>
-      </footer>
+      <Footer />
     </div>
   )
 }

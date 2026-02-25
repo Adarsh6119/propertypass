@@ -5,11 +5,13 @@ import { useParams } from 'next/navigation'
 import { Button } from '@/components/ui/button'
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card'
 import { Badge } from '@/components/ui/badge'
-import { 
-  Shield, CheckCircle2, MapPin, IndianRupee, FileText, 
+import {
+  Shield, CheckCircle2, MapPin, IndianRupee, FileText,
   Phone, MessageCircle, Building2, Clock, AlertCircle,
   ExternalLink, QrCode, User
 } from 'lucide-react'
+import Navbar from '@/components/Navbar'
+import Footer from '@/components/Footer'
 
 export default function VerifyPropertyPage() {
   const params = useParams()
@@ -90,16 +92,7 @@ export default function VerifyPropertyPage() {
 
   return (
     <div className="min-h-screen bg-gradient-to-br from-green-50 via-white to-green-50">
-      {/* Header */}
-      <header className="bg-white border-b shadow-sm">
-        <div className="container mx-auto px-4 py-3">
-          <div className="flex items-center justify-center gap-2">
-            <Shield className="h-6 w-6 text-green-600" />
-            <span className="text-lg font-bold text-gray-900">PropertyPass</span>
-            <Badge variant="secondary" className="text-xs">Varanasi</Badge>
-          </div>
-        </div>
-      </header>
+      <Navbar />
 
       <main className="container mx-auto px-4 py-6 max-w-lg">
         {/* Verification Badge - Hero */}
@@ -168,11 +161,10 @@ export default function VerifyPropertyPage() {
           <CardContent>
             <div className="space-y-2">
               {property.docs?.map((doc, index) => (
-                <div 
+                <div
                   key={index}
-                  className={`flex items-center gap-3 p-2 rounded-lg ${
-                    doc.uploaded ? 'bg-green-50' : 'bg-gray-50'
-                  }`}
+                  className={`flex items-center gap-3 p-2 rounded-lg ${doc.uploaded ? 'bg-green-50' : 'bg-gray-50'
+                    }`}
                 >
                   {doc.uploaded ? (
                     <CheckCircle2 className="h-5 w-5 text-green-600 flex-shrink-0" />
@@ -216,16 +208,16 @@ export default function VerifyPropertyPage() {
 
         {/* CTA Buttons */}
         <div className="space-y-3">
-          <Button 
+          <Button
             className="w-full bg-green-600 hover:bg-green-700 h-14 text-lg shadow-lg"
             onClick={handleWhatsApp}
           >
             <MessageCircle className="h-6 w-6 mr-2" />
             Contact on WhatsApp
           </Button>
-          
-          <Button 
-            variant="outline" 
+
+          <Button
+            variant="outline"
             className="w-full h-12 border-green-600 text-green-700 hover:bg-green-50"
             onClick={handleCall}
           >
@@ -234,14 +226,7 @@ export default function VerifyPropertyPage() {
           </Button>
         </div>
 
-        {/* Trust Footer */}
-        <div className="mt-8 text-center">
-          <div className="flex items-center justify-center gap-2 text-gray-500 text-sm">
-            <Shield className="h-4 w-4" />
-            <span>Verified by PropertyPass Varanasi</span>
-          </div>
-          <p className="text-xs text-gray-400 mt-1">propertypass.in</p>
-        </div>
+        <Footer />
       </main>
     </div>
   )
