@@ -9,10 +9,14 @@ import BuyerStory from '@/app/components/BuyerStory';
 import FAQSchema from '@/app/components/FAQSchema';
 import TrustBadges from '@/app/components/TrustBadges';
 import PropertyGrid from '@/app/components/PropertyGrid';
-import BenefitsSection from '@/app/components/BenefitsSection';
+import BuildingBenefits from '@/app/components/BenefitsSection';
 import ProcessSection from '@/app/components/ProcessSection';
 import BuyerLeadForm from '@/app/components/BuyerLeadForm';
 import FloatingWhatsAppCTA from '@/app/components/FloatingWhatsAppCTA';
+import PriceTrends2026 from '@/app/components/PriceTrends2026';
+import GoogleMapEmbed from '@/app/components/GoogleMapEmbed';
+import BuyerTestimonials from '@/app/components/BuyerTestimonials';
+import LocalInsights from '@/app/components/LocalInsights';
 
 export async function generateStaticParams() {
     return localities.map((loc) => ({ slug: loc.slug }));
@@ -47,7 +51,18 @@ export default function LocalityPage({ params }) {
                     name={locality.name}
                 />
 
-                <BenefitsSection localityName={locality.name} />
+                <PriceTrends2026
+                    priceTrend={locality.priceTrend}
+                    localityName={locality.name}
+                />
+
+                <GoogleMapEmbed
+                    lat={locality.lat}
+                    lng={locality.lng}
+                    localityName={locality.name}
+                />
+
+                <BuildingBenefits localityName={locality.name} />
 
                 <TrustBadges />
 
@@ -63,6 +78,16 @@ export default function LocalityPage({ params }) {
                 <BuyerStory
                     story={locality.buyerStory}
                     localityName={locality.name}
+                />
+
+                <BuyerTestimonials
+                    testimonials={locality.testimonials}
+                    localityName={locality.name}
+                />
+
+                <LocalInsights
+                    insights={locality.localInsights}
+                    name={locality.name}
                 />
 
                 <ProcessSection localityName={locality.name} />
