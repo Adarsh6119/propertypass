@@ -7,11 +7,12 @@ import RiskSection from '@/app/components/RiskSection';
 import DocumentChecklist from '@/app/components/DocumentChecklist';
 import BuyerStory from '@/app/components/BuyerStory';
 import FAQSchema from '@/app/components/FAQSchema';
-import CTASticky from '@/app/components/CTASticky';
 import TrustBadges from '@/app/components/TrustBadges';
 import PropertyGrid from '@/app/components/PropertyGrid';
 import BenefitsSection from '@/app/components/BenefitsSection';
 import ProcessSection from '@/app/components/ProcessSection';
+import BuyerLeadForm from '@/app/components/BuyerLeadForm';
+import FloatingWhatsAppCTA from '@/app/components/FloatingWhatsAppCTA';
 
 export async function generateStaticParams() {
     return localities.map((loc) => ({ slug: loc.slug }));
@@ -57,6 +58,8 @@ export default function LocalityPage({ params }) {
                     localitySlug={locality.slug}
                 />
 
+                <BuyerLeadForm localityName={locality.name} />
+
                 <BuyerStory
                     story={locality.buyerStory}
                     localityName={locality.name}
@@ -73,7 +76,7 @@ export default function LocalityPage({ params }) {
                     localityName={locality.name}
                 />
 
-                <CTASticky locality={locality.name} />
+                <FloatingWhatsAppCTA />
             </div>
 
             <Footer />

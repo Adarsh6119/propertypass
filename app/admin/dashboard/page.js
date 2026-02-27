@@ -85,6 +85,9 @@ export default function AdminDashboardPage() {
   })
   const [blogLoading, setBlogLoading] = useState(false)
 
+  // Buyer leads state
+  const [buyerLeads, setBuyerLeads] = useState([])
+
   useEffect(() => {
     checkAdminAuth()
   }, [])
@@ -130,6 +133,17 @@ export default function AdminDashboardPage() {
 
       // Load blog posts
       loadBlogPosts()
+
+      // Load buyer leads
+      try {
+        const buyerLeadsRes = await fetch('/api/admin/buyer-leads')
+        if (buyerLeadsRes.ok) {
+          const buyerLeadsData = await buyerLeadsRes.json()
+          setBuyerLeads(buyerLeadsData.leads || [])
+        }
+      } catch (err) {
+        console.error('Failed to load buyer leads:', err)
+      }
     } catch (err) {
       console.error('Failed to load data:', err)
     } finally {
@@ -530,6 +544,17 @@ export default function AdminDashboardPage() {
               </div>
             </CardContent>
           </Card>
+          <Card className="bg-gray-800 border-gray-700 border-green-500/50">
+            <CardContent className="pt-6">
+              <div className="flex items-center justify-between">
+                <div>
+                  <p className="text-sm text-green-400">Buyer Leads</p>
+                  <p className="text-3xl font-bold text-green-400">{stats?.totalBuyerLeads || buyerLeads.length}</p>
+                </div>
+                <Phone className="h-10 w-10 text-green-400" />
+              </div>
+            </CardContent>
+          </Card>
         </div>
 
         {/* Tabs */}
@@ -554,6 +579,14 @@ export default function AdminDashboardPage() {
             </TabsTrigger>
             <TabsTrigger value="agents" className="data-[state=active]:bg-green-600">Agents</TabsTrigger>
             <TabsTrigger value="properties" className="data-[state=active]:bg-green-600">All Properties</TabsTrigger>
+            <TabsTrigger value="buyer-leads" className="data-[state=active]:bg-green-600">
+              Buyer Leads
+              {buyerLeads.length > 0 && (
+                <span className="ml-2 bg-green-500 text-white text-xs px-2 py-0.5 rounded-full">
+                  {buyerLeads.length}
+                </span>
+              )}
+            </TabsTrigger>
             <TabsTrigger value="blog" className="data-[state=active]:bg-green-600">Blog</TabsTrigger>
           </TabsList>
 
@@ -1087,6 +1120,75 @@ export default function AdminDashboardPage() {
                         </TableCell>
                       </TableRow>
                     ))}
+                  </TableBody>
+                </Table>
+              </CardContent>
+            </Card>
+          </TabsContent>
+
+          {/* Buyer Leads Tab */}
+          <TabsContent value="buyer-leads">
+            <Card className="bg-gray-800 border-gray-700">
+              <CardHeader>
+                <CardTitle className="text-white flex items-center gap-2">
+                  <Phone className="h-5 w-5 text-green-500" />
+                  Buyer Leads from Locality Pages
+                </CardTitle>
+                <CardDescription className="text-gray-400">
+                  All leads submitted via the Buyer Lead Form on locality pages.
+                </CardDescription>
+              </CardHeader>
+              <CardContent>
+                <Table>
+                  <TableHeader>
+                    <TableRow className="border-gray-700">
+                      <TableHead className="text-gray-400">Name</TableHead>
+                      <TableHead className="text-gray-400">Mobile</TableHead>
+                      <TableHead className="text-gray-400">WhatsApp</TableHead>
+                      <TableHead className="text-gray-400">Locality</TableHead>
+                      <TableHead className="text-gray-400">Size & Budget</TableHead>
+                      <TableHead className="text-gray-400">Requirement</TableHead>
+                      <TableHead className="text-gray-400">Site Visit</TableHead>
+                      <TableHead className="text-gray-400">Date</TableHead>
+                    </TableRow>
+                  </TableHeader>
+                  <TableBody>
+                    {buyerLeads.length === 0 ? (
+                      <TableRow className="border-gray-700">
+                        <TableCell colSpan={8} className="text-center text-gray-500 py-12">
+                          No buyer leads yet. Leads will appear here once buyers fill the form on locality pages.
+                        </TableCell>
+                      </TableRow>
+                    ) : (
+                      buyerLeads.map(lead => (
+                        <TableRow key={lead.id} className="border-gray-700">
+                          <TableCell className="font-medium text-white">{lead.fullName}</TableCell>
+                          <TableCell className="text-gray-300">
+                            <a href={`tel:+91${lead.mobile}`} className="hover:text-green-400 transition-colors">
+                              +91 {lead.mobile}
+                            </a>
+                          </TableCell>
+                          <TableCell className="text-gray-300">
+                            <a href={`https://wa.me/91${lead.whatsapp}`} target="_blank" rel="noopener noreferrer" className="hover:text-green-400 transition-colors">
+                              +91 {lead.whatsapp}
+                            </a>
+                          </TableCell>
+                          <TableCell>
+                            <Badge className="bg-green-500/20 text-green-400 border-none">{lead.locality}</Badge>
+                          </TableCell>
+                          <TableCell className="text-gray-300 text-xs max-w-[160px] truncate">{lead.sizeBudget}</TableCell>
+                          <TableCell className="text-gray-400 text-xs max-w-[180px] truncate">{lead.requirement || '—'}</TableCell>
+                          <TableCell>
+                            {lead.wantsSiteVisit ? (
+                              <Badge className="bg-green-500 text-white">Yes</Badge>
+                            ) : (
+                              <Badge variant="secondary">No</Badge>
+                            )}
+                          </TableCell>
+                          <TableCell className="text-gray-400 text-xs">{formatDate(lead.created_at)}</TableCell>
+                        </TableRow>
+                      ))
+                    )}
                   </TableBody>
                 </Table>
               </CardContent>

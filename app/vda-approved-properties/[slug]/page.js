@@ -38,6 +38,8 @@ import { vdaLocalities } from '@/app/data/vda-localities'
 import { notFound } from 'next/navigation'
 import Navbar from '@/components/Navbar'
 import Footer from '@/components/Footer'
+import BuyerLeadForm from '@/app/components/BuyerLeadForm'
+import FloatingWhatsAppCTA from '@/app/components/FloatingWhatsAppCTA'
 
 const iconMap = {
     Plane,
@@ -398,6 +400,12 @@ export default function DynamicLocalityPage({ params }) {
                     </div>
                 </div>
             </section>
+
+            {/* Buyer Lead Form */}
+            <BuyerLeadForm localityName={data.name} />
+
+            {/* Floating WhatsApp CTA */}
+            <FloatingWhatsAppCTA />
 
             {/* Quick Links / Navigation to Hub */}
             <section className="py-20 bg-gray-900 text-white">

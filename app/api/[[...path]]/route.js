@@ -664,7 +664,7 @@ async function handleRoute(request, { params }) {
     if (route === '/properties/public' && method === 'GET') {
       const { searchParams } = new URL(request.url)
       const locality = searchParams.get('locality')
-      
+
       let query = { verification_status: 'verified' }
       if (locality) {
         query.locality = locality
@@ -819,6 +819,43 @@ async function handleRoute(request, { params }) {
       }))
     }
 
+    // ═══════ BUYER LEAD ROUTES ═══════════════════════════════════════════════
+
+    // POST /api/buyer-leads
+    if (route === '/buyer-leads' && method === 'POST') {
+      const { fullName, mobile, whatsapp, email, sizeBudget, requirement, wantsSiteVisit, locality } = await safeJson(request)
+
+      if (!fullName || !mobile || !sizeBudget) {
+        return handleCORS(NextResponse.json(
+          { error: 'Full name, mobile number, and plot size & budget are required' },
+          { status: 400 }
+        ))
+      }
+
+      const lead = {
+        id: uuidv4(),
+        fullName,
+        mobile,
+        whatsapp: whatsapp || mobile,
+        email: email || '',
+        sizeBudget,
+        requirement: requirement || '',
+        wantsSiteVisit: wantsSiteVisit !== false,
+        locality: locality || '',
+        status: 'new',
+        created_at: new Date(),
+      }
+
+      await db.collection('buyer_leads').insertOne(lead)
+
+      const { _id, ...cleanedLead } = lead
+      return handleCORS(NextResponse.json({
+        lead: cleanedLead,
+        success: true,
+        message: 'Lead submitted successfully',
+      }))
+    }
+
     // ═══════ ADMIN ROUTES ════════════════════════════════════════════════════
 
     // POST /api/admin/login
@@ -864,7 +901,7 @@ async function handleRoute(request, { params }) {
         return handleCORS(NextResponse.json({ error: 'Unauthorized' }, { status: 401 }))
       }
 
-      const [totalAgents, totalProperties, pendingProperties, verifiedProperties, flaggedProperties, rejectedProperties, activeSubscriptions] =
+      const [totalAgents, totalProperties, pendingProperties, verifiedProperties, flaggedProperties, rejectedProperties, activeSubscriptions, totalBuyerLeads] =
         await Promise.all([
           db.collection('users').countDocuments(),
           db.collection('properties').countDocuments(),
@@ -873,6 +910,7 @@ async function handleRoute(request, { params }) {
           db.collection('properties').countDocuments({ verification_status: 'flagged' }),
           db.collection('properties').countDocuments({ verification_status: 'rejected' }),
           db.collection('users').countDocuments({ subscription_status: 'active' }),
+          db.collection('buyer_leads').countDocuments(),
         ])
 
       return handleCORS(NextResponse.json({
@@ -883,6 +921,7 @@ async function handleRoute(request, { params }) {
         flaggedProperties,
         rejectedProperties,
         activeSubscriptions,
+        totalBuyerLeads,
       }))
     }
 
@@ -1112,6 +1151,22 @@ async function handleRoute(request, { params }) {
       )
 
       return handleCORS(NextResponse.json({ properties: propertiesWithAgents }))
+    }
+
+    // GET /api/admin/buyer-leads
+    if (route === '/admin/buyer-leads' && method === 'GET') {
+      const session = getAdminSession(cookieStore)
+      if (!session) {
+        return handleCORS(NextResponse.json({ error: 'Unauthorized' }, { status: 401 }))
+      }
+
+      const leads = await db.collection('buyer_leads')
+        .find({})
+        .sort({ created_at: -1 })
+        .toArray()
+
+      const cleaned = leads.map(({ _id, ...rest }) => rest)
+      return handleCORS(NextResponse.json({ leads: cleaned }))
     }
 
     // GET /api/admin/properties/[id]/doc/[docType]
