@@ -15,7 +15,7 @@ export default function LocalityHero({ locality }) {
                 </div>
 
                 <h1 className="text-4xl md:text-6xl font-extrabold text-gray-900 mb-6 leading-tight">
-                    Plot Verification in <span className="text-orange-600">{locality.displayName || locality.name}, Varanasi</span>
+                    Plot Verification in <span className="text-orange-600">{locality.displayName || `${locality.name}, Varanasi`}</span>
                 </h1>
 
                 <div className="space-y-4 mb-8">
