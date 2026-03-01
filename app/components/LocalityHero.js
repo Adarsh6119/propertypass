@@ -15,17 +15,29 @@ export default function LocalityHero({ locality }) {
                 </div>
 
                 <h1 className="text-4xl md:text-6xl font-extrabold text-gray-900 mb-6 leading-tight">
-                    Plot Verification in <span className="text-orange-600">{locality.displayName || locality.name}</span>
+                    Plot Verification in <span className="text-orange-600">{locality.displayName || locality.name}, Varanasi</span>
                 </h1>
 
-                <p className="text-xl md:text-2xl text-gray-700 mb-8 font-medium">
-                    {locality.verifiedPlots || 87} plots already verified in {locality.name} • First verification <span className="text-green-600 font-bold uppercase tracking-wide">FREE</span>
+                <div className="space-y-4 mb-8">
+                    <h2 className="text-xl md:text-2xl font-bold text-gray-800">
+                        2 BHK in {locality.name} Varanasi Under 60 Lakh – 100% Verified
+                    </h2>
+                    <h2 className="text-lg md:text-xl font-semibold text-gray-700">
+                        Plot in {locality.name} Under 30 Lakh | Zero Risk with PropertyPass
+                    </h2>
+                </div>
+
+                <p className="text-xl md:text-2xl text-gray-700 mb-6 font-medium">
+                    {locality.verifiedPlots || 87} plots & flats already verified in {locality.name} • First verification <span className="text-green-600 font-bold uppercase tracking-wide">FREE</span>
                 </p>
 
-                <p className="text-lg md:text-xl text-gray-600 max-w-3xl mx-auto mb-10 leading-relaxed italic">
-                    Stop worrying about fake VDA notices and temple land overlaps.
-                    Get 100% verified documents + your personal QR code before you pay a single rupee.
-                </p>
+                <div className="bg-orange-50/50 p-6 rounded-2xl mb-10 max-w-4xl mx-auto border border-orange-100">
+                    <p className="text-lg text-gray-700 leading-relaxed font-medium">
+                        <span className="font-bold text-orange-700">{locality.name} mein 2 bhk flat under 60 lakh</span> ki demand 2026 mein sabse zyada hai. Lekin fake papers aur
+                        unapproved layouts se bachne ke liye har smart buyer ab <span className="font-bold">PropertyPass QR verification</span> maang raha hai.
+                        Stop worrying about fake VDA notices and temple land overlaps. Get 100% verified documents + your personal QR code before you pay a single rupee.
+                    </p>
+                </div>
 
                 <div className="flex flex-col md:flex-row items-center justify-center gap-4">
                     <a

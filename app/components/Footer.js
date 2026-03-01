@@ -35,6 +35,7 @@ export default function Footer() {
                                     VDA Approved Plots
                                 </Link>
                             </li>
+                            <li><Link href="/verified-properties-under-50-lakh-varanasi" className="hover:text-white">Properties Under 50 Lakh</Link></li>
                             <li><Link href="/vda-approved-properties/pindra" className="hover:text-white">Pindra Properties</Link></li>
                             <li><Link href="/vda-approved-properties/shivpur" className="hover:text-white">Shivpur VDA Layouts</Link></li>
                             <li><Link href="/vda-approved-properties/sarnath" className="hover:text-white">Sarnath Real Estate</Link></li>
