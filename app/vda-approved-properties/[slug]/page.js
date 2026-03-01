@@ -1,5 +1,3 @@
-'use client'
-
 import React from 'react'
 import {
     Shield,
@@ -40,6 +38,9 @@ import Navbar from '@/components/Navbar'
 import Footer from '@/components/Footer'
 import BuyerLeadForm from '@/app/components/BuyerLeadForm'
 import FloatingWhatsAppCTA from '@/app/components/FloatingWhatsAppCTA'
+import PriceSection from '@/app/components/PriceSection'
+import FAQSchema from '@/app/components/FAQSchema'
+import Link from 'next/link'
 
 const iconMap = {
     Plane,
@@ -54,6 +55,22 @@ const iconMap = {
     Clock,
     Shield,
     Users
+}
+
+export async function generateStaticParams() {
+    return Object.keys(vdaLocalities).map((slug) => ({ slug }));
+}
+
+export async function generateMetadata({ params }) {
+    const data = vdaLocalities[params.slug];
+    if (!data) return {};
+
+    return {
+        title: `Verified VDA Plots in ${data.name} Varanasi 2026 | Under 50 Lakh Near Airport`,
+        description: `Looking for plots in ${data.name} under 50 lakh near the airport? Browse 100% VDA verified residential assets. Zero brokerage. Check approval numbers and RERA status today.`,
+        keywords: [`Plots in ${data.name} Under 50 Lakh Near Airport`, `2 BHK in ${data.name} Varanasi Under 40 Lakh`, `Affordable Housing in ${data.name}`, `Verified VDA Plots ${data.name}`],
+        openGraph: { images: [{ url: `/og/vda-${params.slug}.png` }] },
+    };
 }
 
 export default function DynamicLocalityPage({ params }) {
@@ -80,8 +97,16 @@ export default function DynamicLocalityPage({ params }) {
                                     {data.tagline}
                                 </Badge>
                                 <h1 className="text-5xl md:text-7xl font-bold text-gray-900 leading-[1.1] tracking-tight">
-                                    {data.heroSubtitle} <br /><span className="text-green-600 underline decoration-green-100 underline-offset-8">{data.name}</span>
+                                    {data.heroSubtitle} <br />Verified VDA Layouts in <span className="text-green-600 underline decoration-green-100 underline-offset-8">{data.name}</span>
                                 </h1>
+                                <div className="space-y-3 pt-2">
+                                    <h2 className="text-xl font-bold text-gray-800">
+                                        Plots in {data.name} Under 50 Lakh Near Airport
+                                    </h2>
+                                    <h2 className="text-lg font-semibold text-gray-700">
+                                        2 BHK in {data.name} Varanasi Under 40 Lakh | Affordable Housing 2026
+                                    </h2>
+                                </div>
                                 <p className="text-xl text-gray-600 font-medium max-w-xl">
                                     Premium, legally verified residential assets just <span className="text-green-600 font-bold">{data.airportDistance}</span> from the International Gateway.
                                 </p>
@@ -103,10 +128,10 @@ export default function DynamicLocalityPage({ params }) {
                             </div>
 
                             <div className="flex flex-wrap gap-4 pt-4">
-                                <Button size="lg" className="bg-green-600 hover:bg-green-700 h-14 px-8 text-lg font-bold rounded-xl shadow-xl shadow-green-200" onClick={() => document.getElementById('listings').scrollIntoView({ behavior: 'smooth' })}>
+                                <Link href="#listings" className="inline-flex items-center bg-green-600 hover:bg-green-700 h-14 px-8 text-lg text-white font-bold rounded-xl shadow-xl shadow-green-200">
                                     View Verified Plots
                                     <ArrowRight className="ml-2 h-5 w-5" />
-                                </Button>
+                                </Link>
                                 <div className="flex items-center gap-3 px-6 h-14 bg-white border border-gray-100 rounded-xl shadow-sm">
                                     <Shield className="h-5 w-5 text-green-600" />
                                     <span className="text-sm text-gray-500 font-bold tracking-tight">100% vdavns.com Verified</span>
@@ -182,6 +207,9 @@ export default function DynamicLocalityPage({ params }) {
                     </div>
                 </div>
             </section>
+
+            {/* Dynamic Price Section */}
+            <PriceSection localityName={data.name} />
 
             {/* Listings Section - Global Design Sync */}
             <div id="listings" className="py-12 bg-gray-50 border-b">
@@ -393,13 +421,24 @@ export default function DynamicLocalityPage({ params }) {
                                 </div>
 
                                 <p className="pt-8 border-t border-slate-200">
-                                    Our mission at <strong>PropertyPass.in</strong> is to eliminate real estate fraud in Kashi. Whether you are looking for a small 800 sq.ft plot for a holiday home or a large 5000 sq.ft commercial plot near the Airport main road, your search for <strong>VDA approved plots in {data.name}</strong> ends here. We provide 100% transparency and direct builder contacts without any brokerage fees.
+                                    Our mission at <strong>PropertyPass.in</strong> is to eliminate real estate fraud in Kashi. <strong>{data.name} mein airport ke paas plots under 50 lakh 2026 mein sabse fast growing area hai.</strong> Whether you are looking for a small 800 sq.ft plot for a holiday home or a large 5000 sq.ft commercial plot near the Airport main road, your search for <strong>VDA approved plots in {data.name}</strong> ends here. We provide 100% transparency and direct builder contacts without any brokerage fees.
                                 </p>
                             </div>
                         </div>
                     </div>
                 </div>
             </section>
+
+            {/* Dynamic FAQ Schema Section */}
+            <FAQSchema
+                faqs={[
+                    { q: `Plots in ${data.name} under 50 lakh kahan milenge?`, a: `You can find premium plots starting from ₹25 Lakh to ₹50 Lakh in ${data.name} near the highway and airport. Ensure you verify the VDA layout approval before buying.` },
+                    { q: `${data.name} में 50 लाख से कम प्लॉट लेना सुरक्षित है?`, a: `हाँ, 2026 में ${data.name} सबसे तेज़ बढ़ता हुआ इलाका है। लेकिन हमेशा PropertyPass QR कोड से 5-स्टेप लीगल चेक ज़रूर करवाएं।` },
+                    { q: `Is it possible to get a 2 BHK in ${data.name} Varanasi under 40 lakh?`, a: `Yes, affordable housing options under 40 Lakh are available, particularly in upcoming RERA registered projects in ${data.name}.` },
+                    { q: `What are the benefits of buying VDA approved property in ${data.name} 2026?`, a: `VDA approval ensures road width compliance, park spaces, and zero risk of demolition. Property value in ${data.name} is projected to rise significantly by 2026 due to airport connectivity.` }
+                ]}
+                localityName={data.name}
+            />
 
             {/* Buyer Lead Form */}
             <BuyerLeadForm localityName={data.name} />
@@ -419,9 +458,9 @@ export default function DynamicLocalityPage({ params }) {
                         ))}
                     </div>
                     <div className="pt-10">
-                        <Button variant="ghost" className="text-slate-400 hover:text-green-400 font-bold" onClick={() => window.location.href = '/vda-approved-hub'}>
-                            <ArrowLeft className="mr-2 h-4 w-4" /> Back to VDA Approved Hub
-                        </Button>
+                        <Link href="/verified-properties-under-50-lakh-varanasi" className="text-slate-400 hover:text-green-400 font-bold inline-flex items-center">
+                            <ArrowLeft className="mr-2 h-4 w-4" /> View All Properties Under 50 Lakh
+                        </Link>
                     </div>
                 </div>
             </section>
