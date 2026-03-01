@@ -104,6 +104,38 @@ export const localities = [
             {
                 q: "How to check plot registry in Lanka?",
                 a: "We pull the digital record from IGRSUP and cross-verify with original archives in the sub-registrar office."
+            },
+            {
+                q: "2 BHK in Lanka Varanasi under 60 lakh price kya hai?",
+                a: "In 2026, a 2 BHK flat in Lanka ranges between ₹45 Lakh to ₹60 Lakh depending on amenities and exact location, but verifying builder documents guarantees safe pricing."
+            },
+            {
+                q: "Lanka mein plot under 50 lakh verification kitne mein hota hai?",
+                a: "For properties under 50 Lakh, the initial document screening (title check, fast VDA look) is completely free for first-time users."
+            },
+            {
+                q: "Flats in Lanka Varanasi under 80 lakh available hain?",
+                a: "Yes, many premium 3 BHK and larger 2 BHK flats are available under 80 Lakh in Lanka Extension and nearby areas. Always ensure RERA registration before buying."
+            },
+            {
+                q: "Lanka plot under 50 lakh safe hai ya temple land risk hai?",
+                a: "Lanka has historic temple land overlaps. A plot under 50 lakh is only safe if verified through PropertyPass's 5-layer check including temple trust archive scanning."
+            },
+            {
+                q: "2 BHK in Lanka under 60 lakh VDA approved hai?",
+                a: "Not all of them. Many builders construct without full VDA layout approval. We strictly verify the approved map and Khatauni before you invest."
+            },
+            {
+                q: "वाराणसी में लंका एक्सटेंशन में 60 लाख से कम 2BHK कहाँ मिलेगा?",
+                a: "लंका एक्सटेंशन (जैसे डाफी और रमना की तरफ) में कुछ नए 100% वेरीफाइड 2BHK प्रोजेक्ट्स 60 लाख के अंदर उपलब्ध हैं। PropertyPass से QR रिपोर्ट लेना न भूलें।"
+            },
+            {
+                q: "Lanka Varanasi property under 1 crore verification kaise karaye?",
+                a: "Simply contact PropertyPass. We conduct a full 30-year title search, VDA map alignment, and site inspection for premium properties under 1 Cr."
+            },
+            {
+                q: "Lanka mein ready to move 2 BHK under 60 lakh kaise kharide?",
+                a: "Always demand the Completion Certificate (CC) and Occupancy Certificate (OC) from the builder. Our legal team can verify these documents for you instantly."
             }
         ],
         nearby: [

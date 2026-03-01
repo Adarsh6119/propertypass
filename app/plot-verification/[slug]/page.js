@@ -56,6 +56,14 @@ export default function LocalityPage({ params }) {
                     localityName={locality.name}
                 />
 
+                {locality.slug === 'lanka-varanasi' && (
+                    <div className="container mx-auto px-6 max-w-5xl mt-6 text-center">
+                        <p className="text-lg text-gray-700 font-medium">
+                            <span className="font-bold text-orange-700">Lanka plot under 50 lakh</span> wale buyers sabse zyada verification maang rahe hain 2026 mein.
+                        </p>
+                    </div>
+                )}
+
                 <GoogleMapEmbed
                     lat={locality.lat}
                     lng={locality.lng}
