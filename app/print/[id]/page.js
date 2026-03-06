@@ -160,20 +160,20 @@ export default function PrintQRPage() {
                   <span className="text-base sm:text-lg">{property.location}</span>
                 </div>
                 <div className="mt-2 sm:mt-4">
-                  <span className="text-3xl sm:text-4xl font-bold text-green-600">
+                  <span className="text-4xl sm:text-5xl lg:text-6xl font-black text-green-600 tracking-tight">
                     {formatPrice(property.price)}
                   </span>
                 </div>
               </div>
 
               {/* QR Code */}
-              <div className="flex-1 flex flex-col items-center justify-center">
-                <div className="bg-white p-4 sm:p-6 rounded-2xl border-4 border-green-500 shadow-lg">
+              <div className="flex-1 flex flex-col items-center justify-center min-h-0">
+                <div className="bg-white p-3 sm:p-6 rounded-2xl border-4 border-green-500 shadow-lg">
                   {qrDataUrl && (
                     <img
                       src={qrDataUrl}
                       alt="Scan to Verify"
-                      className="w-40 h-40 md:w-56 md:h-56 lg:w-64 lg:h-64"
+                      className="w-32 h-32 md:w-48 md:h-48 lg:w-64 lg:h-64 object-contain"
                     />
                   )}
                 </div>
