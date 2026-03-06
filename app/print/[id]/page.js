@@ -134,33 +134,33 @@ export default function PrintQRPage() {
               maxHeight: '297mm'
             }}
           >
-            <div className="h-full flex flex-col p-8">
+            <div className="h-full flex flex-col p-4 sm:p-8">
               {/* Header */}
-              <div className="text-center border-b-4 border-green-500 pb-6 mb-6">
-                <div className="flex items-center justify-center gap-3 mb-2">
-                  <Shield className="h-12 w-12 text-green-600" />
-                  <span className="text-4xl font-bold text-gray-900">PropertyPass</span>
+              <div className="text-center border-b-4 border-green-500 pb-4 mb-4 sm:pb-6 sm:mb-6">
+                <div className="flex items-center justify-center gap-2 sm:gap-3 mb-1 sm:mb-2">
+                  <Shield className="h-8 w-8 sm:h-12 sm:w-12 text-green-600" />
+                  <span className="text-3xl sm:text-4xl font-bold text-gray-900">PropertyPass</span>
                 </div>
-                <Badge className="bg-green-500 text-white text-lg px-4 py-1">VARANASI</Badge>
+                <Badge className="bg-green-500 text-white text-base sm:text-lg px-4 py-1">VARANASI</Badge>
               </div>
 
               {/* Verified Badge */}
-              <div className="text-center mb-6">
-                <div className="inline-flex items-center justify-center flex-wrap gap-2 sm:gap-3 bg-green-100 px-4 sm:px-8 py-3 sm:py-4 rounded-xl sm:rounded-2xl mx-auto max-w-full">
-                  <CheckCircle2 className="h-8 w-8 sm:h-10 sm:w-10 text-green-600 flex-shrink-0" />
+              <div className="text-center mb-4 sm:mb-6">
+                <div className="inline-flex items-center justify-center flex-wrap gap-2 sm:gap-3 bg-green-100 px-4 sm:px-8 py-2 sm:py-4 rounded-xl sm:rounded-2xl mx-auto max-w-full">
+                  <CheckCircle2 className="h-6 w-6 sm:h-10 sm:w-10 text-green-600 flex-shrink-0" />
                   <span className="text-xl sm:text-3xl font-bold text-green-700 text-center">VERIFIED PROPERTY</span>
                 </div>
               </div>
 
               {/* Property Info */}
-              <div className="text-center mb-6">
-                <h2 className="text-2xl font-bold text-gray-900 mb-2">{property.title}</h2>
+              <div className="text-center mb-4 sm:mb-6">
+                <h2 className="text-xl sm:text-2xl font-bold text-gray-900 mb-1 sm:mb-2">{property.title}</h2>
                 <div className="flex items-center justify-center gap-2 text-gray-600">
-                  <MapPin className="h-5 w-5" />
-                  <span className="text-lg">{property.location}</span>
+                  <MapPin className="h-4 w-4 sm:h-5 sm:w-5" />
+                  <span className="text-base sm:text-lg">{property.location}</span>
                 </div>
-                <div className="mt-4">
-                  <span className="text-4xl font-bold text-green-600">
+                <div className="mt-2 sm:mt-4">
+                  <span className="text-3xl sm:text-4xl font-bold text-green-600">
                     {formatPrice(property.price)}
                   </span>
                 </div>
@@ -168,24 +168,24 @@ export default function PrintQRPage() {
 
               {/* QR Code */}
               <div className="flex-1 flex flex-col items-center justify-center">
-                <div className="bg-white p-6 rounded-2xl border-4 border-green-500 shadow-lg">
+                <div className="bg-white p-4 sm:p-6 rounded-2xl border-4 border-green-500 shadow-lg">
                   {qrDataUrl && (
                     <img
                       src={qrDataUrl}
                       alt="Scan to Verify"
-                      className="w-48 h-48 md:w-64 md:h-64"
+                      className="w-40 h-40 md:w-56 md:h-56 lg:w-64 lg:h-64"
                     />
                   )}
                 </div>
-                <div className="mt-4 text-center">
-                  <p className="text-xl font-bold text-gray-800">📱 SCAN TO VERIFY</p>
-                  <p className="text-gray-500 text-sm">Point your phone camera at the QR code</p>
+                <div className="mt-2 sm:mt-4 text-center">
+                  <p className="text-lg sm:text-xl font-bold text-gray-800">📱 SCAN TO VERIFY</p>
+                  <p className="text-gray-500 text-xs sm:text-sm">Point your phone camera at the QR code</p>
                 </div>
               </div>
 
               {/* Footer */}
-              <div className="text-center pt-6 border-t-2 border-gray-200">
-                <p className="text-gray-600">Documents Verified ✓ Agent Verified ✓</p>
+              <div className="text-center pt-4 sm:pt-6 border-t-2 border-gray-200 mt-auto">
+                <p className="text-gray-600 text-sm sm:text-base">Documents Verified ✓ Agent Verified ✓</p>
                 <p className="text-green-600 font-semibold mt-1">propertypass.in</p>
               </div>
             </div>
