@@ -5,7 +5,7 @@ import { useParams, useRouter } from 'next/navigation'
 import { Button } from '@/components/ui/button'
 import { Card, CardContent } from '@/components/ui/card'
 import { Badge } from '@/components/ui/badge'
-import { 
+import {
   Shield, CheckCircle2, Printer, ArrowLeft, QrCode,
   Download, MapPin, Building2
 } from 'lucide-react'
@@ -127,11 +127,10 @@ export default function PrintQRPage() {
           </div>
 
           {/* Printable Sticker */}
-          <div 
+          <div
             ref={printRef}
-            className="bg-white shadow-2xl rounded-lg overflow-hidden"
-            style={{ 
-              aspectRatio: '1/1.414', // A4 ratio
+            className="bg-white shadow-2xl rounded-lg overflow-hidden aspect-auto sm:aspect-[1/1.414] print:aspect-[1/1.414]"
+            style={{
               maxHeight: '297mm'
             }}
           >
@@ -147,9 +146,9 @@ export default function PrintQRPage() {
 
               {/* Verified Badge */}
               <div className="text-center mb-6">
-                <div className="inline-flex items-center gap-3 bg-green-100 px-8 py-4 rounded-2xl">
-                  <CheckCircle2 className="h-10 w-10 text-green-600" />
-                  <span className="text-3xl font-bold text-green-700">VERIFIED PROPERTY</span>
+                <div className="inline-flex items-center justify-center flex-wrap gap-2 sm:gap-3 bg-green-100 px-4 sm:px-8 py-3 sm:py-4 rounded-xl sm:rounded-2xl mx-auto max-w-full">
+                  <CheckCircle2 className="h-8 w-8 sm:h-10 sm:w-10 text-green-600 flex-shrink-0" />
+                  <span className="text-xl sm:text-3xl font-bold text-green-700 text-center">VERIFIED PROPERTY</span>
                 </div>
               </div>
 
@@ -171,9 +170,9 @@ export default function PrintQRPage() {
               <div className="flex-1 flex flex-col items-center justify-center">
                 <div className="bg-white p-6 rounded-2xl border-4 border-green-500 shadow-lg">
                   {qrDataUrl && (
-                    <img 
-                      src={qrDataUrl} 
-                      alt="Scan to Verify" 
+                    <img
+                      src={qrDataUrl}
+                      alt="Scan to Verify"
                       className="w-48 h-48 md:w-64 md:h-64"
                     />
                   )}
