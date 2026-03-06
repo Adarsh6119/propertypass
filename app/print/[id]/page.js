@@ -203,19 +203,43 @@ export default function PrintQRPage() {
       {/* Print Styles */}
       <style jsx global>{`
         @media print {
+          @page {
+            size: A4 portrait;
+            margin: 0;
+          }
           body {
             margin: 0;
             padding: 0;
+            -webkit-print-color-adjust: exact;
+            print-color-adjust: exact;
           }
           .no-print {
             display: none !important;
           }
           main {
             padding: 0 !important;
+            margin: 0 !important;
           }
           main > div {
             max-width: 100% !important;
           }
+          /* Force container to fit EXACTLY one page */
+          .bg-white.shadow-2xl {
+            box-shadow: none !important;
+            height: 100vh !important;
+            max-height: 100vh !important;
+            page-break-after: avoid;
+            page-break-before: avoid;
+            page-break-inside: avoid;
+            margin: 0 !important;
+            border-radius: 0 !important;
+          }
+          /* Adjust spacing for printing */
+          .p-4 { padding: 1rem !important; }
+          .p-8 { padding: 1.5rem !important; }
+          .mb-6 { margin-bottom: 1rem !important; }
+          .pb-6 { padding-bottom: 1rem !important; }
+          .pt-6 { padding-top: 1rem !important; }
         }
       `}</style>
     </div>
