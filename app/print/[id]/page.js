@@ -129,64 +129,64 @@ export default function PrintQRPage() {
           {/* Printable Sticker */}
           <div
             ref={printRef}
-            className="bg-white shadow-2xl rounded-lg overflow-hidden aspect-auto sm:aspect-[1/1.414] print:aspect-[1/1.414]"
+            className="bg-white shadow-2xl rounded-lg overflow-hidden aspect-auto sm:aspect-[1/1.414] print:w-[210mm] print:h-[297mm] print:aspect-auto"
             style={{
               maxHeight: '297mm'
             }}
           >
-            <div className="h-full flex flex-col p-4 sm:p-8">
+            <div className="h-full flex flex-col p-4 sm:p-8 print:p-[40px]">
               {/* Header */}
-              <div className="text-center border-b-4 border-green-500 pb-4 mb-4 sm:pb-6 sm:mb-6">
-                <div className="flex items-center justify-center gap-2 sm:gap-3 mb-1 sm:mb-2">
-                  <Shield className="h-8 w-8 sm:h-12 sm:w-12 text-green-600" />
-                  <span className="text-3xl sm:text-4xl font-bold text-gray-900">PropertyPass</span>
+              <div className="text-center border-b-4 print:border-b-[6px] border-green-500 pb-4 mb-4 sm:pb-6 sm:mb-6 print:pb-[30px] print:mb-[30px]">
+                <div className="flex items-center justify-center gap-2 sm:gap-3 print:gap-[16px] mb-1 sm:mb-2 print:mb-[16px]">
+                  <Shield className="h-8 w-8 sm:h-12 sm:w-12 print:h-[60px] print:w-[60px] text-green-600" />
+                  <span className="text-3xl sm:text-4xl print:text-[48px] font-bold text-gray-900 leading-none">PropertyPass</span>
                 </div>
-                <Badge className="bg-green-500 text-white text-base sm:text-lg px-4 py-1">VARANASI</Badge>
+                <Badge className="bg-green-500 text-white text-base sm:text-lg print:text-[24px] px-4 py-1 print:px-[24px] print:py-[8px]">VARANASI</Badge>
               </div>
 
               {/* Verified Badge */}
-              <div className="text-center mb-4 sm:mb-6">
-                <div className="inline-flex items-center justify-center flex-wrap gap-2 sm:gap-3 bg-green-100 px-4 sm:px-8 py-2 sm:py-4 rounded-xl sm:rounded-2xl mx-auto max-w-full">
-                  <CheckCircle2 className="h-6 w-6 sm:h-10 sm:w-10 text-green-600 flex-shrink-0" />
-                  <span className="text-xl sm:text-3xl font-bold text-green-700 text-center">VERIFIED PROPERTY</span>
+              <div className="text-center mb-4 sm:mb-6 print:mb-[40px]">
+                <div className="inline-flex items-center justify-center flex-wrap gap-2 sm:gap-3 print:gap-[16px] bg-green-100 px-4 sm:px-8 print:px-[40px] py-2 sm:py-4 print:py-[24px] rounded-xl sm:rounded-2xl print:rounded-[32px] mx-auto max-w-full">
+                  <CheckCircle2 className="h-6 w-6 sm:h-10 sm:w-10 print:h-[48px] print:w-[48px] text-green-600 flex-shrink-0" />
+                  <span className="text-xl sm:text-3xl print:text-[36px] font-bold text-green-700 text-center leading-tight">VERIFIED PROPERTY</span>
                 </div>
               </div>
 
               {/* Property Info */}
-              <div className="text-center mb-4 sm:mb-6">
-                <h2 className="text-xl sm:text-2xl font-bold text-gray-900 mb-1 sm:mb-2">{property.title}</h2>
-                <div className="flex items-center justify-center gap-2 text-gray-600">
-                  <MapPin className="h-4 w-4 sm:h-5 sm:w-5" />
-                  <span className="text-base sm:text-lg">{property.location}</span>
+              <div className="text-center mb-4 sm:mb-6 print:mb-[40px]">
+                <h2 className="text-xl sm:text-2xl print:text-[32px] font-bold text-gray-900 mb-1 sm:mb-2 print:mb-[16px]">{property.title}</h2>
+                <div className="flex items-center justify-center gap-2 text-gray-600 print:mb-[24px]">
+                  <MapPin className="h-4 w-4 sm:h-5 sm:w-5 print:h-[28px] print:w-[28px]" />
+                  <span className="text-base sm:text-lg print:text-[24px]">{property.location}</span>
                 </div>
-                <div className="mt-2 sm:mt-4">
-                  <span className="text-4xl sm:text-5xl lg:text-6xl font-black text-green-600 tracking-tight">
+                <div className="mt-2 sm:mt-4 print:mt-[32px]">
+                  <span className="text-4xl sm:text-5xl lg:text-6xl print:text-[72px] font-black text-green-600 tracking-tight leading-none">
                     {formatPrice(property.price)}
                   </span>
                 </div>
               </div>
 
               {/* QR Code */}
-              <div className="flex-1 flex flex-col items-center justify-center min-h-0">
-                <div className="bg-white p-3 sm:p-6 rounded-2xl border-4 border-green-500 shadow-lg">
+              <div className="flex-1 flex flex-col items-center justify-center min-h-0 print:min-h-auto">
+                <div className="bg-white p-3 sm:p-6 print:p-[24px] rounded-2xl print:rounded-[32px] border-4 print:border-[8px] border-green-500 shadow-lg mx-auto inline-block">
                   {qrDataUrl && (
                     <img
                       src={qrDataUrl}
                       alt="Scan to Verify"
-                      className="w-32 h-32 md:w-48 md:h-48 lg:w-64 lg:h-64 object-contain"
+                      className="w-32 h-32 md:w-48 md:h-48 lg:w-64 lg:h-64 print:w-[320px] print:h-[320px] object-contain mx-auto block"
                     />
                   )}
                 </div>
-                <div className="mt-2 sm:mt-4 text-center">
-                  <p className="text-lg sm:text-xl font-bold text-gray-800">📱 SCAN TO VERIFY</p>
-                  <p className="text-gray-500 text-xs sm:text-sm">Point your phone camera at the QR code</p>
+                <div className="mt-2 sm:mt-4 print:mt-[32px] text-center w-full">
+                  <p className="text-lg sm:text-xl print:text-[32px] font-bold text-gray-800 print:mb-[8px]">📱 SCAN TO VERIFY</p>
+                  <p className="text-gray-500 text-xs sm:text-sm print:text-[20px]">Point your phone camera at the QR code</p>
                 </div>
               </div>
 
               {/* Footer */}
-              <div className="text-center pt-4 sm:pt-6 border-t-2 border-gray-200 mt-auto">
-                <p className="text-gray-600 text-sm sm:text-base">Documents Verified ✓ Agent Verified ✓</p>
-                <p className="text-green-600 font-semibold mt-1">propertypass.in</p>
+              <div className="text-center pt-4 sm:pt-6 print:pt-[32px] border-t-2 print:border-t-[4px] border-gray-200 mt-auto print:mt-auto">
+                <p className="text-gray-600 text-sm sm:text-base print:text-[20px]">Documents Verified ✓ Agent Verified ✓</p>
+                <p className="text-green-600 font-semibold mt-1 print:text-[24px]">propertypass.in</p>
               </div>
             </div>
           </div>
@@ -208,10 +208,12 @@ export default function PrintQRPage() {
             margin: 0;
           }
           body {
-            margin: 0;
-            padding: 0;
+            margin: 0 !important;
+            padding: 0 !important;
             -webkit-print-color-adjust: exact;
             print-color-adjust: exact;
+            width: 210mm !important;
+            height: 297mm !important;
           }
           .no-print {
             display: none !important;
@@ -221,25 +223,21 @@ export default function PrintQRPage() {
             margin: 0 !important;
           }
           main > div {
-            max-width: 100% !important;
+            max-width: none !important;
+            width: 100% !important;
           }
           /* Force container to fit EXACTLY one page */
           .bg-white.shadow-2xl {
             box-shadow: none !important;
-            height: 100vh !important;
-            max-height: 100vh !important;
-            page-break-after: avoid;
-            page-break-before: avoid;
-            page-break-inside: avoid;
+            width: 210mm !important;
+            height: 297mm !important;
+            max-height: none !important;
+            page-break-after: avoid !important;
+            page-break-before: avoid !important;
+            page-break-inside: avoid !important;
             margin: 0 !important;
             border-radius: 0 !important;
           }
-          /* Adjust spacing for printing */
-          .p-4 { padding: 1rem !important; }
-          .p-8 { padding: 1.5rem !important; }
-          .mb-6 { margin-bottom: 1rem !important; }
-          .pb-6 { padding-bottom: 1rem !important; }
-          .pt-6 { padding-top: 1rem !important; }
         }
       `}</style>
     </div>
