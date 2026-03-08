@@ -156,13 +156,23 @@ export default function DashboardPage() {
         {/* Action Bar */}
         <div className="flex justify-between items-center mb-6">
           <h2 className="text-2xl font-bold text-gray-900">My Properties</h2>
-          <Button
-            className="bg-green-600 hover:bg-green-700"
-            onClick={() => router.push('/add-property')}
-          >
-            <Plus className="h-4 w-4 mr-2" />
-            Add Property
-          </Button>
+          <div className="flex gap-3">
+            <Button
+              variant="outline"
+              className="border-blue-200 text-blue-700 hover:bg-blue-50"
+              onClick={() => router.push('/dashboard/portfolio')}
+            >
+              <FileText className="h-4 w-4 mr-2" />
+              My Portfolio
+            </Button>
+            <Button
+              className="bg-green-600 hover:bg-green-700"
+              onClick={() => router.push('/add-property')}
+            >
+              <Plus className="h-4 w-4 mr-2" />
+              Add Property
+            </Button>
+          </div>
         </div>
 
         {/* Properties Grid */}
