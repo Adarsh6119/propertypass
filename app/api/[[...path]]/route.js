@@ -1206,6 +1206,129 @@ async function handleRoute(request, { params }) {
       }))
     }
 
+    // ═══════ PORTFOLIO ROUTES ═════════════════════════════════════════════════
+
+    // PUT /api/portfolio — Save / update agent portfolio
+    if (route === '/portfolio' && method === 'PUT') {
+      const user = await resolveUser(cookieStore, db)
+      if (!user) {
+        return handleCORS(NextResponse.json({ error: 'Unauthorized' }, { status: 401 }))
+      }
+
+      const {
+        firm_name, specialties, bio, whatsapp, office_address,
+        profile_photo, testimonials, happy_buyers, years_experience
+      } = await safeJson(request)
+
+      const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || 'http://localhost:3000'
+      const portfolioData = {
+        agent_id: user.id,
+        firm_name: firm_name || '',
+        specialties: specialties || '',
+        bio: bio || '',
+        whatsapp: whatsapp || user.phone || '',
+        office_address: office_address || '',
+        profile_photo: profile_photo || '',
+        testimonials: testimonials || [],
+        happy_buyers: parseInt(happy_buyers) || 0,
+        years_experience: parseInt(years_experience) || 0,
+        portfolio_url: `${baseUrl}/agent/${user.id}`,
+        updated_at: new Date(),
+      }
+
+      await db.collection('portfolios').updateOne(
+        { agent_id: user.id },
+        { $set: portfolioData, $setOnInsert: { created_at: new Date() } },
+        { upsert: true }
+      )
+
+      return handleCORS(NextResponse.json({
+        portfolio: portfolioData,
+        success: true,
+        message: 'Portfolio saved successfully',
+      }))
+    }
+
+    // GET /api/portfolio — Fetch current agent's portfolio
+    if (route === '/portfolio' && method === 'GET') {
+      const user = await resolveUser(cookieStore, db)
+      if (!user) {
+        return handleCORS(NextResponse.json({ error: 'Unauthorized' }, { status: 401 }))
+      }
+
+      const portfolio = await db.collection('portfolios').findOne({ agent_id: user.id })
+      if (portfolio) {
+        const { _id, ...cleaned } = portfolio
+        return handleCORS(NextResponse.json({ portfolio: cleaned }))
+      }
+
+      return handleCORS(NextResponse.json({ portfolio: null }))
+    }
+
+    // GET /api/portfolio/[slug] — Public portfolio page data
+    if (route.match(/^\/portfolio\/[^/]+$/) && method === 'GET') {
+      const slug = path[1]
+      const portfolio = await db.collection('portfolios').findOne({ agent_id: slug })
+
+      if (!portfolio) {
+        return handleCORS(NextResponse.json({ error: 'Portfolio not found' }, { status: 404 }))
+      }
+
+      const agent = await db.collection('users').findOne({ id: slug })
+      if (!agent) {
+        return handleCORS(NextResponse.json({ error: 'Agent not found' }, { status: 404 }))
+      }
+
+      const properties = await db.collection('properties')
+        .find({ agent_id: slug, verification_status: 'verified' })
+        .sort({ created_at: -1 })
+        .toArray()
+
+      const cleanedProperties = properties.map(({ _id, ...rest }) => rest)
+      const { _id: _pId, ...cleanedPortfolio } = portfolio
+      const { password_hash, _id: _aId, ...safeAgent } = agent
+
+      return handleCORS(NextResponse.json({
+        portfolio: cleanedPortfolio,
+        agent: {
+          name: safeAgent.name,
+          phone: safeAgent.phone,
+          email: safeAgent.email,
+          agency_name: safeAgent.agency_name,
+        },
+        properties: cleanedProperties,
+      }))
+    }
+
+    // POST /api/portfolio/leads — Callback request from public portfolio
+    if (route === '/portfolio/leads' && method === 'POST') {
+      const { name, phone, agent_id } = await safeJson(request)
+
+      if (!name || !phone || !agent_id) {
+        return handleCORS(NextResponse.json(
+          { error: 'Name, phone, and agent ID are required' },
+          { status: 400 }
+        ))
+      }
+
+      const lead = {
+        id: uuidv4(),
+        name,
+        phone,
+        agent_id,
+        source: 'portfolio',
+        status: 'new',
+        created_at: new Date(),
+      }
+
+      await db.collection('portfolio_leads').insertOne(lead)
+
+      return handleCORS(NextResponse.json({
+        success: true,
+        message: 'Callback request submitted successfully',
+      }))
+    }
+
     // ═══════ BLOG ROUTES ══════════════════════════════════════════════════════
 
     // GET /api/blog/posts (Public listing)
