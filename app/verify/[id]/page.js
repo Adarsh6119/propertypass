@@ -91,10 +91,10 @@ export default function VerifyPropertyPage() {
   const isVerified = property.verification_status === 'verified'
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-green-50 via-white to-green-50">
+    <div className="min-h-screen bg-gradient-to-br from-green-50 via-white to-green-50 flex flex-col pt-20">
       <Navbar />
 
-      <main className="container mx-auto px-4 py-6 max-w-lg">
+      <main className="flex-1 container mx-auto px-4 py-6 max-w-lg">
         {/* Verification Badge - Hero */}
         <div className="text-center mb-6">
           {isVerified ? (
