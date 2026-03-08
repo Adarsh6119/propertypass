@@ -5,8 +5,8 @@ import { useRouter } from 'next/navigation'
 import { Button } from '@/components/ui/button'
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card'
 import {
-    ArrowLeft, Save, Copy, ExternalLink, Plus, Trash2, User,
-    Building2, MapPin, Phone, MessageSquare, FileText, Star, Check
+    ArrowLeft, Save, Copy, ExternalLink, Plus, Trash2, User, Camera,
+    Building2, MapPin, Phone, MessageSquare, FileText, Star, Check, X
 } from 'lucide-react'
 import Navbar from '@/components/Navbar'
 import Footer from '@/components/Footer'
@@ -18,6 +18,7 @@ export default function PortfolioSettingsPage() {
     const [saving, setSaving] = useState(false)
     const [copied, setCopied] = useState(false)
     const [saveSuccess, setSaveSuccess] = useState(false)
+    const [photoUploading, setPhotoUploading] = useState(false)
 
     // Form state
     const [firmName, setFirmName] = useState('')
@@ -114,6 +115,27 @@ export default function PortfolioSettingsPage() {
         setTimeout(() => setCopied(false), 2000)
     }
 
+    const handlePhotoUpload = (e) => {
+        const file = e.target.files[0]
+        if (!file) return
+        if (file.size > 2 * 1024 * 1024) {
+            alert('Photo must be under 2MB')
+            return
+        }
+        setPhotoUploading(true)
+        const reader = new FileReader()
+        reader.onloadend = () => {
+            setProfilePhoto(reader.result)
+            setPhotoUploading(false)
+        }
+        reader.onerror = () => setPhotoUploading(false)
+        reader.readAsDataURL(file)
+    }
+
+    const removePhoto = () => {
+        setProfilePhoto('')
+    }
+
     const addTestimonial = () => {
         setTestimonials([...testimonials, { name: '', text: '' }])
     }
@@ -201,14 +223,38 @@ export default function PortfolioSettingsPage() {
                                     />
                                 </div>
                                 <div>
-                                    <label className="block text-sm font-medium text-gray-700 mb-1">Profile Photo URL</label>
-                                    <input
-                                        type="url"
-                                        value={profilePhoto}
-                                        onChange={(e) => setProfilePhoto(e.target.value)}
-                                        placeholder="https://example.com/your-photo.jpg"
-                                        className="w-full rounded-lg border border-gray-300 px-4 py-2.5 text-sm focus:border-green-500 focus:ring-1 focus:ring-green-500 outline-none"
-                                    />
+                                    <label className="block text-sm font-medium text-gray-700 mb-2">Profile Photo</label>
+                                    {profilePhoto ? (
+                                        <div className="flex items-center gap-4">
+                                            <div className="w-20 h-20 rounded-full overflow-hidden border-2 border-green-500 flex-shrink-0">
+                                                <img src={profilePhoto} alt="Profile" className="w-full h-full object-cover" />
+                                            </div>
+                                            <div className="space-y-2">
+                                                <p className="text-sm text-green-600 font-medium">✓ Photo uploaded</p>
+                                                <Button variant="outline" size="sm" onClick={removePhoto} className="text-red-600 border-red-200 hover:bg-red-50">
+                                                    <X className="h-3 w-3 mr-1" /> Remove
+                                                </Button>
+                                            </div>
+                                        </div>
+                                    ) : (
+                                        <label className="flex flex-col items-center justify-center w-full h-32 border-2 border-dashed border-gray-300 rounded-lg cursor-pointer hover:border-green-400 hover:bg-green-50 transition-colors">
+                                            {photoUploading ? (
+                                                <div className="animate-spin rounded-full h-8 w-8 border-b-2 border-green-600" />
+                                            ) : (
+                                                <>
+                                                    <Camera className="h-8 w-8 text-gray-400 mb-2" />
+                                                    <span className="text-sm text-gray-500">Click to upload photo</span>
+                                                    <span className="text-xs text-gray-400 mt-1">JPG, PNG — Max 2MB</span>
+                                                </>
+                                            )}
+                                            <input
+                                                type="file"
+                                                accept="image/jpeg,image/png,image/webp"
+                                                onChange={handlePhotoUpload}
+                                                className="hidden"
+                                            />
+                                        </label>
+                                    )}
                                 </div>
                             </CardContent>
                         </Card>
