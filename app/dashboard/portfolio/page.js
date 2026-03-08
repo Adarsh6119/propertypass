@@ -30,6 +30,7 @@ export default function PortfolioSettingsPage() {
     const [happyBuyers, setHappyBuyers] = useState('')
     const [yearsExperience, setYearsExperience] = useState('')
     const [testimonials, setTestimonials] = useState([{ name: '', text: '' }])
+    const [slug, setSlug] = useState('')
     const [portfolioUrl, setPortfolioUrl] = useState('')
 
     useEffect(() => {
@@ -59,6 +60,7 @@ export default function PortfolioSettingsPage() {
                     setHappyBuyers(p.happy_buyers?.toString() || '')
                     setYearsExperience(p.years_experience?.toString() || '')
                     setTestimonials(p.testimonials?.length ? p.testimonials : [{ name: '', text: '' }])
+                    setSlug(p.slug || '')
                     setPortfolioUrl(p.portfolio_url || '')
                 }
             }
@@ -93,6 +95,7 @@ export default function PortfolioSettingsPage() {
                     happy_buyers: happyBuyers,
                     years_experience: yearsExperience,
                     testimonials: testimonials.filter(t => t.name && t.text),
+                    slug: slug,
                 }),
             })
 
@@ -159,10 +162,10 @@ export default function PortfolioSettingsPage() {
     }
 
     return (
-        <div className="min-h-screen bg-gray-50">
+        <div className="min-h-screen bg-gray-50 flex flex-col pt-20">
             <Navbar />
 
-            <main className="container mx-auto px-4 py-8 pt-24">
+            <main className="flex-1 container mx-auto px-4 py-8">
                 {/* Back Button */}
                 <Button
                     variant="ghost"
@@ -191,6 +194,22 @@ export default function PortfolioSettingsPage() {
                                 <CardDescription>Your firm and professional information</CardDescription>
                             </CardHeader>
                             <CardContent className="space-y-4">
+                                <div>
+                                    <label className="block text-sm font-medium text-gray-700 mb-1">Portfolio Handle (URL Name)</label>
+                                    <div className="flex items-center">
+                                        <span className="bg-gray-100 border border-r-0 border-gray-300 rounded-l-lg px-3 py-2.5 text-sm text-gray-500">
+                                            /agent/
+                                        </span>
+                                        <input
+                                            type="text"
+                                            value={slug}
+                                            onChange={(e) => setSlug(e.target.value.toLowerCase().replace(/[^a-z0-9-]/g, '-'))}
+                                            placeholder="your-name"
+                                            className="flex-1 rounded-r-lg border border-gray-300 px-4 py-2.5 text-sm focus:border-green-500 focus:ring-1 focus:ring-green-500 outline-none"
+                                        />
+                                    </div>
+                                    <p className="text-xs text-gray-500 mt-1">Leave empty to use your ID. Only letters, numbers, and hyphens.</p>
+                                </div>
                                 <div>
                                     <label className="block text-sm font-medium text-gray-700 mb-1">Firm / Agency Name</label>
                                     <input

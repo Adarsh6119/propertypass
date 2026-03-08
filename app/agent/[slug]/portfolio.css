@@ -8,6 +8,7 @@
   min-height: 100vh;
   color: #1e293b;
   overflow-x: hidden;
+  overflow-y: auto;
   padding-bottom: 0;
 }
 

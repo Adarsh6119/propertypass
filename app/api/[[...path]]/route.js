@@ -1217,12 +1217,25 @@ async function handleRoute(request, { params }) {
 
       const {
         firm_name, specialties, bio, whatsapp, office_address,
-        profile_photo, testimonials, happy_buyers, years_experience
+        profile_photo, testimonials, happy_buyers, years_experience, slug
       } = await safeJson(request)
+
+      // Validate slug if provided
+      let finalSlug = slug?.toLowerCase().replace(/[^a-z0-9-]/g, '-') || ''
+      if (finalSlug) {
+        const existing = await db.collection('portfolios').findOne({
+          slug: finalSlug,
+          agent_id: { $ne: user.id }
+        })
+        if (existing) {
+          return handleCORS(NextResponse.json({ error: 'This handle is already taken' }, { status: 400 }))
+        }
+      }
 
       const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || 'http://localhost:3000'
       const portfolioData = {
         agent_id: user.id,
+        slug: finalSlug,
         firm_name: firm_name || '',
         specialties: specialties || '',
         bio: bio || '',
@@ -1232,7 +1245,7 @@ async function handleRoute(request, { params }) {
         testimonials: testimonials || [],
         happy_buyers: parseInt(happy_buyers) || 0,
         years_experience: parseInt(years_experience) || 0,
-        portfolio_url: `${baseUrl}/agent/${user.id}`,
+        portfolio_url: `${baseUrl}/agent/${finalSlug || user.id}`,
         updated_at: new Date(),
       }
 
@@ -1267,20 +1280,26 @@ async function handleRoute(request, { params }) {
 
     // GET /api/portfolio/[slug] — Public portfolio page data
     if (route.match(/^\/portfolio\/[^/]+$/) && method === 'GET') {
-      const slug = path[1]
-      const portfolio = await db.collection('portfolios').findOne({ agent_id: slug })
+      const slugOrId = path[1]
+
+      // Try find by slug first, then ID
+      let portfolio = await db.collection('portfolios').findOne({ slug: slugOrId })
+      if (!portfolio) {
+        portfolio = await db.collection('portfolios').findOne({ agent_id: slugOrId })
+      }
 
       if (!portfolio) {
         return handleCORS(NextResponse.json({ error: 'Portfolio not found' }, { status: 404 }))
       }
 
-      const agent = await db.collection('users').findOne({ id: slug })
+      const agentId = portfolio.agent_id
+      const agent = await db.collection('users').findOne({ id: agentId })
       if (!agent) {
         return handleCORS(NextResponse.json({ error: 'Agent not found' }, { status: 404 }))
       }
 
       const properties = await db.collection('properties')
-        .find({ agent_id: slug, verification_status: 'verified' })
+        .find({ agent_id: agentId, verification_status: 'verified' })
         .sort({ created_at: -1 })
         .toArray()
 
