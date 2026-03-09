@@ -1,5 +1,5 @@
 export const vdaLocalities = {
-    "pindra": {
+    pindra: {
         slug: "pindra",
         name: "Pindra",
         tagline: "Varanasi's Fastest Growing High-ROI Zone",
@@ -18,14 +18,46 @@ export const vdaLocalities = {
             verifiedCount: "5,000+"
         },
         landmarks: [
-            { name: "VNS Int. Airport", time: "05 Min", icon: "Plane" },
-            { name: "Babatpur Station", time: "08 Min", icon: "Train" },
-            { name: "NH-31 Highway", time: "02 Min", icon: "Milestone" },
-            { name: "Ring Road Ph-2", time: "12 Min", icon: "Car" },
-            { name: "VNS Cantt Station", time: "25 Min", icon: "Building" },
-            { name: "Local Market", time: "05 Min", icon: "ShoppingCart" },
-            { name: "Proposed IT Park", time: "10 Min", icon: "Monitor" },
-            { name: "Luxury Hotels", time: "06 Min", icon: "Hotel" }
+            {
+                name: "VNS Int. Airport",
+                time: "05 Min",
+                icon: "Plane"
+            },
+            {
+                name: "Babatpur Station",
+                time: "08 Min",
+                icon: "Train"
+            },
+            {
+                name: "NH-31 Highway",
+                time: "02 Min",
+                icon: "Milestone"
+            },
+            {
+                name: "Ring Road Ph-2",
+                time: "12 Min",
+                icon: "Car"
+            },
+            {
+                name: "VNS Cantt Station",
+                time: "25 Min",
+                icon: "Building"
+            },
+            {
+                name: "Local Market",
+                time: "05 Min",
+                icon: "ShoppingCart"
+            },
+            {
+                name: "Proposed IT Park",
+                time: "10 Min",
+                icon: "Monitor"
+            },
+            {
+                name: "Luxury Hotels",
+                time: "06 Min",
+                icon: "Hotel"
+            }
         ],
         listingsCount: 42,
         newTownships: 5,
@@ -72,16 +104,42 @@ export const vdaLocalities = {
                 "High Rental Demand for Airport Staff"
             ],
             stats: [
-                { value: "40%", label: "Past 2Y Growth", color: "text-green-500" },
-                { value: "12K+", label: "Active Investors" },
-                { value: "100%", label: "VDA Assurance" },
-                { value: "2026", label: "Best Time to Buy", highlight: true }
+                {
+                    value: "40%",
+                    label: "Past 2Y Growth",
+                    color: "text-green-500"
+                },
+                {
+                    value: "12K+",
+                    label: "Active Investors"
+                },
+                {
+                    value: "100%",
+                    label: "VDA Assurance"
+                },
+                {
+                    value: "2026",
+                    label: "Best Time to Buy",
+                    highlight: true
+                }
             ]
         },
         lifeInLocality: [
-            { title: "Education Hub", desc: "Top schools like Seth M.R. Jaipuria and various degree colleges are within 10-15 minutes drive.", icon: "Building" },
-            { title: "Healthcare", desc: "Quality medical facilities and multi-specialty clinics are available in the Babatpur-Pindra corridor.", icon: "Hotel" },
-            { title: "Shopping & Dining", desc: "From local organic markets to modern diners near the airport, Pindra offers a balanced lifestyle.", icon: "ShoppingCart" }
+            {
+                title: "Education Hub",
+                desc: "Top schools like Seth M.R. Jaipuria and various degree colleges are within 10-15 minutes drive.",
+                icon: "Building"
+            },
+            {
+                title: "Healthcare",
+                desc: "Quality medical facilities and multi-specialty clinics are available in the Babatpur-Pindra corridor.",
+                icon: "Hotel"
+            },
+            {
+                title: "Shopping & Dining",
+                desc: "From local organic markets to modern diners near the airport, Pindra offers a balanced lifestyle.",
+                icon: "ShoppingCart"
+            }
         ],
         seoContent: {
             title: "Invest in VDA Approved Plots in Pindra: The Future of Varanasi",
@@ -90,7 +148,7 @@ export const vdaLocalities = {
             quote: "Pindra is expected to see a 400% appreciation in land value by 2030."
         }
     },
-    "shivpur": {
+    shivpur: {
         slug: "shivpur",
         name: "Shivpur",
         tagline: "Varanasi's Premium Residential Urban Center",
@@ -109,14 +167,46 @@ export const vdaLocalities = {
             verifiedCount: "3,800+"
         },
         landmarks: [
-            { name: "VNS Cantt Station", time: "10 Min", icon: "Train" },
-            { name: "Kutchery Court", time: "05 Min", icon: "Building" },
-            { name: "Ring Road Exit", time: "08 Min", icon: "Milestone" },
-            { name: "JP Mehta School", time: "02 Min", icon: "Building" },
-            { name: "Babatpur Airport", time: "15 Min", icon: "Plane" },
-            { name: "Panchkosi Road", time: "04 Min", icon: "Car" },
-            { name: "Modern Schools", time: "05 Min", icon: "Building" },
-            { name: "Global Hospitals", time: "06 Min", icon: "Hotel" }
+            {
+                name: "VNS Cantt Station",
+                time: "10 Min",
+                icon: "Train"
+            },
+            {
+                name: "Kutchery Court",
+                time: "05 Min",
+                icon: "Building"
+            },
+            {
+                name: "Ring Road Exit",
+                time: "08 Min",
+                icon: "Milestone"
+            },
+            {
+                name: "JP Mehta School",
+                time: "02 Min",
+                icon: "Building"
+            },
+            {
+                name: "Babatpur Airport",
+                time: "15 Min",
+                icon: "Plane"
+            },
+            {
+                name: "Panchkosi Road",
+                time: "04 Min",
+                icon: "Car"
+            },
+            {
+                name: "Modern Schools",
+                time: "05 Min",
+                icon: "Building"
+            },
+            {
+                name: "Global Hospitals",
+                time: "06 Min",
+                icon: "Hotel"
+            }
         ],
         listingsCount: 28,
         newTownships: 3,
@@ -153,16 +243,42 @@ export const vdaLocalities = {
                 "High Rental Yield for Government Employees"
             ],
             stats: [
-                { value: "25%", label: "Past 2Y Growth", color: "text-green-500" },
-                { value: "8K+", label: "Family Residents" },
-                { value: "95%", label: "Occupancy Rate" },
-                { value: "High", label: "Rental Yield", highlight: true }
+                {
+                    value: "25%",
+                    label: "Past 2Y Growth",
+                    color: "text-green-500"
+                },
+                {
+                    value: "8K+",
+                    label: "Family Residents"
+                },
+                {
+                    value: "95%",
+                    label: "Occupancy Rate"
+                },
+                {
+                    value: "High",
+                    label: "Rental Yield",
+                    highlight: true
+                }
             ]
         },
         lifeInLocality: [
-            { title: "Commercial Hub", desc: "Close to Kutchery and Major Banks, Shivpur is the administrative heart of Varanasi.", icon: "Building" },
-            { title: "Lifestyle", desc: "Equipped with top-tier restaurants, parks, and gated communities for modern living.", icon: "Car" },
-            { title: "Convenience", desc: "Everything from premium schools to super-specialty hospitals is within a 2-3km radius.", icon: "Hotel" }
+            {
+                title: "Commercial Hub",
+                desc: "Close to Kutchery and Major Banks, Shivpur is the administrative heart of Varanasi.",
+                icon: "Building"
+            },
+            {
+                title: "Lifestyle",
+                desc: "Equipped with top-tier restaurants, parks, and gated communities for modern living.",
+                icon: "Car"
+            },
+            {
+                title: "Convenience",
+                desc: "Everything from premium schools to super-specialty hospitals is within a 2-3km radius.",
+                icon: "Hotel"
+            }
         ],
         seoContent: {
             title: "VDA Approved Properties in Shivpur: Urban Living at its Best",
@@ -171,7 +287,7 @@ export const vdaLocalities = {
             quote: "Shivpur remains the safest bet for end-users looking for immediate possession."
         }
     },
-    "babatpur": {
+    babatpur: {
         slug: "babatpur",
         name: "Babatpur",
         tagline: "Varanasi's Gateway to Global Investment",
@@ -190,14 +306,46 @@ export const vdaLocalities = {
             verifiedCount: "2,400+"
         },
         landmarks: [
-            { name: "VNS Int. Airport", time: "02 Min", icon: "Plane" },
-            { name: "Babatpur Junction", time: "04 Min", icon: "Train" },
-            { name: "NH-31 Highway", time: "01 Min", icon: "Milestone" },
-            { name: "Proposed Logistics Park", time: "05 Min", icon: "Monitor" },
-            { name: "Five Star Hotels", time: "03 Min", icon: "Hotel" },
-            { name: "Airport Road", time: "01 Min", icon: "Car" },
-            { name: "New IT Hub", time: "08 Min", icon: "Monitor" },
-            { name: "Local Market", time: "05 Min", icon: "ShoppingCart" }
+            {
+                name: "VNS Int. Airport",
+                time: "02 Min",
+                icon: "Plane"
+            },
+            {
+                name: "Babatpur Junction",
+                time: "04 Min",
+                icon: "Train"
+            },
+            {
+                name: "NH-31 Highway",
+                time: "01 Min",
+                icon: "Milestone"
+            },
+            {
+                name: "Proposed Logistics Park",
+                time: "05 Min",
+                icon: "Monitor"
+            },
+            {
+                name: "Five Star Hotels",
+                time: "03 Min",
+                icon: "Hotel"
+            },
+            {
+                name: "Airport Road",
+                time: "01 Min",
+                icon: "Car"
+            },
+            {
+                name: "New IT Hub",
+                time: "08 Min",
+                icon: "Monitor"
+            },
+            {
+                name: "Local Market",
+                time: "05 Min",
+                icon: "ShoppingCart"
+            }
         ],
         listingsCount: 15,
         newTownships: 2,
@@ -224,16 +372,42 @@ export const vdaLocalities = {
                 "Upcoming Metro Connectivity Phase"
             ],
             stats: [
-                { value: "45%", label: "Past 2Y Growth", color: "text-green-500" },
-                { value: "5K+", label: "Investors Scanned" },
-                { value: "A+", label: "ROI Grade" },
-                { value: "Now", label: "Early Bird Period", highlight: true }
+                {
+                    value: "45%",
+                    label: "Past 2Y Growth",
+                    color: "text-green-500"
+                },
+                {
+                    value: "5K+",
+                    label: "Investors Scanned"
+                },
+                {
+                    value: "A+",
+                    label: "ROI Grade"
+                },
+                {
+                    value: "Now",
+                    label: "Early Bird Period",
+                    highlight: true
+                }
             ]
         },
         lifeInLocality: [
-            { title: "Transport Hub", desc: "Best connected area with Air, Rail, and National Highway intersection.", icon: "Plane" },
-            { title: "Growth", desc: "Surrounded by upcoming multi-national hotels and corporate transit offices.", icon: "Hotel" },
-            { title: "Nature", desc: "Planned green belts around the airport ensure long-term sustainability and clean air.", icon: "Zap" }
+            {
+                title: "Transport Hub",
+                desc: "Best connected area with Air, Rail, and National Highway intersection.",
+                icon: "Plane"
+            },
+            {
+                title: "Growth",
+                desc: "Surrounded by upcoming multi-national hotels and corporate transit offices.",
+                icon: "Hotel"
+            },
+            {
+                title: "Nature",
+                desc: "Planned green belts around the airport ensure long-term sustainability and clean air.",
+                icon: "Zap"
+            }
         ],
         seoContent: {
             title: "Invest in VDA Approved Plots near Babatpur Airport",
@@ -242,7 +416,7 @@ export const vdaLocalities = {
             quote: "Babatpur is for the investor who wants to capitalize on the next 10 years of Varanasi's growth."
         }
     },
-    "sarnath": {
+    sarnath: {
         slug: "sarnath",
         name: "Sarnath",
         tagline: "Spiritual Legacy meets Modern Living",
@@ -261,10 +435,26 @@ export const vdaLocalities = {
             verifiedCount: "1,200+"
         },
         landmarks: [
-            { name: "Sarnath Temple", time: "02 Min", icon: "Hotel" },
-            { name: "Sarnath Station", time: "05 Min", icon: "Train" },
-            { name: "Deer Park", time: "04 Min", icon: "Zap" },
-            { name: "Ghazipur Highway", time: "10 Min", icon: "Milestone" }
+            {
+                name: "Sarnath Temple",
+                time: "02 Min",
+                icon: "Hotel"
+            },
+            {
+                name: "Sarnath Station",
+                time: "05 Min",
+                icon: "Train"
+            },
+            {
+                name: "Deer Park",
+                time: "04 Min",
+                icon: "Zap"
+            },
+            {
+                name: "Ghazipur Highway",
+                time: "10 Min",
+                icon: "Milestone"
+            }
         ],
         listingsCount: 18,
         newTownships: 1,
@@ -284,16 +474,38 @@ export const vdaLocalities = {
             tag: "Heritage Insights 2026",
             title: "Sarnath: The Global Tourist Hub",
             description: "Investing in Sarnath means owning a piece of history. With the new Buddha Circuit development, it's becoming a hotspot for luxury boutique stays.",
-            points: ["World-class Tourism Infrastructure", "Proximity to Upcoming Cultural Center", "Quiet, Green, and Serene Environment"],
+            points: [
+                "World-class Tourism Infrastructure",
+                "Proximity to Upcoming Cultural Center",
+                "Quiet, Green, and Serene Environment"
+            ],
             stats: [
-                { value: "15%", label: "Past 2Y Growth" },
-                { value: "500+", label: "Daily New Queries" },
-                { value: "Global", label: "Demand Level", highlight: true }
+                {
+                    value: "15%",
+                    label: "Past 2Y Growth"
+                },
+                {
+                    value: "500+",
+                    label: "Daily New Queries"
+                },
+                {
+                    value: "Global",
+                    label: "Demand Level",
+                    highlight: true
+                }
             ]
         },
         lifeInLocality: [
-            { title: "Peaceful Living", desc: "Noisy city bustle doesn't reach Sarnath. It's the greenest part of Varanasi.", icon: "Zap" },
-            { title: "Tourism", desc: "High demand for Airbnbs and guest houses due to international pilgrim footfall.", icon: "Hotel" }
+            {
+                title: "Peaceful Living",
+                desc: "Noisy city bustle doesn't reach Sarnath. It's the greenest part of Varanasi.",
+                icon: "Zap"
+            },
+            {
+                title: "Tourism",
+                desc: "High demand for Airbnbs and guest houses due to international pilgrim footfall.",
+                icon: "Hotel"
+            }
         ],
         seoContent: {
             title: "VDA Approved Plots in Sarnath: A Peaceful Investment",
@@ -308,12 +520,34 @@ export const vdaLocalities = {
         tagline: "The Lifeline of New Varanasi",
         heroSubtitle: "High-Growth Plots along the",
         airportDistance: "20 Minutes",
-        roiStats: { approvals: "520+", growth: "30%", year: "2026" },
-        demandMeter: { demand: 9.8, infra: 95, signal: "STRONG BUY", confidence: "Highest ROI in City", verifiedCount: "8,500+" },
+        roiStats: {
+            approvals: "520+",
+            growth: "30%",
+            year: "2026"
+        },
+        demandMeter: {
+            demand: 9.8,
+            infra: 95,
+            signal: "STRONG BUY",
+            confidence: "Highest ROI in City",
+            verifiedCount: "8,500+"
+        },
         landmarks: [
-            { name: "Babatpur Exit", time: "15 Min", icon: "Car" },
-            { name: "Sigra Link", time: "12 Min", icon: "Milestone" },
-            { name: "NH-2 Junction", time: "10 Min", icon: "Milestone" }
+            {
+                name: "Babatpur Exit",
+                time: "15 Min",
+                icon: "Car"
+            },
+            {
+                name: "Sigra Link",
+                time: "12 Min",
+                icon: "Milestone"
+            },
+            {
+                name: "NH-2 Junction",
+                time: "10 Min",
+                icon: "Milestone"
+            }
         ],
         listingsCount: 35,
         newTownships: 8,
@@ -322,23 +556,67 @@ export const vdaLocalities = {
             tag: "Commercial Outlook 2026",
             title: "Ring Road: The Industrial Backbone",
             description: "Every major township project is now targeting the Ring Road corridor. This is where the new Varanasi is being built.",
-            points: ["Fastest commute to any part of the city", "Hub for upcoming Shopping Malls", "Massive Appreciation Potential"],
-            stats: [{ value: "60%", label: "Past 3Y Growth", color: "text-green-500" }, { value: "Now", label: "Prime Entry Time", highlight: true }]
+            points: [
+                "Fastest commute to any part of the city",
+                "Hub for upcoming Shopping Malls",
+                "Massive Appreciation Potential"
+            ],
+            stats: [
+                {
+                    value: "60%",
+                    label: "Past 3Y Growth",
+                    color: "text-green-500"
+                },
+                {
+                    value: "Now",
+                    label: "Prime Entry Time",
+                    highlight: true
+                }
+            ]
         },
-        lifeInLocality: [{ title: "Super Connectivity", desc: "Travel from one end of Varanasi to the other in under 30 minutes.", icon: "Car" }],
-        seoContent: { title: "VDA Approved Properties on Ring Road, Varanasi", p1: "The Ring Road has completely changed the real estate map of Varanasi.", growthInsight: "Connectivity is the new currency.", quote: "Buy on Ring Road if you want to double your money in 3 years." }
+        lifeInLocality: [
+            {
+                title: "Super Connectivity",
+                desc: "Travel from one end of Varanasi to the other in under 30 minutes.",
+                icon: "Car"
+            }
+        ],
+        seoContent: {
+            title: "VDA Approved Properties on Ring Road, Varanasi",
+            p1: "The Ring Road has completely changed the real estate map of Varanasi.",
+            growthInsight: "Connectivity is the new currency.",
+            quote: "Buy on Ring Road if you want to double your money in 3 years."
+        }
     },
-    "mughalsarai": {
+    mughalsarai: {
         slug: "mughalsarai",
         name: "Mughalsarai",
         tagline: "The Connectivity Gateway to Eastern India",
         heroSubtitle: "Verified VDA Layouts in",
         airportDistance: "50 Minutes",
-        roiStats: { approvals: "110+", growth: "15%", year: "2026" },
-        demandMeter: { demand: 7.9, infra: 70, signal: "BUY SIGNAL", confidence: "Rising Suburb", verifiedCount: "1,500+" },
+        roiStats: {
+            approvals: "110+",
+            growth: "15%",
+            year: "2026"
+        },
+        demandMeter: {
+            demand: 7.9,
+            infra: 70,
+            signal: "BUY SIGNAL",
+            confidence: "Rising Suburb",
+            verifiedCount: "1,500+"
+        },
         landmarks: [
-            { name: "Pt. Deen Dayal Upadhyaya Station", time: "05 Min", icon: "Train" },
-            { name: "Ganga Bridge", time: "15 Min", icon: "Zap" }
+            {
+                name: "Pt. Deen Dayal Upadhyaya Station",
+                time: "05 Min",
+                icon: "Train"
+            },
+            {
+                name: "Ganga Bridge",
+                time: "15 Min",
+                icon: "Zap"
+            }
         ],
         listingsCount: 12,
         newTownships: 2,
@@ -347,10 +625,34 @@ export const vdaLocalities = {
             tag: "Transport Hub 2026",
             title: "Mughalsarai: The Mega Rail Hub",
             description: "With the new bridge and industrial corridor, Mughalsarai is becoming a major residential choice for professionals working in Varanasi.",
-            points: ["Cheaper entry point than core city", "High potential for industrial workers housing", "Direct connectivity to 4 States"],
-            stats: [{ value: "20%", label: "Past 2Y Growth" }, { value: "B+", label: "Stability Grade" }]
+            points: [
+                "Cheaper entry point than core city",
+                "High potential for industrial workers housing",
+                "Direct connectivity to 4 States"
+            ],
+            stats: [
+                {
+                    value: "20%",
+                    label: "Past 2Y Growth"
+                },
+                {
+                    value: "B+",
+                    label: "Stability Grade"
+                }
+            ]
         },
-        lifeInLocality: [{ title: "Rail Connectivity", desc: "Direct access to one of Asia's largest railway junctions.", icon: "Train" }],
-        seoContent: { title: "VDA Approved Plots in Mughalsarai (Chandauli)", p1: "Mughalsarai is the silent performer of the Varanasi region.", growthInsight: "Infrastructure expansion is bridging the gap with main Varanasi.", quote: "The smart money is moving to the outskirts." }
+        lifeInLocality: [
+            {
+                title: "Rail Connectivity",
+                desc: "Direct access to one of Asia's largest railway junctions.",
+                icon: "Train"
+            }
+        ],
+        seoContent: {
+            title: "VDA Approved Plots in Mughalsarai (Chandauli)",
+            p1: "Mughalsarai is the silent performer of the Varanasi region.",
+            growthInsight: "Infrastructure expansion is bridging the gap with main Varanasi.",
+            quote: "The smart money is moving to the outskirts."
+        }
     }
 };
