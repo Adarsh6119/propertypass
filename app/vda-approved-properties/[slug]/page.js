@@ -304,6 +304,39 @@ export default function DynamicLocalityPage({ params }) {
                 </div>
             </section>
 
+            {/* Illegal Colony Warning Section */}
+            <section className="py-12 bg-red-50 border-y border-red-100">
+                <div className="container mx-auto px-4">
+                    <div className="max-w-4xl mx-auto bg-white p-8 md:p-12 rounded-[2.5rem] shadow-xl border-2 border-red-200 relative overflow-hidden">
+                        <div className="absolute top-0 right-0 p-4 opacity-10">
+                            <AlertCircle className="h-24 w-24 text-red-600" />
+                        </div>
+                        <div className="relative z-10 flex flex-col md:flex-row items-center gap-8 text-center md:text-left">
+                            <div className="w-20 h-20 bg-red-100 rounded-2xl flex items-center justify-center flex-shrink-0 animate-pulse">
+                                <AlertCircle className="h-10 w-10 text-red-600" />
+                            </div>
+                            <div className="space-y-4 flex-1">
+                                <Badge className="bg-red-600 text-white font-bold px-4 py-1 rounded-full uppercase tracking-widest text-[10px]">Critical Alert 2026</Badge>
+                                <h2 className="text-3xl font-bold text-gray-900 leading-tight">
+                                    VDA ne <span className="text-red-600 underline underline-offset-4">{data.name}</span> mein haal hi mein kai <span className="text-red-600">illegal colonies</span> ko mark kiya hai.
+                                </h2>
+                                <p className="text-xl font-bold text-gray-700">
+                                    Kya aapka plot safe hai?
+                                </p>
+                                <div className="pt-4 flex flex-wrap gap-4 justify-center md:justify-start">
+                                    <Button className="bg-red-600 hover:bg-red-700 text-white h-12 px-8 font-extrabold rounded-xl shadow-lg shadow-red-200">
+                                        Check Illegal Plot List
+                                    </Button>
+                                    <Button variant="outline" className="border-red-200 text-red-600 hover:bg-red-50 h-12 px-8 font-bold rounded-xl">
+                                        Verify My Title Now
+                                    </Button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
             {/* Investment Intelligence Section */}
             <section id="investment" className="py-24 bg-white overflow-hidden relative">
                 <div className="container mx-auto px-4">

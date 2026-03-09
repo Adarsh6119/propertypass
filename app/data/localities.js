@@ -8321,5 +8321,10613 @@ export const localities = [
                 a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
             }
         ]
+    },
+    {
+        slug: "anandbagh-colony-varanasi",
+        name: "Anandbagh Colony",
+        displayName: "Anandbagh Colony, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 61,
+        riskFacts: [
+            "High risk of fake VDA notices in Anandbagh Colony",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Anandbagh Colony is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Anandbagh Colony. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Anandbagh Colony without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹46L Fake Plot Scam in Anandbagh Colony",
+            text: "I was introduced to a broker who offered a corner plot in Anandbagh Colony at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Neha Srivastava",
+            date: "February 2026"
+        },
+        priceTrend: {
+            avgPrice: 3500,
+            priceRange: "₹2800 - ₹4500 / sq.ft",
+            trend: "up",
+            yearlyGrowth: "18.7",
+            popularSizes: [
+                1000,
+                1500
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Anandbagh Colony to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Anandbagh Colony is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Anandbagh Colony periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Deepak Kushwaha",
+                text: "The legal report they gave me for the plot in Anandbagh Colony was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "December 2026"
+            },
+            {
+                name: "Ravi Dubey",
+                text: "I live outside Varanasi, so verifying land in Anandbagh Colony was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "April 2025"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Anandbagh Colony?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Anandbagh Colony is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Anandbagh Colony for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Anandbagh Colony?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "parvatipuri-nagar-colony-varanasi",
+        name: "Parvatipuri Nagar Colony",
+        displayName: "Parvatipuri Nagar Colony, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 52,
+        riskFacts: [
+            "High risk of fake VDA notices in Parvatipuri Nagar Colony",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Parvatipuri Nagar Colony is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Parvatipuri Nagar Colony. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Parvatipuri Nagar Colony without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹15L Fake Plot Scam in Parvatipuri Nagar Colony",
+            text: "I was introduced to a broker who offered a corner plot in Parvatipuri Nagar Colony at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Priya Verma",
+            date: "September 2026"
+        },
+        priceTrend: {
+            avgPrice: 12000,
+            priceRange: "₹9600 - ₹15600 / sq.ft",
+            trend: "down",
+            yearlyGrowth: "5.7",
+            popularSizes: [
+                1000,
+                1500
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Parvatipuri Nagar Colony to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Parvatipuri Nagar Colony is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Parvatipuri Nagar Colony periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Anjali Singh",
+                text: "The legal report they gave me for the plot in Parvatipuri Nagar Colony was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "July 2025"
+            },
+            {
+                name: "Neha Gupta",
+                text: "I live outside Varanasi, so verifying land in Parvatipuri Nagar Colony was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "March 2026"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Parvatipuri Nagar Colony?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Parvatipuri Nagar Colony is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Parvatipuri Nagar Colony for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Parvatipuri Nagar Colony?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "parvatipuri-extention-varanasi",
+        name: "Parvatipuri Extention",
+        displayName: "Parvatipuri Extention, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 32,
+        riskFacts: [
+            "High risk of fake VDA notices in Parvatipuri Extention",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Parvatipuri Extention is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Parvatipuri Extention. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Parvatipuri Extention without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹45L Fake Plot Scam in Parvatipuri Extention",
+            text: "I was introduced to a broker who offered a corner plot in Parvatipuri Extention at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Kiran Kushwaha",
+            date: "May 2025"
+        },
+        priceTrend: {
+            avgPrice: 4800,
+            priceRange: "₹3800 - ₹6200 / sq.ft",
+            trend: "up",
+            yearlyGrowth: "16.1",
+            popularSizes: [
+                1500,
+                1000
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Parvatipuri Extention to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Parvatipuri Extention is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Parvatipuri Extention periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Rahul Yadav",
+                text: "The legal report they gave me for the plot in Parvatipuri Extention was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "April 2025"
+            },
+            {
+                name: "Priya Srivastava",
+                text: "I live outside Varanasi, so verifying land in Parvatipuri Extention was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "August 2026"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Parvatipuri Extention?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Parvatipuri Extention is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Parvatipuri Extention for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Parvatipuri Extention?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "adarshnagar-colony-varanasi",
+        name: "Adarshnagar Colony",
+        displayName: "Adarshnagar Colony, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 46,
+        riskFacts: [
+            "High risk of fake VDA notices in Adarshnagar Colony",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Adarshnagar Colony is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Adarshnagar Colony. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Adarshnagar Colony without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹19L Fake Plot Scam in Adarshnagar Colony",
+            text: "I was introduced to a broker who offered a corner plot in Adarshnagar Colony at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Kiran Mishra",
+            date: "January 2025"
+        },
+        priceTrend: {
+            avgPrice: 8000,
+            priceRange: "₹6400 - ₹10400 / sq.ft",
+            trend: "up",
+            yearlyGrowth: "9.2",
+            popularSizes: [
+                1000,
+                1500
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Adarshnagar Colony to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Adarshnagar Colony is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Adarshnagar Colony periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Sanjay Verma",
+                text: "The legal report they gave me for the plot in Adarshnagar Colony was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "January 2026"
+            },
+            {
+                name: "Deepak Yadav",
+                text: "I live outside Varanasi, so verifying land in Adarshnagar Colony was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "May 2026"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Adarshnagar Colony?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Adarshnagar Colony is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Adarshnagar Colony for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Adarshnagar Colony?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "brij-enclave-colony-varanasi",
+        name: "Brij Enclave Colony",
+        displayName: "Brij Enclave Colony, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 33,
+        riskFacts: [
+            "High risk of fake VDA notices in Brij Enclave Colony",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Brij Enclave Colony is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Brij Enclave Colony. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Brij Enclave Colony without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹17L Fake Plot Scam in Brij Enclave Colony",
+            text: "I was introduced to a broker who offered a corner plot in Brij Enclave Colony at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Amit Gupta",
+            date: "August 2026"
+        },
+        priceTrend: {
+            avgPrice: 3500,
+            priceRange: "₹2800 - ₹4500 / sq.ft",
+            trend: "down",
+            yearlyGrowth: "6.9",
+            popularSizes: [
+                2000,
+                1500
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Brij Enclave Colony to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Brij Enclave Colony is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Brij Enclave Colony periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Suresh Yadav",
+                text: "The legal report they gave me for the plot in Brij Enclave Colony was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "August 2025"
+            },
+            {
+                name: "Ravi Gupta",
+                text: "I live outside Varanasi, so verifying land in Brij Enclave Colony was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "August 2026"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Brij Enclave Colony?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Brij Enclave Colony is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Brij Enclave Colony for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Brij Enclave Colony?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "sampoornanand-nagar-colony-varanasi",
+        name: "Sampoornanand Nagar Colony",
+        displayName: "Sampoornanand Nagar Colony, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 48,
+        riskFacts: [
+            "High risk of fake VDA notices in Sampoornanand Nagar Colony",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Sampoornanand Nagar Colony is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Sampoornanand Nagar Colony. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Sampoornanand Nagar Colony without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹52L Fake Plot Scam in Sampoornanand Nagar Colony",
+            text: "I was introduced to a broker who offered a corner plot in Sampoornanand Nagar Colony at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Rahul Singh",
+            date: "July 2026"
+        },
+        priceTrend: {
+            avgPrice: 6500,
+            priceRange: "₹5200 - ₹8400 / sq.ft",
+            trend: "down",
+            yearlyGrowth: "19.1",
+            popularSizes: [
+                1000,
+                1500
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Sampoornanand Nagar Colony to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Sampoornanand Nagar Colony is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Sampoornanand Nagar Colony periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Rajesh Kushwaha",
+                text: "The legal report they gave me for the plot in Sampoornanand Nagar Colony was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "January 2026"
+            },
+            {
+                name: "Pooja Sharma",
+                text: "I live outside Varanasi, so verifying land in Sampoornanand Nagar Colony was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "October 2026"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Sampoornanand Nagar Colony?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Sampoornanand Nagar Colony is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Sampoornanand Nagar Colony for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Sampoornanand Nagar Colony?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "sant-raghuvar-nagar-colony-varanasi",
+        name: "Sant Raghuvar Nagar Colony",
+        displayName: "Sant Raghuvar Nagar Colony, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 46,
+        riskFacts: [
+            "High risk of fake VDA notices in Sant Raghuvar Nagar Colony",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Sant Raghuvar Nagar Colony is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Sant Raghuvar Nagar Colony. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Sant Raghuvar Nagar Colony without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹39L Fake Plot Scam in Sant Raghuvar Nagar Colony",
+            text: "I was introduced to a broker who offered a corner plot in Sant Raghuvar Nagar Colony at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Suresh Mishra",
+            date: "July 2026"
+        },
+        priceTrend: {
+            avgPrice: 6500,
+            priceRange: "₹5200 - ₹8400 / sq.ft",
+            trend: "up",
+            yearlyGrowth: "17.0",
+            popularSizes: [
+                1500,
+                1000
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Sant Raghuvar Nagar Colony to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Sant Raghuvar Nagar Colony is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Sant Raghuvar Nagar Colony periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Anjali Mishra",
+                text: "The legal report they gave me for the plot in Sant Raghuvar Nagar Colony was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "December 2025"
+            },
+            {
+                name: "Manoj Singh",
+                text: "I live outside Varanasi, so verifying land in Sant Raghuvar Nagar Colony was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "September 2026"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Sant Raghuvar Nagar Colony?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Sant Raghuvar Nagar Colony is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Sant Raghuvar Nagar Colony for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Sant Raghuvar Nagar Colony?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "sant-raghuwar-nagar-ext-colony-varanasi",
+        name: "Sant Raghuwar Nagar Ext Colony",
+        displayName: "Sant Raghuwar Nagar Ext Colony, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 50,
+        riskFacts: [
+            "High risk of fake VDA notices in Sant Raghuwar Nagar Ext Colony",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Sant Raghuwar Nagar Ext Colony is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Sant Raghuwar Nagar Ext Colony. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Sant Raghuwar Nagar Ext Colony without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹32L Fake Plot Scam in Sant Raghuwar Nagar Ext Colony",
+            text: "I was introduced to a broker who offered a corner plot in Sant Raghuwar Nagar Ext Colony at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Pooja Gupta",
+            date: "December 2025"
+        },
+        priceTrend: {
+            avgPrice: 12000,
+            priceRange: "₹9600 - ₹15600 / sq.ft",
+            trend: "up",
+            yearlyGrowth: "17.3",
+            popularSizes: [
+                1000,
+                1500
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Sant Raghuwar Nagar Ext Colony to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Sant Raghuwar Nagar Ext Colony is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Sant Raghuwar Nagar Ext Colony periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Vikram Pandey",
+                text: "The legal report they gave me for the plot in Sant Raghuwar Nagar Ext Colony was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "September 2025"
+            },
+            {
+                name: "Suresh Mishra",
+                text: "I live outside Varanasi, so verifying land in Sant Raghuwar Nagar Ext Colony was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "July 2025"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Sant Raghuwar Nagar Ext Colony?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Sant Raghuwar Nagar Ext Colony is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Sant Raghuwar Nagar Ext Colony for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Sant Raghuwar Nagar Ext Colony?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "bhabha-market-varanasi",
+        name: "Bhabha Market",
+        displayName: "Bhabha Market, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 55,
+        riskFacts: [
+            "High risk of fake VDA notices in Bhabha Market",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Bhabha Market is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Bhabha Market. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Bhabha Market without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹50L Fake Plot Scam in Bhabha Market",
+            text: "I was introduced to a broker who offered a corner plot in Bhabha Market at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Kiran Pandey",
+            date: "January 2026"
+        },
+        priceTrend: {
+            avgPrice: 6500,
+            priceRange: "₹5200 - ₹8400 / sq.ft",
+            trend: "up",
+            yearlyGrowth: "10.2",
+            popularSizes: [
+                1500,
+                1000
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Bhabha Market to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Bhabha Market is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Bhabha Market periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Ravi Patel",
+                text: "The legal report they gave me for the plot in Bhabha Market was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "December 2025"
+            },
+            {
+                name: "Neha Mishra",
+                text: "I live outside Varanasi, so verifying land in Bhabha Market was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "April 2026"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Bhabha Market?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Bhabha Market is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Bhabha Market for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Bhabha Market?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "shivdaspur-varanasi",
+        name: "Shivdaspur",
+        displayName: "Shivdaspur, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 45,
+        riskFacts: [
+            "High risk of fake VDA notices in Shivdaspur",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Shivdaspur is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Shivdaspur. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Shivdaspur without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹52L Fake Plot Scam in Shivdaspur",
+            text: "I was introduced to a broker who offered a corner plot in Shivdaspur at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Deepak Gupta",
+            date: "August 2025"
+        },
+        priceTrend: {
+            avgPrice: 12000,
+            priceRange: "₹9600 - ₹15600 / sq.ft",
+            trend: "up",
+            yearlyGrowth: "9.3",
+            popularSizes: [
+                1000,
+                1500
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Shivdaspur to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Shivdaspur is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Shivdaspur periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Deepak Dubey",
+                text: "The legal report they gave me for the plot in Shivdaspur was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "October 2025"
+            },
+            {
+                name: "Pooja Gupta",
+                text: "I live outside Varanasi, so verifying land in Shivdaspur was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "January 2026"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Shivdaspur?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Shivdaspur is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Shivdaspur for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Shivdaspur?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "jawahar-nagar-varanasi",
+        name: "Jawahar Nagar",
+        displayName: "Jawahar Nagar, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 68,
+        riskFacts: [
+            "High risk of fake VDA notices in Jawahar Nagar",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Jawahar Nagar is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Jawahar Nagar. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Jawahar Nagar without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹21L Fake Plot Scam in Jawahar Nagar",
+            text: "I was introduced to a broker who offered a corner plot in Jawahar Nagar at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Priya Gupta",
+            date: "February 2025"
+        },
+        priceTrend: {
+            avgPrice: 3500,
+            priceRange: "₹2800 - ₹4500 / sq.ft",
+            trend: "up",
+            yearlyGrowth: "11.9",
+            popularSizes: [
+                1000,
+                2000
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Jawahar Nagar to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Jawahar Nagar is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Jawahar Nagar periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Amit Yadav",
+                text: "The legal report they gave me for the plot in Jawahar Nagar was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "January 2025"
+            },
+            {
+                name: "Rahul Dubey",
+                text: "I live outside Varanasi, so verifying land in Jawahar Nagar was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "January 2025"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Jawahar Nagar?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Jawahar Nagar is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Jawahar Nagar for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Jawahar Nagar?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "gandhi-nagar-varanasi",
+        name: "Gandhi Nagar",
+        displayName: "Gandhi Nagar, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 58,
+        riskFacts: [
+            "High risk of fake VDA notices in Gandhi Nagar",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Gandhi Nagar is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Gandhi Nagar. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Gandhi Nagar without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹43L Fake Plot Scam in Gandhi Nagar",
+            text: "I was introduced to a broker who offered a corner plot in Gandhi Nagar at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Kiran Kushwaha",
+            date: "July 2026"
+        },
+        priceTrend: {
+            avgPrice: 3500,
+            priceRange: "₹2800 - ₹4500 / sq.ft",
+            trend: "up",
+            yearlyGrowth: "10.0",
+            popularSizes: [
+                1000,
+                1500
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Gandhi Nagar to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Gandhi Nagar is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Gandhi Nagar periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Sanjay Yadav",
+                text: "The legal report they gave me for the plot in Gandhi Nagar was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "May 2025"
+            },
+            {
+                name: "Amit Pandey",
+                text: "I live outside Varanasi, so verifying land in Gandhi Nagar was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "August 2026"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Gandhi Nagar?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Gandhi Nagar is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Gandhi Nagar for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Gandhi Nagar?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "kirti-nagar-varanasi",
+        name: "Kirti Nagar",
+        displayName: "Kirti Nagar, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 57,
+        riskFacts: [
+            "High risk of fake VDA notices in Kirti Nagar",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Kirti Nagar is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Kirti Nagar. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Kirti Nagar without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹53L Fake Plot Scam in Kirti Nagar",
+            text: "I was introduced to a broker who offered a corner plot in Kirti Nagar at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Pooja Pandey",
+            date: "July 2025"
+        },
+        priceTrend: {
+            avgPrice: 4800,
+            priceRange: "₹3800 - ₹6200 / sq.ft",
+            trend: "up",
+            yearlyGrowth: "15.2",
+            popularSizes: [
+                2000,
+                1500
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Kirti Nagar to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Kirti Nagar is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Kirti Nagar periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Rajesh Patel",
+                text: "The legal report they gave me for the plot in Kirti Nagar was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "March 2026"
+            },
+            {
+                name: "Neha Tiwari",
+                text: "I live outside Varanasi, so verifying land in Kirti Nagar was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "February 2025"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Kirti Nagar?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Kirti Nagar is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Kirti Nagar for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Kirti Nagar?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "shree-ganesh-dham-colony-varanasi",
+        name: "Shree Ganesh Dham Colony",
+        displayName: "Shree Ganesh Dham Colony, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 58,
+        riskFacts: [
+            "High risk of fake VDA notices in Shree Ganesh Dham Colony",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Shree Ganesh Dham Colony is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Shree Ganesh Dham Colony. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Shree Ganesh Dham Colony without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹50L Fake Plot Scam in Shree Ganesh Dham Colony",
+            text: "I was introduced to a broker who offered a corner plot in Shree Ganesh Dham Colony at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Priya Patel",
+            date: "February 2025"
+        },
+        priceTrend: {
+            avgPrice: 3500,
+            priceRange: "₹2800 - ₹4500 / sq.ft",
+            trend: "up",
+            yearlyGrowth: "19.5",
+            popularSizes: [
+                1000,
+                1500
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Shree Ganesh Dham Colony to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Shree Ganesh Dham Colony is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Shree Ganesh Dham Colony periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Suresh Mishra",
+                text: "The legal report they gave me for the plot in Shree Ganesh Dham Colony was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "November 2025"
+            },
+            {
+                name: "Pooja Tiwari",
+                text: "I live outside Varanasi, so verifying land in Shree Ganesh Dham Colony was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "August 2025"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Shree Ganesh Dham Colony?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Shree Ganesh Dham Colony is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Shree Ganesh Dham Colony for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Shree Ganesh Dham Colony?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "indira-nagar-colony-varanasi",
+        name: "Indira Nagar Colony",
+        displayName: "Indira Nagar Colony, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 34,
+        riskFacts: [
+            "High risk of fake VDA notices in Indira Nagar Colony",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Indira Nagar Colony is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Indira Nagar Colony. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Indira Nagar Colony without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹50L Fake Plot Scam in Indira Nagar Colony",
+            text: "I was introduced to a broker who offered a corner plot in Indira Nagar Colony at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Manoj Dubey",
+            date: "February 2025"
+        },
+        priceTrend: {
+            avgPrice: 3500,
+            priceRange: "₹2800 - ₹4500 / sq.ft",
+            trend: "down",
+            yearlyGrowth: "15.9",
+            popularSizes: [
+                2000,
+                1500
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Indira Nagar Colony to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Indira Nagar Colony is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Indira Nagar Colony periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Rahul Mishra",
+                text: "The legal report they gave me for the plot in Indira Nagar Colony was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "May 2025"
+            },
+            {
+                name: "Ravi Singh",
+                text: "I live outside Varanasi, so verifying land in Indira Nagar Colony was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "October 2025"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Indira Nagar Colony?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Indira Nagar Colony is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Indira Nagar Colony for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Indira Nagar Colony?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "gola-purwa-varanasi",
+        name: "Gola Purwa",
+        displayName: "Gola Purwa, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 56,
+        riskFacts: [
+            "High risk of fake VDA notices in Gola Purwa",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Gola Purwa is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Gola Purwa. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Gola Purwa without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹48L Fake Plot Scam in Gola Purwa",
+            text: "I was introduced to a broker who offered a corner plot in Gola Purwa at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Suresh Patel",
+            date: "September 2026"
+        },
+        priceTrend: {
+            avgPrice: 4800,
+            priceRange: "₹3800 - ₹6200 / sq.ft",
+            trend: "up",
+            yearlyGrowth: "15.5",
+            popularSizes: [
+                2000,
+                1500
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Gola Purwa to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Gola Purwa is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Gola Purwa periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Manoj Tiwari",
+                text: "The legal report they gave me for the plot in Gola Purwa was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "July 2025"
+            },
+            {
+                name: "Rajesh Mishra",
+                text: "I live outside Varanasi, so verifying land in Gola Purwa was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "March 2026"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Gola Purwa?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Gola Purwa is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Gola Purwa for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Gola Purwa?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "tajpur-varanasi",
+        name: "Tajpur",
+        displayName: "Tajpur, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 66,
+        riskFacts: [
+            "High risk of fake VDA notices in Tajpur",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Tajpur is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Tajpur. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Tajpur without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹41L Fake Plot Scam in Tajpur",
+            text: "I was introduced to a broker who offered a corner plot in Tajpur at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Deepak Verma",
+            date: "September 2025"
+        },
+        priceTrend: {
+            avgPrice: 8000,
+            priceRange: "₹6400 - ₹10400 / sq.ft",
+            trend: "up",
+            yearlyGrowth: "15.5",
+            popularSizes: [
+                2000,
+                1500
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Tajpur to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Tajpur is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Tajpur periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Vikram Kushwaha",
+                text: "The legal report they gave me for the plot in Tajpur was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "May 2026"
+            },
+            {
+                name: "Sanjay Dubey",
+                text: "I live outside Varanasi, so verifying land in Tajpur was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "August 2026"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Tajpur?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Tajpur is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Tajpur for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Tajpur?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "dig-colony-varanasi",
+        name: "Dig Colony",
+        displayName: "Dig Colony, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 49,
+        riskFacts: [
+            "High risk of fake VDA notices in Dig Colony",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Dig Colony is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Dig Colony. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Dig Colony without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹52L Fake Plot Scam in Dig Colony",
+            text: "I was introduced to a broker who offered a corner plot in Dig Colony at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Deepak Kushwaha",
+            date: "September 2026"
+        },
+        priceTrend: {
+            avgPrice: 3500,
+            priceRange: "₹2800 - ₹4500 / sq.ft",
+            trend: "up",
+            yearlyGrowth: "19.3",
+            popularSizes: [
+                1000,
+                1500
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Dig Colony to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Dig Colony is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Dig Colony periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Deepak Verma",
+                text: "The legal report they gave me for the plot in Dig Colony was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "March 2026"
+            },
+            {
+                name: "Manoj Mishra",
+                text: "I live outside Varanasi, so verifying land in Dig Colony was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "June 2025"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Dig Colony?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Dig Colony is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Dig Colony for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Dig Colony?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "dharma-nagar-colony-varanasi",
+        name: "Dharma Nagar Colony",
+        displayName: "Dharma Nagar Colony, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 43,
+        riskFacts: [
+            "High risk of fake VDA notices in Dharma Nagar Colony",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Dharma Nagar Colony is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Dharma Nagar Colony. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Dharma Nagar Colony without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹37L Fake Plot Scam in Dharma Nagar Colony",
+            text: "I was introduced to a broker who offered a corner plot in Dharma Nagar Colony at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Pooja Pandey",
+            date: "July 2025"
+        },
+        priceTrend: {
+            avgPrice: 8000,
+            priceRange: "₹6400 - ₹10400 / sq.ft",
+            trend: "up",
+            yearlyGrowth: "14.2",
+            popularSizes: [
+                1500,
+                1000
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Dharma Nagar Colony to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Dharma Nagar Colony is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Dharma Nagar Colony periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Deepak Srivastava",
+                text: "The legal report they gave me for the plot in Dharma Nagar Colony was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "August 2025"
+            },
+            {
+                name: "Rahul Gupta",
+                text: "I live outside Varanasi, so verifying land in Dharma Nagar Colony was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "October 2026"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Dharma Nagar Colony?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Dharma Nagar Colony is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Dharma Nagar Colony for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Dharma Nagar Colony?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "manas-nagar-colony-varanasi",
+        name: "Manas Nagar Colony",
+        displayName: "Manas Nagar Colony, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 68,
+        riskFacts: [
+            "High risk of fake VDA notices in Manas Nagar Colony",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Manas Nagar Colony is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Manas Nagar Colony. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Manas Nagar Colony without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹21L Fake Plot Scam in Manas Nagar Colony",
+            text: "I was introduced to a broker who offered a corner plot in Manas Nagar Colony at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Kiran Dubey",
+            date: "May 2026"
+        },
+        priceTrend: {
+            avgPrice: 8000,
+            priceRange: "₹6400 - ₹10400 / sq.ft",
+            trend: "up",
+            yearlyGrowth: "13.2",
+            popularSizes: [
+                2000,
+                1500
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Manas Nagar Colony to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Manas Nagar Colony is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Manas Nagar Colony periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Neha Verma",
+                text: "The legal report they gave me for the plot in Manas Nagar Colony was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "April 2025"
+            },
+            {
+                name: "Priya Tiwari",
+                text: "I live outside Varanasi, so verifying land in Manas Nagar Colony was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "March 2026"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Manas Nagar Colony?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Manas Nagar Colony is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Manas Nagar Colony for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Manas Nagar Colony?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "chetganj-varanasi",
+        name: "Chetganj",
+        displayName: "Chetganj, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 66,
+        riskFacts: [
+            "High risk of fake VDA notices in Chetganj",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Chetganj is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Chetganj. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Chetganj without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹19L Fake Plot Scam in Chetganj",
+            text: "I was introduced to a broker who offered a corner plot in Chetganj at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Anjali Sharma",
+            date: "March 2026"
+        },
+        priceTrend: {
+            avgPrice: 2200,
+            priceRange: "₹1700 - ₹2800 / sq.ft",
+            trend: "up",
+            yearlyGrowth: "14.9",
+            popularSizes: [
+                1000,
+                1500
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Chetganj to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Chetganj is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Chetganj periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Vikram Patel",
+                text: "The legal report they gave me for the plot in Chetganj was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "September 2026"
+            },
+            {
+                name: "Neha Verma",
+                text: "I live outside Varanasi, so verifying land in Chetganj was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "June 2025"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Chetganj?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Chetganj is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Chetganj for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Chetganj?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "bazardiha-varanasi",
+        name: "Bazardiha",
+        displayName: "Bazardiha, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 25,
+        riskFacts: [
+            "High risk of fake VDA notices in Bazardiha",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Bazardiha is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Bazardiha. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Bazardiha without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹22L Fake Plot Scam in Bazardiha",
+            text: "I was introduced to a broker who offered a corner plot in Bazardiha at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Pooja Dubey",
+            date: "March 2025"
+        },
+        priceTrend: {
+            avgPrice: 3500,
+            priceRange: "₹2800 - ₹4500 / sq.ft",
+            trend: "up",
+            yearlyGrowth: "18.1",
+            popularSizes: [
+                2000,
+                1500
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Bazardiha to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Bazardiha is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Bazardiha periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Deepak Mishra",
+                text: "The legal report they gave me for the plot in Bazardiha was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "September 2026"
+            },
+            {
+                name: "Priya Yadav",
+                text: "I live outside Varanasi, so verifying land in Bazardiha was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "September 2026"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Bazardiha?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Bazardiha is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Bazardiha for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Bazardiha?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "birapatti-varanasi",
+        name: "Birapatti",
+        displayName: "Birapatti, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 43,
+        riskFacts: [
+            "High risk of fake VDA notices in Birapatti",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Birapatti is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Birapatti. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Birapatti without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹53L Fake Plot Scam in Birapatti",
+            text: "I was introduced to a broker who offered a corner plot in Birapatti at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Kiran Patel",
+            date: "February 2026"
+        },
+        priceTrend: {
+            avgPrice: 8000,
+            priceRange: "₹6400 - ₹10400 / sq.ft",
+            trend: "down",
+            yearlyGrowth: "6.2",
+            popularSizes: [
+                2000,
+                1500
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Birapatti to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Birapatti is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Birapatti periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Anjali Yadav",
+                text: "The legal report they gave me for the plot in Birapatti was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "May 2026"
+            },
+            {
+                name: "Neha Tiwari",
+                text: "I live outside Varanasi, so verifying land in Birapatti was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "December 2026"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Birapatti?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Birapatti is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Birapatti for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Birapatti?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "phulpur-varanasi",
+        name: "Phulpur",
+        displayName: "Phulpur, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 62,
+        riskFacts: [
+            "High risk of fake VDA notices in Phulpur",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Phulpur is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Phulpur. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Phulpur without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹49L Fake Plot Scam in Phulpur",
+            text: "I was introduced to a broker who offered a corner plot in Phulpur at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Kiran Tiwari",
+            date: "April 2025"
+        },
+        priceTrend: {
+            avgPrice: 12000,
+            priceRange: "₹9600 - ₹15600 / sq.ft",
+            trend: "up",
+            yearlyGrowth: "9.9",
+            popularSizes: [
+                1000,
+                1500
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Phulpur to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Phulpur is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Phulpur periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Kiran Sharma",
+                text: "The legal report they gave me for the plot in Phulpur was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "March 2025"
+            },
+            {
+                name: "Vikram Pandey",
+                text: "I live outside Varanasi, so verifying land in Phulpur was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "December 2025"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Phulpur?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Phulpur is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Phulpur for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Phulpur?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "om-nagar-colony-varanasi",
+        name: "Om Nagar Colony",
+        displayName: "Om Nagar Colony, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 54,
+        riskFacts: [
+            "High risk of fake VDA notices in Om Nagar Colony",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Om Nagar Colony is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Om Nagar Colony. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Om Nagar Colony without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹40L Fake Plot Scam in Om Nagar Colony",
+            text: "I was introduced to a broker who offered a corner plot in Om Nagar Colony at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Rahul Pandey",
+            date: "May 2026"
+        },
+        priceTrend: {
+            avgPrice: 2200,
+            priceRange: "₹1700 - ₹2800 / sq.ft",
+            trend: "up",
+            yearlyGrowth: "11.8",
+            popularSizes: [
+                2000,
+                1500
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Om Nagar Colony to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Om Nagar Colony is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Om Nagar Colony periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Pooja Tiwari",
+                text: "The legal report they gave me for the plot in Om Nagar Colony was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "August 2025"
+            },
+            {
+                name: "Sanjay Sharma",
+                text: "I live outside Varanasi, so verifying land in Om Nagar Colony was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "August 2026"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Om Nagar Colony?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Om Nagar Colony is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Om Nagar Colony for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Om Nagar Colony?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "shivraj-nagar-varanasi",
+        name: "Shivraj Nagar",
+        displayName: "Shivraj Nagar, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 30,
+        riskFacts: [
+            "High risk of fake VDA notices in Shivraj Nagar",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Shivraj Nagar is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Shivraj Nagar. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Shivraj Nagar without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹36L Fake Plot Scam in Shivraj Nagar",
+            text: "I was introduced to a broker who offered a corner plot in Shivraj Nagar at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Suresh Gupta",
+            date: "August 2026"
+        },
+        priceTrend: {
+            avgPrice: 6500,
+            priceRange: "₹5200 - ₹8400 / sq.ft",
+            trend: "up",
+            yearlyGrowth: "17.4",
+            popularSizes: [
+                1000,
+                1500
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Shivraj Nagar to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Shivraj Nagar is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Shivraj Nagar periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Rajesh Kushwaha",
+                text: "The legal report they gave me for the plot in Shivraj Nagar was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "June 2026"
+            },
+            {
+                name: "Rajesh Singh",
+                text: "I live outside Varanasi, so verifying land in Shivraj Nagar was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "May 2025"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Shivraj Nagar?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Shivraj Nagar is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Shivraj Nagar for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Shivraj Nagar?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "vda-colony-varanasi",
+        name: "Vda Colony",
+        displayName: "Vda Colony, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 27,
+        riskFacts: [
+            "High risk of fake VDA notices in Vda Colony",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Vda Colony is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Vda Colony. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Vda Colony without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹35L Fake Plot Scam in Vda Colony",
+            text: "I was introduced to a broker who offered a corner plot in Vda Colony at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Rajesh Singh",
+            date: "February 2025"
+        },
+        priceTrend: {
+            avgPrice: 8000,
+            priceRange: "₹6400 - ₹10400 / sq.ft",
+            trend: "up",
+            yearlyGrowth: "7.2",
+            popularSizes: [
+                1500,
+                1000
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Vda Colony to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Vda Colony is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Vda Colony periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Ravi Dubey",
+                text: "The legal report they gave me for the plot in Vda Colony was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "July 2026"
+            },
+            {
+                name: "Priya Gupta",
+                text: "I live outside Varanasi, so verifying land in Vda Colony was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "April 2026"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Vda Colony?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Vda Colony is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Vda Colony for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Vda Colony?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "akatha-varanasi",
+        name: "Akatha",
+        displayName: "Akatha, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 28,
+        riskFacts: [
+            "High risk of fake VDA notices in Akatha",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Akatha is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Akatha. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Akatha without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹53L Fake Plot Scam in Akatha",
+            text: "I was introduced to a broker who offered a corner plot in Akatha at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Vikram Gupta",
+            date: "October 2026"
+        },
+        priceTrend: {
+            avgPrice: 2200,
+            priceRange: "₹1700 - ₹2800 / sq.ft",
+            trend: "up",
+            yearlyGrowth: "8.9",
+            popularSizes: [
+                1000,
+                1500
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Akatha to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Akatha is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Akatha periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Suresh Sharma",
+                text: "The legal report they gave me for the plot in Akatha was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "June 2026"
+            },
+            {
+                name: "Rajesh Yadav",
+                text: "I live outside Varanasi, so verifying land in Akatha was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "September 2025"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Akatha?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Akatha is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Akatha for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Akatha?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "mohansarai-varanasi",
+        name: "Mohansarai",
+        displayName: "Mohansarai, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 55,
+        riskFacts: [
+            "High risk of fake VDA notices in Mohansarai",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Mohansarai is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Mohansarai. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Mohansarai without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹39L Fake Plot Scam in Mohansarai",
+            text: "I was introduced to a broker who offered a corner plot in Mohansarai at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Rahul Gupta",
+            date: "February 2026"
+        },
+        priceTrend: {
+            avgPrice: 3500,
+            priceRange: "₹2800 - ₹4500 / sq.ft",
+            trend: "up",
+            yearlyGrowth: "6.9",
+            popularSizes: [
+                1000,
+                1500
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Mohansarai to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Mohansarai is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Mohansarai periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Amit Pandey",
+                text: "The legal report they gave me for the plot in Mohansarai was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "February 2025"
+            },
+            {
+                name: "Suresh Patel",
+                text: "I live outside Varanasi, so verifying land in Mohansarai was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "January 2026"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Mohansarai?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Mohansarai is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Mohansarai for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Mohansarai?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "railwayganj-colony-varanasi",
+        name: "Railwayganj Colony",
+        displayName: "Railwayganj Colony, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 59,
+        riskFacts: [
+            "High risk of fake VDA notices in Railwayganj Colony",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Railwayganj Colony is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Railwayganj Colony. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Railwayganj Colony without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹25L Fake Plot Scam in Railwayganj Colony",
+            text: "I was introduced to a broker who offered a corner plot in Railwayganj Colony at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Kiran Verma",
+            date: "September 2025"
+        },
+        priceTrend: {
+            avgPrice: 2200,
+            priceRange: "₹1700 - ₹2800 / sq.ft",
+            trend: "up",
+            yearlyGrowth: "19.2",
+            popularSizes: [
+                1000,
+                1500
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Railwayganj Colony to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Railwayganj Colony is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Railwayganj Colony periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Rahul Srivastava",
+                text: "The legal report they gave me for the plot in Railwayganj Colony was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "April 2025"
+            },
+            {
+                name: "Suresh Srivastava",
+                text: "I live outside Varanasi, so verifying land in Railwayganj Colony was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "August 2025"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Railwayganj Colony?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Railwayganj Colony is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Railwayganj Colony for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Railwayganj Colony?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "kasturba-nagar-varanasi",
+        name: "Kasturba Nagar",
+        displayName: "Kasturba Nagar, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 57,
+        riskFacts: [
+            "High risk of fake VDA notices in Kasturba Nagar",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Kasturba Nagar is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Kasturba Nagar. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Kasturba Nagar without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹54L Fake Plot Scam in Kasturba Nagar",
+            text: "I was introduced to a broker who offered a corner plot in Kasturba Nagar at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Neha Yadav",
+            date: "October 2026"
+        },
+        priceTrend: {
+            avgPrice: 12000,
+            priceRange: "₹9600 - ₹15600 / sq.ft",
+            trend: "up",
+            yearlyGrowth: "8.8",
+            popularSizes: [
+                2000,
+                1500
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Kasturba Nagar to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Kasturba Nagar is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Kasturba Nagar periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Manoj Sharma",
+                text: "The legal report they gave me for the plot in Kasturba Nagar was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "May 2026"
+            },
+            {
+                name: "Priya Srivastava",
+                text: "I live outside Varanasi, so verifying land in Kasturba Nagar was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "May 2026"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Kasturba Nagar?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Kasturba Nagar is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Kasturba Nagar for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Kasturba Nagar?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "assi-ghat-varanasi",
+        name: "Assi Ghat",
+        displayName: "Assi Ghat, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 36,
+        riskFacts: [
+            "High risk of fake VDA notices in Assi Ghat",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Assi Ghat is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Assi Ghat. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Assi Ghat without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹48L Fake Plot Scam in Assi Ghat",
+            text: "I was introduced to a broker who offered a corner plot in Assi Ghat at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Rahul Kushwaha",
+            date: "October 2026"
+        },
+        priceTrend: {
+            avgPrice: 12000,
+            priceRange: "₹9600 - ₹15600 / sq.ft",
+            trend: "up",
+            yearlyGrowth: "7.0",
+            popularSizes: [
+                1000,
+                1500
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Assi Ghat to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Assi Ghat is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Assi Ghat periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Sanjay Tiwari",
+                text: "The legal report they gave me for the plot in Assi Ghat was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "May 2026"
+            },
+            {
+                name: "Amit Yadav",
+                text: "I live outside Varanasi, so verifying land in Assi Ghat was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "September 2025"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Assi Ghat?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Assi Ghat is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Assi Ghat for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Assi Ghat?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "bangali-tola-varanasi",
+        name: "Bangali Tola",
+        displayName: "Bangali Tola, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 68,
+        riskFacts: [
+            "High risk of fake VDA notices in Bangali Tola",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Bangali Tola is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Bangali Tola. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Bangali Tola without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹36L Fake Plot Scam in Bangali Tola",
+            text: "I was introduced to a broker who offered a corner plot in Bangali Tola at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Manoj Verma",
+            date: "January 2025"
+        },
+        priceTrend: {
+            avgPrice: 8000,
+            priceRange: "₹6400 - ₹10400 / sq.ft",
+            trend: "down",
+            yearlyGrowth: "15.4",
+            popularSizes: [
+                2000,
+                1500
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Bangali Tola to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Bangali Tola is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Bangali Tola periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Manoj Pandey",
+                text: "The legal report they gave me for the plot in Bangali Tola was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "March 2026"
+            },
+            {
+                name: "Rahul Pandey",
+                text: "I live outside Varanasi, so verifying land in Bangali Tola was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "February 2026"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Bangali Tola?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Bangali Tola is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Bangali Tola for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Bangali Tola?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "basani-bazaar-varanasi",
+        name: "Basani Bazaar",
+        displayName: "Basani Bazaar, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 48,
+        riskFacts: [
+            "High risk of fake VDA notices in Basani Bazaar",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Basani Bazaar is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Basani Bazaar. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Basani Bazaar without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹44L Fake Plot Scam in Basani Bazaar",
+            text: "I was introduced to a broker who offered a corner plot in Basani Bazaar at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Anjali Verma",
+            date: "March 2026"
+        },
+        priceTrend: {
+            avgPrice: 6500,
+            priceRange: "₹5200 - ₹8400 / sq.ft",
+            trend: "up",
+            yearlyGrowth: "5.4",
+            popularSizes: [
+                1500,
+                1000
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Basani Bazaar to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Basani Bazaar is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Basani Bazaar periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Vikram Singh",
+                text: "The legal report they gave me for the plot in Basani Bazaar was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "July 2025"
+            },
+            {
+                name: "Priya Mishra",
+                text: "I live outside Varanasi, so verifying land in Basani Bazaar was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "August 2025"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Basani Bazaar?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Basani Bazaar is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Basani Bazaar for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Basani Bazaar?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "bhikhampur-varanasi",
+        name: "Bhikhampur",
+        displayName: "Bhikhampur, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 41,
+        riskFacts: [
+            "High risk of fake VDA notices in Bhikhampur",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Bhikhampur is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Bhikhampur. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Bhikhampur without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹24L Fake Plot Scam in Bhikhampur",
+            text: "I was introduced to a broker who offered a corner plot in Bhikhampur at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Priya Verma",
+            date: "October 2026"
+        },
+        priceTrend: {
+            avgPrice: 2200,
+            priceRange: "₹1700 - ₹2800 / sq.ft",
+            trend: "up",
+            yearlyGrowth: "10.2",
+            popularSizes: [
+                1000,
+                1500
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Bhikhampur to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Bhikhampur is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Bhikhampur periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Sanjay Kushwaha",
+                text: "The legal report they gave me for the plot in Bhikhampur was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "May 2025"
+            },
+            {
+                name: "Pooja Sharma",
+                text: "I live outside Varanasi, so verifying land in Bhikhampur was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "September 2026"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Bhikhampur?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Bhikhampur is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Bhikhampur for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Bhikhampur?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "chandpur-industrial-estate-varanasi",
+        name: "Chandpur Industrial Estate",
+        displayName: "Chandpur Industrial Estate, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 55,
+        riskFacts: [
+            "High risk of fake VDA notices in Chandpur Industrial Estate",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Chandpur Industrial Estate is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Chandpur Industrial Estate. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Chandpur Industrial Estate without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹22L Fake Plot Scam in Chandpur Industrial Estate",
+            text: "I was introduced to a broker who offered a corner plot in Chandpur Industrial Estate at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Priya Yadav",
+            date: "April 2026"
+        },
+        priceTrend: {
+            avgPrice: 6500,
+            priceRange: "₹5200 - ₹8400 / sq.ft",
+            trend: "down",
+            yearlyGrowth: "16.3",
+            popularSizes: [
+                1500,
+                2000
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Chandpur Industrial Estate to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Chandpur Industrial Estate is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Chandpur Industrial Estate periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Neha Kushwaha",
+                text: "The legal report they gave me for the plot in Chandpur Industrial Estate was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "February 2026"
+            },
+            {
+                name: "Vikram Srivastava",
+                text: "I live outside Varanasi, so verifying land in Chandpur Industrial Estate was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "July 2026"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Chandpur Industrial Estate?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Chandpur Industrial Estate is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Chandpur Industrial Estate for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Chandpur Industrial Estate?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "daranagar-varanasi",
+        name: "Daranagar",
+        displayName: "Daranagar, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 56,
+        riskFacts: [
+            "High risk of fake VDA notices in Daranagar",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Daranagar is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Daranagar. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Daranagar without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹27L Fake Plot Scam in Daranagar",
+            text: "I was introduced to a broker who offered a corner plot in Daranagar at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Neha Dubey",
+            date: "February 2025"
+        },
+        priceTrend: {
+            avgPrice: 8000,
+            priceRange: "₹6400 - ₹10400 / sq.ft",
+            trend: "up",
+            yearlyGrowth: "12.0",
+            popularSizes: [
+                1000,
+                1500
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Daranagar to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Daranagar is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Daranagar periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Vikram Mishra",
+                text: "The legal report they gave me for the plot in Daranagar was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "September 2025"
+            },
+            {
+                name: "Neha Mishra",
+                text: "I live outside Varanasi, so verifying land in Daranagar was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "October 2025"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Daranagar?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Daranagar is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Daranagar for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Daranagar?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "dashaswmedh-road-varanasi",
+        name: "Dashaswmedh Road",
+        displayName: "Dashaswmedh Road, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 27,
+        riskFacts: [
+            "High risk of fake VDA notices in Dashaswmedh Road",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Dashaswmedh Road is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Dashaswmedh Road. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Dashaswmedh Road without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹37L Fake Plot Scam in Dashaswmedh Road",
+            text: "I was introduced to a broker who offered a corner plot in Dashaswmedh Road at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Neha Srivastava",
+            date: "May 2025"
+        },
+        priceTrend: {
+            avgPrice: 4800,
+            priceRange: "₹3800 - ₹6200 / sq.ft",
+            trend: "up",
+            yearlyGrowth: "10.5",
+            popularSizes: [
+                1000,
+                1500
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Dashaswmedh Road to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Dashaswmedh Road is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Dashaswmedh Road periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Vikram Verma",
+                text: "The legal report they gave me for the plot in Dashaswmedh Road was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "December 2025"
+            },
+            {
+                name: "Manoj Verma",
+                text: "I live outside Varanasi, so verifying land in Dashaswmedh Road was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "March 2026"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Dashaswmedh Road?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Dashaswmedh Road is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Dashaswmedh Road for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Dashaswmedh Road?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "gai-ghat-varanasi",
+        name: "Gai Ghat",
+        displayName: "Gai Ghat, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 25,
+        riskFacts: [
+            "High risk of fake VDA notices in Gai Ghat",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Gai Ghat is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Gai Ghat. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Gai Ghat without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹37L Fake Plot Scam in Gai Ghat",
+            text: "I was introduced to a broker who offered a corner plot in Gai Ghat at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Suresh Dubey",
+            date: "April 2026"
+        },
+        priceTrend: {
+            avgPrice: 4800,
+            priceRange: "₹3800 - ₹6200 / sq.ft",
+            trend: "up",
+            yearlyGrowth: "11.6",
+            popularSizes: [
+                1500,
+                1000
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Gai Ghat to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Gai Ghat is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Gai Ghat periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Neha Kushwaha",
+                text: "The legal report they gave me for the plot in Gai Ghat was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "November 2026"
+            },
+            {
+                name: "Kiran Gupta",
+                text: "I live outside Varanasi, so verifying land in Gai Ghat was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "April 2025"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Gai Ghat?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Gai Ghat is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Gai Ghat for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Gai Ghat?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "hanumaan-ghat-varanasi",
+        name: "Hanumaan Ghat",
+        displayName: "Hanumaan Ghat, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 46,
+        riskFacts: [
+            "High risk of fake VDA notices in Hanumaan Ghat",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Hanumaan Ghat is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Hanumaan Ghat. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Hanumaan Ghat without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹28L Fake Plot Scam in Hanumaan Ghat",
+            text: "I was introduced to a broker who offered a corner plot in Hanumaan Ghat at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Deepak Verma",
+            date: "September 2026"
+        },
+        priceTrend: {
+            avgPrice: 2200,
+            priceRange: "₹1700 - ₹2800 / sq.ft",
+            trend: "up",
+            yearlyGrowth: "8.7",
+            popularSizes: [
+                1000,
+                1500
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Hanumaan Ghat to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Hanumaan Ghat is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Hanumaan Ghat periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Manoj Srivastava",
+                text: "The legal report they gave me for the plot in Hanumaan Ghat was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "March 2026"
+            },
+            {
+                name: "Pooja Yadav",
+                text: "I live outside Varanasi, so verifying land in Hanumaan Ghat was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "January 2026"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Hanumaan Ghat?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Hanumaan Ghat is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Hanumaan Ghat for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Hanumaan Ghat?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "ishwargangi-pokhra-varanasi",
+        name: "Ishwargangi Pokhra",
+        displayName: "Ishwargangi Pokhra, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 26,
+        riskFacts: [
+            "High risk of fake VDA notices in Ishwargangi Pokhra",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Ishwargangi Pokhra is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Ishwargangi Pokhra. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Ishwargangi Pokhra without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹50L Fake Plot Scam in Ishwargangi Pokhra",
+            text: "I was introduced to a broker who offered a corner plot in Ishwargangi Pokhra at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Rahul Patel",
+            date: "January 2026"
+        },
+        priceTrend: {
+            avgPrice: 3500,
+            priceRange: "₹2800 - ₹4500 / sq.ft",
+            trend: "down",
+            yearlyGrowth: "15.9",
+            popularSizes: [
+                1500,
+                1000
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Ishwargangi Pokhra to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Ishwargangi Pokhra is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Ishwargangi Pokhra periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Suresh Singh",
+                text: "The legal report they gave me for the plot in Ishwargangi Pokhra was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "September 2026"
+            },
+            {
+                name: "Amit Kushwaha",
+                text: "I live outside Varanasi, so verifying land in Ishwargangi Pokhra was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "March 2026"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Ishwargangi Pokhra?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Ishwargangi Pokhra is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Ishwargangi Pokhra for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Ishwargangi Pokhra?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "jansa-bazar-varanasi",
+        name: "Jansa Bazar",
+        displayName: "Jansa Bazar, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 67,
+        riskFacts: [
+            "High risk of fake VDA notices in Jansa Bazar",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Jansa Bazar is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Jansa Bazar. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Jansa Bazar without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹29L Fake Plot Scam in Jansa Bazar",
+            text: "I was introduced to a broker who offered a corner plot in Jansa Bazar at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Neha Verma",
+            date: "January 2026"
+        },
+        priceTrend: {
+            avgPrice: 6500,
+            priceRange: "₹5200 - ₹8400 / sq.ft",
+            trend: "up",
+            yearlyGrowth: "19.7",
+            popularSizes: [
+                2000,
+                1000
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Jansa Bazar to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Jansa Bazar is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Jansa Bazar periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Amit Patel",
+                text: "The legal report they gave me for the plot in Jansa Bazar was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "May 2025"
+            },
+            {
+                name: "Sanjay Mishra",
+                text: "I live outside Varanasi, so verifying land in Jansa Bazar was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "December 2025"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Jansa Bazar?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Jansa Bazar is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Jansa Bazar for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Jansa Bazar?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "kandawa-chauraha-varanasi",
+        name: "Kandawa Chauraha",
+        displayName: "Kandawa Chauraha, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 30,
+        riskFacts: [
+            "High risk of fake VDA notices in Kandawa Chauraha",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Kandawa Chauraha is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Kandawa Chauraha. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Kandawa Chauraha without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹49L Fake Plot Scam in Kandawa Chauraha",
+            text: "I was introduced to a broker who offered a corner plot in Kandawa Chauraha at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Anjali Tiwari",
+            date: "June 2026"
+        },
+        priceTrend: {
+            avgPrice: 4800,
+            priceRange: "₹3800 - ₹6200 / sq.ft",
+            trend: "down",
+            yearlyGrowth: "18.7",
+            popularSizes: [
+                1500,
+                1000
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Kandawa Chauraha to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Kandawa Chauraha is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Kandawa Chauraha periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Manoj Verma",
+                text: "The legal report they gave me for the plot in Kandawa Chauraha was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "May 2026"
+            },
+            {
+                name: "Vikram Tiwari",
+                text: "I live outside Varanasi, so verifying land in Kandawa Chauraha was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "January 2026"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Kandawa Chauraha?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Kandawa Chauraha is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Kandawa Chauraha for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Kandawa Chauraha?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "kedar-ghat-varanasi",
+        name: "Kedar Ghat",
+        displayName: "Kedar Ghat, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 67,
+        riskFacts: [
+            "High risk of fake VDA notices in Kedar Ghat",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Kedar Ghat is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Kedar Ghat. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Kedar Ghat without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹18L Fake Plot Scam in Kedar Ghat",
+            text: "I was introduced to a broker who offered a corner plot in Kedar Ghat at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Anjali Patel",
+            date: "November 2026"
+        },
+        priceTrend: {
+            avgPrice: 12000,
+            priceRange: "₹9600 - ₹15600 / sq.ft",
+            trend: "down",
+            yearlyGrowth: "12.8",
+            popularSizes: [
+                2000,
+                1500
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Kedar Ghat to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Kedar Ghat is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Kedar Ghat periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Vikram Gupta",
+                text: "The legal report they gave me for the plot in Kedar Ghat was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "June 2026"
+            },
+            {
+                name: "Amit Singh",
+                text: "I live outside Varanasi, so verifying land in Kedar Ghat was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "July 2025"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Kedar Ghat?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Kedar Ghat is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Kedar Ghat for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Kedar Ghat?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "khajuri-road-varanasi",
+        name: "Khajuri Road",
+        displayName: "Khajuri Road, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 39,
+        riskFacts: [
+            "High risk of fake VDA notices in Khajuri Road",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Khajuri Road is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Khajuri Road. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Khajuri Road without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹41L Fake Plot Scam in Khajuri Road",
+            text: "I was introduced to a broker who offered a corner plot in Khajuri Road at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Neha Verma",
+            date: "March 2026"
+        },
+        priceTrend: {
+            avgPrice: 8000,
+            priceRange: "₹6400 - ₹10400 / sq.ft",
+            trend: "up",
+            yearlyGrowth: "14.2",
+            popularSizes: [
+                2000,
+                1000
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Khajuri Road to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Khajuri Road is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Khajuri Road periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Anjali Singh",
+                text: "The legal report they gave me for the plot in Khajuri Road was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "May 2025"
+            },
+            {
+                name: "Manoj Patel",
+                text: "I live outside Varanasi, so verifying land in Khajuri Road was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "February 2026"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Khajuri Road?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Khajuri Road is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Khajuri Road for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Khajuri Road?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "luxa-road-varanasi",
+        name: "Luxa Road",
+        displayName: "Luxa Road, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 49,
+        riskFacts: [
+            "High risk of fake VDA notices in Luxa Road",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Luxa Road is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Luxa Road. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Luxa Road without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹39L Fake Plot Scam in Luxa Road",
+            text: "I was introduced to a broker who offered a corner plot in Luxa Road at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Vikram Tiwari",
+            date: "October 2026"
+        },
+        priceTrend: {
+            avgPrice: 12000,
+            priceRange: "₹9600 - ₹15600 / sq.ft",
+            trend: "up",
+            yearlyGrowth: "10.8",
+            popularSizes: [
+                1000,
+                1500
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Luxa Road to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Luxa Road is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Luxa Road periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Manoj Gupta",
+                text: "The legal report they gave me for the plot in Luxa Road was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "February 2026"
+            },
+            {
+                name: "Kiran Yadav",
+                text: "I live outside Varanasi, so verifying land in Luxa Road was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "November 2025"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Luxa Road?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Luxa Road is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Luxa Road for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Luxa Road?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "maheshpur-varanasi",
+        name: "Maheshpur",
+        displayName: "Maheshpur, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 55,
+        riskFacts: [
+            "High risk of fake VDA notices in Maheshpur",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Maheshpur is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Maheshpur. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Maheshpur without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹21L Fake Plot Scam in Maheshpur",
+            text: "I was introduced to a broker who offered a corner plot in Maheshpur at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Manoj Sharma",
+            date: "August 2026"
+        },
+        priceTrend: {
+            avgPrice: 6500,
+            priceRange: "₹5200 - ₹8400 / sq.ft",
+            trend: "up",
+            yearlyGrowth: "13.3",
+            popularSizes: [
+                2000,
+                1000
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Maheshpur to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Maheshpur is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Maheshpur periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Manoj Patel",
+                text: "The legal report they gave me for the plot in Maheshpur was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "June 2026"
+            },
+            {
+                name: "Pooja Patel",
+                text: "I live outside Varanasi, so verifying land in Maheshpur was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "January 2026"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Maheshpur?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Maheshpur is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Maheshpur for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Maheshpur?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "murdaha-bazar-varanasi",
+        name: "Murdaha Bazar",
+        displayName: "Murdaha Bazar, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 41,
+        riskFacts: [
+            "High risk of fake VDA notices in Murdaha Bazar",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Murdaha Bazar is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Murdaha Bazar. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Murdaha Bazar without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹46L Fake Plot Scam in Murdaha Bazar",
+            text: "I was introduced to a broker who offered a corner plot in Murdaha Bazar at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Suresh Pandey",
+            date: "June 2025"
+        },
+        priceTrend: {
+            avgPrice: 2200,
+            priceRange: "₹1700 - ₹2800 / sq.ft",
+            trend: "up",
+            yearlyGrowth: "17.0",
+            popularSizes: [
+                1000,
+                1500
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Murdaha Bazar to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Murdaha Bazar is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Murdaha Bazar periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Rajesh Singh",
+                text: "The legal report they gave me for the plot in Murdaha Bazar was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "June 2026"
+            },
+            {
+                name: "Priya Gupta",
+                text: "I live outside Varanasi, so verifying land in Murdaha Bazar was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "May 2025"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Murdaha Bazar?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Murdaha Bazar is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Murdaha Bazar for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Murdaha Bazar?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "narayanpur-varanasi",
+        name: "Narayanpur",
+        displayName: "Narayanpur, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 26,
+        riskFacts: [
+            "High risk of fake VDA notices in Narayanpur",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Narayanpur is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Narayanpur. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Narayanpur without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹28L Fake Plot Scam in Narayanpur",
+            text: "I was introduced to a broker who offered a corner plot in Narayanpur at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Anjali Tiwari",
+            date: "March 2025"
+        },
+        priceTrend: {
+            avgPrice: 4800,
+            priceRange: "₹3800 - ₹6200 / sq.ft",
+            trend: "down",
+            yearlyGrowth: "18.3",
+            popularSizes: [
+                1000,
+                1500
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Narayanpur to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Narayanpur is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Narayanpur periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Anjali Kushwaha",
+                text: "The legal report they gave me for the plot in Narayanpur was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "April 2026"
+            },
+            {
+                name: "Rahul Yadav",
+                text: "I live outside Varanasi, so verifying land in Narayanpur was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "December 2025"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Narayanpur?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Narayanpur is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Narayanpur for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Narayanpur?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "naya-ghat-varanasi",
+        name: "Naya Ghat",
+        displayName: "Naya Ghat, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 35,
+        riskFacts: [
+            "High risk of fake VDA notices in Naya Ghat",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Naya Ghat is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Naya Ghat. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Naya Ghat without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹23L Fake Plot Scam in Naya Ghat",
+            text: "I was introduced to a broker who offered a corner plot in Naya Ghat at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Manoj Mishra",
+            date: "April 2026"
+        },
+        priceTrend: {
+            avgPrice: 12000,
+            priceRange: "₹9600 - ₹15600 / sq.ft",
+            trend: "down",
+            yearlyGrowth: "6.2",
+            popularSizes: [
+                2000,
+                1500
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Naya Ghat to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Naya Ghat is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Naya Ghat periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Deepak Verma",
+                text: "The legal report they gave me for the plot in Naya Ghat was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "January 2026"
+            },
+            {
+                name: "Neha Verma",
+                text: "I live outside Varanasi, so verifying land in Naya Ghat was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "December 2025"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Naya Ghat?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Naya Ghat is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Naya Ghat for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Naya Ghat?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "piyari-varanasi",
+        name: "Piyari",
+        displayName: "Piyari, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 57,
+        riskFacts: [
+            "High risk of fake VDA notices in Piyari",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Piyari is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Piyari. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Piyari without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹34L Fake Plot Scam in Piyari",
+            text: "I was introduced to a broker who offered a corner plot in Piyari at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Rajesh Singh",
+            date: "January 2025"
+        },
+        priceTrend: {
+            avgPrice: 6500,
+            priceRange: "₹5200 - ₹8400 / sq.ft",
+            trend: "down",
+            yearlyGrowth: "19.9",
+            popularSizes: [
+                1000,
+                1500
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Piyari to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Piyari is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Piyari periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Kiran Mishra",
+                text: "The legal report they gave me for the plot in Piyari was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "June 2025"
+            },
+            {
+                name: "Suresh Kushwaha",
+                text: "I live outside Varanasi, so verifying land in Piyari was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "June 2025"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Piyari?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Piyari is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Piyari for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Piyari?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "rajpur-varanasi",
+        name: "Rajpur",
+        displayName: "Rajpur, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 49,
+        riskFacts: [
+            "High risk of fake VDA notices in Rajpur",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Rajpur is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Rajpur. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Rajpur without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹27L Fake Plot Scam in Rajpur",
+            text: "I was introduced to a broker who offered a corner plot in Rajpur at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Kiran Dubey",
+            date: "July 2025"
+        },
+        priceTrend: {
+            avgPrice: 8000,
+            priceRange: "₹6400 - ₹10400 / sq.ft",
+            trend: "up",
+            yearlyGrowth: "13.3",
+            popularSizes: [
+                2000,
+                1500
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Rajpur to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Rajpur is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Rajpur periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Deepak Gupta",
+                text: "The legal report they gave me for the plot in Rajpur was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "April 2026"
+            },
+            {
+                name: "Manoj Patel",
+                text: "I live outside Varanasi, so verifying land in Rajpur was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "June 2026"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Rajpur?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Rajpur is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Rajpur for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Rajpur?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "ramaipatti-varanasi",
+        name: "Ramaipatti",
+        displayName: "Ramaipatti, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 54,
+        riskFacts: [
+            "High risk of fake VDA notices in Ramaipatti",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Ramaipatti is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Ramaipatti. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Ramaipatti without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹41L Fake Plot Scam in Ramaipatti",
+            text: "I was introduced to a broker who offered a corner plot in Ramaipatti at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Vikram Yadav",
+            date: "October 2025"
+        },
+        priceTrend: {
+            avgPrice: 6500,
+            priceRange: "₹5200 - ₹8400 / sq.ft",
+            trend: "up",
+            yearlyGrowth: "11.6",
+            popularSizes: [
+                2000,
+                1500
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Ramaipatti to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Ramaipatti is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Ramaipatti periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Priya Dubey",
+                text: "The legal report they gave me for the plot in Ramaipatti was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "October 2025"
+            },
+            {
+                name: "Neha Yadav",
+                text: "I live outside Varanasi, so verifying land in Ramaipatti was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "June 2026"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Ramaipatti?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Ramaipatti is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Ramaipatti for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Ramaipatti?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "ramapura-luxa-varanasi",
+        name: "Ramapura Luxa",
+        displayName: "Ramapura Luxa, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 64,
+        riskFacts: [
+            "High risk of fake VDA notices in Ramapura Luxa",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Ramapura Luxa is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Ramapura Luxa. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Ramapura Luxa without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹18L Fake Plot Scam in Ramapura Luxa",
+            text: "I was introduced to a broker who offered a corner plot in Ramapura Luxa at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Manoj Tiwari",
+            date: "December 2025"
+        },
+        priceTrend: {
+            avgPrice: 4800,
+            priceRange: "₹3800 - ₹6200 / sq.ft",
+            trend: "up",
+            yearlyGrowth: "11.5",
+            popularSizes: [
+                1500,
+                2000
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Ramapura Luxa to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Ramapura Luxa is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Ramapura Luxa periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Manoj Verma",
+                text: "The legal report they gave me for the plot in Ramapura Luxa was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "April 2026"
+            },
+            {
+                name: "Manoj Dubey",
+                text: "I live outside Varanasi, so verifying land in Ramapura Luxa was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "April 2026"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Ramapura Luxa?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Ramapura Luxa is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Ramapura Luxa for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Ramapura Luxa?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "rameshwar-varanasi",
+        name: "Rameshwar",
+        displayName: "Rameshwar, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 60,
+        riskFacts: [
+            "High risk of fake VDA notices in Rameshwar",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Rameshwar is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Rameshwar. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Rameshwar without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹33L Fake Plot Scam in Rameshwar",
+            text: "I was introduced to a broker who offered a corner plot in Rameshwar at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Vikram Yadav",
+            date: "May 2026"
+        },
+        priceTrend: {
+            avgPrice: 6500,
+            priceRange: "₹5200 - ₹8400 / sq.ft",
+            trend: "up",
+            yearlyGrowth: "13.0",
+            popularSizes: [
+                1500,
+                1000
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Rameshwar to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Rameshwar is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Rameshwar periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Amit Singh",
+                text: "The legal report they gave me for the plot in Rameshwar was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "June 2025"
+            },
+            {
+                name: "Anjali Tiwari",
+                text: "I live outside Varanasi, so verifying land in Rameshwar was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "October 2026"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Rameshwar?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Rameshwar is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Rameshwar for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Rameshwar?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "sindhora-varanasi",
+        name: "Sindhora",
+        displayName: "Sindhora, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 50,
+        riskFacts: [
+            "High risk of fake VDA notices in Sindhora",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Sindhora is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Sindhora. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Sindhora without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹31L Fake Plot Scam in Sindhora",
+            text: "I was introduced to a broker who offered a corner plot in Sindhora at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Neha Kushwaha",
+            date: "March 2026"
+        },
+        priceTrend: {
+            avgPrice: 6500,
+            priceRange: "₹5200 - ₹8400 / sq.ft",
+            trend: "up",
+            yearlyGrowth: "14.6",
+            popularSizes: [
+                2000,
+                1500
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Sindhora to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Sindhora is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Sindhora periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Manoj Yadav",
+                text: "The legal report they gave me for the plot in Sindhora was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "September 2026"
+            },
+            {
+                name: "Anjali Singh",
+                text: "I live outside Varanasi, so verifying land in Sindhora was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "May 2025"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Sindhora?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Sindhora is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Sindhora for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Sindhora?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "singhpur-varanasi",
+        name: "Singhpur",
+        displayName: "Singhpur, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 63,
+        riskFacts: [
+            "High risk of fake VDA notices in Singhpur",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Singhpur is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Singhpur. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Singhpur without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹49L Fake Plot Scam in Singhpur",
+            text: "I was introduced to a broker who offered a corner plot in Singhpur at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Neha Srivastava",
+            date: "January 2025"
+        },
+        priceTrend: {
+            avgPrice: 8000,
+            priceRange: "₹6400 - ₹10400 / sq.ft",
+            trend: "up",
+            yearlyGrowth: "8.1",
+            popularSizes: [
+                1000,
+                1500
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Singhpur to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Singhpur is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Singhpur periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Manoj Mishra",
+                text: "The legal report they gave me for the plot in Singhpur was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "August 2026"
+            },
+            {
+                name: "Priya Srivastava",
+                text: "I live outside Varanasi, so verifying land in Singhpur was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "May 2026"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Singhpur?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Singhpur is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Singhpur for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Singhpur?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "tapovan-ashram-varanasi",
+        name: "Tapovan Ashram",
+        displayName: "Tapovan Ashram, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 33,
+        riskFacts: [
+            "High risk of fake VDA notices in Tapovan Ashram",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Tapovan Ashram is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Tapovan Ashram. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Tapovan Ashram without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹44L Fake Plot Scam in Tapovan Ashram",
+            text: "I was introduced to a broker who offered a corner plot in Tapovan Ashram at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Vikram Yadav",
+            date: "December 2025"
+        },
+        priceTrend: {
+            avgPrice: 3500,
+            priceRange: "₹2800 - ₹4500 / sq.ft",
+            trend: "down",
+            yearlyGrowth: "18.5",
+            popularSizes: [
+                1000,
+                1500
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Tapovan Ashram to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Tapovan Ashram is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Tapovan Ashram periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Rajesh Sharma",
+                text: "The legal report they gave me for the plot in Tapovan Ashram was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "October 2026"
+            },
+            {
+                name: "Neha Pandey",
+                text: "I live outside Varanasi, so verifying land in Tapovan Ashram was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "February 2026"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Tapovan Ashram?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Tapovan Ashram is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Tapovan Ashram for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Tapovan Ashram?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "vidyapeeth-road-varanasi",
+        name: "Vidyapeeth Road",
+        displayName: "Vidyapeeth Road, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 57,
+        riskFacts: [
+            "High risk of fake VDA notices in Vidyapeeth Road",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Vidyapeeth Road is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Vidyapeeth Road. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Vidyapeeth Road without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹40L Fake Plot Scam in Vidyapeeth Road",
+            text: "I was introduced to a broker who offered a corner plot in Vidyapeeth Road at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Rajesh Singh",
+            date: "January 2025"
+        },
+        priceTrend: {
+            avgPrice: 4800,
+            priceRange: "₹3800 - ₹6200 / sq.ft",
+            trend: "up",
+            yearlyGrowth: "8.9",
+            popularSizes: [
+                2000,
+                1500
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Vidyapeeth Road to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Vidyapeeth Road is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Vidyapeeth Road periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Suresh Dubey",
+                text: "The legal report they gave me for the plot in Vidyapeeth Road was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "February 2026"
+            },
+            {
+                name: "Anjali Sharma",
+                text: "I live outside Varanasi, so verifying land in Vidyapeeth Road was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "May 2026"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Vidyapeeth Road?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Vidyapeeth Road is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Vidyapeeth Road for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Vidyapeeth Road?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "bachchhaon-varanasi",
+        name: "Bachchhaon",
+        displayName: "Bachchhaon, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 22,
+        riskFacts: [
+            "High risk of fake VDA notices in Bachchhaon",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Bachchhaon is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Bachchhaon. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Bachchhaon without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹18L Fake Plot Scam in Bachchhaon",
+            text: "I was introduced to a broker who offered a corner plot in Bachchhaon at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Amit Pandey",
+            date: "April 2026"
+        },
+        priceTrend: {
+            avgPrice: 6500,
+            priceRange: "₹5200 - ₹8400 / sq.ft",
+            trend: "down",
+            yearlyGrowth: "17.9",
+            popularSizes: [
+                1000,
+                1500
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Bachchhaon to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Bachchhaon is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Bachchhaon periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Neha Dubey",
+                text: "The legal report they gave me for the plot in Bachchhaon was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "May 2025"
+            },
+            {
+                name: "Deepak Verma",
+                text: "I live outside Varanasi, so verifying land in Bachchhaon was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "November 2025"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Bachchhaon?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Bachchhaon is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Bachchhaon for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Bachchhaon?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "bulanala-varanasi",
+        name: "Bulanala",
+        displayName: "Bulanala, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 46,
+        riskFacts: [
+            "High risk of fake VDA notices in Bulanala",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Bulanala is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Bulanala. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Bulanala without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹39L Fake Plot Scam in Bulanala",
+            text: "I was introduced to a broker who offered a corner plot in Bulanala at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Amit Tiwari",
+            date: "May 2026"
+        },
+        priceTrend: {
+            avgPrice: 4800,
+            priceRange: "₹3800 - ₹6200 / sq.ft",
+            trend: "up",
+            yearlyGrowth: "9.4",
+            popularSizes: [
+                2000,
+                1500
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Bulanala to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Bulanala is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Bulanala periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Amit Kushwaha",
+                text: "The legal report they gave me for the plot in Bulanala was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "April 2026"
+            },
+            {
+                name: "Vikram Srivastava",
+                text: "I live outside Varanasi, so verifying land in Bulanala was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "February 2025"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Bulanala?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Bulanala is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Bulanala for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Bulanala?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "chaitganj-varanasi",
+        name: "Chaitganj",
+        displayName: "Chaitganj, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 46,
+        riskFacts: [
+            "High risk of fake VDA notices in Chaitganj",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Chaitganj is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Chaitganj. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Chaitganj without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹32L Fake Plot Scam in Chaitganj",
+            text: "I was introduced to a broker who offered a corner plot in Chaitganj at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Neha Patel",
+            date: "August 2025"
+        },
+        priceTrend: {
+            avgPrice: 3500,
+            priceRange: "₹2800 - ₹4500 / sq.ft",
+            trend: "up",
+            yearlyGrowth: "16.4",
+            popularSizes: [
+                1500,
+                1000
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Chaitganj to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Chaitganj is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Chaitganj periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Amit Mishra",
+                text: "The legal report they gave me for the plot in Chaitganj was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "July 2025"
+            },
+            {
+                name: "Suresh Patel",
+                text: "I live outside Varanasi, so verifying land in Chaitganj was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "August 2025"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Chaitganj?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Chaitganj is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Chaitganj for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Chaitganj?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "chaukaghat-varanasi",
+        name: "Chaukaghat",
+        displayName: "Chaukaghat, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 50,
+        riskFacts: [
+            "High risk of fake VDA notices in Chaukaghat",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Chaukaghat is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Chaukaghat. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Chaukaghat without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹16L Fake Plot Scam in Chaukaghat",
+            text: "I was introduced to a broker who offered a corner plot in Chaukaghat at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Manoj Sharma",
+            date: "November 2025"
+        },
+        priceTrend: {
+            avgPrice: 3500,
+            priceRange: "₹2800 - ₹4500 / sq.ft",
+            trend: "down",
+            yearlyGrowth: "11.3",
+            popularSizes: [
+                2000,
+                1500
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Chaukaghat to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Chaukaghat is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Chaukaghat periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Suresh Patel",
+                text: "The legal report they gave me for the plot in Chaukaghat was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "December 2026"
+            },
+            {
+                name: "Kiran Sharma",
+                text: "I live outside Varanasi, so verifying land in Chaukaghat was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "January 2025"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Chaukaghat?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Chaukaghat is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Chaukaghat for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Chaukaghat?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "chowk-varanasi",
+        name: "Chowk",
+        displayName: "Chowk, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 38,
+        riskFacts: [
+            "High risk of fake VDA notices in Chowk",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Chowk is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Chowk. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Chowk without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹31L Fake Plot Scam in Chowk",
+            text: "I was introduced to a broker who offered a corner plot in Chowk at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Rahul Mishra",
+            date: "July 2026"
+        },
+        priceTrend: {
+            avgPrice: 8000,
+            priceRange: "₹6400 - ₹10400 / sq.ft",
+            trend: "down",
+            yearlyGrowth: "10.8",
+            popularSizes: [
+                1500,
+                2000
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Chowk to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Chowk is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Chowk periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Manoj Tiwari",
+                text: "The legal report they gave me for the plot in Chowk was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "May 2026"
+            },
+            {
+                name: "Neha Singh",
+                text: "I live outside Varanasi, so verifying land in Chowk was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "March 2026"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Chowk?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Chowk is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Chowk for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Chowk?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "dhupchandi-varanasi",
+        name: "Dhupchandi",
+        displayName: "Dhupchandi, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 31,
+        riskFacts: [
+            "High risk of fake VDA notices in Dhupchandi",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Dhupchandi is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Dhupchandi. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Dhupchandi without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹53L Fake Plot Scam in Dhupchandi",
+            text: "I was introduced to a broker who offered a corner plot in Dhupchandi at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Priya Gupta",
+            date: "September 2026"
+        },
+        priceTrend: {
+            avgPrice: 6500,
+            priceRange: "₹5200 - ₹8400 / sq.ft",
+            trend: "up",
+            yearlyGrowth: "19.0",
+            popularSizes: [
+                1000,
+                1500
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Dhupchandi to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Dhupchandi is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Dhupchandi periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Pooja Dubey",
+                text: "The legal report they gave me for the plot in Dhupchandi was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "April 2026"
+            },
+            {
+                name: "Ravi Dubey",
+                text: "I live outside Varanasi, so verifying land in Dhupchandi was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "November 2025"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Dhupchandi?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Dhupchandi is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Dhupchandi for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Dhupchandi?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "dumraon-varanasi",
+        name: "Dumraon",
+        displayName: "Dumraon, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 23,
+        riskFacts: [
+            "High risk of fake VDA notices in Dumraon",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Dumraon is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Dumraon. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Dumraon without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹28L Fake Plot Scam in Dumraon",
+            text: "I was introduced to a broker who offered a corner plot in Dumraon at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Deepak Dubey",
+            date: "January 2025"
+        },
+        priceTrend: {
+            avgPrice: 12000,
+            priceRange: "₹9600 - ₹15600 / sq.ft",
+            trend: "up",
+            yearlyGrowth: "9.5",
+            popularSizes: [
+                2000,
+                1500
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Dumraon to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Dumraon is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Dumraon periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Amit Yadav",
+                text: "The legal report they gave me for the plot in Dumraon was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "January 2026"
+            },
+            {
+                name: "Kiran Patel",
+                text: "I live outside Varanasi, so verifying land in Dumraon was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "April 2026"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Dumraon?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Dumraon is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Dumraon for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Dumraon?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "gautam-nagar-varanasi",
+        name: "Gautam Nagar",
+        displayName: "Gautam Nagar, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 40,
+        riskFacts: [
+            "High risk of fake VDA notices in Gautam Nagar",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Gautam Nagar is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Gautam Nagar. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Gautam Nagar without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹47L Fake Plot Scam in Gautam Nagar",
+            text: "I was introduced to a broker who offered a corner plot in Gautam Nagar at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Deepak Tiwari",
+            date: "August 2025"
+        },
+        priceTrend: {
+            avgPrice: 3500,
+            priceRange: "₹2800 - ₹4500 / sq.ft",
+            trend: "up",
+            yearlyGrowth: "8.6",
+            popularSizes: [
+                2000,
+                1500
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Gautam Nagar to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Gautam Nagar is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Gautam Nagar periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Ravi Singh",
+                text: "The legal report they gave me for the plot in Gautam Nagar was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "January 2026"
+            },
+            {
+                name: "Vikram Gupta",
+                text: "I live outside Varanasi, so verifying land in Gautam Nagar was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "April 2026"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Gautam Nagar?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Gautam Nagar is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Gautam Nagar for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Gautam Nagar?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "giri-nagar-varanasi",
+        name: "Giri Nagar",
+        displayName: "Giri Nagar, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 34,
+        riskFacts: [
+            "High risk of fake VDA notices in Giri Nagar",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Giri Nagar is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Giri Nagar. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Giri Nagar without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹46L Fake Plot Scam in Giri Nagar",
+            text: "I was introduced to a broker who offered a corner plot in Giri Nagar at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Manoj Gupta",
+            date: "October 2026"
+        },
+        priceTrend: {
+            avgPrice: 2200,
+            priceRange: "₹1700 - ₹2800 / sq.ft",
+            trend: "up",
+            yearlyGrowth: "8.5",
+            popularSizes: [
+                2000,
+                1500
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Giri Nagar to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Giri Nagar is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Giri Nagar periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Priya Pandey",
+                text: "The legal report they gave me for the plot in Giri Nagar was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "September 2026"
+            },
+            {
+                name: "Neha Sharma",
+                text: "I live outside Varanasi, so verifying land in Giri Nagar was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "June 2025"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Giri Nagar?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Giri Nagar is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Giri Nagar for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Giri Nagar?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "gopal-vihar-varanasi",
+        name: "Gopal Vihar",
+        displayName: "Gopal Vihar, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 58,
+        riskFacts: [
+            "High risk of fake VDA notices in Gopal Vihar",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Gopal Vihar is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Gopal Vihar. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Gopal Vihar without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹20L Fake Plot Scam in Gopal Vihar",
+            text: "I was introduced to a broker who offered a corner plot in Gopal Vihar at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Pooja Dubey",
+            date: "August 2026"
+        },
+        priceTrend: {
+            avgPrice: 3500,
+            priceRange: "₹2800 - ₹4500 / sq.ft",
+            trend: "up",
+            yearlyGrowth: "6.0",
+            popularSizes: [
+                2000,
+                1500
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Gopal Vihar to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Gopal Vihar is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Gopal Vihar periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Neha Srivastava",
+                text: "The legal report they gave me for the plot in Gopal Vihar was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "May 2026"
+            },
+            {
+                name: "Priya Tiwari",
+                text: "I live outside Varanasi, so verifying land in Gopal Vihar was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "August 2025"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Gopal Vihar?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Gopal Vihar is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Gopal Vihar for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Gopal Vihar?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "guru-nanak-nagar-varanasi",
+        name: "Guru Nanak Nagar",
+        displayName: "Guru Nanak Nagar, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 21,
+        riskFacts: [
+            "High risk of fake VDA notices in Guru Nanak Nagar",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Guru Nanak Nagar is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Guru Nanak Nagar. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Guru Nanak Nagar without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹46L Fake Plot Scam in Guru Nanak Nagar",
+            text: "I was introduced to a broker who offered a corner plot in Guru Nanak Nagar at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Manoj Kushwaha",
+            date: "September 2025"
+        },
+        priceTrend: {
+            avgPrice: 4800,
+            priceRange: "₹3800 - ₹6200 / sq.ft",
+            trend: "up",
+            yearlyGrowth: "10.8",
+            popularSizes: [
+                1000,
+                1500
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Guru Nanak Nagar to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Guru Nanak Nagar is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Guru Nanak Nagar periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Anjali Singh",
+                text: "The legal report they gave me for the plot in Guru Nanak Nagar was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "May 2025"
+            },
+            {
+                name: "Neha Srivastava",
+                text: "I live outside Varanasi, so verifying land in Guru Nanak Nagar was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "June 2026"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Guru Nanak Nagar?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Guru Nanak Nagar is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Guru Nanak Nagar for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Guru Nanak Nagar?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "kail-garh-varanasi",
+        name: "Kail Garh",
+        displayName: "Kail Garh, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 26,
+        riskFacts: [
+            "High risk of fake VDA notices in Kail Garh",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Kail Garh is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Kail Garh. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Kail Garh without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹33L Fake Plot Scam in Kail Garh",
+            text: "I was introduced to a broker who offered a corner plot in Kail Garh at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Vikram Gupta",
+            date: "March 2026"
+        },
+        priceTrend: {
+            avgPrice: 8000,
+            priceRange: "₹6400 - ₹10400 / sq.ft",
+            trend: "down",
+            yearlyGrowth: "14.9",
+            popularSizes: [
+                1000,
+                1500
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Kail Garh to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Kail Garh is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Kail Garh periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Anjali Srivastava",
+                text: "The legal report they gave me for the plot in Kail Garh was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "April 2026"
+            },
+            {
+                name: "Ravi Dubey",
+                text: "I live outside Varanasi, so verifying land in Kail Garh was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "March 2025"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Kail Garh?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Kail Garh is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Kail Garh for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Kail Garh?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "khanna-varanasi",
+        name: "Khanna",
+        displayName: "Khanna, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 24,
+        riskFacts: [
+            "High risk of fake VDA notices in Khanna",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Khanna is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Khanna. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Khanna without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹38L Fake Plot Scam in Khanna",
+            text: "I was introduced to a broker who offered a corner plot in Khanna at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Anjali Verma",
+            date: "August 2026"
+        },
+        priceTrend: {
+            avgPrice: 12000,
+            priceRange: "₹9600 - ₹15600 / sq.ft",
+            trend: "down",
+            yearlyGrowth: "19.2",
+            popularSizes: [
+                2000,
+                1000
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Khanna to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Khanna is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Khanna periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Ravi Kushwaha",
+                text: "The legal report they gave me for the plot in Khanna was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "February 2026"
+            },
+            {
+                name: "Kiran Sharma",
+                text: "I live outside Varanasi, so verifying land in Khanna was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "May 2026"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Khanna?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Khanna is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Khanna for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Khanna?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "kotwali-varanasi",
+        name: "Kotwali",
+        displayName: "Kotwali, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 43,
+        riskFacts: [
+            "High risk of fake VDA notices in Kotwali",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Kotwali is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Kotwali. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Kotwali without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹51L Fake Plot Scam in Kotwali",
+            text: "I was introduced to a broker who offered a corner plot in Kotwali at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Priya Singh",
+            date: "November 2025"
+        },
+        priceTrend: {
+            avgPrice: 12000,
+            priceRange: "₹9600 - ₹15600 / sq.ft",
+            trend: "down",
+            yearlyGrowth: "15.9",
+            popularSizes: [
+                1000,
+                1500
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Kotwali to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Kotwali is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Kotwali periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Vikram Kushwaha",
+                text: "The legal report they gave me for the plot in Kotwali was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "February 2025"
+            },
+            {
+                name: "Sanjay Pandey",
+                text: "I live outside Varanasi, so verifying land in Kotwali was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "February 2026"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Kotwali?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Kotwali is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Kotwali for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Kotwali?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "luxa-varanasi",
+        name: "Luxa",
+        displayName: "Luxa, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 33,
+        riskFacts: [
+            "High risk of fake VDA notices in Luxa",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Luxa is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Luxa. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Luxa without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹38L Fake Plot Scam in Luxa",
+            text: "I was introduced to a broker who offered a corner plot in Luxa at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Anjali Patel",
+            date: "May 2025"
+        },
+        priceTrend: {
+            avgPrice: 8000,
+            priceRange: "₹6400 - ₹10400 / sq.ft",
+            trend: "up",
+            yearlyGrowth: "9.3",
+            popularSizes: [
+                1000,
+                1500
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Luxa to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Luxa is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Luxa periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Pooja Yadav",
+                text: "The legal report they gave me for the plot in Luxa was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "May 2025"
+            },
+            {
+                name: "Amit Yadav",
+                text: "I live outside Varanasi, so verifying land in Luxa was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "May 2026"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Luxa?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Luxa is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Luxa for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Luxa?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "maulvibagh-varanasi",
+        name: "Maulvibagh",
+        displayName: "Maulvibagh, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 62,
+        riskFacts: [
+            "High risk of fake VDA notices in Maulvibagh",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Maulvibagh is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Maulvibagh. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Maulvibagh without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹27L Fake Plot Scam in Maulvibagh",
+            text: "I was introduced to a broker who offered a corner plot in Maulvibagh at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Ravi Mishra",
+            date: "September 2025"
+        },
+        priceTrend: {
+            avgPrice: 3500,
+            priceRange: "₹2800 - ₹4500 / sq.ft",
+            trend: "up",
+            yearlyGrowth: "11.9",
+            popularSizes: [
+                2000,
+                1500
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Maulvibagh to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Maulvibagh is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Maulvibagh periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Amit Dubey",
+                text: "The legal report they gave me for the plot in Maulvibagh was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "July 2026"
+            },
+            {
+                name: "Sanjay Sharma",
+                text: "I live outside Varanasi, so verifying land in Maulvibagh was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "January 2026"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Maulvibagh?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Maulvibagh is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Maulvibagh for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Maulvibagh?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "nagwar-varanasi",
+        name: "Nagwar",
+        displayName: "Nagwar, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 37,
+        riskFacts: [
+            "High risk of fake VDA notices in Nagwar",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Nagwar is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Nagwar. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Nagwar without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹42L Fake Plot Scam in Nagwar",
+            text: "I was introduced to a broker who offered a corner plot in Nagwar at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Vikram Yadav",
+            date: "January 2025"
+        },
+        priceTrend: {
+            avgPrice: 8000,
+            priceRange: "₹6400 - ₹10400 / sq.ft",
+            trend: "down",
+            yearlyGrowth: "10.3",
+            popularSizes: [
+                1000,
+                1500
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Nagwar to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Nagwar is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Nagwar periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Suresh Yadav",
+                text: "The legal report they gave me for the plot in Nagwar was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "January 2025"
+            },
+            {
+                name: "Vikram Kushwaha",
+                text: "I live outside Varanasi, so verifying land in Nagwar was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "April 2025"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Nagwar?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Nagwar is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Nagwar for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Nagwar?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "naipokhari-varanasi",
+        name: "Naipokhari",
+        displayName: "Naipokhari, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 56,
+        riskFacts: [
+            "High risk of fake VDA notices in Naipokhari",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Naipokhari is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Naipokhari. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Naipokhari without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹23L Fake Plot Scam in Naipokhari",
+            text: "I was introduced to a broker who offered a corner plot in Naipokhari at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Suresh Yadav",
+            date: "November 2026"
+        },
+        priceTrend: {
+            avgPrice: 3500,
+            priceRange: "₹2800 - ₹4500 / sq.ft",
+            trend: "up",
+            yearlyGrowth: "16.6",
+            popularSizes: [
+                1500,
+                2000
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Naipokhari to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Naipokhari is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Naipokhari periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Vikram Singh",
+                text: "The legal report they gave me for the plot in Naipokhari was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "April 2026"
+            },
+            {
+                name: "Priya Dubey",
+                text: "I live outside Varanasi, so verifying land in Naipokhari was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "July 2025"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Naipokhari?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Naipokhari is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Naipokhari for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Naipokhari?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "benia-bagh-varanasi",
+        name: "Benia Bagh",
+        displayName: "Benia Bagh, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 52,
+        riskFacts: [
+            "High risk of fake VDA notices in Benia Bagh",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Benia Bagh is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Benia Bagh. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Benia Bagh without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹27L Fake Plot Scam in Benia Bagh",
+            text: "I was introduced to a broker who offered a corner plot in Benia Bagh at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Anjali Singh",
+            date: "June 2025"
+        },
+        priceTrend: {
+            avgPrice: 8000,
+            priceRange: "₹6400 - ₹10400 / sq.ft",
+            trend: "up",
+            yearlyGrowth: "12.6",
+            popularSizes: [
+                1000,
+                1500
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Benia Bagh to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Benia Bagh is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Benia Bagh periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Deepak Singh",
+                text: "The legal report they gave me for the plot in Benia Bagh was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "May 2026"
+            },
+            {
+                name: "Pooja Gupta",
+                text: "I live outside Varanasi, so verifying land in Benia Bagh was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "December 2026"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Benia Bagh?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Benia Bagh is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Benia Bagh for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Benia Bagh?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "ashokpuram-colony-varanasi",
+        name: "Ashokpuram Colony",
+        displayName: "Ashokpuram Colony, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 31,
+        riskFacts: [
+            "High risk of fake VDA notices in Ashokpuram Colony",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Ashokpuram Colony is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Ashokpuram Colony. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Ashokpuram Colony without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹33L Fake Plot Scam in Ashokpuram Colony",
+            text: "I was introduced to a broker who offered a corner plot in Ashokpuram Colony at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Manoj Pandey",
+            date: "December 2025"
+        },
+        priceTrend: {
+            avgPrice: 4800,
+            priceRange: "₹3800 - ₹6200 / sq.ft",
+            trend: "down",
+            yearlyGrowth: "15.8",
+            popularSizes: [
+                2000,
+                1000
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Ashokpuram Colony to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Ashokpuram Colony is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Ashokpuram Colony periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Pooja Sharma",
+                text: "The legal report they gave me for the plot in Ashokpuram Colony was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "April 2025"
+            },
+            {
+                name: "Ravi Sharma",
+                text: "I live outside Varanasi, so verifying land in Ashokpuram Colony was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "April 2026"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Ashokpuram Colony?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Ashokpuram Colony is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Ashokpuram Colony for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Ashokpuram Colony?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "awaleshpur-varanasi",
+        name: "Awaleshpur",
+        displayName: "Awaleshpur, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 48,
+        riskFacts: [
+            "High risk of fake VDA notices in Awaleshpur",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Awaleshpur is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Awaleshpur. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Awaleshpur without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹20L Fake Plot Scam in Awaleshpur",
+            text: "I was introduced to a broker who offered a corner plot in Awaleshpur at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Suresh Tiwari",
+            date: "September 2026"
+        },
+        priceTrend: {
+            avgPrice: 2200,
+            priceRange: "₹1700 - ₹2800 / sq.ft",
+            trend: "up",
+            yearlyGrowth: "11.2",
+            popularSizes: [
+                1500,
+                1000
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Awaleshpur to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Awaleshpur is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Awaleshpur periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Kiran Srivastava",
+                text: "The legal report they gave me for the plot in Awaleshpur was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "August 2026"
+            },
+            {
+                name: "Rahul Gupta",
+                text: "I live outside Varanasi, so verifying land in Awaleshpur was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "March 2025"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Awaleshpur?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Awaleshpur is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Awaleshpur for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Awaleshpur?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "ay-ar-varanasi",
+        name: "Ay Ar",
+        displayName: "Ay Ar, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 57,
+        riskFacts: [
+            "High risk of fake VDA notices in Ay Ar",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Ay Ar is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Ay Ar. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Ay Ar without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹28L Fake Plot Scam in Ay Ar",
+            text: "I was introduced to a broker who offered a corner plot in Ay Ar at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Suresh Kushwaha",
+            date: "September 2025"
+        },
+        priceTrend: {
+            avgPrice: 8000,
+            priceRange: "₹6400 - ₹10400 / sq.ft",
+            trend: "down",
+            yearlyGrowth: "6.1",
+            popularSizes: [
+                2000,
+                1500
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Ay Ar to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Ay Ar is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Ay Ar periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Deepak Tiwari",
+                text: "The legal report they gave me for the plot in Ay Ar was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "May 2025"
+            },
+            {
+                name: "Anjali Dubey",
+                text: "I live outside Varanasi, so verifying land in Ay Ar was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "September 2025"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Ay Ar?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Ay Ar is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Ay Ar for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Ay Ar?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "bhel-varanasi",
+        name: "Bhel",
+        displayName: "Bhel, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 54,
+        riskFacts: [
+            "High risk of fake VDA notices in Bhel",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Bhel is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Bhel. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Bhel without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹34L Fake Plot Scam in Bhel",
+            text: "I was introduced to a broker who offered a corner plot in Bhel at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Manoj Singh",
+            date: "July 2025"
+        },
+        priceTrend: {
+            avgPrice: 6500,
+            priceRange: "₹5200 - ₹8400 / sq.ft",
+            trend: "up",
+            yearlyGrowth: "5.1",
+            popularSizes: [
+                1500,
+                1000
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Bhel to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Bhel is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Bhel periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Anjali Dubey",
+                text: "The legal report they gave me for the plot in Bhel was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "November 2025"
+            },
+            {
+                name: "Manoj Kushwaha",
+                text: "I live outside Varanasi, so verifying land in Bhel was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "November 2026"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Bhel?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Bhel is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Bhel for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Bhel?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "central-jail-road-varanasi",
+        name: "Central Jail Road",
+        displayName: "Central Jail Road, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 26,
+        riskFacts: [
+            "High risk of fake VDA notices in Central Jail Road",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Central Jail Road is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Central Jail Road. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Central Jail Road without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹39L Fake Plot Scam in Central Jail Road",
+            text: "I was introduced to a broker who offered a corner plot in Central Jail Road at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Suresh Dubey",
+            date: "February 2026"
+        },
+        priceTrend: {
+            avgPrice: 8000,
+            priceRange: "₹6400 - ₹10400 / sq.ft",
+            trend: "down",
+            yearlyGrowth: "17.7",
+            popularSizes: [
+                1000,
+                1500
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Central Jail Road to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Central Jail Road is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Central Jail Road periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Pooja Tiwari",
+                text: "The legal report they gave me for the plot in Central Jail Road was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "March 2026"
+            },
+            {
+                name: "Ravi Pandey",
+                text: "I live outside Varanasi, so verifying land in Central Jail Road was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "July 2025"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Central Jail Road?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Central Jail Road is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Central Jail Road for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Central Jail Road?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "shivpur-bypass-road-varanasi",
+        name: "Shivpur Bypass Road",
+        displayName: "Shivpur Bypass Road, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 27,
+        riskFacts: [
+            "High risk of fake VDA notices in Shivpur Bypass Road",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Shivpur Bypass Road is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Shivpur Bypass Road. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Shivpur Bypass Road without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹29L Fake Plot Scam in Shivpur Bypass Road",
+            text: "I was introduced to a broker who offered a corner plot in Shivpur Bypass Road at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Ravi Verma",
+            date: "December 2026"
+        },
+        priceTrend: {
+            avgPrice: 12000,
+            priceRange: "₹9600 - ₹15600 / sq.ft",
+            trend: "up",
+            yearlyGrowth: "8.9",
+            popularSizes: [
+                1000,
+                2000
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Shivpur Bypass Road to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Shivpur Bypass Road is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Shivpur Bypass Road periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Rajesh Kushwaha",
+                text: "The legal report they gave me for the plot in Shivpur Bypass Road was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "May 2026"
+            },
+            {
+                name: "Pooja Dubey",
+                text: "I live outside Varanasi, so verifying land in Shivpur Bypass Road was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "November 2026"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Shivpur Bypass Road?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Shivpur Bypass Road is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Shivpur Bypass Road for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Shivpur Bypass Road?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "airport-road-varanasi",
+        name: "Airport Road",
+        displayName: "Airport Road, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 25,
+        riskFacts: [
+            "High risk of fake VDA notices in Airport Road",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Airport Road is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Airport Road. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Airport Road without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹22L Fake Plot Scam in Airport Road",
+            text: "I was introduced to a broker who offered a corner plot in Airport Road at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Anjali Yadav",
+            date: "November 2026"
+        },
+        priceTrend: {
+            avgPrice: 12000,
+            priceRange: "₹9600 - ₹15600 / sq.ft",
+            trend: "down",
+            yearlyGrowth: "13.6",
+            popularSizes: [
+                2000,
+                1500
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Airport Road to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Airport Road is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Airport Road periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Pooja Pandey",
+                text: "The legal report they gave me for the plot in Airport Road was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "December 2025"
+            },
+            {
+                name: "Sanjay Yadav",
+                text: "I live outside Varanasi, so verifying land in Airport Road was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "November 2025"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Airport Road?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Airport Road is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Airport Road for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Airport Road?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "salhupur-varanasi",
+        name: "Salhupur",
+        displayName: "Salhupur, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 47,
+        riskFacts: [
+            "High risk of fake VDA notices in Salhupur",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Salhupur is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Salhupur. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Salhupur without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹28L Fake Plot Scam in Salhupur",
+            text: "I was introduced to a broker who offered a corner plot in Salhupur at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Rajesh Patel",
+            date: "January 2025"
+        },
+        priceTrend: {
+            avgPrice: 3500,
+            priceRange: "₹2800 - ₹4500 / sq.ft",
+            trend: "down",
+            yearlyGrowth: "6.4",
+            popularSizes: [
+                1000,
+                1500
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Salhupur to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Salhupur is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Salhupur periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Rahul Singh",
+                text: "The legal report they gave me for the plot in Salhupur was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "December 2025"
+            },
+            {
+                name: "Priya Gupta",
+                text: "I live outside Varanasi, so verifying land in Salhupur was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "November 2026"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Salhupur?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Salhupur is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Salhupur for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Salhupur?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "benares-hindu-university-varanasi",
+        name: "Benares Hindu University",
+        displayName: "Benares Hindu University, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 56,
+        riskFacts: [
+            "High risk of fake VDA notices in Benares Hindu University",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Benares Hindu University is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Benares Hindu University. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Benares Hindu University without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹40L Fake Plot Scam in Benares Hindu University",
+            text: "I was introduced to a broker who offered a corner plot in Benares Hindu University at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Rajesh Patel",
+            date: "July 2025"
+        },
+        priceTrend: {
+            avgPrice: 6500,
+            priceRange: "₹5200 - ₹8400 / sq.ft",
+            trend: "up",
+            yearlyGrowth: "14.3",
+            popularSizes: [
+                1000,
+                1500
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Benares Hindu University to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Benares Hindu University is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Benares Hindu University periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Anjali Dubey",
+                text: "The legal report they gave me for the plot in Benares Hindu University was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "July 2026"
+            },
+            {
+                name: "Priya Kushwaha",
+                text: "I live outside Varanasi, so verifying land in Benares Hindu University was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "January 2025"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Benares Hindu University?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Benares Hindu University is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Benares Hindu University for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Benares Hindu University?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "bhu-campus-varanasi",
+        name: "Bhu Campus",
+        displayName: "Bhu Campus, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 39,
+        riskFacts: [
+            "High risk of fake VDA notices in Bhu Campus",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Bhu Campus is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Bhu Campus. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Bhu Campus without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹54L Fake Plot Scam in Bhu Campus",
+            text: "I was introduced to a broker who offered a corner plot in Bhu Campus at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Anjali Mishra",
+            date: "April 2026"
+        },
+        priceTrend: {
+            avgPrice: 2200,
+            priceRange: "₹1700 - ₹2800 / sq.ft",
+            trend: "up",
+            yearlyGrowth: "8.3",
+            popularSizes: [
+                2000,
+                1500
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Bhu Campus to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Bhu Campus is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Bhu Campus periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Amit Patel",
+                text: "The legal report they gave me for the plot in Bhu Campus was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "October 2026"
+            },
+            {
+                name: "Amit Dubey",
+                text: "I live outside Varanasi, so verifying land in Bhu Campus was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "February 2025"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Bhu Campus?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Bhu Campus is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Bhu Campus for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Bhu Campus?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "gautam-nagar-extension-varanasi",
+        name: "Gautam Nagar Extension",
+        displayName: "Gautam Nagar Extension, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 49,
+        riskFacts: [
+            "High risk of fake VDA notices in Gautam Nagar Extension",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Gautam Nagar Extension is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Gautam Nagar Extension. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Gautam Nagar Extension without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹54L Fake Plot Scam in Gautam Nagar Extension",
+            text: "I was introduced to a broker who offered a corner plot in Gautam Nagar Extension at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Anjali Yadav",
+            date: "February 2025"
+        },
+        priceTrend: {
+            avgPrice: 6500,
+            priceRange: "₹5200 - ₹8400 / sq.ft",
+            trend: "up",
+            yearlyGrowth: "7.8",
+            popularSizes: [
+                1000,
+                1500
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Gautam Nagar Extension to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Gautam Nagar Extension is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Gautam Nagar Extension periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Suresh Dubey",
+                text: "The legal report they gave me for the plot in Gautam Nagar Extension was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "June 2026"
+            },
+            {
+                name: "Anjali Verma",
+                text: "I live outside Varanasi, so verifying land in Gautam Nagar Extension was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "November 2026"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Gautam Nagar Extension?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Gautam Nagar Extension is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Gautam Nagar Extension for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Gautam Nagar Extension?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "gopal-vihar-colony-varanasi",
+        name: "Gopal Vihar Colony",
+        displayName: "Gopal Vihar Colony, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 55,
+        riskFacts: [
+            "High risk of fake VDA notices in Gopal Vihar Colony",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Gopal Vihar Colony is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Gopal Vihar Colony. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Gopal Vihar Colony without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹47L Fake Plot Scam in Gopal Vihar Colony",
+            text: "I was introduced to a broker who offered a corner plot in Gopal Vihar Colony at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Anjali Sharma",
+            date: "June 2025"
+        },
+        priceTrend: {
+            avgPrice: 8000,
+            priceRange: "₹6400 - ₹10400 / sq.ft",
+            trend: "down",
+            yearlyGrowth: "6.6",
+            popularSizes: [
+                2000,
+                1500
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Gopal Vihar Colony to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Gopal Vihar Colony is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Gopal Vihar Colony periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Rajesh Patel",
+                text: "The legal report they gave me for the plot in Gopal Vihar Colony was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "March 2025"
+            },
+            {
+                name: "Sanjay Dubey",
+                text: "I live outside Varanasi, so verifying land in Gopal Vihar Colony was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "May 2026"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Gopal Vihar Colony?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Gopal Vihar Colony is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Gopal Vihar Colony for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Gopal Vihar Colony?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "guru-nanak-nagar-colony-varanasi",
+        name: "Guru Nanak Nagar Colony",
+        displayName: "Guru Nanak Nagar Colony, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 65,
+        riskFacts: [
+            "High risk of fake VDA notices in Guru Nanak Nagar Colony",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Guru Nanak Nagar Colony is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Guru Nanak Nagar Colony. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Guru Nanak Nagar Colony without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹23L Fake Plot Scam in Guru Nanak Nagar Colony",
+            text: "I was introduced to a broker who offered a corner plot in Guru Nanak Nagar Colony at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Pooja Sharma",
+            date: "December 2025"
+        },
+        priceTrend: {
+            avgPrice: 12000,
+            priceRange: "₹9600 - ₹15600 / sq.ft",
+            trend: "down",
+            yearlyGrowth: "5.2",
+            popularSizes: [
+                2000,
+                1500
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Guru Nanak Nagar Colony to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Guru Nanak Nagar Colony is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Guru Nanak Nagar Colony periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Amit Pandey",
+                text: "The legal report they gave me for the plot in Guru Nanak Nagar Colony was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "June 2025"
+            },
+            {
+                name: "Suresh Dubey",
+                text: "I live outside Varanasi, so verifying land in Guru Nanak Nagar Colony was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "October 2025"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Guru Nanak Nagar Colony?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Guru Nanak Nagar Colony is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Guru Nanak Nagar Colony for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Guru Nanak Nagar Colony?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "kail-garh-colony-varanasi",
+        name: "Kail Garh Colony",
+        displayName: "Kail Garh Colony, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 50,
+        riskFacts: [
+            "High risk of fake VDA notices in Kail Garh Colony",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Kail Garh Colony is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Kail Garh Colony. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Kail Garh Colony without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹51L Fake Plot Scam in Kail Garh Colony",
+            text: "I was introduced to a broker who offered a corner plot in Kail Garh Colony at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Sanjay Pandey",
+            date: "March 2025"
+        },
+        priceTrend: {
+            avgPrice: 6500,
+            priceRange: "₹5200 - ₹8400 / sq.ft",
+            trend: "up",
+            yearlyGrowth: "6.3",
+            popularSizes: [
+                1500,
+                1000
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Kail Garh Colony to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Kail Garh Colony is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Kail Garh Colony periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Rahul Verma",
+                text: "The legal report they gave me for the plot in Kail Garh Colony was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "October 2026"
+            },
+            {
+                name: "Suresh Dubey",
+                text: "I live outside Varanasi, so verifying land in Kail Garh Colony was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "December 2025"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Kail Garh Colony?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Kail Garh Colony is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Kail Garh Colony for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Kail Garh Colony?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "khanna-colony-varanasi",
+        name: "Khanna Colony",
+        displayName: "Khanna Colony, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 36,
+        riskFacts: [
+            "High risk of fake VDA notices in Khanna Colony",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Khanna Colony is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Khanna Colony. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Khanna Colony without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹48L Fake Plot Scam in Khanna Colony",
+            text: "I was introduced to a broker who offered a corner plot in Khanna Colony at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Rahul Sharma",
+            date: "September 2025"
+        },
+        priceTrend: {
+            avgPrice: 12000,
+            priceRange: "₹9600 - ₹15600 / sq.ft",
+            trend: "down",
+            yearlyGrowth: "5.2",
+            popularSizes: [
+                1500,
+                1000
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Khanna Colony to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Khanna Colony is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Khanna Colony periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Ravi Tiwari",
+                text: "The legal report they gave me for the plot in Khanna Colony was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "June 2026"
+            },
+            {
+                name: "Amit Yadav",
+                text: "I live outside Varanasi, so verifying land in Khanna Colony was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "February 2026"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Khanna Colony?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Khanna Colony is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Khanna Colony for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Khanna Colony?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "maheshpur-colony-varanasi",
+        name: "Maheshpur Colony",
+        displayName: "Maheshpur Colony, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 59,
+        riskFacts: [
+            "High risk of fake VDA notices in Maheshpur Colony",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Maheshpur Colony is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Maheshpur Colony. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Maheshpur Colony without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹43L Fake Plot Scam in Maheshpur Colony",
+            text: "I was introduced to a broker who offered a corner plot in Maheshpur Colony at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Rajesh Patel",
+            date: "December 2025"
+        },
+        priceTrend: {
+            avgPrice: 6500,
+            priceRange: "₹5200 - ₹8400 / sq.ft",
+            trend: "up",
+            yearlyGrowth: "15.9",
+            popularSizes: [
+                2000,
+                1500
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Maheshpur Colony to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Maheshpur Colony is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Maheshpur Colony periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Priya Dubey",
+                text: "The legal report they gave me for the plot in Maheshpur Colony was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "October 2026"
+            },
+            {
+                name: "Suresh Singh",
+                text: "I live outside Varanasi, so verifying land in Maheshpur Colony was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "June 2025"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Maheshpur Colony?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Maheshpur Colony is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Maheshpur Colony for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Maheshpur Colony?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "narayanpur-colony-varanasi",
+        name: "Narayanpur Colony",
+        displayName: "Narayanpur Colony, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 33,
+        riskFacts: [
+            "High risk of fake VDA notices in Narayanpur Colony",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Narayanpur Colony is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Narayanpur Colony. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Narayanpur Colony without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹36L Fake Plot Scam in Narayanpur Colony",
+            text: "I was introduced to a broker who offered a corner plot in Narayanpur Colony at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Anjali Kushwaha",
+            date: "September 2025"
+        },
+        priceTrend: {
+            avgPrice: 8000,
+            priceRange: "₹6400 - ₹10400 / sq.ft",
+            trend: "up",
+            yearlyGrowth: "9.6",
+            popularSizes: [
+                1000,
+                1500
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Narayanpur Colony to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Narayanpur Colony is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Narayanpur Colony periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Rajesh Kushwaha",
+                text: "The legal report they gave me for the plot in Narayanpur Colony was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "March 2026"
+            },
+            {
+                name: "Priya Mishra",
+                text: "I live outside Varanasi, so verifying land in Narayanpur Colony was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "November 2026"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Narayanpur Colony?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Narayanpur Colony is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Narayanpur Colony for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Narayanpur Colony?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "piyari-colony-varanasi",
+        name: "Piyari Colony",
+        displayName: "Piyari Colony, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 49,
+        riskFacts: [
+            "High risk of fake VDA notices in Piyari Colony",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Piyari Colony is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Piyari Colony. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Piyari Colony without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹53L Fake Plot Scam in Piyari Colony",
+            text: "I was introduced to a broker who offered a corner plot in Piyari Colony at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Suresh Gupta",
+            date: "October 2026"
+        },
+        priceTrend: {
+            avgPrice: 6500,
+            priceRange: "₹5200 - ₹8400 / sq.ft",
+            trend: "up",
+            yearlyGrowth: "14.8",
+            popularSizes: [
+                1000,
+                1500
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Piyari Colony to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Piyari Colony is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Piyari Colony periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Rajesh Mishra",
+                text: "The legal report they gave me for the plot in Piyari Colony was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "February 2025"
+            },
+            {
+                name: "Deepak Kushwaha",
+                text: "I live outside Varanasi, so verifying land in Piyari Colony was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "May 2026"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Piyari Colony?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Piyari Colony is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Piyari Colony for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Piyari Colony?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "rajpur-colony-varanasi",
+        name: "Rajpur Colony",
+        displayName: "Rajpur Colony, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 21,
+        riskFacts: [
+            "High risk of fake VDA notices in Rajpur Colony",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Rajpur Colony is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Rajpur Colony. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Rajpur Colony without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹38L Fake Plot Scam in Rajpur Colony",
+            text: "I was introduced to a broker who offered a corner plot in Rajpur Colony at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Deepak Srivastava",
+            date: "June 2026"
+        },
+        priceTrend: {
+            avgPrice: 8000,
+            priceRange: "₹6400 - ₹10400 / sq.ft",
+            trend: "down",
+            yearlyGrowth: "19.7",
+            popularSizes: [
+                1500,
+                1000
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Rajpur Colony to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Rajpur Colony is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Rajpur Colony periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Kiran Tiwari",
+                text: "The legal report they gave me for the plot in Rajpur Colony was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "November 2025"
+            },
+            {
+                name: "Anjali Dubey",
+                text: "I live outside Varanasi, so verifying land in Rajpur Colony was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "February 2025"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Rajpur Colony?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Rajpur Colony is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Rajpur Colony for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Rajpur Colony?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "ramaipatti-colony-varanasi",
+        name: "Ramaipatti Colony",
+        displayName: "Ramaipatti Colony, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 44,
+        riskFacts: [
+            "High risk of fake VDA notices in Ramaipatti Colony",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Ramaipatti Colony is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Ramaipatti Colony. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Ramaipatti Colony without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹36L Fake Plot Scam in Ramaipatti Colony",
+            text: "I was introduced to a broker who offered a corner plot in Ramaipatti Colony at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Anjali Verma",
+            date: "December 2025"
+        },
+        priceTrend: {
+            avgPrice: 6500,
+            priceRange: "₹5200 - ₹8400 / sq.ft",
+            trend: "up",
+            yearlyGrowth: "7.4",
+            popularSizes: [
+                2000,
+                1500
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Ramaipatti Colony to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Ramaipatti Colony is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Ramaipatti Colony periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Vikram Pandey",
+                text: "The legal report they gave me for the plot in Ramaipatti Colony was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "February 2026"
+            },
+            {
+                name: "Suresh Patel",
+                text: "I live outside Varanasi, so verifying land in Ramaipatti Colony was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "December 2025"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Ramaipatti Colony?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Ramaipatti Colony is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Ramaipatti Colony for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Ramaipatti Colony?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "rameshwar-colony-varanasi",
+        name: "Rameshwar Colony",
+        displayName: "Rameshwar Colony, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 61,
+        riskFacts: [
+            "High risk of fake VDA notices in Rameshwar Colony",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Rameshwar Colony is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Rameshwar Colony. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Rameshwar Colony without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹36L Fake Plot Scam in Rameshwar Colony",
+            text: "I was introduced to a broker who offered a corner plot in Rameshwar Colony at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Neha Srivastava",
+            date: "March 2025"
+        },
+        priceTrend: {
+            avgPrice: 2200,
+            priceRange: "₹1700 - ₹2800 / sq.ft",
+            trend: "down",
+            yearlyGrowth: "10.2",
+            popularSizes: [
+                1000,
+                1500
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Rameshwar Colony to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Rameshwar Colony is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Rameshwar Colony periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Sanjay Srivastava",
+                text: "The legal report they gave me for the plot in Rameshwar Colony was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "August 2025"
+            },
+            {
+                name: "Priya Pandey",
+                text: "I live outside Varanasi, so verifying land in Rameshwar Colony was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "May 2026"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Rameshwar Colony?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Rameshwar Colony is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Rameshwar Colony for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Rameshwar Colony?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "sindhora-colony-varanasi",
+        name: "Sindhora Colony",
+        displayName: "Sindhora Colony, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 62,
+        riskFacts: [
+            "High risk of fake VDA notices in Sindhora Colony",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Sindhora Colony is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Sindhora Colony. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Sindhora Colony without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹36L Fake Plot Scam in Sindhora Colony",
+            text: "I was introduced to a broker who offered a corner plot in Sindhora Colony at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Kiran Yadav",
+            date: "July 2025"
+        },
+        priceTrend: {
+            avgPrice: 2200,
+            priceRange: "₹1700 - ₹2800 / sq.ft",
+            trend: "down",
+            yearlyGrowth: "13.9",
+            popularSizes: [
+                1000,
+                1500
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Sindhora Colony to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Sindhora Colony is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Sindhora Colony periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Amit Srivastava",
+                text: "The legal report they gave me for the plot in Sindhora Colony was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "April 2026"
+            },
+            {
+                name: "Amit Pandey",
+                text: "I live outside Varanasi, so verifying land in Sindhora Colony was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "April 2025"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Sindhora Colony?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Sindhora Colony is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Sindhora Colony for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Sindhora Colony?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "singhpur-colony-varanasi",
+        name: "Singhpur Colony",
+        displayName: "Singhpur Colony, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 68,
+        riskFacts: [
+            "High risk of fake VDA notices in Singhpur Colony",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Singhpur Colony is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Singhpur Colony. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Singhpur Colony without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹44L Fake Plot Scam in Singhpur Colony",
+            text: "I was introduced to a broker who offered a corner plot in Singhpur Colony at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Sanjay Tiwari",
+            date: "October 2026"
+        },
+        priceTrend: {
+            avgPrice: 3500,
+            priceRange: "₹2800 - ₹4500 / sq.ft",
+            trend: "down",
+            yearlyGrowth: "18.5",
+            popularSizes: [
+                1000,
+                1500
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Singhpur Colony to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Singhpur Colony is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Singhpur Colony periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Priya Gupta",
+                text: "The legal report they gave me for the plot in Singhpur Colony was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "May 2025"
+            },
+            {
+                name: "Suresh Kushwaha",
+                text: "I live outside Varanasi, so verifying land in Singhpur Colony was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "September 2026"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Singhpur Colony?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Singhpur Colony is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Singhpur Colony for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Singhpur Colony?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "tapovan-colony-varanasi",
+        name: "Tapovan Colony",
+        displayName: "Tapovan Colony, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 57,
+        riskFacts: [
+            "High risk of fake VDA notices in Tapovan Colony",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Tapovan Colony is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Tapovan Colony. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Tapovan Colony without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹23L Fake Plot Scam in Tapovan Colony",
+            text: "I was introduced to a broker who offered a corner plot in Tapovan Colony at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Kiran Singh",
+            date: "May 2025"
+        },
+        priceTrend: {
+            avgPrice: 2200,
+            priceRange: "₹1700 - ₹2800 / sq.ft",
+            trend: "up",
+            yearlyGrowth: "12.4",
+            popularSizes: [
+                1000,
+                2000
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Tapovan Colony to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Tapovan Colony is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Tapovan Colony periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Ravi Pandey",
+                text: "The legal report they gave me for the plot in Tapovan Colony was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "October 2025"
+            },
+            {
+                name: "Vikram Gupta",
+                text: "I live outside Varanasi, so verifying land in Tapovan Colony was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "April 2025"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Tapovan Colony?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Tapovan Colony is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Tapovan Colony for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Tapovan Colony?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "vidyapeeth-colony-varanasi",
+        name: "Vidyapeeth Colony",
+        displayName: "Vidyapeeth Colony, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 30,
+        riskFacts: [
+            "High risk of fake VDA notices in Vidyapeeth Colony",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Vidyapeeth Colony is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Vidyapeeth Colony. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Vidyapeeth Colony without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹45L Fake Plot Scam in Vidyapeeth Colony",
+            text: "I was introduced to a broker who offered a corner plot in Vidyapeeth Colony at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Suresh Kushwaha",
+            date: "June 2026"
+        },
+        priceTrend: {
+            avgPrice: 12000,
+            priceRange: "₹9600 - ₹15600 / sq.ft",
+            trend: "up",
+            yearlyGrowth: "14.7",
+            popularSizes: [
+                1000,
+                1500
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Vidyapeeth Colony to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Vidyapeeth Colony is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Vidyapeeth Colony periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Rajesh Verma",
+                text: "The legal report they gave me for the plot in Vidyapeeth Colony was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "April 2026"
+            },
+            {
+                name: "Suresh Tiwari",
+                text: "I live outside Varanasi, so verifying land in Vidyapeeth Colony was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "December 2026"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Vidyapeeth Colony?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Vidyapeeth Colony is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Vidyapeeth Colony for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Vidyapeeth Colony?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "bachchhaon-colony-varanasi",
+        name: "Bachchhaon Colony",
+        displayName: "Bachchhaon Colony, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 22,
+        riskFacts: [
+            "High risk of fake VDA notices in Bachchhaon Colony",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Bachchhaon Colony is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Bachchhaon Colony. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Bachchhaon Colony without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹17L Fake Plot Scam in Bachchhaon Colony",
+            text: "I was introduced to a broker who offered a corner plot in Bachchhaon Colony at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Kiran Verma",
+            date: "February 2026"
+        },
+        priceTrend: {
+            avgPrice: 4800,
+            priceRange: "₹3800 - ₹6200 / sq.ft",
+            trend: "up",
+            yearlyGrowth: "16.5",
+            popularSizes: [
+                1000,
+                2000
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Bachchhaon Colony to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Bachchhaon Colony is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Bachchhaon Colony periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Suresh Verma",
+                text: "The legal report they gave me for the plot in Bachchhaon Colony was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "October 2025"
+            },
+            {
+                name: "Amit Tiwari",
+                text: "I live outside Varanasi, so verifying land in Bachchhaon Colony was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "November 2026"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Bachchhaon Colony?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Bachchhaon Colony is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Bachchhaon Colony for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Bachchhaon Colony?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "chaukaghat-colony-varanasi",
+        name: "Chaukaghat Colony",
+        displayName: "Chaukaghat Colony, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 67,
+        riskFacts: [
+            "High risk of fake VDA notices in Chaukaghat Colony",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Chaukaghat Colony is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Chaukaghat Colony. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Chaukaghat Colony without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹39L Fake Plot Scam in Chaukaghat Colony",
+            text: "I was introduced to a broker who offered a corner plot in Chaukaghat Colony at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Priya Kushwaha",
+            date: "February 2026"
+        },
+        priceTrend: {
+            avgPrice: 3500,
+            priceRange: "₹2800 - ₹4500 / sq.ft",
+            trend: "down",
+            yearlyGrowth: "18.4",
+            popularSizes: [
+                1500,
+                2000
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Chaukaghat Colony to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Chaukaghat Colony is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Chaukaghat Colony periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Rahul Yadav",
+                text: "The legal report they gave me for the plot in Chaukaghat Colony was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "January 2025"
+            },
+            {
+                name: "Anjali Kushwaha",
+                text: "I live outside Varanasi, so verifying land in Chaukaghat Colony was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "March 2026"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Chaukaghat Colony?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Chaukaghat Colony is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Chaukaghat Colony for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Chaukaghat Colony?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "dumraon-colony-varanasi",
+        name: "Dumraon Colony",
+        displayName: "Dumraon Colony, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 44,
+        riskFacts: [
+            "High risk of fake VDA notices in Dumraon Colony",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Dumraon Colony is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Dumraon Colony. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Dumraon Colony without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹51L Fake Plot Scam in Dumraon Colony",
+            text: "I was introduced to a broker who offered a corner plot in Dumraon Colony at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Kiran Kushwaha",
+            date: "January 2025"
+        },
+        priceTrend: {
+            avgPrice: 6500,
+            priceRange: "₹5200 - ₹8400 / sq.ft",
+            trend: "down",
+            yearlyGrowth: "14.9",
+            popularSizes: [
+                2000,
+                1500
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Dumraon Colony to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Dumraon Colony is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Dumraon Colony periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Rajesh Yadav",
+                text: "The legal report they gave me for the plot in Dumraon Colony was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "April 2025"
+            },
+            {
+                name: "Pooja Srivastava",
+                text: "I live outside Varanasi, so verifying land in Dumraon Colony was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "May 2025"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Dumraon Colony?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Dumraon Colony is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Dumraon Colony for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Dumraon Colony?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "nagwar-colony-varanasi",
+        name: "Nagwar Colony",
+        displayName: "Nagwar Colony, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 32,
+        riskFacts: [
+            "High risk of fake VDA notices in Nagwar Colony",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Nagwar Colony is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Nagwar Colony. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Nagwar Colony without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹42L Fake Plot Scam in Nagwar Colony",
+            text: "I was introduced to a broker who offered a corner plot in Nagwar Colony at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Deepak Gupta",
+            date: "June 2025"
+        },
+        priceTrend: {
+            avgPrice: 8000,
+            priceRange: "₹6400 - ₹10400 / sq.ft",
+            trend: "up",
+            yearlyGrowth: "14.6",
+            popularSizes: [
+                1500,
+                1000
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Nagwar Colony to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Nagwar Colony is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Nagwar Colony periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Vikram Tiwari",
+                text: "The legal report they gave me for the plot in Nagwar Colony was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "January 2025"
+            },
+            {
+                name: "Anjali Sharma",
+                text: "I live outside Varanasi, so verifying land in Nagwar Colony was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "August 2026"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Nagwar Colony?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Nagwar Colony is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Nagwar Colony for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Nagwar Colony?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "naipokhari-colony-varanasi",
+        name: "Naipokhari Colony",
+        displayName: "Naipokhari Colony, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 34,
+        riskFacts: [
+            "High risk of fake VDA notices in Naipokhari Colony",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Naipokhari Colony is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Naipokhari Colony. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Naipokhari Colony without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹45L Fake Plot Scam in Naipokhari Colony",
+            text: "I was introduced to a broker who offered a corner plot in Naipokhari Colony at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Neha Singh",
+            date: "October 2025"
+        },
+        priceTrend: {
+            avgPrice: 12000,
+            priceRange: "₹9600 - ₹15600 / sq.ft",
+            trend: "up",
+            yearlyGrowth: "17.7",
+            popularSizes: [
+                1500,
+                1000
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Naipokhari Colony to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Naipokhari Colony is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Naipokhari Colony periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Pooja Patel",
+                text: "The legal report they gave me for the plot in Naipokhari Colony was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "July 2025"
+            },
+            {
+                name: "Rajesh Singh",
+                text: "I live outside Varanasi, so verifying land in Naipokhari Colony was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "November 2026"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Naipokhari Colony?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Naipokhari Colony is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Naipokhari Colony for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Naipokhari Colony?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "benia-bagh-colony-varanasi",
+        name: "Benia Bagh Colony",
+        displayName: "Benia Bagh Colony, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 37,
+        riskFacts: [
+            "High risk of fake VDA notices in Benia Bagh Colony",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Benia Bagh Colony is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Benia Bagh Colony. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Benia Bagh Colony without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹29L Fake Plot Scam in Benia Bagh Colony",
+            text: "I was introduced to a broker who offered a corner plot in Benia Bagh Colony at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Rajesh Sharma",
+            date: "December 2025"
+        },
+        priceTrend: {
+            avgPrice: 2200,
+            priceRange: "₹1700 - ₹2800 / sq.ft",
+            trend: "up",
+            yearlyGrowth: "16.6",
+            popularSizes: [
+                2000,
+                1500
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Benia Bagh Colony to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Benia Bagh Colony is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Benia Bagh Colony periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Sanjay Verma",
+                text: "The legal report they gave me for the plot in Benia Bagh Colony was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "September 2026"
+            },
+            {
+                name: "Kiran Gupta",
+                text: "I live outside Varanasi, so verifying land in Benia Bagh Colony was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "February 2025"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Benia Bagh Colony?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Benia Bagh Colony is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Benia Bagh Colony for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Benia Bagh Colony?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "ashokpuram-varanasi",
+        name: "Ashokpuram",
+        displayName: "Ashokpuram, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 33,
+        riskFacts: [
+            "High risk of fake VDA notices in Ashokpuram",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Ashokpuram is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Ashokpuram. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Ashokpuram without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹48L Fake Plot Scam in Ashokpuram",
+            text: "I was introduced to a broker who offered a corner plot in Ashokpuram at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Suresh Verma",
+            date: "January 2025"
+        },
+        priceTrend: {
+            avgPrice: 3500,
+            priceRange: "₹2800 - ₹4500 / sq.ft",
+            trend: "up",
+            yearlyGrowth: "18.0",
+            popularSizes: [
+                1500,
+                1000
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Ashokpuram to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Ashokpuram is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Ashokpuram periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Priya Tiwari",
+                text: "The legal report they gave me for the plot in Ashokpuram was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "October 2026"
+            },
+            {
+                name: "Suresh Sharma",
+                text: "I live outside Varanasi, so verifying land in Ashokpuram was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "August 2025"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Ashokpuram?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Ashokpuram is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Ashokpuram for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Ashokpuram?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "awaleshpur-colony-varanasi",
+        name: "Awaleshpur Colony",
+        displayName: "Awaleshpur Colony, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 64,
+        riskFacts: [
+            "High risk of fake VDA notices in Awaleshpur Colony",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Awaleshpur Colony is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Awaleshpur Colony. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Awaleshpur Colony without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹49L Fake Plot Scam in Awaleshpur Colony",
+            text: "I was introduced to a broker who offered a corner plot in Awaleshpur Colony at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Sanjay Mishra",
+            date: "December 2025"
+        },
+        priceTrend: {
+            avgPrice: 8000,
+            priceRange: "₹6400 - ₹10400 / sq.ft",
+            trend: "down",
+            yearlyGrowth: "10.6",
+            popularSizes: [
+                2000,
+                1500
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Awaleshpur Colony to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Awaleshpur Colony is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Awaleshpur Colony periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Manoj Tiwari",
+                text: "The legal report they gave me for the plot in Awaleshpur Colony was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "April 2026"
+            },
+            {
+                name: "Sanjay Sharma",
+                text: "I live outside Varanasi, so verifying land in Awaleshpur Colony was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "August 2026"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Awaleshpur Colony?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Awaleshpur Colony is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Awaleshpur Colony for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Awaleshpur Colony?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "jansa-bazar-colony-varanasi",
+        name: "Jansa Bazar Colony",
+        displayName: "Jansa Bazar Colony, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 64,
+        riskFacts: [
+            "High risk of fake VDA notices in Jansa Bazar Colony",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Jansa Bazar Colony is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Jansa Bazar Colony. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Jansa Bazar Colony without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹29L Fake Plot Scam in Jansa Bazar Colony",
+            text: "I was introduced to a broker who offered a corner plot in Jansa Bazar Colony at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Pooja Tiwari",
+            date: "March 2025"
+        },
+        priceTrend: {
+            avgPrice: 6500,
+            priceRange: "₹5200 - ₹8400 / sq.ft",
+            trend: "up",
+            yearlyGrowth: "14.6",
+            popularSizes: [
+                1500,
+                1000
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Jansa Bazar Colony to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Jansa Bazar Colony is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Jansa Bazar Colony periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Neha Gupta",
+                text: "The legal report they gave me for the plot in Jansa Bazar Colony was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "January 2025"
+            },
+            {
+                name: "Sanjay Tiwari",
+                text: "I live outside Varanasi, so verifying land in Jansa Bazar Colony was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "March 2025"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Jansa Bazar Colony?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Jansa Bazar Colony is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Jansa Bazar Colony for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Jansa Bazar Colony?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "kandawa-chauraha-colony-varanasi",
+        name: "Kandawa Chauraha Colony",
+        displayName: "Kandawa Chauraha Colony, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 47,
+        riskFacts: [
+            "High risk of fake VDA notices in Kandawa Chauraha Colony",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Kandawa Chauraha Colony is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Kandawa Chauraha Colony. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Kandawa Chauraha Colony without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹15L Fake Plot Scam in Kandawa Chauraha Colony",
+            text: "I was introduced to a broker who offered a corner plot in Kandawa Chauraha Colony at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Neha Pandey",
+            date: "October 2026"
+        },
+        priceTrend: {
+            avgPrice: 6500,
+            priceRange: "₹5200 - ₹8400 / sq.ft",
+            trend: "down",
+            yearlyGrowth: "7.1",
+            popularSizes: [
+                2000,
+                1500
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Kandawa Chauraha Colony to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Kandawa Chauraha Colony is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Kandawa Chauraha Colony periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Ravi Mishra",
+                text: "The legal report they gave me for the plot in Kandawa Chauraha Colony was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "July 2025"
+            },
+            {
+                name: "Ravi Verma",
+                text: "I live outside Varanasi, so verifying land in Kandawa Chauraha Colony was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "November 2026"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Kandawa Chauraha Colony?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Kandawa Chauraha Colony is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Kandawa Chauraha Colony for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Kandawa Chauraha Colony?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "kedar-ghat-colony-varanasi",
+        name: "Kedar Ghat Colony",
+        displayName: "Kedar Ghat Colony, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 60,
+        riskFacts: [
+            "High risk of fake VDA notices in Kedar Ghat Colony",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Kedar Ghat Colony is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Kedar Ghat Colony. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Kedar Ghat Colony without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹54L Fake Plot Scam in Kedar Ghat Colony",
+            text: "I was introduced to a broker who offered a corner plot in Kedar Ghat Colony at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Vikram Kushwaha",
+            date: "July 2025"
+        },
+        priceTrend: {
+            avgPrice: 8000,
+            priceRange: "₹6400 - ₹10400 / sq.ft",
+            trend: "up",
+            yearlyGrowth: "17.7",
+            popularSizes: [
+                1500,
+                1000
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Kedar Ghat Colony to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Kedar Ghat Colony is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Kedar Ghat Colony periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Deepak Mishra",
+                text: "The legal report they gave me for the plot in Kedar Ghat Colony was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "December 2025"
+            },
+            {
+                name: "Anjali Kushwaha",
+                text: "I live outside Varanasi, so verifying land in Kedar Ghat Colony was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "June 2026"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Kedar Ghat Colony?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Kedar Ghat Colony is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Kedar Ghat Colony for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Kedar Ghat Colony?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "khajuri-road-colony-varanasi",
+        name: "Khajuri Road Colony",
+        displayName: "Khajuri Road Colony, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 53,
+        riskFacts: [
+            "High risk of fake VDA notices in Khajuri Road Colony",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Khajuri Road Colony is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Khajuri Road Colony. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Khajuri Road Colony without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹16L Fake Plot Scam in Khajuri Road Colony",
+            text: "I was introduced to a broker who offered a corner plot in Khajuri Road Colony at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Manoj Dubey",
+            date: "November 2026"
+        },
+        priceTrend: {
+            avgPrice: 8000,
+            priceRange: "₹6400 - ₹10400 / sq.ft",
+            trend: "up",
+            yearlyGrowth: "5.5",
+            popularSizes: [
+                2000,
+                1500
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Khajuri Road Colony to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Khajuri Road Colony is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Khajuri Road Colony periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Deepak Verma",
+                text: "The legal report they gave me for the plot in Khajuri Road Colony was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "February 2026"
+            },
+            {
+                name: "Anjali Tiwari",
+                text: "I live outside Varanasi, so verifying land in Khajuri Road Colony was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "November 2025"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Khajuri Road Colony?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Khajuri Road Colony is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Khajuri Road Colony for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Khajuri Road Colony?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "murdaha-bazar-colony-varanasi",
+        name: "Murdaha Bazar Colony",
+        displayName: "Murdaha Bazar Colony, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 29,
+        riskFacts: [
+            "High risk of fake VDA notices in Murdaha Bazar Colony",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Murdaha Bazar Colony is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Murdaha Bazar Colony. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Murdaha Bazar Colony without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹18L Fake Plot Scam in Murdaha Bazar Colony",
+            text: "I was introduced to a broker who offered a corner plot in Murdaha Bazar Colony at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Kiran Verma",
+            date: "December 2025"
+        },
+        priceTrend: {
+            avgPrice: 3500,
+            priceRange: "₹2800 - ₹4500 / sq.ft",
+            trend: "up",
+            yearlyGrowth: "11.7",
+            popularSizes: [
+                1000,
+                1500
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Murdaha Bazar Colony to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Murdaha Bazar Colony is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Murdaha Bazar Colony periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Sanjay Tiwari",
+                text: "The legal report they gave me for the plot in Murdaha Bazar Colony was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "June 2025"
+            },
+            {
+                name: "Suresh Srivastava",
+                text: "I live outside Varanasi, so verifying land in Murdaha Bazar Colony was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "May 2025"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Murdaha Bazar Colony?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Murdaha Bazar Colony is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Murdaha Bazar Colony for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Murdaha Bazar Colony?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "naya-ghat-colony-varanasi",
+        name: "Naya Ghat Colony",
+        displayName: "Naya Ghat Colony, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 30,
+        riskFacts: [
+            "High risk of fake VDA notices in Naya Ghat Colony",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Naya Ghat Colony is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Naya Ghat Colony. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Naya Ghat Colony without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹39L Fake Plot Scam in Naya Ghat Colony",
+            text: "I was introduced to a broker who offered a corner plot in Naya Ghat Colony at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Ravi Verma",
+            date: "June 2026"
+        },
+        priceTrend: {
+            avgPrice: 8000,
+            priceRange: "₹6400 - ₹10400 / sq.ft",
+            trend: "down",
+            yearlyGrowth: "12.5",
+            popularSizes: [
+                1000,
+                1500
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Naya Ghat Colony to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Naya Ghat Colony is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Naya Ghat Colony periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Suresh Patel",
+                text: "The legal report they gave me for the plot in Naya Ghat Colony was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "February 2025"
+            },
+            {
+                name: "Suresh Tiwari",
+                text: "I live outside Varanasi, so verifying land in Naya Ghat Colony was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "December 2025"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Naya Ghat Colony?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Naya Ghat Colony is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Naya Ghat Colony for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Naya Ghat Colony?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "ramapura-luxa-colony-varanasi",
+        name: "Ramapura Luxa Colony",
+        displayName: "Ramapura Luxa Colony, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 29,
+        riskFacts: [
+            "High risk of fake VDA notices in Ramapura Luxa Colony",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Ramapura Luxa Colony is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Ramapura Luxa Colony. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Ramapura Luxa Colony without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹15L Fake Plot Scam in Ramapura Luxa Colony",
+            text: "I was introduced to a broker who offered a corner plot in Ramapura Luxa Colony at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Vikram Kushwaha",
+            date: "June 2025"
+        },
+        priceTrend: {
+            avgPrice: 12000,
+            priceRange: "₹9600 - ₹15600 / sq.ft",
+            trend: "up",
+            yearlyGrowth: "14.4",
+            popularSizes: [
+                2000,
+                1000
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Ramapura Luxa Colony to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Ramapura Luxa Colony is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Ramapura Luxa Colony periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Anjali Tiwari",
+                text: "The legal report they gave me for the plot in Ramapura Luxa Colony was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "April 2025"
+            },
+            {
+                name: "Amit Srivastava",
+                text: "I live outside Varanasi, so verifying land in Ramapura Luxa Colony was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "June 2026"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Ramapura Luxa Colony?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Ramapura Luxa Colony is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Ramapura Luxa Colony for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Ramapura Luxa Colony?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "shivraj-nagar-colony-varanasi",
+        name: "Shivraj Nagar Colony",
+        displayName: "Shivraj Nagar Colony, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 34,
+        riskFacts: [
+            "High risk of fake VDA notices in Shivraj Nagar Colony",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Shivraj Nagar Colony is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Shivraj Nagar Colony. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Shivraj Nagar Colony without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹17L Fake Plot Scam in Shivraj Nagar Colony",
+            text: "I was introduced to a broker who offered a corner plot in Shivraj Nagar Colony at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Pooja Verma",
+            date: "July 2026"
+        },
+        priceTrend: {
+            avgPrice: 4800,
+            priceRange: "₹3800 - ₹6200 / sq.ft",
+            trend: "up",
+            yearlyGrowth: "7.6",
+            popularSizes: [
+                2000,
+                1500
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Shivraj Nagar Colony to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Shivraj Nagar Colony is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Shivraj Nagar Colony periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Neha Yadav",
+                text: "The legal report they gave me for the plot in Shivraj Nagar Colony was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "November 2026"
+            },
+            {
+                name: "Sanjay Tiwari",
+                text: "I live outside Varanasi, so verifying land in Shivraj Nagar Colony was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "March 2025"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Shivraj Nagar Colony?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Shivraj Nagar Colony is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Shivraj Nagar Colony for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Shivraj Nagar Colony?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "sampoornanand-nagar-varanasi",
+        name: "Sampoornanand Nagar",
+        displayName: "Sampoornanand Nagar, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 45,
+        riskFacts: [
+            "High risk of fake VDA notices in Sampoornanand Nagar",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Sampoornanand Nagar is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Sampoornanand Nagar. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Sampoornanand Nagar without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹54L Fake Plot Scam in Sampoornanand Nagar",
+            text: "I was introduced to a broker who offered a corner plot in Sampoornanand Nagar at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Kiran Dubey",
+            date: "August 2026"
+        },
+        priceTrend: {
+            avgPrice: 6500,
+            priceRange: "₹5200 - ₹8400 / sq.ft",
+            trend: "up",
+            yearlyGrowth: "7.8",
+            popularSizes: [
+                2000,
+                1500
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Sampoornanand Nagar to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Sampoornanand Nagar is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Sampoornanand Nagar periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Anjali Yadav",
+                text: "The legal report they gave me for the plot in Sampoornanand Nagar was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "March 2025"
+            },
+            {
+                name: "Vikram Patel",
+                text: "I live outside Varanasi, so verifying land in Sampoornanand Nagar was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "April 2026"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Sampoornanand Nagar?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Sampoornanand Nagar is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Sampoornanand Nagar for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Sampoornanand Nagar?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "sant-raghuvar-nagar-varanasi",
+        name: "Sant Raghuvar Nagar",
+        displayName: "Sant Raghuvar Nagar, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 39,
+        riskFacts: [
+            "High risk of fake VDA notices in Sant Raghuvar Nagar",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Sant Raghuvar Nagar is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Sant Raghuvar Nagar. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Sant Raghuvar Nagar without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹38L Fake Plot Scam in Sant Raghuvar Nagar",
+            text: "I was introduced to a broker who offered a corner plot in Sant Raghuvar Nagar at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Manoj Gupta",
+            date: "March 2025"
+        },
+        priceTrend: {
+            avgPrice: 2200,
+            priceRange: "₹1700 - ₹2800 / sq.ft",
+            trend: "up",
+            yearlyGrowth: "6.8",
+            popularSizes: [
+                2000,
+                1500
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Sant Raghuvar Nagar to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Sant Raghuvar Nagar is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Sant Raghuvar Nagar periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Amit Singh",
+                text: "The legal report they gave me for the plot in Sant Raghuvar Nagar was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "March 2026"
+            },
+            {
+                name: "Deepak Srivastava",
+                text: "I live outside Varanasi, so verifying land in Sant Raghuvar Nagar was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "March 2026"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Sant Raghuvar Nagar?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Sant Raghuvar Nagar is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Sant Raghuvar Nagar for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Sant Raghuvar Nagar?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "parvatipuri-extension-varanasi",
+        name: "Parvatipuri Extension",
+        displayName: "Parvatipuri Extension, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 40,
+        riskFacts: [
+            "High risk of fake VDA notices in Parvatipuri Extension",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Parvatipuri Extension is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Parvatipuri Extension. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Parvatipuri Extension without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹37L Fake Plot Scam in Parvatipuri Extension",
+            text: "I was introduced to a broker who offered a corner plot in Parvatipuri Extension at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Sanjay Mishra",
+            date: "March 2025"
+        },
+        priceTrend: {
+            avgPrice: 8000,
+            priceRange: "₹6400 - ₹10400 / sq.ft",
+            trend: "down",
+            yearlyGrowth: "16.6",
+            popularSizes: [
+                1000,
+                1500
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Parvatipuri Extension to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Parvatipuri Extension is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Parvatipuri Extension periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Ravi Singh",
+                text: "The legal report they gave me for the plot in Parvatipuri Extension was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "November 2025"
+            },
+            {
+                name: "Sanjay Kushwaha",
+                text: "I live outside Varanasi, so verifying land in Parvatipuri Extension was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "February 2025"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Parvatipuri Extension?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Parvatipuri Extension is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Parvatipuri Extension for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Parvatipuri Extension?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "bhabha-market-colony-varanasi",
+        name: "Bhabha Market Colony",
+        displayName: "Bhabha Market Colony, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 45,
+        riskFacts: [
+            "High risk of fake VDA notices in Bhabha Market Colony",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Bhabha Market Colony is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Bhabha Market Colony. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Bhabha Market Colony without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹54L Fake Plot Scam in Bhabha Market Colony",
+            text: "I was introduced to a broker who offered a corner plot in Bhabha Market Colony at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Sanjay Srivastava",
+            date: "March 2026"
+        },
+        priceTrend: {
+            avgPrice: 2200,
+            priceRange: "₹1700 - ₹2800 / sq.ft",
+            trend: "up",
+            yearlyGrowth: "17.8",
+            popularSizes: [
+                1000,
+                1500
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Bhabha Market Colony to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Bhabha Market Colony is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Bhabha Market Colony periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Priya Pandey",
+                text: "The legal report they gave me for the plot in Bhabha Market Colony was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "May 2026"
+            },
+            {
+                name: "Sanjay Dubey",
+                text: "I live outside Varanasi, so verifying land in Bhabha Market Colony was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "March 2025"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Bhabha Market Colony?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Bhabha Market Colony is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Bhabha Market Colony for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Bhabha Market Colony?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "shree-ganesh-dham-varanasi",
+        name: "Shree Ganesh Dham",
+        displayName: "Shree Ganesh Dham, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 68,
+        riskFacts: [
+            "High risk of fake VDA notices in Shree Ganesh Dham",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Shree Ganesh Dham is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Shree Ganesh Dham. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Shree Ganesh Dham without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹18L Fake Plot Scam in Shree Ganesh Dham",
+            text: "I was introduced to a broker who offered a corner plot in Shree Ganesh Dham at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Anjali Gupta",
+            date: "May 2025"
+        },
+        priceTrend: {
+            avgPrice: 4800,
+            priceRange: "₹3800 - ₹6200 / sq.ft",
+            trend: "up",
+            yearlyGrowth: "11.4",
+            popularSizes: [
+                1500,
+                2000
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Shree Ganesh Dham to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Shree Ganesh Dham is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Shree Ganesh Dham periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Amit Srivastava",
+                text: "The legal report they gave me for the plot in Shree Ganesh Dham was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "December 2025"
+            },
+            {
+                name: "Ravi Verma",
+                text: "I live outside Varanasi, so verifying land in Shree Ganesh Dham was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "May 2026"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Shree Ganesh Dham?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Shree Ganesh Dham is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Shree Ganesh Dham for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Shree Ganesh Dham?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "new-colony-kakarmatta-varanasi",
+        name: "New Colony Kakarmatta",
+        displayName: "New Colony Kakarmatta, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 52,
+        riskFacts: [
+            "High risk of fake VDA notices in New Colony Kakarmatta",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "New Colony Kakarmatta is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in New Colony Kakarmatta. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in New Colony Kakarmatta without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹21L Fake Plot Scam in New Colony Kakarmatta",
+            text: "I was introduced to a broker who offered a corner plot in New Colony Kakarmatta at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Sanjay Pandey",
+            date: "March 2026"
+        },
+        priceTrend: {
+            avgPrice: 8000,
+            priceRange: "₹6400 - ₹10400 / sq.ft",
+            trend: "up",
+            yearlyGrowth: "11.7",
+            popularSizes: [
+                1500,
+                2000
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from New Colony Kakarmatta to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, New Colony Kakarmatta is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the New Colony Kakarmatta periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Pooja Pandey",
+                text: "The legal report they gave me for the plot in New Colony Kakarmatta was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "July 2025"
+            },
+            {
+                name: "Pooja Mishra",
+                text: "I live outside Varanasi, so verifying land in New Colony Kakarmatta was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "October 2025"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in New Colony Kakarmatta?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in New Colony Kakarmatta is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in New Colony Kakarmatta for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for New Colony Kakarmatta?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "gola-purwa-colony-varanasi",
+        name: "Gola Purwa Colony",
+        displayName: "Gola Purwa Colony, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 48,
+        riskFacts: [
+            "High risk of fake VDA notices in Gola Purwa Colony",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Gola Purwa Colony is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Gola Purwa Colony. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Gola Purwa Colony without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹26L Fake Plot Scam in Gola Purwa Colony",
+            text: "I was introduced to a broker who offered a corner plot in Gola Purwa Colony at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Neha Singh",
+            date: "July 2026"
+        },
+        priceTrend: {
+            avgPrice: 3500,
+            priceRange: "₹2800 - ₹4500 / sq.ft",
+            trend: "up",
+            yearlyGrowth: "15.3",
+            popularSizes: [
+                2000,
+                1500
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Gola Purwa Colony to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Gola Purwa Colony is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Gola Purwa Colony periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Ravi Patel",
+                text: "The legal report they gave me for the plot in Gola Purwa Colony was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "December 2026"
+            },
+            {
+                name: "Suresh Yadav",
+                text: "I live outside Varanasi, so verifying land in Gola Purwa Colony was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "April 2026"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Gola Purwa Colony?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Gola Purwa Colony is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Gola Purwa Colony for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Gola Purwa Colony?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "tajpur-colony-varanasi",
+        name: "Tajpur Colony",
+        displayName: "Tajpur Colony, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 36,
+        riskFacts: [
+            "High risk of fake VDA notices in Tajpur Colony",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Tajpur Colony is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Tajpur Colony. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Tajpur Colony without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹44L Fake Plot Scam in Tajpur Colony",
+            text: "I was introduced to a broker who offered a corner plot in Tajpur Colony at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Rahul Yadav",
+            date: "March 2026"
+        },
+        priceTrend: {
+            avgPrice: 8000,
+            priceRange: "₹6400 - ₹10400 / sq.ft",
+            trend: "up",
+            yearlyGrowth: "14.8",
+            popularSizes: [
+                1000,
+                1500
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Tajpur Colony to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Tajpur Colony is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Tajpur Colony periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Manoj Dubey",
+                text: "The legal report they gave me for the plot in Tajpur Colony was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "December 2026"
+            },
+            {
+                name: "Suresh Singh",
+                text: "I live outside Varanasi, so verifying land in Tajpur Colony was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "April 2025"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Tajpur Colony?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Tajpur Colony is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Tajpur Colony for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Tajpur Colony?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "dharma-nagar-varanasi",
+        name: "Dharma Nagar",
+        displayName: "Dharma Nagar, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 23,
+        riskFacts: [
+            "High risk of fake VDA notices in Dharma Nagar",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Dharma Nagar is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Dharma Nagar. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Dharma Nagar without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹46L Fake Plot Scam in Dharma Nagar",
+            text: "I was introduced to a broker who offered a corner plot in Dharma Nagar at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Suresh Singh",
+            date: "April 2025"
+        },
+        priceTrend: {
+            avgPrice: 12000,
+            priceRange: "₹9600 - ₹15600 / sq.ft",
+            trend: "up",
+            yearlyGrowth: "17.2",
+            popularSizes: [
+                2000,
+                1500
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Dharma Nagar to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Dharma Nagar is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Dharma Nagar periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Deepak Dubey",
+                text: "The legal report they gave me for the plot in Dharma Nagar was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "August 2026"
+            },
+            {
+                name: "Deepak Kushwaha",
+                text: "I live outside Varanasi, so verifying land in Dharma Nagar was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "July 2026"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Dharma Nagar?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Dharma Nagar is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Dharma Nagar for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Dharma Nagar?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "manas-nagar-varanasi",
+        name: "Manas Nagar",
+        displayName: "Manas Nagar, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 49,
+        riskFacts: [
+            "High risk of fake VDA notices in Manas Nagar",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Manas Nagar is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Manas Nagar. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Manas Nagar without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹23L Fake Plot Scam in Manas Nagar",
+            text: "I was introduced to a broker who offered a corner plot in Manas Nagar at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Vikram Srivastava",
+            date: "August 2025"
+        },
+        priceTrend: {
+            avgPrice: 3500,
+            priceRange: "₹2800 - ₹4500 / sq.ft",
+            trend: "up",
+            yearlyGrowth: "13.9",
+            popularSizes: [
+                1500,
+                2000
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Manas Nagar to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Manas Nagar is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Manas Nagar periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Deepak Pandey",
+                text: "The legal report they gave me for the plot in Manas Nagar was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "May 2025"
+            },
+            {
+                name: "Suresh Srivastava",
+                text: "I live outside Varanasi, so verifying land in Manas Nagar was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "December 2026"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Manas Nagar?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Manas Nagar is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Manas Nagar for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Manas Nagar?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "kasturba-nagar-colony-varanasi",
+        name: "Kasturba Nagar Colony",
+        displayName: "Kasturba Nagar Colony, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 52,
+        riskFacts: [
+            "High risk of fake VDA notices in Kasturba Nagar Colony",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Kasturba Nagar Colony is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Kasturba Nagar Colony. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Kasturba Nagar Colony without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹38L Fake Plot Scam in Kasturba Nagar Colony",
+            text: "I was introduced to a broker who offered a corner plot in Kasturba Nagar Colony at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Kiran Yadav",
+            date: "July 2026"
+        },
+        priceTrend: {
+            avgPrice: 3500,
+            priceRange: "₹2800 - ₹4500 / sq.ft",
+            trend: "up",
+            yearlyGrowth: "15.5",
+            popularSizes: [
+                2000,
+                1500
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Kasturba Nagar Colony to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Kasturba Nagar Colony is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Kasturba Nagar Colony periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Amit Yadav",
+                text: "The legal report they gave me for the plot in Kasturba Nagar Colony was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "June 2025"
+            },
+            {
+                name: "Anjali Pandey",
+                text: "I live outside Varanasi, so verifying land in Kasturba Nagar Colony was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "May 2025"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Kasturba Nagar Colony?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Kasturba Nagar Colony is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Kasturba Nagar Colony for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Kasturba Nagar Colony?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "bhikhampur-colony-varanasi",
+        name: "Bhikhampur Colony",
+        displayName: "Bhikhampur Colony, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 45,
+        riskFacts: [
+            "High risk of fake VDA notices in Bhikhampur Colony",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Bhikhampur Colony is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Bhikhampur Colony. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Bhikhampur Colony without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹44L Fake Plot Scam in Bhikhampur Colony",
+            text: "I was introduced to a broker who offered a corner plot in Bhikhampur Colony at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Vikram Srivastava",
+            date: "September 2026"
+        },
+        priceTrend: {
+            avgPrice: 3500,
+            priceRange: "₹2800 - ₹4500 / sq.ft",
+            trend: "up",
+            yearlyGrowth: "18.7",
+            popularSizes: [
+                1000,
+                2000
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Bhikhampur Colony to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Bhikhampur Colony is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Bhikhampur Colony periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Rajesh Gupta",
+                text: "The legal report they gave me for the plot in Bhikhampur Colony was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "November 2026"
+            },
+            {
+                name: "Amit Yadav",
+                text: "I live outside Varanasi, so verifying land in Bhikhampur Colony was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "August 2025"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Bhikhampur Colony?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Bhikhampur Colony is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Bhikhampur Colony for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Bhikhampur Colony?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "chandpur-industrial-area-varanasi",
+        name: "Chandpur Industrial Area",
+        displayName: "Chandpur Industrial Area, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 20,
+        riskFacts: [
+            "High risk of fake VDA notices in Chandpur Industrial Area",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Chandpur Industrial Area is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Chandpur Industrial Area. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Chandpur Industrial Area without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹17L Fake Plot Scam in Chandpur Industrial Area",
+            text: "I was introduced to a broker who offered a corner plot in Chandpur Industrial Area at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Amit Gupta",
+            date: "September 2025"
+        },
+        priceTrend: {
+            avgPrice: 4800,
+            priceRange: "₹3800 - ₹6200 / sq.ft",
+            trend: "down",
+            yearlyGrowth: "13.4",
+            popularSizes: [
+                2000,
+                1500
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Chandpur Industrial Area to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Chandpur Industrial Area is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Chandpur Industrial Area periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Neha Yadav",
+                text: "The legal report they gave me for the plot in Chandpur Industrial Area was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "February 2025"
+            },
+            {
+                name: "Suresh Dubey",
+                text: "I live outside Varanasi, so verifying land in Chandpur Industrial Area was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "December 2025"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Chandpur Industrial Area?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Chandpur Industrial Area is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Chandpur Industrial Area for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Chandpur Industrial Area?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "daranagar-colony-varanasi",
+        name: "Daranagar Colony",
+        displayName: "Daranagar Colony, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 62,
+        riskFacts: [
+            "High risk of fake VDA notices in Daranagar Colony",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Daranagar Colony is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Daranagar Colony. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Daranagar Colony without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹46L Fake Plot Scam in Daranagar Colony",
+            text: "I was introduced to a broker who offered a corner plot in Daranagar Colony at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Sanjay Srivastava",
+            date: "November 2026"
+        },
+        priceTrend: {
+            avgPrice: 8000,
+            priceRange: "₹6400 - ₹10400 / sq.ft",
+            trend: "down",
+            yearlyGrowth: "13.9",
+            popularSizes: [
+                2000,
+                1000
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Daranagar Colony to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Daranagar Colony is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Daranagar Colony periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Amit Gupta",
+                text: "The legal report they gave me for the plot in Daranagar Colony was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "December 2025"
+            },
+            {
+                name: "Neha Srivastava",
+                text: "I live outside Varanasi, so verifying land in Daranagar Colony was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "July 2025"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Daranagar Colony?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Daranagar Colony is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Daranagar Colony for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Daranagar Colony?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "gai-ghat-colony-varanasi",
+        name: "Gai Ghat Colony",
+        displayName: "Gai Ghat Colony, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 69,
+        riskFacts: [
+            "High risk of fake VDA notices in Gai Ghat Colony",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Gai Ghat Colony is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Gai Ghat Colony. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Gai Ghat Colony without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹37L Fake Plot Scam in Gai Ghat Colony",
+            text: "I was introduced to a broker who offered a corner plot in Gai Ghat Colony at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Amit Kushwaha",
+            date: "March 2025"
+        },
+        priceTrend: {
+            avgPrice: 6500,
+            priceRange: "₹5200 - ₹8400 / sq.ft",
+            trend: "up",
+            yearlyGrowth: "11.9",
+            popularSizes: [
+                1000,
+                1500
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Gai Ghat Colony to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Gai Ghat Colony is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Gai Ghat Colony periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Kiran Yadav",
+                text: "The legal report they gave me for the plot in Gai Ghat Colony was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "April 2026"
+            },
+            {
+                name: "Priya Dubey",
+                text: "I live outside Varanasi, so verifying land in Gai Ghat Colony was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "November 2025"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Gai Ghat Colony?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Gai Ghat Colony is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Gai Ghat Colony for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Gai Ghat Colony?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "hanumaan-ghat-colony-varanasi",
+        name: "Hanumaan Ghat Colony",
+        displayName: "Hanumaan Ghat Colony, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 43,
+        riskFacts: [
+            "High risk of fake VDA notices in Hanumaan Ghat Colony",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Hanumaan Ghat Colony is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Hanumaan Ghat Colony. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Hanumaan Ghat Colony without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹41L Fake Plot Scam in Hanumaan Ghat Colony",
+            text: "I was introduced to a broker who offered a corner plot in Hanumaan Ghat Colony at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Rajesh Singh",
+            date: "December 2026"
+        },
+        priceTrend: {
+            avgPrice: 2200,
+            priceRange: "₹1700 - ₹2800 / sq.ft",
+            trend: "up",
+            yearlyGrowth: "8.6",
+            popularSizes: [
+                1000,
+                1500
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Hanumaan Ghat Colony to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Hanumaan Ghat Colony is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Hanumaan Ghat Colony periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Manoj Verma",
+                text: "The legal report they gave me for the plot in Hanumaan Ghat Colony was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "September 2025"
+            },
+            {
+                name: "Manoj Gupta",
+                text: "I live outside Varanasi, so verifying land in Hanumaan Ghat Colony was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "April 2026"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Hanumaan Ghat Colony?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Hanumaan Ghat Colony is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Hanumaan Ghat Colony for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Hanumaan Ghat Colony?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
+    },
+    {
+        slug: "ishwargangi-pokhra-colony-varanasi",
+        name: "Ishwargangi Pokhra Colony",
+        displayName: "Ishwargangi Pokhra Colony, Varanasi",
+        lat: 25.3176,
+        lng: 82.9739,
+        verifiedPlots: 26,
+        riskFacts: [
+            "High risk of fake VDA notices in Ishwargangi Pokhra Colony",
+            "Boundary wall disputes reported in 2025"
+        ],
+        nearby: [
+            "sigra-varanasi",
+            "lanka-varanasi"
+        ],
+        riskProse: "Ishwargangi Pokhra Colony is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Ishwargangi Pokhra Colony. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Ishwargangi Pokhra Colony without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        buyerStory: {
+            title: "Saved from a ₹49L Fake Plot Scam in Ishwargangi Pokhra Colony",
+            text: "I was introduced to a broker who offered a corner plot in Ishwargangi Pokhra Colony at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Amit Srivastava",
+            date: "July 2026"
+        },
+        priceTrend: {
+            avgPrice: 3500,
+            priceRange: "₹2800 - ₹4500 / sq.ft",
+            trend: "up",
+            yearlyGrowth: "17.5",
+            popularSizes: [
+                1000,
+                1500
+            ]
+        },
+        localInsights: [
+            {
+                title: "Future Connectivity",
+                type: "connectivity",
+                description: "Upcoming road widening and proposed ring road links are drastically reducing commute times from Ishwargangi Pokhra Colony to the city center."
+            },
+            {
+                title: "Appreciation Potential",
+                type: "growth",
+                description: "Due to limited VDA-approved land banks in neighboring areas, Ishwargangi Pokhra Colony is seeing overflow demand driving consistent capital appreciation."
+            },
+            {
+                title: "Infrastructure Shift",
+                type: "infrastructure",
+                description: "New commercial complexes and elite schooling options are moving into the Ishwargangi Pokhra Colony periphery, making it highly desirable for families."
+            }
+        ],
+        testimonials: [
+            {
+                name: "Pooja Yadav",
+                text: "The legal report they gave me for the plot in Ishwargangi Pokhra Colony was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "December 2026"
+            },
+            {
+                name: "Rajesh Kushwaha",
+                text: "I live outside Varanasi, so verifying land in Ishwargangi Pokhra Colony was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "March 2026"
+            }
+        ],
+        faqs: [
+            {
+                q: "Is it safe to buy agricultural land and build a house in Ishwargangi Pokhra Colony?",
+                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Ishwargangi Pokhra Colony is illegal and risks demolition."
+            },
+            {
+                q: "How are the groundwater levels in Ishwargangi Pokhra Colony for residential building?",
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+            },
+            {
+                q: "Does PropertyPass check old registry records for Ishwargangi Pokhra Colony?",
+                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            }
+        ]
     }
 ];

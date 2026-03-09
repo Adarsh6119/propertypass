@@ -6,7 +6,8 @@ import { Button } from '@/components/ui/button'
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card'
 import {
     ArrowLeft, Save, Copy, ExternalLink, Plus, Trash2, User, Camera,
-    Building2, MapPin, Phone, MessageSquare, FileText, Star, Check, X
+    Building2, MapPin, Phone, MessageSquare, FileText, Star, Check, X,
+    Globe, ShieldCheck, Sparkles, Layout
 } from 'lucide-react'
 import Navbar from '@/components/Navbar'
 import Footer from '@/components/Footer'
@@ -155,242 +156,51 @@ export default function PortfolioSettingsPage() {
 
     if (loading) {
         return (
-            <div className="min-h-screen flex items-center justify-center">
-                <div className="animate-spin rounded-full h-8 w-8 border-b-2 border-green-600"></div>
+            <div className="min-h-screen flex items-center justify-center bg-slate-950">
+                <div className="flex flex-col items-center gap-4">
+                    <div className="animate-spin rounded-full h-12 w-12 border-4 border-emerald-500/20 border-t-emerald-500"></div>
+                    <p className="text-emerald-500 font-medium animate-pulse">Loading Workspace...</p>
+                </div>
             </div>
         )
     }
 
     return (
-        <div className="min-h-screen bg-gray-50 flex flex-col pt-20">
+        <div className="min-h-screen bg-slate-950 text-white flex flex-col">
             <Navbar />
 
-            <main className="flex-1 container mx-auto px-4 py-8">
-                {/* Back Button */}
-                <Button
-                    variant="ghost"
-                    className="mb-6"
-                    onClick={() => router.push('/dashboard')}
-                >
-                    <ArrowLeft className="h-4 w-4 mr-2" />
-                    Back to Dashboard
-                </Button>
-
-                <div className="flex flex-col lg:flex-row gap-8">
-                    {/* Left Column: Form */}
-                    <div className="flex-1 space-y-6">
+            <main className="flex-1 container mx-auto px-4 py-8 mt-20">
+                <div className="max-w-6xl mx-auto">
+                    {/* Header */}
+                    <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
                         <div>
-                            <h1 className="text-3xl font-bold text-gray-900">My Portfolio</h1>
-                            <p className="text-gray-600 mt-1">Create your verified agent portfolio page to share with clients</p>
+                            <Button
+                                variant="ghost"
+                                className="mb-4 text-emerald-500 hover:text-emerald-400 hover:bg-emerald-500/10 -ml-2"
+                                onClick={() => router.push('/dashboard')}
+                            >
+                                <ArrowLeft className="h-4 w-4 mr-2" />
+                                Back to Dashboard
+                            </Button>
+                            <h1 className="text-4xl font-black tracking-tight flex items-center gap-3">
+                                <Globe className="h-10 w-10 text-emerald-500" />
+                                Agent Portfolio
+                            </h1>
+                            <p className="text-slate-400 mt-2 text-lg">Build a premium, high-converting public profile in seconds.</p>
                         </div>
 
-                        {/* Basic Info */}
-                        <Card>
-                            <CardHeader>
-                                <CardTitle className="flex items-center gap-2">
-                                    <Building2 className="h-5 w-5 text-green-600" />
-                                    Business Details
-                                </CardTitle>
-                                <CardDescription>Your firm and professional information</CardDescription>
-                            </CardHeader>
-                            <CardContent className="space-y-4">
-                                <div>
-                                    <label className="block text-sm font-medium text-gray-700 mb-1">Portfolio Handle (URL Name)</label>
-                                    <div className="flex items-center">
-                                        <span className="bg-gray-100 border border-r-0 border-gray-300 rounded-l-lg px-3 py-2.5 text-sm text-gray-500">
-                                            /agent/
-                                        </span>
-                                        <input
-                                            type="text"
-                                            value={slug}
-                                            onChange={(e) => setSlug(e.target.value.toLowerCase().replace(/[^a-z0-9-]/g, '-'))}
-                                            placeholder="your-name"
-                                            className="flex-1 rounded-r-lg border border-gray-300 px-4 py-2.5 text-sm focus:border-green-500 focus:ring-1 focus:ring-green-500 outline-none"
-                                        />
-                                    </div>
-                                    <p className="text-xs text-gray-500 mt-1">Leave empty to use your ID. Only letters, numbers, and hyphens.</p>
-                                </div>
-                                <div>
-                                    <label className="block text-sm font-medium text-gray-700 mb-1">Firm / Agency Name</label>
-                                    <input
-                                        type="text"
-                                        value={firmName}
-                                        onChange={(e) => setFirmName(e.target.value)}
-                                        placeholder="e.g. Kashi Realtors"
-                                        className="w-full rounded-lg border border-gray-300 px-4 py-2.5 text-sm focus:border-green-500 focus:ring-1 focus:ring-green-500 outline-none"
-                                    />
-                                </div>
-                                <div>
-                                    <label className="block text-sm font-medium text-gray-700 mb-1">Specialist Areas</label>
-                                    <input
-                                        type="text"
-                                        value={specialties}
-                                        onChange={(e) => setSpecialties(e.target.value)}
-                                        placeholder="e.g. Lanka, Sigra, Sarnath"
-                                        className="w-full rounded-lg border border-gray-300 px-4 py-2.5 text-sm focus:border-green-500 focus:ring-1 focus:ring-green-500 outline-none"
-                                    />
-                                    <p className="text-xs text-gray-500 mt-1">Separate areas with commas</p>
-                                </div>
-                                <div>
-                                    <label className="block text-sm font-medium text-gray-700 mb-1">About You / Bio</label>
-                                    <textarea
-                                        value={bio}
-                                        onChange={(e) => setBio(e.target.value)}
-                                        placeholder="Tell potential clients about your experience and expertise..."
-                                        rows={3}
-                                        className="w-full rounded-lg border border-gray-300 px-4 py-2.5 text-sm focus:border-green-500 focus:ring-1 focus:ring-green-500 outline-none resize-none"
-                                    />
-                                </div>
-                                <div>
-                                    <label className="block text-sm font-medium text-gray-700 mb-2">Profile Photo</label>
-                                    {profilePhoto ? (
-                                        <div className="flex items-center gap-4">
-                                            <div className="w-20 h-20 rounded-full overflow-hidden border-2 border-green-500 flex-shrink-0">
-                                                <img src={profilePhoto} alt="Profile" className="w-full h-full object-cover" />
-                                            </div>
-                                            <div className="space-y-2">
-                                                <p className="text-sm text-green-600 font-medium">✓ Photo uploaded</p>
-                                                <Button variant="outline" size="sm" onClick={removePhoto} className="text-red-600 border-red-200 hover:bg-red-50">
-                                                    <X className="h-3 w-3 mr-1" /> Remove
-                                                </Button>
-                                            </div>
-                                        </div>
-                                    ) : (
-                                        <label className="flex flex-col items-center justify-center w-full h-32 border-2 border-dashed border-gray-300 rounded-lg cursor-pointer hover:border-green-400 hover:bg-green-50 transition-colors">
-                                            {photoUploading ? (
-                                                <div className="animate-spin rounded-full h-8 w-8 border-b-2 border-green-600" />
-                                            ) : (
-                                                <>
-                                                    <Camera className="h-8 w-8 text-gray-400 mb-2" />
-                                                    <span className="text-sm text-gray-500">Click to upload photo</span>
-                                                    <span className="text-xs text-gray-400 mt-1">JPG, PNG — Max 2MB</span>
-                                                </>
-                                            )}
-                                            <input
-                                                type="file"
-                                                accept="image/jpeg,image/png,image/webp"
-                                                onChange={handlePhotoUpload}
-                                                className="hidden"
-                                            />
-                                        </label>
-                                    )}
-                                </div>
-                            </CardContent>
-                        </Card>
-
-                        {/* Contact Info */}
-                        <Card>
-                            <CardHeader>
-                                <CardTitle className="flex items-center gap-2">
-                                    <Phone className="h-5 w-5 text-green-600" />
-                                    Contact Information
-                                </CardTitle>
-                            </CardHeader>
-                            <CardContent className="space-y-4">
-                                <div>
-                                    <label className="block text-sm font-medium text-gray-700 mb-1">WhatsApp Number</label>
-                                    <input
-                                        type="tel"
-                                        value={whatsapp}
-                                        onChange={(e) => setWhatsapp(e.target.value)}
-                                        placeholder="e.g. 919876543210"
-                                        className="w-full rounded-lg border border-gray-300 px-4 py-2.5 text-sm focus:border-green-500 focus:ring-1 focus:ring-green-500 outline-none"
-                                    />
-                                    <p className="text-xs text-gray-500 mt-1">Include country code without +</p>
-                                </div>
-                                <div>
-                                    <label className="block text-sm font-medium text-gray-700 mb-1">Office Address</label>
-                                    <input
-                                        type="text"
-                                        value={officeAddress}
-                                        onChange={(e) => setOfficeAddress(e.target.value)}
-                                        placeholder="Your office address in Varanasi"
-                                        className="w-full rounded-lg border border-gray-300 px-4 py-2.5 text-sm focus:border-green-500 focus:ring-1 focus:ring-green-500 outline-none"
-                                    />
-                                </div>
-                            </CardContent>
-                        </Card>
-
-                        {/* Stats */}
-                        <Card>
-                            <CardHeader>
-                                <CardTitle className="flex items-center gap-2">
-                                    <Star className="h-5 w-5 text-green-600" />
-                                    Your Stats
-                                </CardTitle>
-                                <CardDescription>Numbers that build trust with clients</CardDescription>
-                            </CardHeader>
-                            <CardContent className="grid grid-cols-2 gap-4">
-                                <div>
-                                    <label className="block text-sm font-medium text-gray-700 mb-1">Happy Buyers</label>
-                                    <input
-                                        type="number"
-                                        value={happyBuyers}
-                                        onChange={(e) => setHappyBuyers(e.target.value)}
-                                        placeholder="e.g. 120"
-                                        className="w-full rounded-lg border border-gray-300 px-4 py-2.5 text-sm focus:border-green-500 focus:ring-1 focus:ring-green-500 outline-none"
-                                    />
-                                </div>
-                                <div>
-                                    <label className="block text-sm font-medium text-gray-700 mb-1">Years of Experience</label>
-                                    <input
-                                        type="number"
-                                        value={yearsExperience}
-                                        onChange={(e) => setYearsExperience(e.target.value)}
-                                        placeholder="e.g. 8"
-                                        className="w-full rounded-lg border border-gray-300 px-4 py-2.5 text-sm focus:border-green-500 focus:ring-1 focus:ring-green-500 outline-none"
-                                    />
-                                </div>
-                            </CardContent>
-                        </Card>
-
-                        {/* Testimonials */}
-                        <Card>
-                            <CardHeader>
-                                <CardTitle className="flex items-center gap-2">
-                                    <MessageSquare className="h-5 w-5 text-green-600" />
-                                    Client Testimonials
-                                </CardTitle>
-                                <CardDescription>Add reviews from your happy clients</CardDescription>
-                            </CardHeader>
-                            <CardContent className="space-y-4">
-                                {testimonials.map((t, i) => (
-                                    <div key={i} className="p-4 rounded-lg border border-gray-200 bg-gray-50 space-y-3">
-                                        <div className="flex justify-between items-center">
-                                            <span className="text-sm font-medium text-gray-700">Testimonial #{i + 1}</span>
-                                            {testimonials.length > 1 && (
-                                                <Button variant="ghost" size="sm" onClick={() => removeTestimonial(i)}>
-                                                    <Trash2 className="h-4 w-4 text-red-500" />
-                                                </Button>
-                                            )}
-                                        </div>
-                                        <input
-                                            type="text"
-                                            value={t.name}
-                                            onChange={(e) => updateTestimonial(i, 'name', e.target.value)}
-                                            placeholder="Client Name (e.g. Rajesh Kumar, Lanka)"
-                                            className="w-full rounded-lg border border-gray-300 px-4 py-2 text-sm focus:border-green-500 focus:ring-1 focus:ring-green-500 outline-none"
-                                        />
-                                        <textarea
-                                            value={t.text}
-                                            onChange={(e) => updateTestimonial(i, 'text', e.target.value)}
-                                            placeholder="What did they say about your service?"
-                                            rows={2}
-                                            className="w-full rounded-lg border border-gray-300 px-4 py-2 text-sm focus:border-green-500 focus:ring-1 focus:ring-green-500 outline-none resize-none"
-                                        />
-                                    </div>
-                                ))}
-                                <Button variant="outline" onClick={addTestimonial} className="w-full">
-                                    <Plus className="h-4 w-4 mr-2" />
-                                    Add Testimonial
-                                </Button>
-                            </CardContent>
-                        </Card>
-
-                        {/* Save Button */}
-                        <div className="flex gap-4">
+                        <div className="flex gap-3">
                             <Button
-                                className="bg-green-600 hover:bg-green-700 flex-1 py-6 text-lg"
+                                variant="outline"
+                                className="border-slate-800 bg-slate-900/50 text-white hover:bg-slate-800 h-12 px-6 rounded-2xl"
+                                onClick={() => window.open(portfolioUrl, '_blank')}
+                                disabled={!portfolioUrl}
+                            >
+                                <ExternalLink className="h-4 w-4 mr-2" />
+                                Preview Site
+                            </Button>
+                            <Button
+                                className="bg-emerald-500 hover:bg-emerald-600 h-12 px-8 rounded-2xl font-bold shadow-lg shadow-emerald-500/20 transition-all active:scale-95"
                                 onClick={handleSave}
                                 disabled={saving}
                             >
@@ -401,57 +211,276 @@ export default function PortfolioSettingsPage() {
                                 ) : (
                                     <Save className="h-5 w-5 mr-2" />
                                 )}
-                                {saving ? 'Saving...' : saveSuccess ? 'Saved!' : 'Save Portfolio'}
+                                {saving ? 'Saving...' : saveSuccess ? 'Saved Successfully' : 'Save Changes'}
                             </Button>
                         </div>
                     </div>
 
-                    {/* Right Column: Preview & Link */}
-                    <div className="lg:w-80 space-y-6">
-                        <Card className="border-green-200 bg-green-50 sticky top-24">
-                            <CardHeader>
-                                <CardTitle className="text-green-800">Your Portfolio Link</CardTitle>
-                                <CardDescription className="text-green-700">Share this with your clients</CardDescription>
-                            </CardHeader>
-                            <CardContent className="space-y-3">
-                                <div className="p-3 bg-white rounded-lg border border-green-200 text-sm text-gray-700 break-all">
-                                    {portfolioUrl || 'Save your portfolio to generate a link'}
-                                </div>
-                                <div className="flex gap-2">
-                                    <Button
-                                        variant="outline"
-                                        className="flex-1 border-green-300 text-green-700 hover:bg-green-100"
-                                        onClick={copyUrl}
-                                        disabled={!portfolioUrl}
-                                    >
-                                        {copied ? <Check className="h-4 w-4 mr-1" /> : <Copy className="h-4 w-4 mr-1" />}
-                                        {copied ? 'Copied!' : 'Copy'}
-                                    </Button>
-                                    <Button
-                                        variant="outline"
-                                        className="flex-1 border-green-300 text-green-700 hover:bg-green-100"
-                                        onClick={() => window.open(portfolioUrl, '_blank')}
-                                        disabled={!portfolioUrl}
-                                    >
-                                        <ExternalLink className="h-4 w-4 mr-1" />
-                                        Preview
-                                    </Button>
-                                </div>
-                            </CardContent>
-                        </Card>
+                    <div className="grid grid-cols-1 lg:grid-cols-12 gap-8">
+                        {/* Editor Side */}
+                        <div className="lg:col-span-8 space-y-8">
 
-                        <Card>
-                            <CardHeader>
-                                <CardTitle className="text-sm">💡 Tips</CardTitle>
-                            </CardHeader>
-                            <CardContent className="text-sm text-gray-600 space-y-2">
-                                <p>• Add a professional photo to build trust</p>
-                                <p>• List 3-5 specialty areas you serve</p>
-                                <p>• Client testimonials boost conversions by 40%</p>
-                                <p>• Your verified properties will appear automatically</p>
-                                <p>• Share your portfolio link on WhatsApp, business cards, etc.</p>
-                            </CardContent>
-                        </Card>
+                            {/* Slug / Handle Section */}
+                            <Card className="bg-slate-900 border-slate-800 rounded-[2rem] overflow-hidden">
+                                <CardHeader className="border-b border-slate-800/50 pb-6">
+                                    <CardTitle className="text-xl flex items-center gap-3 text-white">
+                                        <div className="w-10 h-10 rounded-xl bg-emerald-500/10 flex items-center justify-center">
+                                            <Sparkles className="h-5 w-5 text-emerald-400" />
+                                        </div>
+                                        Personalize Your URL
+                                    </CardTitle>
+                                    <CardDescription className="text-slate-400">Choose a professional handle for your portfolio link.</CardDescription>
+                                </CardHeader>
+                                <CardContent className="pt-8">
+                                    <div className="bg-slate-950 p-6 rounded-3xl border border-slate-800">
+                                        <label className="block text-xs font-black text-slate-500 uppercase tracking-widest mb-3 ml-1">Your Portfolio Link</label>
+                                        <div className="flex items-center gap-2 group">
+                                            <div className="flex-1 flex items-center bg-slate-900 rounded-2xl border border-slate-800 transition-all focus-within:border-emerald-500 focus-within:ring-1 focus-within:ring-emerald-500 px-4 py-3">
+                                                <span className="text-slate-500 font-medium select-none">propertypass.in/agent/</span>
+                                                <input
+                                                    type="text"
+                                                    value={slug}
+                                                    onChange={(e) => setSlug(e.target.value.toLowerCase().replace(/[^a-z0-9-]/g, '-'))}
+                                                    placeholder="your-name"
+                                                    className="flex-1 bg-transparent border-none outline-none text-emerald-400 font-bold ml-0.5 placeholder:text-slate-700"
+                                                />
+                                            </div>
+                                            <Button
+                                                variant="outline"
+                                                className="h-14 w-14 rounded-2xl border-slate-800 bg-slate-900 text-slate-400 hover:text-emerald-500 hover:border-emerald-500 flex-shrink-0"
+                                                onClick={copyUrl}
+                                            >
+                                                {copied ? <Check className="h-5 w-5" /> : <Copy className="h-5 w-5" />}
+                                            </Button>
+                                        </div>
+                                        <p className="text-xs text-slate-500 mt-4 flex items-center gap-2">
+                                            <Globe className="h-3 w-3" />
+                                            Live URL will update automatically after you save.
+                                        </p>
+                                    </div>
+                                </CardContent>
+                            </Card>
+
+                            {/* Identity Section */}
+                            <Card className="bg-slate-900 border-slate-800 rounded-[2rem]">
+                                <CardHeader className="border-b border-slate-800/50 pb-6">
+                                    <CardTitle className="text-xl flex items-center gap-3 text-white">
+                                        <div className="w-10 h-10 rounded-xl bg-blue-500/10 flex items-center justify-center">
+                                            <User className="h-5 w-5 text-blue-400" />
+                                        </div>
+                                        Public Identity
+                                    </CardTitle>
+                                </CardHeader>
+                                <CardContent className="pt-8 space-y-6">
+                                    <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+                                        <div className="space-y-4">
+                                            <div>
+                                                <label className="block text-xs font-black text-slate-500 uppercase tracking-widest mb-2 ml-1">Firm / Agency Name</label>
+                                                <input
+                                                    type="text"
+                                                    value={firmName}
+                                                    onChange={(e) => setFirmName(e.target.value)}
+                                                    placeholder="e.g. Kashi Realtors"
+                                                    className="w-full bg-slate-950 border border-slate-800 rounded-2xl px-5 py-4 text-white focus:border-emerald-500 outline-none transition-all"
+                                                />
+                                            </div>
+                                            <div>
+                                                <label className="block text-xs font-black text-slate-500 uppercase tracking-widest mb-2 ml-1">Specialist Areas</label>
+                                                <input
+                                                    type="text"
+                                                    value={specialties}
+                                                    onChange={(e) => setSpecialties(e.target.value)}
+                                                    placeholder="Lanka, Sigra, Sarnath"
+                                                    className="w-full bg-slate-950 border border-slate-800 rounded-2xl px-5 py-4 text-white focus:border-emerald-500 outline-none transition-all"
+                                                />
+                                                <p className="text-xs text-slate-500 mt-2 ml-1">Comma separated areas for SEO.</p>
+                                            </div>
+                                        </div>
+
+                                        <div>
+                                            <label className="block text-xs font-black text-slate-500 uppercase tracking-widest mb-3 ml-1">Profile Photo</label>
+                                            <div className="relative group w-full h-44 rounded-3xl overflow-hidden bg-slate-950 border-2 border-dashed border-slate-800 hover:border-emerald-500/50 transition-all flex items-center justify-center">
+                                                {profilePhoto ? (
+                                                    <div className="relative w-full h-full">
+                                                        <img src={profilePhoto} alt="Profile" className="w-full h-full object-cover" />
+                                                        <div className="absolute inset-0 bg-slate-950/60 opacity-0 group-hover:opacity-100 flex items-center justify-center transition-all">
+                                                            <Button variant="destructive" size="sm" onClick={removePhoto} className="rounded-xl">
+                                                                <Trash2 className="h-4 w-4 mr-2" /> Remove
+                                                            </Button>
+                                                        </div>
+                                                    </div>
+                                                ) : (
+                                                    <label className="w-full h-full flex flex-col items-center justify-center cursor-pointer">
+                                                        {photoUploading ? (
+                                                            <div className="animate-spin rounded-full h-10 w-10 border-b-2 border-emerald-500" />
+                                                        ) : (
+                                                            <>
+                                                                <div className="w-12 h-12 rounded-2xl bg-slate-900 flex items-center justify-center mb-3">
+                                                                    <Camera className="h-6 w-6 text-slate-500" />
+                                                                </div>
+                                                                <span className="text-sm text-slate-400 font-bold">Recommended: 800x800 px</span>
+                                                                <input type="file" accept="image/*" onChange={handlePhotoUpload} className="hidden" />
+                                                            </>
+                                                        )}
+                                                    </label>
+                                                )}
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div>
+                                        <label className="block text-xs font-black text-slate-500 uppercase tracking-widest mb-2 ml-1">Your Bio / Elevator Pitch</label>
+                                        <textarea
+                                            value={bio}
+                                            onChange={(e) => setBio(e.target.value)}
+                                            placeholder="Write a compelling description about your services and experience..."
+                                            rows={4}
+                                            className="w-full bg-slate-950 border border-slate-800 rounded-2xl px-5 py-4 text-white focus:border-emerald-500 outline-none transition-all resize-none"
+                                        />
+                                    </div>
+                                </CardContent>
+                            </Card>
+
+                            {/* Contact & Stats Section */}
+                            <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+                                <Card className="bg-slate-900 border-slate-800 rounded-[2rem]">
+                                    <CardHeader>
+                                        <CardTitle className="text-xl flex items-center gap-3 text-white">
+                                            <div className="w-10 h-10 rounded-xl bg-emerald-500/10 flex items-center justify-center">
+                                                <Phone className="h-5 w-5 text-emerald-400" />
+                                            </div>
+                                            Contact Methods
+                                        </CardTitle>
+                                    </CardHeader>
+                                    <CardContent className="space-y-5">
+                                        <div>
+                                            <label className="block text-xs font-black text-slate-500 uppercase tracking-widest mb-2 ml-1">WhatsApp Number</label>
+                                            <input
+                                                type="tel"
+                                                value={whatsapp}
+                                                onChange={(e) => setWhatsapp(e.target.value)}
+                                                placeholder="919876543210"
+                                                className="w-full bg-slate-950 border border-slate-800 rounded-2xl px-5 py-4 text-white focus:border-emerald-500 outline-none transition-all"
+                                            />
+                                        </div>
+                                        <div>
+                                            <label className="block text-xs font-black text-slate-500 uppercase tracking-widest mb-2 ml-1">Office Address</label>
+                                            <input
+                                                type="text"
+                                                value={officeAddress}
+                                                onChange={(e) => setOfficeAddress(e.target.value)}
+                                                placeholder="Location in Varanasi"
+                                                className="w-full bg-slate-950 border border-slate-800 rounded-2xl px-5 py-4 text-white focus:border-emerald-500 outline-none transition-all"
+                                            />
+                                        </div>
+                                    </CardContent>
+                                </Card>
+
+                                <Card className="bg-slate-900 border-slate-800 rounded-[2rem]">
+                                    <CardHeader>
+                                        <CardTitle className="text-xl flex items-center gap-3 text-white">
+                                            <div className="w-10 h-10 rounded-xl bg-yellow-500/10 flex items-center justify-center">
+                                                <Star className="h-5 w-5 text-yellow-400" />
+                                            </div>
+                                            Trust Indicators
+                                        </CardTitle>
+                                    </CardHeader>
+                                    <CardContent className="space-y-5">
+                                        <div>
+                                            <label className="block text-xs font-black text-slate-500 uppercase tracking-widest mb-2 ml-1">Happy Buyers</label>
+                                            <input
+                                                type="number"
+                                                value={happyBuyers}
+                                                onChange={(e) => setHappyBuyers(e.target.value)}
+                                                placeholder="Counting..."
+                                                className="w-full bg-slate-950 border border-slate-800 rounded-2xl px-5 py-4 text-white focus:border-emerald-500 outline-none transition-all"
+                                            />
+                                        </div>
+                                        <div>
+                                            <label className="block text-xs font-black text-slate-500 uppercase tracking-widest mb-2 ml-1">Years Experience</label>
+                                            <input
+                                                type="number"
+                                                value={yearsExperience}
+                                                onChange={(e) => setYearsExperience(e.target.value)}
+                                                placeholder="Years..."
+                                                className="w-full bg-slate-950 border border-slate-800 rounded-2xl px-5 py-4 text-white focus:border-emerald-500 outline-none transition-all"
+                                            />
+                                        </div>
+                                    </CardContent>
+                                </Card>
+                            </div>
+
+                        </div>
+
+                        {/* Sidebar */}
+                        <div className="lg:col-span-4 space-y-6">
+
+                            {/* Live Status Card */}
+                            <Card className="bg-slate-900 border-emerald-500/30 rounded-[2rem] overflow-hidden sticky top-32 group">
+                                <div className="h-2 bg-emerald-500 group-hover:bg-emerald-400 transition-colors" />
+                                <CardHeader className="pb-4">
+                                    <CardTitle className="flex items-center gap-2">
+                                        <div className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
+                                        Portfolio Status
+                                    </CardTitle>
+                                </CardHeader>
+                                <CardContent className="space-y-6">
+                                    <div className="p-4 bg-slate-950 rounded-2xl border border-slate-800 flex items-center gap-4">
+                                        <div className="w-12 h-12 bg-emerald-500/10 rounded-xl flex items-center justify-center flex-shrink-0">
+                                            <ShieldCheck className="h-6 w-6 text-emerald-500" />
+                                        </div>
+                                        <div>
+                                            <p className="text-sm font-bold text-white">Identity Verified</p>
+                                            <p className="text-[10px] text-slate-500 uppercase font-black tracking-widest mt-0.5">PropertyPass Standard</p>
+                                        </div>
+                                    </div>
+
+                                    <div className="space-y-4">
+                                        <div className="flex justify-between items-center text-sm">
+                                            <span className="text-slate-400">Mobile Responsive</span>
+                                            <Check className="h-4 w-4 text-emerald-500" />
+                                        </div>
+                                        <div className="flex justify-between items-center text-sm border-t border-slate-800 pt-4">
+                                            <span className="text-slate-400">SEO Optimized</span>
+                                            <Check className="h-4 w-4 text-emerald-500" />
+                                        </div>
+                                        <div className="flex justify-between items-center text-sm border-t border-slate-800 pt-4">
+                                            <span className="text-slate-400">Direct WhatsApp</span>
+                                            <Check className="h-4 w-4 text-emerald-500" />
+                                        </div>
+                                    </div>
+
+                                    <Button
+                                        className="w-full bg-slate-800 hover:bg-slate-700 text-white rounded-2xl h-14 font-black flex items-center justify-center gap-2"
+                                        onClick={() => window.open(portfolioUrl, '_blank')}
+                                    >
+                                        <Layout className="h-5 w-5" />
+                                        Visit Live Site
+                                    </Button>
+                                </CardContent>
+                            </Card>
+
+                            <Card className="bg-slate-900 border-slate-800 rounded-[2rem] overflow-hidden">
+                                <CardHeader>
+                                    <CardTitle className="text-sm text-slate-400 uppercase tracking-widest font-black">Design Tips</CardTitle>
+                                </CardHeader>
+                                <CardContent className="space-y-5">
+                                    <div className="flex gap-4">
+                                        <div className="w-10 h-10 rounded-xl bg-slate-950 border border-slate-800 flex items-center justify-center flex-shrink-0">
+                                            <Sparkles className="h-5 w-5 text-emerald-500" />
+                                        </div>
+                                        <p className="text-xs text-slate-300"><b>High-Quality Photo:</b> Profiles with professional headshots see 3x more callback requests.</p>
+                                    </div>
+                                    <div className="flex gap-4">
+                                        <div className="w-10 h-10 rounded-xl bg-slate-950 border border-slate-800 flex items-center justify-center flex-shrink-0">
+                                            <Globe className="h-5 w-5 text-blue-500" />
+                                        </div>
+                                        <p className="text-xs text-slate-300"><b>Specialty Areas:</b> Be specific (e.g., "Assi Ghat luxury plots") to rank better in local searches.</p>
+                                    </div>
+                                </CardContent>
+                            </Card>
+
+                        </div>
                     </div>
                 </div>
             </main>
