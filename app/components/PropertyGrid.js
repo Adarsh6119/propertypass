@@ -2,6 +2,7 @@
 
 import { useState, useEffect } from 'react';
 import { MapPin, IndianRupee, Ruler, Eye, Loader2 } from 'lucide-react';
+import { getDefaultPropertyImage } from '@/lib/utils';
 
 export default function PropertyGrid({ localityName, localitySlug }) {
     const [properties, setProperties] = useState([]);
@@ -63,7 +64,7 @@ export default function PropertyGrid({ localityName, localitySlug }) {
                             <div key={prop.id} className="bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all border border-gray-100 group">
                                 <div className="relative h-48 overflow-hidden">
                                     <img
-                                        src={prop.photos?.[0] || "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=800&q=80"}
+                                        src={prop.photos?.[0] || getDefaultPropertyImage(prop.locality || localitySlug)}
                                         alt={prop.title}
                                         className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                                     />

@@ -7,6 +7,7 @@ import {
     ShieldCheck, Star, ArrowRight, Share2, Award, Users2, Calendar,
     FileCheck, Briefcase
 } from 'lucide-react'
+import { getDefaultPropertyImage } from '@/lib/utils'
 import './portfolio.css'
 
 export default function AgentPortfolioPage() {
@@ -336,7 +337,7 @@ export default function AgentPortfolioPage() {
                                         <ShieldCheck className="w-4 h-4" />
                                         <span>LEGAL VERIFIED</span>
                                     </div>
-                                    <img src={prop.image || "https://images.unsplash.com/photo-1592595894519-02313a2019d6?w=800"} alt={prop.title} />
+                                    <img src={prop.photos?.[0] || getDefaultPropertyImage(prop.locality)} alt={prop.title} />
                                 </div>
                                 <div className="portfolio-listing-body">
                                     <h3 className="portfolio-listing-title line-clamp-1">{prop.title}</h3>
