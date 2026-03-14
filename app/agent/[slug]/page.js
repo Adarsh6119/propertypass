@@ -4,7 +4,8 @@ import { useState, useEffect, useRef } from 'react'
 import { useParams } from 'next/navigation'
 import {
     Phone, MessageSquare, MapPin, Building2, CheckCircle2,
-    ShieldCheck, Star, ArrowRight, Share2, Award, Users2, Calendar
+    ShieldCheck, Star, ArrowRight, Share2, Award, Users2, Calendar,
+    FileCheck, Briefcase
 } from 'lucide-react'
 import './portfolio.css'
 
@@ -197,6 +198,30 @@ export default function AgentPortfolioPage() {
                                 </div>
                             </div>
                         </div>
+
+                        {/* Quick Action Buttons */}
+                        <div className="portfolio-hero-actions">
+                            {(portfolio.whatsapp || agent.phone) && (
+                                <a
+                                    href={`https://wa.me/${portfolio.whatsapp || agent.phone}?text=Hi%20${encodeURIComponent(agent.name)}%2C%20I%20found%20your%20profile%20on%20PropertyPass.%20I%20am%20interested%20in%20buying%20a%20property.`}
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    className="portfolio-hero-action-btn wa-btn"
+                                >
+                                    <MessageSquare className="w-4 h-4" />
+                                    WhatsApp Me
+                                </a>
+                            )}
+                            {(agent.phone || portfolio.whatsapp) && (
+                                <a
+                                    href={`tel:${agent.phone || portfolio.whatsapp}`}
+                                    className="portfolio-hero-action-btn call-btn"
+                                >
+                                    <Phone className="w-4 h-4" />
+                                    Call Now
+                                </a>
+                            )}
+                        </div>
                     </div>
                 </div>
             </section>
@@ -222,6 +247,79 @@ export default function AgentPortfolioPage() {
                     <span className="portfolio-stat-label">Years Experience</span>
                 </div>
             </section>
+
+            {/* ─── Why Choose Me ─── */}
+            <section className="portfolio-why-section">
+                <h2 className="portfolio-why-title" data-aos>
+                    <Star className="w-8 h-8 text-green-600" />
+                    Why Choose {agent.name?.split(' ')[0] || 'This Agent'}
+                </h2>
+                <div className="portfolio-why-grid">
+                    <div className="portfolio-why-card" data-aos>
+                        <div className="portfolio-why-card-icon">
+                            <ShieldCheck className="w-6 h-6" />
+                        </div>
+                        <h4>Background Verified</h4>
+                        <p>Identity & legal credentials verified by PropertyPass.</p>
+                    </div>
+                    <div className="portfolio-why-card" data-aos>
+                        <div className="portfolio-why-card-icon">
+                            <FileCheck className="w-6 h-6" />
+                        </div>
+                        <h4>Document Verified Listings</h4>
+                        <p>All listed properties have legally verified documents.</p>
+                    </div>
+                    <div className="portfolio-why-card" data-aos>
+                        <div className="portfolio-why-card-icon">
+                            <Briefcase className="w-6 h-6" />
+                        </div>
+                        <h4>Direct Agent Contact</h4>
+                        <p>No middlemen — deal directly with the verified agent.</p>
+                    </div>
+                </div>
+            </section>
+
+            {/* ─── Office Location ─── */}
+            {portfolio.office_address && (
+                <section className="portfolio-location" data-aos>
+                    <div className="portfolio-location-card">
+                        <div className="portfolio-location-icon">
+                            <MapPin className="w-6 h-6" />
+                        </div>
+                        <div className="portfolio-location-info">
+                            <h4>Office Location</h4>
+                            <p>{portfolio.office_address}</p>
+                        </div>
+                    </div>
+                </section>
+            )}
+
+            {/* ─── Testimonials ─── */}
+            {portfolio.testimonials && portfolio.testimonials.filter(t => t.name && t.text).length > 0 && (
+                <section className="portfolio-testimonials">
+                    <h2 className="portfolio-testimonials-title" data-aos>
+                        <Users2 className="w-8 h-8 text-green-600" />
+                        What Clients Say
+                    </h2>
+                    <div className="portfolio-testimonials-grid">
+                        {portfolio.testimonials.filter(t => t.name && t.text).map((t, i) => (
+                            <div key={i} className="portfolio-testimonial-card" data-aos>
+                                <span className="portfolio-testimonial-quote">”</span>
+                                <p className="portfolio-testimonial-text">{t.text}</p>
+                                <div className="portfolio-testimonial-author">
+                                    <div className="portfolio-testimonial-avatar">
+                                        {t.name.charAt(0).toUpperCase()}
+                                    </div>
+                                    <div>
+                                        <div className="portfolio-testimonial-name">{t.name}</div>
+                                        <div className="portfolio-testimonial-label">Verified Client</div>
+                                    </div>
+                                </div>
+                            </div>
+                        ))}
+                    </div>
+                </section>
+            )}
 
             {/* ─── Properties Grid ─── */}
             {properties && properties.length > 0 && (

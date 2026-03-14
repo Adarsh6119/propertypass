@@ -806,3 +806,325 @@
   opacity: 1;
   transform: translateY(0);
 }
+
+/* Hero elements should be visible immediately - no AOS delay */
+.portfolio-hero [data-aos],
+.portfolio-header [data-aos] {
+  opacity: 1;
+  transform: none;
+}
+
+/* ─── Why Choose Me Section ─── */
+.portfolio-why-section {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 2.5rem 1.5rem 1rem;
+}
+
+.portfolio-why-title {
+  font-size: 1.75rem;
+  font-weight: 900;
+  letter-spacing: -0.03em;
+  margin-bottom: 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  color: var(--gray-900);
+}
+
+.portfolio-why-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+}
+
+.portfolio-why-card {
+  background: var(--white);
+  border: 1px solid var(--gray-200);
+  padding: 1.75rem 1.25rem;
+  border-radius: 1.25rem;
+  text-align: center;
+  transition: all 0.3s ease;
+  box-shadow: var(--shadow-sm);
+  position: relative;
+  overflow: hidden;
+}
+
+.portfolio-why-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--primary), var(--primary-light));
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.portfolio-why-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-lg);
+  border-color: var(--primary-200);
+}
+
+.portfolio-why-card:hover::before {
+  opacity: 1;
+}
+
+.portfolio-why-card-icon {
+  width: 52px;
+  height: 52px;
+  background: var(--primary-100);
+  border-radius: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 1rem;
+  color: var(--primary);
+  transition: all 0.3s ease;
+}
+
+.portfolio-why-card:hover .portfolio-why-card-icon {
+  background: var(--primary);
+  color: white;
+}
+
+.portfolio-why-card h4 {
+  font-size: 0.95rem;
+  font-weight: 800;
+  color: var(--gray-900);
+  margin: 0 0 0.375rem 0;
+}
+
+.portfolio-why-card p {
+  font-size: 0.8rem;
+  color: var(--gray-500);
+  margin: 0;
+  line-height: 1.5;
+}
+
+/* ─── Office Location Section ─── */
+.portfolio-location {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 1rem 1.5rem 2rem;
+}
+
+.portfolio-location-card {
+  background: var(--gray-50);
+  border: 1px solid var(--gray-200);
+  padding: 1.5rem 2rem;
+  border-radius: 1.25rem;
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  transition: all 0.3s ease;
+}
+
+.portfolio-location-card:hover {
+  box-shadow: var(--shadow-md);
+}
+
+.portfolio-location-icon {
+  width: 48px;
+  height: 48px;
+  background: var(--primary);
+  border-radius: 0.875rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  color: white;
+}
+
+.portfolio-location-info h4 {
+  font-size: 0.65rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--gray-500);
+  margin: 0 0 0.25rem 0;
+}
+
+.portfolio-location-info p {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--gray-900);
+  margin: 0;
+}
+
+/* ─── Testimonials Section ─── */
+.portfolio-testimonials {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem 1rem;
+}
+
+.portfolio-testimonials-title {
+  font-size: 1.75rem;
+  font-weight: 900;
+  letter-spacing: -0.03em;
+  margin-bottom: 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  color: var(--gray-900);
+}
+
+.portfolio-testimonials-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1.25rem;
+}
+
+.portfolio-testimonial-card {
+  background: var(--white);
+  border: 1px solid var(--gray-200);
+  padding: 1.75rem;
+  border-radius: 1.25rem;
+  position: relative;
+  transition: all 0.3s ease;
+  box-shadow: var(--shadow-sm);
+}
+
+.portfolio-testimonial-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-lg);
+  border-color: var(--primary-200);
+}
+
+.portfolio-testimonial-quote {
+  position: absolute;
+  top: 1.25rem;
+  right: 1.5rem;
+  font-size: 3rem;
+  line-height: 1;
+  color: var(--primary-200);
+  font-family: Georgia, serif;
+  font-weight: 900;
+  pointer-events: none;
+}
+
+.portfolio-testimonial-text {
+  font-size: 0.95rem;
+  color: var(--gray-600);
+  line-height: 1.7;
+  margin: 0 0 1.25rem 0;
+  position: relative;
+  z-index: 1;
+}
+
+.portfolio-testimonial-author {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.portfolio-testimonial-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--primary-100), var(--primary-200));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1rem;
+  font-weight: 900;
+  color: var(--primary);
+  flex-shrink: 0;
+}
+
+.portfolio-testimonial-name {
+  font-size: 0.875rem;
+  font-weight: 800;
+  color: var(--gray-900);
+}
+
+.portfolio-testimonial-label {
+  font-size: 0.7rem;
+  color: var(--gray-500);
+  font-weight: 600;
+}
+
+/* ─── Hero WhatsApp Link ─── */
+.portfolio-hero-actions {
+  display: flex;
+  justify-content: center;
+  gap: 0.75rem;
+  margin-top: 1.25rem;
+  flex-wrap: wrap;
+}
+
+.portfolio-hero-action-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.625rem 1.5rem;
+  border-radius: 9999px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: all 0.25s ease;
+  box-shadow: var(--shadow-sm);
+}
+
+.portfolio-hero-action-btn.wa-btn {
+  background: #25d366;
+  color: white;
+}
+
+.portfolio-hero-action-btn.wa-btn:hover {
+  background: #1da855;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(37, 211, 102, 0.3);
+}
+
+.portfolio-hero-action-btn.call-btn {
+  background: var(--white);
+  color: var(--primary);
+  border: 2px solid var(--primary-200);
+}
+
+.portfolio-hero-action-btn.call-btn:hover {
+  background: var(--primary-50);
+  border-color: var(--primary);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(22, 163, 74, 0.15);
+}
+
+/* ─── Responsive (new sections) ─── */
+@media (max-width: 768px) {
+  .portfolio-why-grid {
+    grid-template-columns: 1fr;
+    gap: 0.75rem;
+  }
+
+  .portfolio-why-card {
+    padding: 1.25rem;
+  }
+
+  .portfolio-why-title,
+  .portfolio-testimonials-title {
+    font-size: 1.375rem;
+  }
+
+  .portfolio-testimonials-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .portfolio-location-card {
+    padding: 1.25rem 1.5rem;
+  }
+
+  .portfolio-hero-actions {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .portfolio-hero-action-btn {
+    width: 100%;
+    max-width: 280px;
+    justify-content: center;
+  }
+}
