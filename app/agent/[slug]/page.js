@@ -106,8 +106,8 @@ export default function AgentPortfolioPage() {
         return (
             <div className="portfolio-page flex items-center justify-center min-h-screen">
                 <div className="flex flex-col items-center gap-4">
-                    <div className="w-12 h-12 border-4 border-emerald-500/20 border-t-emerald-500 rounded-full animate-spin" />
-                    <p className="text-emerald-500 font-bold animate-pulse">Building Portfolio...</p>
+                    <div className="w-12 h-12 border-4 border-green-600/20 border-t-green-600 rounded-full animate-spin" />
+                    <p className="text-green-600 font-bold animate-pulse">Building Portfolio...</p>
                 </div>
             </div>
         )
@@ -116,12 +116,12 @@ export default function AgentPortfolioPage() {
     if (error) {
         return (
             <div className="portfolio-page flex flex-col items-center justify-center min-h-screen text-center px-4">
-                <div className="w-24 h-24 bg-slate-900 rounded-3xl flex items-center justify-center mb-6 border border-slate-800">
-                    <ShieldCheck className="w-12 h-12 text-slate-700" />
+                <div className="w-24 h-24 bg-gray-50 rounded-3xl flex items-center justify-center mb-6 border border-gray-200">
+                    <ShieldCheck className="w-12 h-12 text-gray-400" />
                 </div>
-                <h2 className="text-3xl font-black mb-2">Portfolio Not Found</h2>
-                <p className="text-slate-500 max-w-sm">This agent profile is currently unavailable or has not been set up yet.</p>
-                <button onClick={() => window.location.href = '/'} className="mt-8 text-emerald-500 font-bold flex items-center gap-2 hover:gap-3 transition-all">
+                <h2 className="text-3xl font-black mb-2 text-gray-900">Portfolio Not Found</h2>
+                <p className="text-gray-500 max-w-sm">This agent profile is currently unavailable or has not been set up yet.</p>
+                <button onClick={() => window.location.href = '/'} className="mt-8 text-green-600 font-bold flex items-center gap-2 hover:gap-3 transition-all">
                     Back to PropertyPass <ArrowRight className="w-4 h-4" />
                 </button>
             </div>
@@ -131,7 +131,6 @@ export default function AgentPortfolioPage() {
     const { portfolio, agent, properties } = data
     const specialtiesList = portfolio.specialties ? portfolio.specialties.split(',').map(s => s.trim()) : []
     const verifiedCount = properties?.length || 0
-    const trustScore = 98
 
     return (
         <div className="portfolio-page pb-32">
@@ -185,32 +184,18 @@ export default function AgentPortfolioPage() {
                         )}
 
                         {portfolio.bio && <p className="portfolio-hero-bio">{portfolio.bio}</p>}
-                    </div>
 
-                    <div className="portfolio-trust-meter" data-aos>
-                        <div className="portfolio-trust-score">
-                            <svg className="w-full h-full" viewBox="0 0 100 100">
-                                <circle cx="50" cy="50" r="45" stroke="currentColor" strokeWidth="8" fill="none" className="text-slate-800" />
-                                <circle
-                                    cx="50" cy="50" r="45"
-                                    stroke="currentColor" strokeWidth="8" fill="none"
-                                    strokeLinecap="round"
-                                    strokeDasharray={`${2 * Math.PI * 45 * trustScore / 100} ${2 * Math.PI * 45}`}
-                                    transform="rotate(-90 50 50)"
-                                    className="text-emerald-500 transition-all duration-1000"
-                                />
-                            </svg>
-                            <div className="portfolio-trust-inner">
-                                <span className="portfolio-trust-number">{trustScore}%</span>
-                                <span className="portfolio-trust-label">Trust</span>
+                        {/* Simplified Trust Badge (no SVG rings) */}
+                        <div className="flex justify-center mt-4">
+                            <div className="portfolio-verified-card">
+                                <div className="portfolio-verified-card-icon">
+                                    <ShieldCheck className="w-6 h-6" />
+                                </div>
+                                <div className="portfolio-verified-card-text text-left">
+                                    <h4>Background Verified</h4>
+                                    <p>Legal identity cleared.</p>
+                                </div>
                             </div>
-                        </div>
-                        <div className="text-left">
-                            <h4 className="font-bold text-white flex items-center gap-2">
-                                <ShieldCheck className="w-4 h-4 text-emerald-500" />
-                                Background Verified
-                            </h4>
-                            <p className="text-xs text-slate-500">Legal documents & identity cleared.</p>
                         </div>
                     </div>
                 </div>
@@ -242,7 +227,7 @@ export default function AgentPortfolioPage() {
             {properties && properties.length > 0 && (
                 <section className="portfolio-listings">
                     <h2 className="portfolio-section-title" data-aos>
-                        <Award className="w-10 h-10 text-emerald-500" />
+                        <Award className="w-8 h-8 text-green-600" />
                         Verified Listings
                     </h2>
                     <div className="portfolio-listings-grid">
@@ -266,7 +251,7 @@ export default function AgentPortfolioPage() {
                                         <div>
                                             <span className="portfolio-listing-detail-label">Location</span>
                                             <span className="portfolio-listing-detail-value line-clamp-1 flex items-center gap-1">
-                                                <MapPin className="w-3 h-3 text-emerald-500" />
+                                                <MapPin className="w-3 h-3 text-green-600 font-bold" />
                                                 {prop.location}
                                             </span>
                                         </div>
@@ -279,68 +264,64 @@ export default function AgentPortfolioPage() {
             )}
 
             {/* ─── Callback Section ─── */}
-            <section className="max-w-4xl mx-auto px-6 mt-20" data-aos>
-                <div className="bg-slate-900 border border-slate-800 p-8 md:p-12 rounded-[2.5rem] relative overflow-hidden">
-                    <div className="absolute top-0 right-0 w-64 h-64 bg-emerald-500/5 blur-[100px] pointer-events-none" />
-
-                    <div className="relative z-10 grid md:grid-cols-2 gap-12 items-center">
+            <section className="portfolio-callback" data-aos>
+                <div className="portfolio-callback-card">
+                    <div className="portfolio-callback-grid">
                         <div>
-                            <h2 className="text-3xl md:text-4xl font-black mb-4">Interested in a Property?</h2>
-                            <p className="text-slate-400 mb-8">Leave your name and number. <b>{agent.name}</b> will give you a call within 24 hours to discuss your requirements.</p>
+                            <h2 className="portfolio-callback-title">Interested in a Property?</h2>
+                            <p className="portfolio-callback-desc">Leave your name and number. <b>{agent.name}</b> will give you a call within 24 hours to discuss your requirements.</p>
 
-                            <div className="space-y-4">
-                                <div className="flex items-center gap-4 text-emerald-500 font-bold">
-                                    <div className="w-10 h-10 rounded-full bg-emerald-500/10 flex items-center justify-center">
-                                        <CheckCircle2 className="w-5 h-5" />
+                            <div className="portfolio-callback-features">
+                                <div className="portfolio-callback-feature">
+                                    <div className="portfolio-callback-feature-icon">
+                                        <Phone className="w-4 h-4" />
                                     </div>
                                     Direct Agent Contact
                                 </div>
-                                <div className="flex items-center gap-4 text-emerald-500 font-bold">
-                                    <div className="w-10 h-10 rounded-full bg-emerald-500/10 flex items-center justify-center">
-                                        <CheckCircle2 className="w-5 h-5" />
+                                <div className="portfolio-callback-feature">
+                                    <div className="portfolio-callback-feature-icon">
+                                        <ShieldCheck className="w-4 h-4" />
                                     </div>
                                     Verified Documentation
                                 </div>
                             </div>
                         </div>
 
-                        <div className="bg-slate-950 p-6 rounded-3xl border border-slate-800/50">
+                        <div>
                             {formSubmitted ? (
-                                <div className="text-center py-10">
-                                    <div className="w-16 h-16 bg-emerald-500 rounded-full flex items-center justify-center mx-auto mb-4 shadow-lg shadow-emerald-500/20">
-                                        <CheckCircle2 className="w-8 h-8 text-white" />
+                                <div className="portfolio-callback-success">
+                                    <div className="portfolio-callback-success-icon">
+                                        <CheckCircle2 className="w-8 h-8" />
                                     </div>
-                                    <h3 className="text-xl font-bold mb-2">Request Sent!</h3>
-                                    <p className="text-slate-500">The agent has been notified and will call you soon.</p>
+                                    <h3>Request Sent!</h3>
+                                    <p>The agent has been notified and will call you soon.</p>
                                 </div>
                             ) : (
-                                <form onSubmit={handleCallback} className="space-y-4">
-                                    <div className="space-y-2">
-                                        <label className="text-xs font-bold text-slate-500 uppercase ml-1">Your Full Name</label>
+                                <form onSubmit={handleCallback} className="portfolio-callback-form">
+                                    <div>
+                                        <label>Your Full Name</label>
                                         <input
                                             type="text"
                                             placeholder="John Doe"
                                             value={callbackForm.name}
                                             onChange={(e) => setCallbackForm({ ...callbackForm, name: e.target.value })}
                                             required
-                                            className="w-full bg-slate-900 border border-slate-800 rounded-2xl p-4 focus:border-emerald-500 focus:ring-1 focus:ring-emerald-500 outline-none transition-all text-white"
                                         />
                                     </div>
-                                    <div className="space-y-2">
-                                        <label className="text-xs font-bold text-slate-500 uppercase ml-1">Phone Number</label>
+                                    <div>
+                                        <label>Phone Number</label>
                                         <input
                                             type="tel"
                                             placeholder="+91 98765 43210"
                                             value={callbackForm.phone}
                                             onChange={(e) => setCallbackForm({ ...callbackForm, phone: e.target.value })}
                                             required
-                                            className="w-full bg-slate-900 border border-slate-800 rounded-2xl p-4 focus:border-emerald-500 focus:ring-1 focus:ring-emerald-500 outline-none transition-all text-white"
                                         />
                                     </div>
                                     <button
                                         type="submit"
                                         disabled={formLoading}
-                                        className="w-full bg-emerald-500 hover:bg-emerald-600 disabled:bg-slate-800 text-white font-black p-5 rounded-2xl transition-all shadow-lg shadow-emerald-500/10 flex items-center justify-center gap-2"
+                                        className="portfolio-callback-submit"
                                     >
                                         {formLoading ? 'Processing...' : (
                                             <>Request A Callback <ArrowRight className="w-5 h-5" /></>
@@ -356,7 +337,7 @@ export default function AgentPortfolioPage() {
             {/* ─── Floating Actions (Mobile) ─── */}
             <div className="portfolio-contact-float">
                 <a href={`tel:${agent.phone || portfolio.whatsapp}`} className="portfolio-float-btn portfolio-float-call">
-                    <Phone className="w-5 h-5" />
+                    <Phone className="w-4 h-4" />
                     <span>Call Agent</span>
                 </a>
                 <a
@@ -365,29 +346,27 @@ export default function AgentPortfolioPage() {
                     rel="noopener noreferrer"
                     className="portfolio-float-btn portfolio-float-wa"
                 >
-                    <MessageSquare className="w-5 h-5" />
+                    <MessageSquare className="w-4 h-4" />
                     <span>WhatsApp</span>
                 </a>
             </div>
 
             {/* ─── Footer ─── */}
-            <footer className="mt-32 pt-20 pb-10 border-t border-slate-900">
-                <div className="max-w-6xl mx-auto px-6 text-center">
-                    <div className="flex items-center justify-center gap-3 mb-6">
-                        <div className="w-10 h-10 bg-emerald-500 rounded-xl flex items-center justify-center">
-                            <ShieldCheck className="w-6 h-6 text-white" />
-                        </div>
-                        <span className="text-2xl font-black text-white">PropertyPass</span>
+            <footer className="portfolio-footer">
+                <div className="portfolio-footer-brand">
+                    <div className="portfolio-footer-brand-icon">
+                        <ShieldCheck className="w-5 h-5" />
                     </div>
-                    <p className="text-slate-500 max-w-lg mx-auto mb-10 text-sm">PropertyPass verifies property documents and agent track records to ensure a safe real estate experience in Varanasi.</p>
-                    <div className="flex flex-wrap justify-center gap-8 mb-10 text-xs font-bold text-slate-400 uppercase tracking-widest">
-                        <span>Legal Verification</span>
-                        <span>Title Search</span>
-                        <span>Direct Inventory</span>
-                        <span>Agent Portfolios</span>
-                    </div>
-                    <p className="text-slate-700 text-[10px] uppercase font-bold tracking-[0.2em]">© {new Date().getFullYear()} PropertyPass.in • Varanasi's Most Trusted Network</p>
+                    <span>PropertyPass</span>
                 </div>
+                <p className="portfolio-footer-desc">PropertyPass verifies property documents and agent track records to ensure a safe real estate experience in Varanasi.</p>
+                <div className="portfolio-footer-tags">
+                    <span>Legal Verification</span>
+                    <span>Title Search</span>
+                    <span>Direct Inventory</span>
+                    <span>Agent Portfolios</span>
+                </div>
+                <p className="portfolio-footer-copy">© {new Date().getFullYear()} PropertyPass.in • Varanasi's Most Trusted Network</p>
             </footer>
         </div>
     )
