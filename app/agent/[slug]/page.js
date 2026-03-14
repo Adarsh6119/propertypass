@@ -133,7 +133,7 @@ export default function AgentPortfolioPage() {
     const verifiedCount = properties?.length || 0
 
     return (
-        <div className="portfolio-page pb-32">
+        <div className="portfolio-page">
             {/* ─── Fixed Header ─── */}
             <header className="portfolio-header">
                 <div className="portfolio-header-inner">
