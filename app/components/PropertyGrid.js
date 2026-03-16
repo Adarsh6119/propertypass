@@ -54,10 +54,52 @@ export default function PropertyGrid({ localityName, localitySlug }) {
                             <p className="text-gray-500 font-medium">Loading verified properties...</p>
                         </div>
                     ) : properties.length === 0 ? (
-                        <div className="col-span-full text-center py-20 bg-white rounded-3xl border-2 border-dashed border-gray-200">
-                            <MapPin className="h-12 w-12 text-gray-300 mx-auto mb-4" />
-                            <h3 className="text-xl font-bold text-gray-900 mb-2">No Verified Properties Yet</h3>
-                            <p className="text-gray-500">Be the first agent to list a verified property in {localityName}!</p>
+                        <div className="col-span-full">
+                            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                                {/* Sample Property Card */}
+                                <div className="bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all border border-gray-100 group relative">
+                                    <div className="absolute top-0 left-0 right-0 bg-gradient-to-r from-green-500 to-emerald-500 text-white text-center py-1 text-xs font-bold z-10">
+                                        SAMPLE VERIFIED PROPERTY
+                                    </div>
+                                    <div className="relative h-48 overflow-hidden">
+                                        <img
+                                            src={getDefaultPropertyImage(localitySlug)}
+                                            alt={`Sample plot in ${localityName}`}
+                                            className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                                        />
+                                        <div className="absolute top-8 left-4 bg-green-500 text-white text-xs font-bold px-2 py-1 rounded shadow-lg">
+                                            VERIFIED
+                                        </div>
+                                    </div>
+                                    <div className="p-5">
+                                        <h3 className="font-bold text-gray-900 mb-3">1200 Sq.ft Residential Plot</h3>
+                                        <div className="flex items-center gap-4 text-gray-500 text-sm mb-4">
+                                            <div className="flex items-center gap-1">
+                                                <IndianRupee className="h-4 w-4" /> 42.00 L
+                                            </div>
+                                            <div className="flex items-center gap-1">
+                                                <Ruler className="h-4 w-4" /> 1200 sq.ft
+                                            </div>
+                                        </div>
+                                        <div className="flex items-center gap-1 text-gray-400 text-xs mb-5">
+                                            <MapPin className="h-3 w-3" /> {localityName}, Varanasi
+                                        </div>
+                                        <a href="https://wa.me/918400565666" className="block w-full bg-green-600 text-white py-2 rounded-xl font-semibold hover:bg-green-700 transition-colors text-center">
+                                            View QR Report
+                                        </a>
+                                    </div>
+                                </div>
+
+                                {/* CTA Card */}
+                                <div className="col-span-1 md:col-span-1 lg:col-span-2 bg-white rounded-2xl border-2 border-dashed border-green-200 flex flex-col items-center justify-center p-12 text-center">
+                                    <MapPin className="h-12 w-12 text-green-300 mb-4" />
+                                    <h3 className="text-xl font-bold text-gray-900 mb-2">More Properties Coming Soon</h3>
+                                    <p className="text-gray-500 mb-4">Want to list your verified property in {localityName}?</p>
+                                    <a href="https://wa.me/918400565666" className="bg-green-600 text-white px-6 py-2.5 rounded-xl font-semibold hover:bg-green-700 transition-colors">
+                                        List Your Property
+                                    </a>
+                                </div>
+                            </div>
                         </div>
                     ) : (
                         properties.map((prop) => (

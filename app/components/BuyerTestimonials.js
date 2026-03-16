@@ -41,7 +41,7 @@ export default function BuyerTestimonials({ testimonials, localityName }) {
                                     <p className="font-bold text-white text-lg flex items-center gap-2">
                                         {testi.name} <CheckCircle2 className="h-4 w-4 text-emerald-400" />
                                     </p>
-                                    <p className="text-emerald-300 text-sm mt-1">Verified Buyer • {testi.date}</p>
+                                    <p className="text-emerald-300 text-sm mt-1">PropertyPass Verified • {testi.date}</p>
                                 </div>
                             </div>
                         </div>

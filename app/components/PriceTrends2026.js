@@ -22,7 +22,7 @@ export default function PriceTrends2026({ priceTrend, localityName }) {
             <div className="container mx-auto px-6 max-w-5xl">
                 <div className="text-center mb-12">
                     <h2 className="text-3xl md:text-4xl font-extrabold text-gray-900 mb-4">
-                        2026 Price Trends in <span className="text-emerald-600">{localityName}</span>
+                        Current Price Trends in <span className="text-emerald-600">{localityName}</span> (March 2026)
                     </h2>
                     <p className="text-lg text-gray-600 max-w-2xl mx-auto">
                         Real-time property value insights based on recent verified transactions and VDA master plan impacts.
@@ -80,6 +80,10 @@ export default function PriceTrends2026({ priceTrend, localityName }) {
                         </div>
                     </div>
                 </div>
+
+                <p className="mt-8 text-center text-sm text-gray-400 italic">
+                    Data from Varanasi Development Authority & local market reports (March 2026)
+                </p>
             </div>
         </section>
     );

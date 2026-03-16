@@ -14,7 +14,7 @@ export const revalidate = 3600; // ISR 1 hour
 
 export async function generateMetadata() {
     return {
-        title: "Verified 2 BHK Flats & Plots Under 50 Lakh in Varanasi 2026 | PropertyPass",
+        title: "Verified 2 BHK Flats & Plots Under 50 Lakh in Varanasi | PropertyPass",
         description: "2 BHK under 50 lakh, plots under 20-30 lakh, affordable housing in Varanasi. 100% VDA verified, QR code safe, zero brokerage. Free verification for first 87 buyers.",
         keywords: ["2 bhk under 50 lakh in varanasi price", "plot under 20 lakh varanasi", "affordable housing in varanasi", "वाराणसी में 50 लाख से कम 2BHK"],
     };
@@ -42,12 +42,12 @@ export default function Under50LakhPropertiesPage() {
                     <div className="container mx-auto max-w-5xl relative z-10 text-center">
                         <div className="flex justify-center mb-6">
                             <div className="bg-green-100 text-green-700 px-4 py-1.5 rounded-full text-sm font-bold flex items-center gap-2">
-                                <Shield className="h-4 w-4" /> 2026 Verification Ready
+                                <Shield className="h-4 w-4" /> Verification Ready
                             </div>
                         </div>
 
                         <h1 className="text-4xl md:text-6xl font-extrabold text-gray-900 mb-6 leading-tight">
-                            Verified 2 BHK & Plots Under 50 Lakh in <span className="text-green-600">Varanasi 2026</span>
+                            Verified 2 BHK & Plots Under 50 Lakh in <span className="text-green-600">Varanasi</span>
                         </h1>
 
                         <p className="text-xl md:text-2xl text-gray-700 mb-8 font-medium">
@@ -73,7 +73,7 @@ export default function Under50LakhPropertiesPage() {
                     <div className="container mx-auto px-4 max-w-6xl">
                         <div className="text-center mb-12">
                             <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Top Locations for Under 50 Lakh Properties</h2>
-                            <p className="text-gray-600 max-w-2xl mx-auto font-medium">Explore hand-picked, verified neighborhoods across Varanasi that offer the best value for your investment in 2026.</p>
+                            <p className="text-gray-600 max-w-2xl mx-auto font-medium">Explore hand-picked, verified neighborhoods across Varanasi that offer the best value for your investment.</p>
                         </div>
 
                         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
@@ -96,7 +96,7 @@ export default function Under50LakhPropertiesPage() {
                 <section className="py-20 bg-white">
                     <div className="container mx-auto px-4 max-w-5xl">
                         <div className="bg-orange-50 rounded-[3rem] p-10 md:p-16 border border-orange-100">
-                            <h2 className="text-3xl md:text-5xl font-bold text-gray-900 mb-8 tracking-tight">Why Buying Under 50 Lakh is Smart in 2026</h2>
+                            <h2 className="text-3xl md:text-5xl font-bold text-gray-900 mb-8 tracking-tight">Why Buying Under 50 Lakh is a Smart Move</h2>
 
                             <div className="grid md:grid-cols-2 gap-12">
                                 <div className="space-y-6 text-gray-700 text-lg leading-relaxed font-medium">

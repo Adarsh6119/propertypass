@@ -6,31 +6,41 @@ export default function DocumentChecklist({ localityName }) {
             title: "1. Sale Deed / Registry",
             desc: "We verify the original registered sale deed on the UP Bhulekh & IGRS portal. We check previous owners (minimum 30 years chain), stamp duty paid, and witness signatures.",
             icon: <FileText className="h-6 w-6" />,
-            tag: "Verification"
+            tag: "Verification",
+            link: "https://igrsup.gov.in",
+            linkLabel: "Verify on IGRS UP →"
         },
         {
             title: "2. Encumbrance Certificate",
             desc: "Most important document. We pull fresh EC (last 30 years) from the registration department and confirm no loans, disputes, or court cases on the plot.",
             icon: <FileSearch className="h-6 w-6" />,
-            tag: "Legal Check"
+            tag: "Legal Check",
+            link: "https://igrsup.gov.in",
+            linkLabel: "Check on IGRS UP →"
         },
         {
             title: "3. Khatauni + Tax Receipt",
             desc: "We cross-check names in revenue records and ensure all property taxes are paid till date to the Varanasi Municipal Corporation / VDA.",
             icon: <Home className="h-6 w-6" />,
-            tag: "Revenue"
+            tag: "Revenue",
+            link: "https://upbhulekh.gov.in",
+            linkLabel: "Check on UP Bhulekh →"
         },
         {
             title: "4. RERA Registration",
             desc: "For plotted developments, we verify the project RERA number on the UP-RERA website to ensure the layout is legally approved.",
             icon: <ShieldCheck className="h-6 w-6" />,
-            tag: "RERA"
+            tag: "RERA",
+            link: "https://uprera.gov.in",
+            linkLabel: "Verify on UP RERA →"
         },
         {
             title: "5. Mutation & Site Visit",
             desc: "Final physical verification + demarcation check on standard grounds. We ensure the plot matches the papers 100%.",
             icon: <MapPin className="h-6 w-6" />,
-            tag: "Physical"
+            tag: "Physical",
+            link: "https://nagarnigamvaranasi.com",
+            linkLabel: "Varanasi Municipal Corporation →"
         }
     ];
 
@@ -54,6 +64,11 @@ export default function DocumentChecklist({ localityName }) {
                                     <span className="bg-gray-100 text-gray-500 text-[10px] font-black uppercase tracking-widest px-3 py-1 rounded-full">{item.tag}</span>
                                 </div>
                                 <p className="text-gray-600 text-lg leading-relaxed">{item.desc}</p>
+                                {item.link && (
+                                    <a href={item.link} target="_blank" rel="noopener noreferrer" className="inline-block mt-3 text-sm font-semibold text-orange-600 hover:text-orange-700 hover:underline transition-colors">
+                                        {item.linkLabel}
+                                    </a>
+                                )}
                             </div>
                         </div>
                     ))}
