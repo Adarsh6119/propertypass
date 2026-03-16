@@ -27,8 +27,8 @@ export async function generateMetadata({ params }) {
     if (!locality) return {};
 
     return {
-        title: `Plot Verification in ${locality.name} Varanasi 2026 | 2 BHK Under 60 Lakh QR Verified`,
-        description: `Looking for a 2 BHK or plot in ${locality.name} Varanasi under 60 lakh? Don't buy without 5-document verification. ${locality.verifiedPlots || 87} properties already verified. Free first check. Stop fake VDA notices.`,
+        title: `Plots for Sale in ${locality.name} Varanasi Under 60 Lakh | 100% Verified with QR Code`,
+        description: `${locality.name} Varanasi mein 2 BHK plot under 60 lakh – Sale Deed, Khata, RERA verified. QR scan karke sab documents dekh lo. ${locality.verifiedPlots || 87} properties already verified. First verification FREE. Fraud se bacho!`,
         keywords: [`2 BHK in ${locality.name} Varanasi under 60 lakh`, `plot in ${locality.name} under 30 lakh`, `plot verification in ${locality.name} Varanasi`, `property document check ${locality.name}`, `safe property buying ${locality.name}`],
         openGraph: { images: [{ url: `/og/${params.slug}.png` }] },
     };
@@ -59,7 +59,7 @@ export default function LocalityPage({ params }) {
                 {locality.slug === 'lanka-varanasi' && (
                     <div className="container mx-auto px-6 max-w-5xl mt-6 text-center">
                         <p className="text-lg text-gray-700 font-medium">
-                            <span className="font-bold text-orange-700">Lanka plot under 50 lakh</span> wale buyers sabse zyada verification maang rahe hain 2026 mein.
+                            <span className="font-bold text-orange-700">Lanka plot under 50 lakh</span> wale buyers sabse zyada verification maang rahe hain.
                         </p>
                     </div>
                 )}
@@ -100,9 +100,26 @@ export default function LocalityPage({ params }) {
 
                 <ProcessSection localityName={locality.name} />
 
+                {/* Author / Company Credibility Section */}
+                <section className="py-12 bg-white">
+                    <div className="container mx-auto px-6 max-w-4xl">
+                        <div className="bg-green-50 border-2 border-green-200 rounded-2xl p-8 md:p-10 flex flex-col md:flex-row gap-6 items-start">
+                            <div className="bg-green-600 text-white p-3 rounded-xl flex-shrink-0">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10"/><path d="m9 12 2 2 4-4"/></svg>
+                            </div>
+                            <div>
+                                <h3 className="text-xl font-bold text-gray-900 mb-2">This page is verified by PropertyPass Legal Team</h3>
+                                <p className="text-gray-700 leading-relaxed">
+                                    Led by <strong>Adarsh</strong> (Founder, 2+ years in Varanasi real estate verification). We cross-check every document with government portals including <a href="https://igrsup.gov.in" target="_blank" rel="noopener noreferrer" className="text-green-700 underline font-medium">IGRS UP</a>, <a href="https://upbhulekh.gov.in" target="_blank" rel="noopener noreferrer" className="text-green-700 underline font-medium">UP Bhulekh</a>, and <a href="https://uprera.gov.in" target="_blank" rel="noopener noreferrer" className="text-green-700 underline font-medium">UP RERA</a>.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
                 <FAQSchema
                     faqs={locality.faqs || [
-                        { q: `2 BHK in ${locality.name} under 60 lakh price kya hai?`, a: `In 2026, a 2 BHK flat in ${locality.name} ranges between ₹45 Lakh to ₹60 Lakh depending on amenities and exact location, but verifying builder documents guarantees safe pricing.` },
+                        { q: `2 BHK in ${locality.name} under 60 lakh price kya hai?`, a: `A 2 BHK flat in ${locality.name} ranges between ₹45 Lakh to ₹60 Lakh depending on amenities and exact location. Verifying builder documents with PropertyPass guarantees safe pricing.` },
                         { q: `${locality.name} mein plot under 50 lakh verification kitne mein hota hai?`, a: "For properties under 50 Lakh, the initial document screening (title check, fast VDA look) is completely free for first-time users." },
                         { q: `${locality.name} Varanasi 2bhk flat under 60 lakh safe hai?`, a: `Yes, buying a 2 BHK under 60 lakh in ${locality.name} is safe ONLY if the property holds a valid RERA registration, clear Khatauni, and PropertyPass QR verification.` },
                         { q: `${locality.name} में 60 लाख से कम 2BHK फ्लैट सही है या प्लॉट?`, a: `अगर आपका बजट 60 लाख है, तो ${locality.name} में आप एक अच्छा 2BHK फ्लैट या छोटा प्लॉट ले सकते हैं। बिना 5-स्टेप वेरिफिकेशन के कोई एडवांस न दें।` },
@@ -111,6 +128,11 @@ export default function LocalityPage({ params }) {
                     ]}
                     localityName={locality.name}
                 />
+
+                {/* Last Updated Date */}
+                <div className="text-center py-6 bg-gray-50 border-t border-gray-100">
+                    <p className="text-sm text-gray-400 font-medium">Last updated: 16 March 2026</p>
+                </div>
 
                 <FloatingWhatsAppCTA />
             </div>

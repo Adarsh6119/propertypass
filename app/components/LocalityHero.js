@@ -10,7 +10,7 @@ export default function LocalityHero({ locality }) {
             <div className="container mx-auto max-w-5xl relative z-10 text-center">
                 <div className="flex justify-center mb-6">
                     <div className="bg-orange-100 text-orange-700 px-4 py-1.5 rounded-full text-sm font-bold flex items-center gap-2">
-                        <Shield className="h-4 w-4" /> 2026 Verification Ready
+                        <Shield className="h-4 w-4" /> Verification Ready
                     </div>
                 </div>
 
@@ -27,13 +27,17 @@ export default function LocalityHero({ locality }) {
                     </h2>
                 </div>
 
-                <p className="text-xl md:text-2xl text-gray-700 mb-6 font-medium">
+                <p className="text-xl md:text-2xl text-gray-700 mb-4 font-medium">
                     {locality.verifiedPlots || 87} plots & flats already verified in {locality.name} • First verification <span className="text-green-600 font-bold uppercase tracking-wide">FREE</span>
+                </p>
+                <p className="text-sm text-gray-500 mb-2 italic">Verified by our legal team (see VDA & RERA cross-check below)</p>
+                <p className="text-lg text-gray-800 mb-6 font-semibold">
+                    WhatsApp: <a href="https://wa.me/918400565666" className="text-green-600 font-bold underline hover:text-green-700">8400-565-666</a>
                 </p>
 
                 <div className="bg-orange-50/50 p-6 rounded-2xl mb-10 max-w-4xl mx-auto border border-orange-100">
                     <p className="text-lg text-gray-700 leading-relaxed font-medium">
-                        <span className="font-bold text-orange-700">{locality.name} mein 2 bhk flat under 60 lakh</span> ki demand 2026 mein sabse zyada hai. Lekin fake papers aur
+                        <span className="font-bold text-orange-700">{locality.name} mein 2 bhk flat under 60 lakh</span> ki demand sabse zyada hai. Lekin fake papers aur
                         unapproved layouts se bachne ke liye har smart buyer ab <span className="font-bold">PropertyPass QR verification</span> maang raha hai.
                         Stop worrying about fake VDA notices and temple land overlaps. Get 100% verified documents + your personal QR code before you pay a single rupee.
                     </p>

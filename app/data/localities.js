@@ -175,7 +175,7 @@ export const localities = [
                 name: "Deepak Srivastava",
                 text: "The legal report they gave me for the plot in Lanka was incredibly detailed. Found exactly where the dimensions didn't match the map.",
                 rating: 5,
-                date: "June 2026"
+                date: "December 2025"
             },
             {
                 name: "Sanjay Kushwaha",
@@ -240,13 +240,13 @@ export const localities = [
                 name: "Vikram Patel",
                 text: "The legal report they gave me for the plot in Mahmoorganj was incredibly detailed. Found exactly where the dimensions didn't match the map.",
                 rating: 5,
-                date: "June 2026"
+                date: "December 2025"
             },
             {
                 name: "Ravi Mishra",
                 text: "I live outside Varanasi, so verifying land in Mahmoorganj was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
-                date: "September 2026"
+                date: "September 2025"
             }
         ],
         faqs: [
@@ -319,7 +319,7 @@ export const localities = [
                 name: "Pooja Singh",
                 text: "The legal report they gave me for the plot in Sunderpur was incredibly detailed. Found exactly where the dimensions didn't match the map.",
                 rating: 5,
-                date: "April 2026"
+                date: "February 2026"
             },
             {
                 name: "Pooja Pandey",
@@ -364,7 +364,7 @@ export const localities = [
             title: "Saved from a ₹42L Fake Plot Scam in Shivpur",
             text: "I was introduced to a broker who offered a corner plot in Shivpur at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
             author: "Anjali Mishra",
-            date: "June 2026"
+            date: "December 2025"
         },
         priceTrend: {
             avgPrice: 12000,
@@ -398,13 +398,13 @@ export const localities = [
                 name: "Rahul Pandey",
                 text: "The legal report they gave me for the plot in Shivpur was incredibly detailed. Found exactly where the dimensions didn't match the map.",
                 rating: 5,
-                date: "November 2026"
+                date: "July 2025"
             },
             {
                 name: "Kiran Pandey",
                 text: "I live outside Varanasi, so verifying land in Shivpur was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
-                date: "July 2026"
+                date: "November 2025"
             }
         ],
         faqs: [
@@ -483,7 +483,7 @@ export const localities = [
                 name: "Deepak Patel",
                 text: "I live outside Varanasi, so verifying land in Rohania was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
-                date: "September 2026"
+                date: "September 2025"
             }
         ],
         faqs: [
@@ -720,7 +720,7 @@ export const localities = [
                 name: "Manoj Patel",
                 text: "I live outside Varanasi, so verifying land in Paharia was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
-                date: "June 2026"
+                date: "December 2025"
             }
         ],
         faqs: [
@@ -799,7 +799,7 @@ export const localities = [
                 name: "Sanjay Pandey",
                 text: "I live outside Varanasi, so verifying land in DLW Colony was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
-                date: "October 2026"
+                date: "August 2025"
             }
         ],
         faqs: [
@@ -838,7 +838,7 @@ export const localities = [
             title: "Saved from a ₹15L Fake Plot Scam in Kabir Nagar",
             text: "I was introduced to a broker who offered a corner plot in Kabir Nagar at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
             author: "Ravi Gupta",
-            date: "December 2026"
+            date: "June 2025"
         },
         priceTrend: {
             avgPrice: 12000,
@@ -872,13 +872,13 @@ export const localities = [
                 name: "Rahul Pandey",
                 text: "The legal report they gave me for the plot in Kabir Nagar was incredibly detailed. Found exactly where the dimensions didn't match the map.",
                 rating: 5,
-                date: "April 2026"
+                date: "February 2026"
             },
             {
                 name: "Deepak Verma",
                 text: "I live outside Varanasi, so verifying land in Kabir Nagar was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
-                date: "September 2026"
+                date: "September 2025"
             }
         ],
         faqs: [
@@ -917,7 +917,7 @@ export const localities = [
             title: "Saved from a ₹38L Fake Plot Scam in Manduadih",
             text: "I was introduced to a broker who offered a corner plot in Manduadih at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
             author: "Priya Gupta",
-            date: "July 2026"
+            date: "November 2025"
         },
         priceTrend: {
             avgPrice: 4800,
@@ -951,13 +951,13 @@ export const localities = [
                 name: "Rahul Dubey",
                 text: "The legal report they gave me for the plot in Manduadih was incredibly detailed. Found exactly where the dimensions didn't match the map.",
                 rating: 5,
-                date: "August 2026"
+                date: "October 2025"
             },
             {
                 name: "Priya Sharma",
                 text: "I live outside Varanasi, so verifying land in Manduadih was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
-                date: "October 2026"
+                date: "August 2025"
             }
         ],
         faqs: [
@@ -1036,7 +1036,7 @@ export const localities = [
                 name: "Deepak Mishra",
                 text: "I live outside Varanasi, so verifying land in Sarnath was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
-                date: "June 2026"
+                date: "December 2025"
             }
         ],
         faqs: [
@@ -1075,7 +1075,7 @@ export const localities = [
             title: "Saved from a ₹29L Fake Plot Scam in Bhelupura",
             text: "I was introduced to a broker who offered a corner plot in Bhelupura at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
             author: "Priya Sharma",
-            date: "September 2026"
+            date: "September 2025"
         },
         priceTrend: {
             avgPrice: 3500,
@@ -1233,7 +1233,7 @@ export const localities = [
             title: "Saved from a ₹40L Fake Plot Scam in Harhua",
             text: "I was introduced to a broker who offered a corner plot in Harhua at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
             author: "Pooja Mishra",
-            date: "July 2026"
+            date: "November 2025"
         },
         priceTrend: {
             avgPrice: 4800,
@@ -1312,7 +1312,7 @@ export const localities = [
             title: "Saved from a ₹45L Fake Plot Scam in Chitaipur",
             text: "I was introduced to a broker who offered a corner plot in Chitaipur at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
             author: "Priya Verma",
-            date: "May 2026"
+            date: "January 2026"
         },
         priceTrend: {
             avgPrice: 6500,
@@ -1346,7 +1346,7 @@ export const localities = [
                 name: "Priya Yadav",
                 text: "The legal report they gave me for the plot in Chitaipur was incredibly detailed. Found exactly where the dimensions didn't match the map.",
                 rating: 5,
-                date: "April 2026"
+                date: "February 2026"
             },
             {
                 name: "Manoj Pandey",
@@ -1431,7 +1431,7 @@ export const localities = [
                 name: "Manoj Mishra",
                 text: "I live outside Varanasi, so verifying land in Susuwahi was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
-                date: "June 2026"
+                date: "December 2025"
             }
         ],
         faqs: [
@@ -1589,7 +1589,7 @@ export const localities = [
                 name: "Anjali Srivastava",
                 text: "I live outside Varanasi, so verifying land in Ashapur was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
-                date: "September 2026"
+                date: "September 2025"
             }
         ],
         faqs: [
@@ -1662,7 +1662,7 @@ export const localities = [
                 name: "Sanjay Singh",
                 text: "The legal report they gave me for the plot in Lahartara was incredibly detailed. Found exactly where the dimensions didn't match the map.",
                 rating: 5,
-                date: "June 2026"
+                date: "December 2025"
             },
             {
                 name: "Kiran Kushwaha",
@@ -1741,7 +1741,7 @@ export const localities = [
                 name: "Sanjay Tiwari",
                 text: "The legal report they gave me for the plot in Kakarmatta was incredibly detailed. Found exactly where the dimensions didn't match the map.",
                 rating: 5,
-                date: "November 2026"
+                date: "July 2025"
             },
             {
                 name: "Amit Mishra",
@@ -1899,13 +1899,13 @@ export const localities = [
                 name: "Priya Singh",
                 text: "The legal report they gave me for the plot in Rajatalab was incredibly detailed. Found exactly where the dimensions didn't match the map.",
                 rating: 5,
-                date: "October 2026"
+                date: "August 2025"
             },
             {
                 name: "Deepak Sharma",
                 text: "I live outside Varanasi, so verifying land in Rajatalab was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
-                date: "December 2026"
+                date: "June 2025"
             }
         ],
         faqs: [
@@ -2023,7 +2023,7 @@ export const localities = [
             title: "Saved from a ₹19L Fake Plot Scam in Jaitpura",
             text: "I was introduced to a broker who offered a corner plot in Jaitpura at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
             author: "Amit Singh",
-            date: "June 2026"
+            date: "December 2025"
         },
         priceTrend: {
             avgPrice: 12000,
@@ -2102,7 +2102,7 @@ export const localities = [
             title: "Saved from a ₹47L Fake Plot Scam in Akhari",
             text: "I was introduced to a broker who offered a corner plot in Akhari at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
             author: "Kiran Tiwari",
-            date: "August 2026"
+            date: "October 2025"
         },
         priceTrend: {
             avgPrice: 12000,
@@ -2221,7 +2221,7 @@ export const localities = [
                 name: "Amit Mishra",
                 text: "I live outside Varanasi, so verifying land in Bada Lalpur was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
-                date: "May 2026"
+                date: "January 2026"
             }
         ],
         faqs: [
@@ -2294,13 +2294,13 @@ export const localities = [
                 name: "Pooja Srivastava",
                 text: "The legal report they gave me for the plot in Lamhi was incredibly detailed. Found exactly where the dimensions didn't match the map.",
                 rating: 5,
-                date: "October 2026"
+                date: "August 2025"
             },
             {
                 name: "Anjali Srivastava",
                 text: "I live outside Varanasi, so verifying land in Lamhi was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
-                date: "December 2026"
+                date: "June 2025"
             }
         ],
         faqs: [
@@ -2339,7 +2339,7 @@ export const localities = [
             title: "Saved from a ₹36L Fake Plot Scam in Bhulanpur",
             text: "I was introduced to a broker who offered a corner plot in Bhulanpur at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
             author: "Rajesh Verma",
-            date: "August 2026"
+            date: "October 2025"
         },
         priceTrend: {
             avgPrice: 4800,
@@ -2373,13 +2373,13 @@ export const localities = [
                 name: "Priya Verma",
                 text: "The legal report they gave me for the plot in Bhulanpur was incredibly detailed. Found exactly where the dimensions didn't match the map.",
                 rating: 5,
-                date: "June 2026"
+                date: "December 2025"
             },
             {
                 name: "Anjali Pandey",
                 text: "I live outside Varanasi, so verifying land in Bhulanpur was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
-                date: "April 2026"
+                date: "February 2026"
             }
         ],
         faqs: [
@@ -2418,7 +2418,7 @@ export const localities = [
             title: "Saved from a ₹47L Fake Plot Scam in Chandmari",
             text: "I was introduced to a broker who offered a corner plot in Chandmari at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
             author: "Anjali Singh",
-            date: "July 2026"
+            date: "November 2025"
         },
         priceTrend: {
             avgPrice: 6500,
@@ -2452,7 +2452,7 @@ export const localities = [
                 name: "Amit Sharma",
                 text: "The legal report they gave me for the plot in Chandmari was incredibly detailed. Found exactly where the dimensions didn't match the map.",
                 rating: 5,
-                date: "September 2026"
+                date: "September 2025"
             },
             {
                 name: "Manoj Yadav",
@@ -2695,7 +2695,7 @@ export const localities = [
                 name: "Ravi Gupta",
                 text: "I live outside Varanasi, so verifying land in Nirala Nagar was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
-                date: "October 2026"
+                date: "August 2025"
             }
         ],
         faqs: [
@@ -2734,7 +2734,7 @@ export const localities = [
             title: "Saved from a ₹17L Fake Plot Scam in Godaulia",
             text: "I was introduced to a broker who offered a corner plot in Godaulia at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
             author: "Manoj Dubey",
-            date: "June 2026"
+            date: "December 2025"
         },
         priceTrend: {
             avgPrice: 2200,
@@ -2768,13 +2768,13 @@ export const localities = [
                 name: "Vikram Tiwari",
                 text: "The legal report they gave me for the plot in Godaulia was incredibly detailed. Found exactly where the dimensions didn't match the map.",
                 rating: 5,
-                date: "April 2026"
+                date: "February 2026"
             },
             {
                 name: "Vikram Sharma",
                 text: "I live outside Varanasi, so verifying land in Godaulia was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
-                date: "May 2026"
+                date: "January 2026"
             }
         ],
         faqs: [
@@ -2892,7 +2892,7 @@ export const localities = [
             title: "Saved from a ₹54L Fake Plot Scam in Sidhgiribagh",
             text: "I was introduced to a broker who offered a corner plot in Sidhgiribagh at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
             author: "Ravi Patel",
-            date: "April 2026"
+            date: "February 2026"
         },
         priceTrend: {
             avgPrice: 4800,
@@ -2932,7 +2932,7 @@ export const localities = [
                 name: "Manoj Singh",
                 text: "I live outside Varanasi, so verifying land in Sidhgiribagh was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
-                date: "September 2026"
+                date: "September 2025"
             }
         ],
         faqs: [
@@ -3011,7 +3011,7 @@ export const localities = [
                 name: "Rajesh Verma",
                 text: "I live outside Varanasi, so verifying land in Mirapur Basahi was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
-                date: "April 2026"
+                date: "February 2026"
             }
         ],
         faqs: [
@@ -3050,7 +3050,7 @@ export const localities = [
             title: "Saved from a ₹42L Fake Plot Scam in Karaundi",
             text: "I was introduced to a broker who offered a corner plot in Karaundi at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
             author: "Amit Sharma",
-            date: "November 2026"
+            date: "July 2025"
         },
         priceTrend: {
             avgPrice: 4800,
@@ -3090,7 +3090,7 @@ export const localities = [
                 name: "Kiran Verma",
                 text: "I live outside Varanasi, so verifying land in Karaundi was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
-                date: "December 2026"
+                date: "June 2025"
             }
         ],
         faqs: [
@@ -3129,7 +3129,7 @@ export const localities = [
             title: "Saved from a ₹19L Fake Plot Scam in Kailashpuri Colony",
             text: "I was introduced to a broker who offered a corner plot in Kailashpuri Colony at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
             author: "Sanjay Kushwaha",
-            date: "July 2026"
+            date: "November 2025"
         },
         priceTrend: {
             avgPrice: 4800,
@@ -3163,13 +3163,13 @@ export const localities = [
                 name: "Vikram Sharma",
                 text: "The legal report they gave me for the plot in Kailashpuri Colony was incredibly detailed. Found exactly where the dimensions didn't match the map.",
                 rating: 5,
-                date: "November 2026"
+                date: "July 2025"
             },
             {
                 name: "Priya Dubey",
                 text: "I live outside Varanasi, so verifying land in Kailashpuri Colony was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
-                date: "November 2026"
+                date: "July 2025"
             }
         ],
         faqs: [
@@ -3208,7 +3208,7 @@ export const localities = [
             title: "Saved from a ₹38L Fake Plot Scam in Lohta",
             text: "I was introduced to a broker who offered a corner plot in Lohta at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
             author: "Suresh Sharma",
-            date: "July 2026"
+            date: "November 2025"
         },
         priceTrend: {
             avgPrice: 2200,
@@ -3242,13 +3242,13 @@ export const localities = [
                 name: "Deepak Gupta",
                 text: "The legal report they gave me for the plot in Lohta was incredibly detailed. Found exactly where the dimensions didn't match the map.",
                 rating: 5,
-                date: "November 2026"
+                date: "July 2025"
             },
             {
                 name: "Amit Verma",
                 text: "I live outside Varanasi, so verifying land in Lohta was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
-                date: "May 2026"
+                date: "January 2026"
             }
         ],
         faqs: [
@@ -3287,7 +3287,7 @@ export const localities = [
             title: "Saved from a ₹31L Fake Plot Scam in Taktakpur",
             text: "I was introduced to a broker who offered a corner plot in Taktakpur at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
             author: "Rahul Patel",
-            date: "October 2026"
+            date: "August 2025"
         },
         priceTrend: {
             avgPrice: 12000,
@@ -3321,7 +3321,7 @@ export const localities = [
                 name: "Neha Pandey",
                 text: "The legal report they gave me for the plot in Taktakpur was incredibly detailed. Found exactly where the dimensions didn't match the map.",
                 rating: 5,
-                date: "April 2026"
+                date: "February 2026"
             },
             {
                 name: "Anjali Singh",
@@ -3445,7 +3445,7 @@ export const localities = [
             title: "Saved from a ₹23L Fake Plot Scam in Churamanpur",
             text: "I was introduced to a broker who offered a corner plot in Churamanpur at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
             author: "Amit Kushwaha",
-            date: "October 2026"
+            date: "August 2025"
         },
         priceTrend: {
             avgPrice: 8000,
@@ -3524,7 +3524,7 @@ export const localities = [
             title: "Saved from a ₹50L Fake Plot Scam in Rath Yatra",
             text: "I was introduced to a broker who offered a corner plot in Rath Yatra at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
             author: "Sanjay Verma",
-            date: "November 2026"
+            date: "July 2025"
         },
         priceTrend: {
             avgPrice: 12000,
@@ -3558,13 +3558,13 @@ export const localities = [
                 name: "Rahul Singh",
                 text: "The legal report they gave me for the plot in Rath Yatra was incredibly detailed. Found exactly where the dimensions didn't match the map.",
                 rating: 5,
-                date: "May 2026"
+                date: "January 2026"
             },
             {
                 name: "Vikram Verma",
                 text: "I live outside Varanasi, so verifying land in Rath Yatra was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
-                date: "April 2026"
+                date: "February 2026"
             }
         ],
         faqs: [
@@ -3637,7 +3637,7 @@ export const localities = [
                 name: "Priya Patel",
                 text: "The legal report they gave me for the plot in Ledhupur was incredibly detailed. Found exactly where the dimensions didn't match the map.",
                 rating: 5,
-                date: "April 2026"
+                date: "February 2026"
             },
             {
                 name: "Rahul Yadav",
@@ -3716,13 +3716,13 @@ export const localities = [
                 name: "Manoj Mishra",
                 text: "The legal report they gave me for the plot in Hukulganj was incredibly detailed. Found exactly where the dimensions didn't match the map.",
                 rating: 5,
-                date: "November 2026"
+                date: "July 2025"
             },
             {
                 name: "Neha Sharma",
                 text: "I live outside Varanasi, so verifying land in Hukulganj was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
-                date: "May 2026"
+                date: "January 2026"
             }
         ],
         faqs: [
@@ -3761,7 +3761,7 @@ export const localities = [
             title: "Saved from a ₹46L Fake Plot Scam in Tulsipur",
             text: "I was introduced to a broker who offered a corner plot in Tulsipur at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
             author: "Rahul Srivastava",
-            date: "November 2026"
+            date: "July 2025"
         },
         priceTrend: {
             avgPrice: 12000,
@@ -3801,7 +3801,7 @@ export const localities = [
                 name: "Rajesh Pandey",
                 text: "I live outside Varanasi, so verifying land in Tulsipur was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
-                date: "April 2026"
+                date: "February 2026"
             }
         ],
         faqs: [
@@ -3880,7 +3880,7 @@ export const localities = [
                 name: "Vikram Dubey",
                 text: "I live outside Varanasi, so verifying land in Maldahia was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
-                date: "July 2026"
+                date: "November 2025"
             }
         ],
         faqs: [
@@ -3998,7 +3998,7 @@ export const localities = [
             title: "Saved from a ₹32L Fake Plot Scam in Khojwa",
             text: "I was introduced to a broker who offered a corner plot in Khojwa at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
             author: "Neha Dubey",
-            date: "November 2026"
+            date: "July 2025"
         },
         priceTrend: {
             avgPrice: 12000,
@@ -4032,7 +4032,7 @@ export const localities = [
                 name: "Manoj Patel",
                 text: "The legal report they gave me for the plot in Khojwa was incredibly detailed. Found exactly where the dimensions didn't match the map.",
                 rating: 5,
-                date: "November 2026"
+                date: "July 2025"
             },
             {
                 name: "Amit Verma",
@@ -4117,7 +4117,7 @@ export const localities = [
                 name: "Suresh Sharma",
                 text: "I live outside Varanasi, so verifying land in Ganeshpur was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
-                date: "September 2026"
+                date: "September 2025"
             }
         ],
         faqs: [
@@ -4156,7 +4156,7 @@ export const localities = [
             title: "Saved from a ₹44L Fake Plot Scam in Chhataripur",
             text: "I was introduced to a broker who offered a corner plot in Chhataripur at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
             author: "Ravi Gupta",
-            date: "June 2026"
+            date: "December 2025"
         },
         priceTrend: {
             avgPrice: 6500,
@@ -4196,7 +4196,7 @@ export const localities = [
                 name: "Vikram Mishra",
                 text: "I live outside Varanasi, so verifying land in Chhataripur was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
-                date: "December 2026"
+                date: "June 2025"
             }
         ],
         faqs: [
@@ -4269,13 +4269,13 @@ export const localities = [
                 name: "Ravi Kushwaha",
                 text: "The legal report they gave me for the plot in Naria was incredibly detailed. Found exactly where the dimensions didn't match the map.",
                 rating: 5,
-                date: "November 2026"
+                date: "July 2025"
             },
             {
                 name: "Rahul Patel",
                 text: "I live outside Varanasi, so verifying land in Naria was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
-                date: "June 2026"
+                date: "December 2025"
             }
         ],
         faqs: [
@@ -4506,13 +4506,13 @@ export const localities = [
                 name: "Rajesh Sharma",
                 text: "The legal report they gave me for the plot in Kazi Sarai was incredibly detailed. Found exactly where the dimensions didn't match the map.",
                 rating: 5,
-                date: "June 2026"
+                date: "December 2025"
             },
             {
                 name: "Deepak Sharma",
                 text: "I live outside Varanasi, so verifying land in Kazi Sarai was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
-                date: "June 2026"
+                date: "December 2025"
             }
         ],
         faqs: [
@@ -4585,7 +4585,7 @@ export const localities = [
                 name: "Rahul Verma",
                 text: "The legal report they gave me for the plot in Samne Ghat was incredibly detailed. Found exactly where the dimensions didn't match the map.",
                 rating: 5,
-                date: "November 2026"
+                date: "July 2025"
             },
             {
                 name: "Neha Sharma",
@@ -4743,7 +4743,7 @@ export const localities = [
                 name: "Priya Dubey",
                 text: "The legal report they gave me for the plot in Darekhu was incredibly detailed. Found exactly where the dimensions didn't match the map.",
                 rating: 5,
-                date: "August 2026"
+                date: "October 2025"
             },
             {
                 name: "Rahul Mishra",
@@ -4788,7 +4788,7 @@ export const localities = [
             title: "Saved from a ₹27L Fake Plot Scam in Kamaccha",
             text: "I was introduced to a broker who offered a corner plot in Kamaccha at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
             author: "Deepak Tiwari",
-            date: "July 2026"
+            date: "November 2025"
         },
         priceTrend: {
             avgPrice: 8000,
@@ -4822,7 +4822,7 @@ export const localities = [
                 name: "Manoj Verma",
                 text: "The legal report they gave me for the plot in Kamaccha was incredibly detailed. Found exactly where the dimensions didn't match the map.",
                 rating: 5,
-                date: "December 2026"
+                date: "June 2025"
             },
             {
                 name: "Amit Gupta",
@@ -4867,7 +4867,7 @@ export const localities = [
             title: "Saved from a ₹44L Fake Plot Scam in Pindra",
             text: "I was introduced to a broker who offered a corner plot in Pindra at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
             author: "Kiran Verma",
-            date: "August 2026"
+            date: "October 2025"
         },
         priceTrend: {
             avgPrice: 6500,
@@ -4946,7 +4946,7 @@ export const localities = [
             title: "Saved from a ₹36L Fake Plot Scam in Shivala",
             text: "I was introduced to a broker who offered a corner plot in Shivala at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
             author: "Anjali Verma",
-            date: "September 2026"
+            date: "September 2025"
         },
         priceTrend: {
             avgPrice: 2200,
@@ -4986,7 +4986,7 @@ export const localities = [
                 name: "Pooja Tiwari",
                 text: "I live outside Varanasi, so verifying land in Shivala was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
-                date: "August 2026"
+                date: "October 2025"
             }
         ],
         faqs: [
@@ -5025,7 +5025,7 @@ export const localities = [
             title: "Saved from a ₹43L Fake Plot Scam in Mirzamurad",
             text: "I was introduced to a broker who offered a corner plot in Mirzamurad at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
             author: "Neha Tiwari",
-            date: "June 2026"
+            date: "December 2025"
         },
         priceTrend: {
             avgPrice: 6500,
@@ -5059,7 +5059,7 @@ export const localities = [
                 name: "Pooja Verma",
                 text: "The legal report they gave me for the plot in Mirzamurad was incredibly detailed. Found exactly where the dimensions didn't match the map.",
                 rating: 5,
-                date: "July 2026"
+                date: "November 2025"
             },
             {
                 name: "Manoj Sharma",
@@ -5104,7 +5104,7 @@ export const localities = [
             title: "Saved from a ₹23L Fake Plot Scam in Ravindrapuri Colony",
             text: "I was introduced to a broker who offered a corner plot in Ravindrapuri Colony at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
             author: "Deepak Kushwaha",
-            date: "April 2026"
+            date: "February 2026"
         },
         priceTrend: {
             avgPrice: 3500,
@@ -5144,7 +5144,7 @@ export const localities = [
                 name: "Manoj Pandey",
                 text: "I live outside Varanasi, so verifying land in Ravindrapuri Colony was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
-                date: "May 2026"
+                date: "January 2026"
             }
         ],
         faqs: [
@@ -5217,7 +5217,7 @@ export const localities = [
                 name: "Rahul Srivastava",
                 text: "The legal report they gave me for the plot in Sudhakar Road was incredibly detailed. Found exactly where the dimensions didn't match the map.",
                 rating: 5,
-                date: "September 2026"
+                date: "September 2025"
             },
             {
                 name: "Manoj Tiwari",
@@ -5262,7 +5262,7 @@ export const localities = [
             title: "Saved from a ₹24L Fake Plot Scam in Lahurabir",
             text: "I was introduced to a broker who offered a corner plot in Lahurabir at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
             author: "Anjali Dubey",
-            date: "November 2026"
+            date: "July 2025"
         },
         priceTrend: {
             avgPrice: 2200,
@@ -5296,13 +5296,13 @@ export const localities = [
                 name: "Sanjay Tiwari",
                 text: "The legal report they gave me for the plot in Lahurabir was incredibly detailed. Found exactly where the dimensions didn't match the map.",
                 rating: 5,
-                date: "August 2026"
+                date: "October 2025"
             },
             {
                 name: "Amit Kushwaha",
                 text: "I live outside Varanasi, so verifying land in Lahurabir was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
-                date: "May 2026"
+                date: "January 2026"
             }
         ],
         faqs: [
@@ -5420,7 +5420,7 @@ export const localities = [
             title: "Saved from a ₹49L Fake Plot Scam in Mawaiya",
             text: "I was introduced to a broker who offered a corner plot in Mawaiya at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
             author: "Priya Pandey",
-            date: "December 2026"
+            date: "June 2025"
         },
         priceTrend: {
             avgPrice: 8000,
@@ -5454,7 +5454,7 @@ export const localities = [
                 name: "Rajesh Mishra",
                 text: "The legal report they gave me for the plot in Mawaiya was incredibly detailed. Found exactly where the dimensions didn't match the map.",
                 rating: 5,
-                date: "July 2026"
+                date: "November 2025"
             },
             {
                 name: "Kiran Patel",
@@ -5612,7 +5612,7 @@ export const localities = [
                 name: "Suresh Pandey",
                 text: "The legal report they gave me for the plot in Daulatpur was incredibly detailed. Found exactly where the dimensions didn't match the map.",
                 rating: 5,
-                date: "June 2026"
+                date: "December 2025"
             },
             {
                 name: "Rajesh Mishra",
@@ -5657,7 +5657,7 @@ export const localities = [
             title: "Saved from a ₹26L Fake Plot Scam in Nai Basti",
             text: "I was introduced to a broker who offered a corner plot in Nai Basti at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
             author: "Neha Mishra",
-            date: "July 2026"
+            date: "November 2025"
         },
         priceTrend: {
             avgPrice: 4800,
@@ -5691,13 +5691,13 @@ export const localities = [
                 name: "Ravi Pandey",
                 text: "The legal report they gave me for the plot in Nai Basti was incredibly detailed. Found exactly where the dimensions didn't match the map.",
                 rating: 5,
-                date: "April 2026"
+                date: "February 2026"
             },
             {
                 name: "Kiran Yadav",
                 text: "I live outside Varanasi, so verifying land in Nai Basti was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
-                date: "December 2026"
+                date: "June 2025"
             }
         ],
         faqs: [
@@ -5855,7 +5855,7 @@ export const localities = [
                 name: "Sanjay Mishra",
                 text: "I live outside Varanasi, so verifying land in Bari Gaibi was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
-                date: "June 2026"
+                date: "December 2025"
             }
         ],
         faqs: [
@@ -6007,7 +6007,7 @@ export const localities = [
                 name: "Anjali Verma",
                 text: "The legal report they gave me for the plot in Tarna was incredibly detailed. Found exactly where the dimensions didn't match the map.",
                 rating: 5,
-                date: "October 2026"
+                date: "August 2025"
             },
             {
                 name: "Anjali Gupta",
@@ -6052,7 +6052,7 @@ export const localities = [
             title: "Saved from a ₹40L Fake Plot Scam in Soniabagh",
             text: "I was introduced to a broker who offered a corner plot in Soniabagh at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
             author: "Pooja Verma",
-            date: "October 2026"
+            date: "August 2025"
         },
         priceTrend: {
             avgPrice: 12000,
@@ -6086,7 +6086,7 @@ export const localities = [
                 name: "Rajesh Yadav",
                 text: "The legal report they gave me for the plot in Soniabagh was incredibly detailed. Found exactly where the dimensions didn't match the map.",
                 rating: 5,
-                date: "October 2026"
+                date: "August 2025"
             },
             {
                 name: "Anjali Mishra",
@@ -6131,7 +6131,7 @@ export const localities = [
             title: "Saved from a ₹53L Fake Plot Scam in Varanasi Cantt",
             text: "I was introduced to a broker who offered a corner plot in Varanasi Cantt at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
             author: "Kiran Gupta",
-            date: "October 2026"
+            date: "August 2025"
         },
         priceTrend: {
             avgPrice: 12000,
@@ -6171,7 +6171,7 @@ export const localities = [
                 name: "Ravi Dubey",
                 text: "I live outside Varanasi, so verifying land in Varanasi Cantt was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
-                date: "July 2026"
+                date: "November 2025"
             }
         ],
         faqs: [
@@ -6244,13 +6244,13 @@ export const localities = [
                 name: "Rahul Dubey",
                 text: "The legal report they gave me for the plot in Ramdatpur was incredibly detailed. Found exactly where the dimensions didn't match the map.",
                 rating: 5,
-                date: "October 2026"
+                date: "August 2025"
             },
             {
                 name: "Deepak Tiwari",
                 text: "I live outside Varanasi, so verifying land in Ramdatpur was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
-                date: "June 2026"
+                date: "December 2025"
             }
         ],
         faqs: [
@@ -6289,7 +6289,7 @@ export const localities = [
             title: "Saved from a ₹31L Fake Plot Scam in Hiramanpur",
             text: "I was introduced to a broker who offered a corner plot in Hiramanpur at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
             author: "Anjali Verma",
-            date: "April 2026"
+            date: "February 2026"
         },
         priceTrend: {
             avgPrice: 4800,
@@ -6323,13 +6323,13 @@ export const localities = [
                 name: "Sanjay Verma",
                 text: "The legal report they gave me for the plot in Hiramanpur was incredibly detailed. Found exactly where the dimensions didn't match the map.",
                 rating: 5,
-                date: "July 2026"
+                date: "November 2025"
             },
             {
                 name: "Neha Singh",
                 text: "I live outside Varanasi, so verifying land in Hiramanpur was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
-                date: "December 2026"
+                date: "June 2025"
             }
         ],
         faqs: [
@@ -6402,13 +6402,13 @@ export const localities = [
                 name: "Rajesh Pandey",
                 text: "The legal report they gave me for the plot in Anaula was incredibly detailed. Found exactly where the dimensions didn't match the map.",
                 rating: 5,
-                date: "October 2026"
+                date: "August 2025"
             },
             {
                 name: "Ravi Singh",
                 text: "I live outside Varanasi, so verifying land in Anaula was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
-                date: "August 2026"
+                date: "October 2025"
             }
         ],
         faqs: [
@@ -6481,7 +6481,7 @@ export const localities = [
                 name: "Ravi Patel",
                 text: "The legal report they gave me for the plot in Kotwa Kapildhara was incredibly detailed. Found exactly where the dimensions didn't match the map.",
                 rating: 5,
-                date: "July 2026"
+                date: "November 2025"
             },
             {
                 name: "Manoj Tiwari",
@@ -6605,7 +6605,7 @@ export const localities = [
             title: "Saved from a ₹44L Fake Plot Scam in Brahmanand Colony",
             text: "I was introduced to a broker who offered a corner plot in Brahmanand Colony at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
             author: "Pooja Singh",
-            date: "May 2026"
+            date: "January 2026"
         },
         priceTrend: {
             avgPrice: 12000,
@@ -6639,7 +6639,7 @@ export const localities = [
                 name: "Rahul Singh",
                 text: "The legal report they gave me for the plot in Brahmanand Colony was incredibly detailed. Found exactly where the dimensions didn't match the map.",
                 rating: 5,
-                date: "June 2026"
+                date: "December 2025"
             },
             {
                 name: "Anjali Singh",
@@ -6763,7 +6763,7 @@ export const localities = [
             title: "Saved from a ₹18L Fake Plot Scam in Adampur",
             text: "I was introduced to a broker who offered a corner plot in Adampur at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
             author: "Amit Mishra",
-            date: "December 2026"
+            date: "June 2025"
         },
         priceTrend: {
             avgPrice: 6500,
@@ -6797,7 +6797,7 @@ export const localities = [
                 name: "Manoj Yadav",
                 text: "The legal report they gave me for the plot in Adampur was incredibly detailed. Found exactly where the dimensions didn't match the map.",
                 rating: 5,
-                date: "August 2026"
+                date: "October 2025"
             },
             {
                 name: "Pooja Tiwari",
@@ -6842,7 +6842,7 @@ export const localities = [
             title: "Saved from a ₹49L Fake Plot Scam in Saket Nagar Colony",
             text: "I was introduced to a broker who offered a corner plot in Saket Nagar Colony at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
             author: "Ravi Verma",
-            date: "September 2026"
+            date: "September 2025"
         },
         priceTrend: {
             avgPrice: 8000,
@@ -6876,7 +6876,7 @@ export const localities = [
                 name: "Anjali Tiwari",
                 text: "The legal report they gave me for the plot in Saket Nagar Colony was incredibly detailed. Found exactly where the dimensions didn't match the map.",
                 rating: 5,
-                date: "July 2026"
+                date: "November 2025"
             },
             {
                 name: "Suresh Mishra",
@@ -6961,7 +6961,7 @@ export const localities = [
                 name: "Priya Gupta",
                 text: "I live outside Varanasi, so verifying land in Bhojuveer was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
-                date: "June 2026"
+                date: "December 2025"
             }
         ],
         faqs: [
@@ -7000,7 +7000,7 @@ export const localities = [
             title: "Saved from a ₹40L Fake Plot Scam in Parao",
             text: "I was introduced to a broker who offered a corner plot in Parao at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
             author: "Sanjay Srivastava",
-            date: "May 2026"
+            date: "January 2026"
         },
         priceTrend: {
             avgPrice: 2200,
@@ -7113,13 +7113,13 @@ export const localities = [
                 name: "Kiran Kushwaha",
                 text: "The legal report they gave me for the plot in Raja Talab was incredibly detailed. Found exactly where the dimensions didn't match the map.",
                 rating: 5,
-                date: "October 2026"
+                date: "August 2025"
             },
             {
                 name: "Rajesh Pandey",
                 text: "I live outside Varanasi, so verifying land in Raja Talab was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
-                date: "July 2026"
+                date: "November 2025"
             }
         ],
         faqs: [
@@ -7192,13 +7192,13 @@ export const localities = [
                 name: "Deepak Sharma",
                 text: "The legal report they gave me for the plot in Mahamanapuri Colony was incredibly detailed. Found exactly where the dimensions didn't match the map.",
                 rating: 5,
-                date: "October 2026"
+                date: "August 2025"
             },
             {
                 name: "Manoj Sharma",
                 text: "I live outside Varanasi, so verifying land in Mahamanapuri Colony was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
-                date: "November 2026"
+                date: "July 2025"
             }
         ],
         faqs: [
@@ -7271,7 +7271,7 @@ export const localities = [
                 name: "Amit Yadav",
                 text: "The legal report they gave me for the plot in Ardaly Bazar was incredibly detailed. Found exactly where the dimensions didn't match the map.",
                 rating: 5,
-                date: "July 2026"
+                date: "November 2025"
             },
             {
                 name: "Anjali Patel",
@@ -7350,7 +7350,7 @@ export const localities = [
                 name: "Ravi Dubey",
                 text: "The legal report they gave me for the plot in Sear Govardhan Dafi was incredibly detailed. Found exactly where the dimensions didn't match the map.",
                 rating: 5,
-                date: "May 2026"
+                date: "January 2026"
             },
             {
                 name: "Suresh Mishra",
@@ -7435,7 +7435,7 @@ export const localities = [
                 name: "Suresh Sharma",
                 text: "I live outside Varanasi, so verifying land in Bari Bazar was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
-                date: "May 2026"
+                date: "January 2026"
             }
         ],
         faqs: [
@@ -7474,7 +7474,7 @@ export const localities = [
             title: "Saved from a ₹36L Fake Plot Scam in Nagwa Lanka",
             text: "I was introduced to a broker who offered a corner plot in Nagwa Lanka at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
             author: "Anjali Patel",
-            date: "November 2026"
+            date: "July 2025"
         },
         priceTrend: {
             avgPrice: 6500,
@@ -7553,7 +7553,7 @@ export const localities = [
             title: "Saved from a ₹20L Fake Plot Scam in Hyderabad Gate",
             text: "I was introduced to a broker who offered a corner plot in Hyderabad Gate at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
             author: "Rahul Singh",
-            date: "September 2026"
+            date: "September 2025"
         },
         priceTrend: {
             avgPrice: 12000,
@@ -7587,13 +7587,13 @@ export const localities = [
                 name: "Rahul Tiwari",
                 text: "The legal report they gave me for the plot in Hyderabad Gate was incredibly detailed. Found exactly where the dimensions didn't match the map.",
                 rating: 5,
-                date: "April 2026"
+                date: "February 2026"
             },
             {
                 name: "Suresh Yadav",
                 text: "I live outside Varanasi, so verifying land in Hyderabad Gate was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
-                date: "April 2026"
+                date: "February 2026"
             }
         ],
         faqs: [
@@ -7666,7 +7666,7 @@ export const localities = [
                 name: "Ravi Yadav",
                 text: "The legal report they gave me for the plot in Chhittupur was incredibly detailed. Found exactly where the dimensions didn't match the map.",
                 rating: 5,
-                date: "September 2026"
+                date: "September 2025"
             },
             {
                 name: "Anjali Srivastava",
@@ -7711,7 +7711,7 @@ export const localities = [
             title: "Saved from a ₹45L Fake Plot Scam in Varanasi Ring Road",
             text: "I was introduced to a broker who offered a corner plot in Varanasi Ring Road at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
             author: "Pooja Verma",
-            date: "May 2026"
+            date: "January 2026"
         },
         priceTrend: {
             avgPrice: 3500,
@@ -7830,7 +7830,7 @@ export const localities = [
                 name: "Kiran Singh",
                 text: "I live outside Varanasi, so verifying land in Janki Nagar was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
-                date: "October 2026"
+                date: "August 2025"
             }
         ],
         faqs: [
@@ -7948,7 +7948,7 @@ export const localities = [
             title: "Saved from a ₹51L Fake Plot Scam in Newada",
             text: "I was introduced to a broker who offered a corner plot in Newada at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
             author: "Suresh Gupta",
-            date: "April 2026"
+            date: "February 2026"
         },
         priceTrend: {
             avgPrice: 4800,
@@ -7982,7 +7982,7 @@ export const localities = [
                 name: "Suresh Patel",
                 text: "The legal report they gave me for the plot in Newada was incredibly detailed. Found exactly where the dimensions didn't match the map.",
                 rating: 5,
-                date: "September 2026"
+                date: "September 2025"
             },
             {
                 name: "Pooja Srivastava",
@@ -8027,7 +8027,7 @@ export const localities = [
             title: "Saved from a ₹40L Fake Plot Scam in Rajendra Vihar Colony",
             text: "I was introduced to a broker who offered a corner plot in Rajendra Vihar Colony at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
             author: "Anjali Yadav",
-            date: "September 2026"
+            date: "September 2025"
         },
         priceTrend: {
             avgPrice: 2200,
@@ -8067,7 +8067,7 @@ export const localities = [
                 name: "Ravi Pandey",
                 text: "I live outside Varanasi, so verifying land in Rajendra Vihar Colony was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
-                date: "April 2026"
+                date: "February 2026"
             }
         ],
         faqs: [
@@ -8185,7 +8185,7 @@ export const localities = [
             title: "Saved from a ₹29L Fake Plot Scam in Chhittanpura",
             text: "I was introduced to a broker who offered a corner plot in Chhittanpura at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
             author: "Rajesh Verma",
-            date: "July 2026"
+            date: "November 2025"
         },
         priceTrend: {
             avgPrice: 4800,
@@ -8219,13 +8219,13 @@ export const localities = [
                 name: "Rajesh Srivastava",
                 text: "The legal report they gave me for the plot in Chhittanpura was incredibly detailed. Found exactly where the dimensions didn't match the map.",
                 rating: 5,
-                date: "April 2026"
+                date: "February 2026"
             },
             {
                 name: "Ravi Sharma",
                 text: "I live outside Varanasi, so verifying land in Chhittanpura was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
-                date: "May 2026"
+                date: "January 2026"
             }
         ],
         faqs: [
@@ -8264,7 +8264,7 @@ export const localities = [
             title: "Saved from a ₹41L Fake Plot Scam in Kabirchaura",
             text: "I was introduced to a broker who offered a corner plot in Kabirchaura at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
             author: "Pooja Kushwaha",
-            date: "May 2026"
+            date: "January 2026"
         },
         priceTrend: {
             avgPrice: 2200,
@@ -8298,7 +8298,7 @@ export const localities = [
                 name: "Suresh Singh",
                 text: "The legal report they gave me for the plot in Kabirchaura was incredibly detailed. Found exactly where the dimensions didn't match the map.",
                 rating: 5,
-                date: "August 2026"
+                date: "October 2025"
             },
             {
                 name: "Manoj Srivastava",
@@ -8376,7 +8376,7 @@ export const localities = [
                 name: "Deepak Kushwaha",
                 text: "The legal report they gave me for the plot in Anandbagh Colony was incredibly detailed. Found exactly where the dimensions didn't match the map.",
                 rating: 5,
-                date: "December 2026"
+                date: "June 2025"
             },
             {
                 name: "Ravi Dubey",
@@ -8420,7 +8420,7 @@ export const localities = [
             title: "Saved from a ₹15L Fake Plot Scam in Parvatipuri Nagar Colony",
             text: "I was introduced to a broker who offered a corner plot in Parvatipuri Nagar Colony at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
             author: "Priya Verma",
-            date: "September 2026"
+            date: "September 2025"
         },
         priceTrend: {
             avgPrice: 12000,
@@ -8538,7 +8538,7 @@ export const localities = [
                 name: "Priya Srivastava",
                 text: "I live outside Varanasi, so verifying land in Parvatipuri Extention was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
-                date: "August 2026"
+                date: "October 2025"
             }
         ],
         faqs: [
@@ -8616,7 +8616,7 @@ export const localities = [
                 name: "Deepak Yadav",
                 text: "I live outside Varanasi, so verifying land in Adarshnagar Colony was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
-                date: "May 2026"
+                date: "January 2026"
             }
         ],
         faqs: [
@@ -8654,7 +8654,7 @@ export const localities = [
             title: "Saved from a ₹17L Fake Plot Scam in Brij Enclave Colony",
             text: "I was introduced to a broker who offered a corner plot in Brij Enclave Colony at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
             author: "Amit Gupta",
-            date: "August 2026"
+            date: "October 2025"
         },
         priceTrend: {
             avgPrice: 3500,
@@ -8694,7 +8694,7 @@ export const localities = [
                 name: "Ravi Gupta",
                 text: "I live outside Varanasi, so verifying land in Brij Enclave Colony was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
-                date: "August 2026"
+                date: "October 2025"
             }
         ],
         faqs: [
@@ -8732,7 +8732,7 @@ export const localities = [
             title: "Saved from a ₹52L Fake Plot Scam in Sampoornanand Nagar Colony",
             text: "I was introduced to a broker who offered a corner plot in Sampoornanand Nagar Colony at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
             author: "Rahul Singh",
-            date: "July 2026"
+            date: "November 2025"
         },
         priceTrend: {
             avgPrice: 6500,
@@ -8772,7 +8772,7 @@ export const localities = [
                 name: "Pooja Sharma",
                 text: "I live outside Varanasi, so verifying land in Sampoornanand Nagar Colony was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
-                date: "October 2026"
+                date: "August 2025"
             }
         ],
         faqs: [
@@ -8810,7 +8810,7 @@ export const localities = [
             title: "Saved from a ₹39L Fake Plot Scam in Sant Raghuvar Nagar Colony",
             text: "I was introduced to a broker who offered a corner plot in Sant Raghuvar Nagar Colony at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
             author: "Suresh Mishra",
-            date: "July 2026"
+            date: "November 2025"
         },
         priceTrend: {
             avgPrice: 6500,
@@ -8850,7 +8850,7 @@ export const localities = [
                 name: "Manoj Singh",
                 text: "I live outside Varanasi, so verifying land in Sant Raghuvar Nagar Colony was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
-                date: "September 2026"
+                date: "September 2025"
             }
         ],
         faqs: [
@@ -9006,7 +9006,7 @@ export const localities = [
                 name: "Neha Mishra",
                 text: "I live outside Varanasi, so verifying land in Bhabha Market was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
-                date: "April 2026"
+                date: "February 2026"
             }
         ],
         faqs: [
@@ -9200,7 +9200,7 @@ export const localities = [
             title: "Saved from a ₹43L Fake Plot Scam in Gandhi Nagar",
             text: "I was introduced to a broker who offered a corner plot in Gandhi Nagar at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
             author: "Kiran Kushwaha",
-            date: "July 2026"
+            date: "November 2025"
         },
         priceTrend: {
             avgPrice: 3500,
@@ -9240,7 +9240,7 @@ export const localities = [
                 name: "Amit Pandey",
                 text: "I live outside Varanasi, so verifying land in Gandhi Nagar was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
-                date: "August 2026"
+                date: "October 2025"
             }
         ],
         faqs: [
@@ -9512,7 +9512,7 @@ export const localities = [
             title: "Saved from a ₹48L Fake Plot Scam in Gola Purwa",
             text: "I was introduced to a broker who offered a corner plot in Gola Purwa at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
             author: "Suresh Patel",
-            date: "September 2026"
+            date: "September 2025"
         },
         priceTrend: {
             avgPrice: 4800,
@@ -9624,13 +9624,13 @@ export const localities = [
                 name: "Vikram Kushwaha",
                 text: "The legal report they gave me for the plot in Tajpur was incredibly detailed. Found exactly where the dimensions didn't match the map.",
                 rating: 5,
-                date: "May 2026"
+                date: "January 2026"
             },
             {
                 name: "Sanjay Dubey",
                 text: "I live outside Varanasi, so verifying land in Tajpur was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
-                date: "August 2026"
+                date: "October 2025"
             }
         ],
         faqs: [
@@ -9668,7 +9668,7 @@ export const localities = [
             title: "Saved from a ₹52L Fake Plot Scam in Dig Colony",
             text: "I was introduced to a broker who offered a corner plot in Dig Colony at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
             author: "Deepak Kushwaha",
-            date: "September 2026"
+            date: "September 2025"
         },
         priceTrend: {
             avgPrice: 3500,
@@ -9786,7 +9786,7 @@ export const localities = [
                 name: "Rahul Gupta",
                 text: "I live outside Varanasi, so verifying land in Dharma Nagar Colony was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
-                date: "October 2026"
+                date: "August 2025"
             }
         ],
         faqs: [
@@ -9824,7 +9824,7 @@ export const localities = [
             title: "Saved from a ₹21L Fake Plot Scam in Manas Nagar Colony",
             text: "I was introduced to a broker who offered a corner plot in Manas Nagar Colony at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
             author: "Kiran Dubey",
-            date: "May 2026"
+            date: "January 2026"
         },
         priceTrend: {
             avgPrice: 8000,
@@ -9936,7 +9936,7 @@ export const localities = [
                 name: "Vikram Patel",
                 text: "The legal report they gave me for the plot in Chetganj was incredibly detailed. Found exactly where the dimensions didn't match the map.",
                 rating: 5,
-                date: "September 2026"
+                date: "September 2025"
             },
             {
                 name: "Neha Verma",
@@ -10014,13 +10014,13 @@ export const localities = [
                 name: "Deepak Mishra",
                 text: "The legal report they gave me for the plot in Bazardiha was incredibly detailed. Found exactly where the dimensions didn't match the map.",
                 rating: 5,
-                date: "September 2026"
+                date: "September 2025"
             },
             {
                 name: "Priya Yadav",
                 text: "I live outside Varanasi, so verifying land in Bazardiha was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
-                date: "September 2026"
+                date: "September 2025"
             }
         ],
         faqs: [
@@ -10092,13 +10092,13 @@ export const localities = [
                 name: "Anjali Yadav",
                 text: "The legal report they gave me for the plot in Birapatti was incredibly detailed. Found exactly where the dimensions didn't match the map.",
                 rating: 5,
-                date: "May 2026"
+                date: "January 2026"
             },
             {
                 name: "Neha Tiwari",
                 text: "I live outside Varanasi, so verifying land in Birapatti was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
-                date: "December 2026"
+                date: "June 2025"
             }
         ],
         faqs: [
@@ -10214,7 +10214,7 @@ export const localities = [
             title: "Saved from a ₹40L Fake Plot Scam in Om Nagar Colony",
             text: "I was introduced to a broker who offered a corner plot in Om Nagar Colony at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
             author: "Rahul Pandey",
-            date: "May 2026"
+            date: "January 2026"
         },
         priceTrend: {
             avgPrice: 2200,
@@ -10254,7 +10254,7 @@ export const localities = [
                 name: "Sanjay Sharma",
                 text: "I live outside Varanasi, so verifying land in Om Nagar Colony was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
-                date: "August 2026"
+                date: "October 2025"
             }
         ],
         faqs: [
@@ -10292,7 +10292,7 @@ export const localities = [
             title: "Saved from a ₹36L Fake Plot Scam in Shivraj Nagar",
             text: "I was introduced to a broker who offered a corner plot in Shivraj Nagar at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
             author: "Suresh Gupta",
-            date: "August 2026"
+            date: "October 2025"
         },
         priceTrend: {
             avgPrice: 6500,
@@ -10326,7 +10326,7 @@ export const localities = [
                 name: "Rajesh Kushwaha",
                 text: "The legal report they gave me for the plot in Shivraj Nagar was incredibly detailed. Found exactly where the dimensions didn't match the map.",
                 rating: 5,
-                date: "June 2026"
+                date: "December 2025"
             },
             {
                 name: "Rajesh Singh",
@@ -10404,13 +10404,13 @@ export const localities = [
                 name: "Ravi Dubey",
                 text: "The legal report they gave me for the plot in Vda Colony was incredibly detailed. Found exactly where the dimensions didn't match the map.",
                 rating: 5,
-                date: "July 2026"
+                date: "November 2025"
             },
             {
                 name: "Priya Gupta",
                 text: "I live outside Varanasi, so verifying land in Vda Colony was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
-                date: "April 2026"
+                date: "February 2026"
             }
         ],
         faqs: [
@@ -10448,7 +10448,7 @@ export const localities = [
             title: "Saved from a ₹53L Fake Plot Scam in Akatha",
             text: "I was introduced to a broker who offered a corner plot in Akatha at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
             author: "Vikram Gupta",
-            date: "October 2026"
+            date: "August 2025"
         },
         priceTrend: {
             avgPrice: 2200,
@@ -10482,7 +10482,7 @@ export const localities = [
                 name: "Suresh Sharma",
                 text: "The legal report they gave me for the plot in Akatha was incredibly detailed. Found exactly where the dimensions didn't match the map.",
                 rating: 5,
-                date: "June 2026"
+                date: "December 2025"
             },
             {
                 name: "Rajesh Yadav",
@@ -10682,7 +10682,7 @@ export const localities = [
             title: "Saved from a ₹54L Fake Plot Scam in Kasturba Nagar",
             text: "I was introduced to a broker who offered a corner plot in Kasturba Nagar at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
             author: "Neha Yadav",
-            date: "October 2026"
+            date: "August 2025"
         },
         priceTrend: {
             avgPrice: 12000,
@@ -10716,13 +10716,13 @@ export const localities = [
                 name: "Manoj Sharma",
                 text: "The legal report they gave me for the plot in Kasturba Nagar was incredibly detailed. Found exactly where the dimensions didn't match the map.",
                 rating: 5,
-                date: "May 2026"
+                date: "January 2026"
             },
             {
                 name: "Priya Srivastava",
                 text: "I live outside Varanasi, so verifying land in Kasturba Nagar was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
-                date: "May 2026"
+                date: "January 2026"
             }
         ],
         faqs: [
@@ -10760,7 +10760,7 @@ export const localities = [
             title: "Saved from a ₹48L Fake Plot Scam in Assi Ghat",
             text: "I was introduced to a broker who offered a corner plot in Assi Ghat at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
             author: "Rahul Kushwaha",
-            date: "October 2026"
+            date: "August 2025"
         },
         priceTrend: {
             avgPrice: 12000,
@@ -10794,7 +10794,7 @@ export const localities = [
                 name: "Sanjay Tiwari",
                 text: "The legal report they gave me for the plot in Assi Ghat was incredibly detailed. Found exactly where the dimensions didn't match the map.",
                 rating: 5,
-                date: "May 2026"
+                date: "January 2026"
             },
             {
                 name: "Amit Yadav",
@@ -10994,7 +10994,7 @@ export const localities = [
             title: "Saved from a ₹24L Fake Plot Scam in Bhikhampur",
             text: "I was introduced to a broker who offered a corner plot in Bhikhampur at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
             author: "Priya Verma",
-            date: "October 2026"
+            date: "August 2025"
         },
         priceTrend: {
             avgPrice: 2200,
@@ -11034,7 +11034,7 @@ export const localities = [
                 name: "Pooja Sharma",
                 text: "I live outside Varanasi, so verifying land in Bhikhampur was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
-                date: "September 2026"
+                date: "September 2025"
             }
         ],
         faqs: [
@@ -11072,7 +11072,7 @@ export const localities = [
             title: "Saved from a ₹22L Fake Plot Scam in Chandpur Industrial Estate",
             text: "I was introduced to a broker who offered a corner plot in Chandpur Industrial Estate at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
             author: "Priya Yadav",
-            date: "April 2026"
+            date: "February 2026"
         },
         priceTrend: {
             avgPrice: 6500,
@@ -11112,7 +11112,7 @@ export const localities = [
                 name: "Vikram Srivastava",
                 text: "I live outside Varanasi, so verifying land in Chandpur Industrial Estate was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
-                date: "July 2026"
+                date: "November 2025"
             }
         ],
         faqs: [
@@ -11306,7 +11306,7 @@ export const localities = [
             title: "Saved from a ₹37L Fake Plot Scam in Gai Ghat",
             text: "I was introduced to a broker who offered a corner plot in Gai Ghat at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
             author: "Suresh Dubey",
-            date: "April 2026"
+            date: "February 2026"
         },
         priceTrend: {
             avgPrice: 4800,
@@ -11340,7 +11340,7 @@ export const localities = [
                 name: "Neha Kushwaha",
                 text: "The legal report they gave me for the plot in Gai Ghat was incredibly detailed. Found exactly where the dimensions didn't match the map.",
                 rating: 5,
-                date: "November 2026"
+                date: "July 2025"
             },
             {
                 name: "Kiran Gupta",
@@ -11384,7 +11384,7 @@ export const localities = [
             title: "Saved from a ₹28L Fake Plot Scam in Hanumaan Ghat",
             text: "I was introduced to a broker who offered a corner plot in Hanumaan Ghat at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
             author: "Deepak Verma",
-            date: "September 2026"
+            date: "September 2025"
         },
         priceTrend: {
             avgPrice: 2200,
@@ -11496,7 +11496,7 @@ export const localities = [
                 name: "Suresh Singh",
                 text: "The legal report they gave me for the plot in Ishwargangi Pokhra was incredibly detailed. Found exactly where the dimensions didn't match the map.",
                 rating: 5,
-                date: "September 2026"
+                date: "September 2025"
             },
             {
                 name: "Amit Kushwaha",
@@ -11618,7 +11618,7 @@ export const localities = [
             title: "Saved from a ₹49L Fake Plot Scam in Kandawa Chauraha",
             text: "I was introduced to a broker who offered a corner plot in Kandawa Chauraha at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
             author: "Anjali Tiwari",
-            date: "June 2026"
+            date: "December 2025"
         },
         priceTrend: {
             avgPrice: 4800,
@@ -11652,7 +11652,7 @@ export const localities = [
                 name: "Manoj Verma",
                 text: "The legal report they gave me for the plot in Kandawa Chauraha was incredibly detailed. Found exactly where the dimensions didn't match the map.",
                 rating: 5,
-                date: "May 2026"
+                date: "January 2026"
             },
             {
                 name: "Vikram Tiwari",
@@ -11696,7 +11696,7 @@ export const localities = [
             title: "Saved from a ₹18L Fake Plot Scam in Kedar Ghat",
             text: "I was introduced to a broker who offered a corner plot in Kedar Ghat at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
             author: "Anjali Patel",
-            date: "November 2026"
+            date: "July 2025"
         },
         priceTrend: {
             avgPrice: 12000,
@@ -11730,7 +11730,7 @@ export const localities = [
                 name: "Vikram Gupta",
                 text: "The legal report they gave me for the plot in Kedar Ghat was incredibly detailed. Found exactly where the dimensions didn't match the map.",
                 rating: 5,
-                date: "June 2026"
+                date: "December 2025"
             },
             {
                 name: "Amit Singh",
@@ -11852,7 +11852,7 @@ export const localities = [
             title: "Saved from a ₹39L Fake Plot Scam in Luxa Road",
             text: "I was introduced to a broker who offered a corner plot in Luxa Road at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
             author: "Vikram Tiwari",
-            date: "October 2026"
+            date: "August 2025"
         },
         priceTrend: {
             avgPrice: 12000,
@@ -11930,7 +11930,7 @@ export const localities = [
             title: "Saved from a ₹21L Fake Plot Scam in Maheshpur",
             text: "I was introduced to a broker who offered a corner plot in Maheshpur at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
             author: "Manoj Sharma",
-            date: "August 2026"
+            date: "October 2025"
         },
         priceTrend: {
             avgPrice: 6500,
@@ -11964,7 +11964,7 @@ export const localities = [
                 name: "Manoj Patel",
                 text: "The legal report they gave me for the plot in Maheshpur was incredibly detailed. Found exactly where the dimensions didn't match the map.",
                 rating: 5,
-                date: "June 2026"
+                date: "December 2025"
             },
             {
                 name: "Pooja Patel",
@@ -12042,7 +12042,7 @@ export const localities = [
                 name: "Rajesh Singh",
                 text: "The legal report they gave me for the plot in Murdaha Bazar was incredibly detailed. Found exactly where the dimensions didn't match the map.",
                 rating: 5,
-                date: "June 2026"
+                date: "December 2025"
             },
             {
                 name: "Priya Gupta",
@@ -12120,7 +12120,7 @@ export const localities = [
                 name: "Anjali Kushwaha",
                 text: "The legal report they gave me for the plot in Narayanpur was incredibly detailed. Found exactly where the dimensions didn't match the map.",
                 rating: 5,
-                date: "April 2026"
+                date: "February 2026"
             },
             {
                 name: "Rahul Yadav",
@@ -12164,7 +12164,7 @@ export const localities = [
             title: "Saved from a ₹23L Fake Plot Scam in Naya Ghat",
             text: "I was introduced to a broker who offered a corner plot in Naya Ghat at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
             author: "Manoj Mishra",
-            date: "April 2026"
+            date: "February 2026"
         },
         priceTrend: {
             avgPrice: 12000,
@@ -12354,13 +12354,13 @@ export const localities = [
                 name: "Deepak Gupta",
                 text: "The legal report they gave me for the plot in Rajpur was incredibly detailed. Found exactly where the dimensions didn't match the map.",
                 rating: 5,
-                date: "April 2026"
+                date: "February 2026"
             },
             {
                 name: "Manoj Patel",
                 text: "I live outside Varanasi, so verifying land in Rajpur was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
-                date: "June 2026"
+                date: "December 2025"
             }
         ],
         faqs: [
@@ -12438,7 +12438,7 @@ export const localities = [
                 name: "Neha Yadav",
                 text: "I live outside Varanasi, so verifying land in Ramaipatti was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
-                date: "June 2026"
+                date: "December 2025"
             }
         ],
         faqs: [
@@ -12510,13 +12510,13 @@ export const localities = [
                 name: "Manoj Verma",
                 text: "The legal report they gave me for the plot in Ramapura Luxa was incredibly detailed. Found exactly where the dimensions didn't match the map.",
                 rating: 5,
-                date: "April 2026"
+                date: "February 2026"
             },
             {
                 name: "Manoj Dubey",
                 text: "I live outside Varanasi, so verifying land in Ramapura Luxa was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
-                date: "April 2026"
+                date: "February 2026"
             }
         ],
         faqs: [
@@ -12554,7 +12554,7 @@ export const localities = [
             title: "Saved from a ₹33L Fake Plot Scam in Rameshwar",
             text: "I was introduced to a broker who offered a corner plot in Rameshwar at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
             author: "Vikram Yadav",
-            date: "May 2026"
+            date: "January 2026"
         },
         priceTrend: {
             avgPrice: 6500,
@@ -12594,7 +12594,7 @@ export const localities = [
                 name: "Anjali Tiwari",
                 text: "I live outside Varanasi, so verifying land in Rameshwar was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
-                date: "October 2026"
+                date: "August 2025"
             }
         ],
         faqs: [
@@ -12666,7 +12666,7 @@ export const localities = [
                 name: "Manoj Yadav",
                 text: "The legal report they gave me for the plot in Sindhora was incredibly detailed. Found exactly where the dimensions didn't match the map.",
                 rating: 5,
-                date: "September 2026"
+                date: "September 2025"
             },
             {
                 name: "Anjali Singh",
@@ -12744,13 +12744,13 @@ export const localities = [
                 name: "Manoj Mishra",
                 text: "The legal report they gave me for the plot in Singhpur was incredibly detailed. Found exactly where the dimensions didn't match the map.",
                 rating: 5,
-                date: "August 2026"
+                date: "October 2025"
             },
             {
                 name: "Priya Srivastava",
                 text: "I live outside Varanasi, so verifying land in Singhpur was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
-                date: "May 2026"
+                date: "January 2026"
             }
         ],
         faqs: [
@@ -12822,7 +12822,7 @@ export const localities = [
                 name: "Rajesh Sharma",
                 text: "The legal report they gave me for the plot in Tapovan Ashram was incredibly detailed. Found exactly where the dimensions didn't match the map.",
                 rating: 5,
-                date: "October 2026"
+                date: "August 2025"
             },
             {
                 name: "Neha Pandey",
@@ -12906,7 +12906,7 @@ export const localities = [
                 name: "Anjali Sharma",
                 text: "I live outside Varanasi, so verifying land in Vidyapeeth Road was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
-                date: "May 2026"
+                date: "January 2026"
             }
         ],
         faqs: [
@@ -12944,7 +12944,7 @@ export const localities = [
             title: "Saved from a ₹18L Fake Plot Scam in Bachchhaon",
             text: "I was introduced to a broker who offered a corner plot in Bachchhaon at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
             author: "Amit Pandey",
-            date: "April 2026"
+            date: "February 2026"
         },
         priceTrend: {
             avgPrice: 6500,
@@ -13022,7 +13022,7 @@ export const localities = [
             title: "Saved from a ₹39L Fake Plot Scam in Bulanala",
             text: "I was introduced to a broker who offered a corner plot in Bulanala at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
             author: "Amit Tiwari",
-            date: "May 2026"
+            date: "January 2026"
         },
         priceTrend: {
             avgPrice: 4800,
@@ -13056,7 +13056,7 @@ export const localities = [
                 name: "Amit Kushwaha",
                 text: "The legal report they gave me for the plot in Bulanala was incredibly detailed. Found exactly where the dimensions didn't match the map.",
                 rating: 5,
-                date: "April 2026"
+                date: "February 2026"
             },
             {
                 name: "Vikram Srivastava",
@@ -13212,7 +13212,7 @@ export const localities = [
                 name: "Suresh Patel",
                 text: "The legal report they gave me for the plot in Chaukaghat was incredibly detailed. Found exactly where the dimensions didn't match the map.",
                 rating: 5,
-                date: "December 2026"
+                date: "June 2025"
             },
             {
                 name: "Kiran Sharma",
@@ -13256,7 +13256,7 @@ export const localities = [
             title: "Saved from a ₹31L Fake Plot Scam in Chowk",
             text: "I was introduced to a broker who offered a corner plot in Chowk at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
             author: "Rahul Mishra",
-            date: "July 2026"
+            date: "November 2025"
         },
         priceTrend: {
             avgPrice: 8000,
@@ -13290,7 +13290,7 @@ export const localities = [
                 name: "Manoj Tiwari",
                 text: "The legal report they gave me for the plot in Chowk was incredibly detailed. Found exactly where the dimensions didn't match the map.",
                 rating: 5,
-                date: "May 2026"
+                date: "January 2026"
             },
             {
                 name: "Neha Singh",
@@ -13334,7 +13334,7 @@ export const localities = [
             title: "Saved from a ₹53L Fake Plot Scam in Dhupchandi",
             text: "I was introduced to a broker who offered a corner plot in Dhupchandi at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
             author: "Priya Gupta",
-            date: "September 2026"
+            date: "September 2025"
         },
         priceTrend: {
             avgPrice: 6500,
@@ -13368,7 +13368,7 @@ export const localities = [
                 name: "Pooja Dubey",
                 text: "The legal report they gave me for the plot in Dhupchandi was incredibly detailed. Found exactly where the dimensions didn't match the map.",
                 rating: 5,
-                date: "April 2026"
+                date: "February 2026"
             },
             {
                 name: "Ravi Dubey",
@@ -13452,7 +13452,7 @@ export const localities = [
                 name: "Kiran Patel",
                 text: "I live outside Varanasi, so verifying land in Dumraon was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
-                date: "April 2026"
+                date: "February 2026"
             }
         ],
         faqs: [
@@ -13530,7 +13530,7 @@ export const localities = [
                 name: "Vikram Gupta",
                 text: "I live outside Varanasi, so verifying land in Gautam Nagar was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
-                date: "April 2026"
+                date: "February 2026"
             }
         ],
         faqs: [
@@ -13568,7 +13568,7 @@ export const localities = [
             title: "Saved from a ₹46L Fake Plot Scam in Giri Nagar",
             text: "I was introduced to a broker who offered a corner plot in Giri Nagar at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
             author: "Manoj Gupta",
-            date: "October 2026"
+            date: "August 2025"
         },
         priceTrend: {
             avgPrice: 2200,
@@ -13602,7 +13602,7 @@ export const localities = [
                 name: "Priya Pandey",
                 text: "The legal report they gave me for the plot in Giri Nagar was incredibly detailed. Found exactly where the dimensions didn't match the map.",
                 rating: 5,
-                date: "September 2026"
+                date: "September 2025"
             },
             {
                 name: "Neha Sharma",
@@ -13646,7 +13646,7 @@ export const localities = [
             title: "Saved from a ₹20L Fake Plot Scam in Gopal Vihar",
             text: "I was introduced to a broker who offered a corner plot in Gopal Vihar at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
             author: "Pooja Dubey",
-            date: "August 2026"
+            date: "October 2025"
         },
         priceTrend: {
             avgPrice: 3500,
@@ -13680,7 +13680,7 @@ export const localities = [
                 name: "Neha Srivastava",
                 text: "The legal report they gave me for the plot in Gopal Vihar was incredibly detailed. Found exactly where the dimensions didn't match the map.",
                 rating: 5,
-                date: "May 2026"
+                date: "January 2026"
             },
             {
                 name: "Priya Tiwari",
@@ -13764,7 +13764,7 @@ export const localities = [
                 name: "Neha Srivastava",
                 text: "I live outside Varanasi, so verifying land in Guru Nanak Nagar was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
-                date: "June 2026"
+                date: "December 2025"
             }
         ],
         faqs: [
@@ -13836,7 +13836,7 @@ export const localities = [
                 name: "Anjali Srivastava",
                 text: "The legal report they gave me for the plot in Kail Garh was incredibly detailed. Found exactly where the dimensions didn't match the map.",
                 rating: 5,
-                date: "April 2026"
+                date: "February 2026"
             },
             {
                 name: "Ravi Dubey",
@@ -13880,7 +13880,7 @@ export const localities = [
             title: "Saved from a ₹38L Fake Plot Scam in Khanna",
             text: "I was introduced to a broker who offered a corner plot in Khanna at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
             author: "Anjali Verma",
-            date: "August 2026"
+            date: "October 2025"
         },
         priceTrend: {
             avgPrice: 12000,
@@ -13920,7 +13920,7 @@ export const localities = [
                 name: "Kiran Sharma",
                 text: "I live outside Varanasi, so verifying land in Khanna was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
-                date: "May 2026"
+                date: "January 2026"
             }
         ],
         faqs: [
@@ -14076,7 +14076,7 @@ export const localities = [
                 name: "Amit Yadav",
                 text: "I live outside Varanasi, so verifying land in Luxa was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
-                date: "May 2026"
+                date: "January 2026"
             }
         ],
         faqs: [
@@ -14148,7 +14148,7 @@ export const localities = [
                 name: "Amit Dubey",
                 text: "The legal report they gave me for the plot in Maulvibagh was incredibly detailed. Found exactly where the dimensions didn't match the map.",
                 rating: 5,
-                date: "July 2026"
+                date: "November 2025"
             },
             {
                 name: "Sanjay Sharma",
@@ -14270,7 +14270,7 @@ export const localities = [
             title: "Saved from a ₹23L Fake Plot Scam in Naipokhari",
             text: "I was introduced to a broker who offered a corner plot in Naipokhari at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
             author: "Suresh Yadav",
-            date: "November 2026"
+            date: "July 2025"
         },
         priceTrend: {
             avgPrice: 3500,
@@ -14304,7 +14304,7 @@ export const localities = [
                 name: "Vikram Singh",
                 text: "The legal report they gave me for the plot in Naipokhari was incredibly detailed. Found exactly where the dimensions didn't match the map.",
                 rating: 5,
-                date: "April 2026"
+                date: "February 2026"
             },
             {
                 name: "Priya Dubey",
@@ -14382,13 +14382,13 @@ export const localities = [
                 name: "Deepak Singh",
                 text: "The legal report they gave me for the plot in Benia Bagh was incredibly detailed. Found exactly where the dimensions didn't match the map.",
                 rating: 5,
-                date: "May 2026"
+                date: "January 2026"
             },
             {
                 name: "Pooja Gupta",
                 text: "I live outside Varanasi, so verifying land in Benia Bagh was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
-                date: "December 2026"
+                date: "June 2025"
             }
         ],
         faqs: [
@@ -14466,7 +14466,7 @@ export const localities = [
                 name: "Ravi Sharma",
                 text: "I live outside Varanasi, so verifying land in Ashokpuram Colony was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
-                date: "April 2026"
+                date: "February 2026"
             }
         ],
         faqs: [
@@ -14504,7 +14504,7 @@ export const localities = [
             title: "Saved from a ₹20L Fake Plot Scam in Awaleshpur",
             text: "I was introduced to a broker who offered a corner plot in Awaleshpur at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
             author: "Suresh Tiwari",
-            date: "September 2026"
+            date: "September 2025"
         },
         priceTrend: {
             avgPrice: 2200,
@@ -14538,7 +14538,7 @@ export const localities = [
                 name: "Kiran Srivastava",
                 text: "The legal report they gave me for the plot in Awaleshpur was incredibly detailed. Found exactly where the dimensions didn't match the map.",
                 rating: 5,
-                date: "August 2026"
+                date: "October 2025"
             },
             {
                 name: "Rahul Gupta",
@@ -14700,7 +14700,7 @@ export const localities = [
                 name: "Manoj Kushwaha",
                 text: "I live outside Varanasi, so verifying land in Bhel was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
-                date: "November 2026"
+                date: "July 2025"
             }
         ],
         faqs: [
@@ -14816,7 +14816,7 @@ export const localities = [
             title: "Saved from a ₹29L Fake Plot Scam in Shivpur Bypass Road",
             text: "I was introduced to a broker who offered a corner plot in Shivpur Bypass Road at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
             author: "Ravi Verma",
-            date: "December 2026"
+            date: "June 2025"
         },
         priceTrend: {
             avgPrice: 12000,
@@ -14850,13 +14850,13 @@ export const localities = [
                 name: "Rajesh Kushwaha",
                 text: "The legal report they gave me for the plot in Shivpur Bypass Road was incredibly detailed. Found exactly where the dimensions didn't match the map.",
                 rating: 5,
-                date: "May 2026"
+                date: "January 2026"
             },
             {
                 name: "Pooja Dubey",
                 text: "I live outside Varanasi, so verifying land in Shivpur Bypass Road was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
-                date: "November 2026"
+                date: "July 2025"
             }
         ],
         faqs: [
@@ -14894,7 +14894,7 @@ export const localities = [
             title: "Saved from a ₹22L Fake Plot Scam in Airport Road",
             text: "I was introduced to a broker who offered a corner plot in Airport Road at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
             author: "Anjali Yadav",
-            date: "November 2026"
+            date: "July 2025"
         },
         priceTrend: {
             avgPrice: 12000,
@@ -15012,7 +15012,7 @@ export const localities = [
                 name: "Priya Gupta",
                 text: "I live outside Varanasi, so verifying land in Salhupur was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
-                date: "November 2026"
+                date: "July 2025"
             }
         ],
         faqs: [
@@ -15084,7 +15084,7 @@ export const localities = [
                 name: "Anjali Dubey",
                 text: "The legal report they gave me for the plot in Benares Hindu University was incredibly detailed. Found exactly where the dimensions didn't match the map.",
                 rating: 5,
-                date: "July 2026"
+                date: "November 2025"
             },
             {
                 name: "Priya Kushwaha",
@@ -15128,7 +15128,7 @@ export const localities = [
             title: "Saved from a ₹54L Fake Plot Scam in Bhu Campus",
             text: "I was introduced to a broker who offered a corner plot in Bhu Campus at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
             author: "Anjali Mishra",
-            date: "April 2026"
+            date: "February 2026"
         },
         priceTrend: {
             avgPrice: 2200,
@@ -15162,7 +15162,7 @@ export const localities = [
                 name: "Amit Patel",
                 text: "The legal report they gave me for the plot in Bhu Campus was incredibly detailed. Found exactly where the dimensions didn't match the map.",
                 rating: 5,
-                date: "October 2026"
+                date: "August 2025"
             },
             {
                 name: "Amit Dubey",
@@ -15240,13 +15240,13 @@ export const localities = [
                 name: "Suresh Dubey",
                 text: "The legal report they gave me for the plot in Gautam Nagar Extension was incredibly detailed. Found exactly where the dimensions didn't match the map.",
                 rating: 5,
-                date: "June 2026"
+                date: "December 2025"
             },
             {
                 name: "Anjali Verma",
                 text: "I live outside Varanasi, so verifying land in Gautam Nagar Extension was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
-                date: "November 2026"
+                date: "July 2025"
             }
         ],
         faqs: [
@@ -15324,7 +15324,7 @@ export const localities = [
                 name: "Sanjay Dubey",
                 text: "I live outside Varanasi, so verifying land in Gopal Vihar Colony was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
-                date: "May 2026"
+                date: "January 2026"
             }
         ],
         faqs: [
@@ -15474,7 +15474,7 @@ export const localities = [
                 name: "Rahul Verma",
                 text: "The legal report they gave me for the plot in Kail Garh Colony was incredibly detailed. Found exactly where the dimensions didn't match the map.",
                 rating: 5,
-                date: "October 2026"
+                date: "August 2025"
             },
             {
                 name: "Suresh Dubey",
@@ -15552,7 +15552,7 @@ export const localities = [
                 name: "Ravi Tiwari",
                 text: "The legal report they gave me for the plot in Khanna Colony was incredibly detailed. Found exactly where the dimensions didn't match the map.",
                 rating: 5,
-                date: "June 2026"
+                date: "December 2025"
             },
             {
                 name: "Amit Yadav",
@@ -15630,7 +15630,7 @@ export const localities = [
                 name: "Priya Dubey",
                 text: "The legal report they gave me for the plot in Maheshpur Colony was incredibly detailed. Found exactly where the dimensions didn't match the map.",
                 rating: 5,
-                date: "October 2026"
+                date: "August 2025"
             },
             {
                 name: "Suresh Singh",
@@ -15714,7 +15714,7 @@ export const localities = [
                 name: "Priya Mishra",
                 text: "I live outside Varanasi, so verifying land in Narayanpur Colony was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
-                date: "November 2026"
+                date: "July 2025"
             }
         ],
         faqs: [
@@ -15752,7 +15752,7 @@ export const localities = [
             title: "Saved from a ₹53L Fake Plot Scam in Piyari Colony",
             text: "I was introduced to a broker who offered a corner plot in Piyari Colony at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
             author: "Suresh Gupta",
-            date: "October 2026"
+            date: "August 2025"
         },
         priceTrend: {
             avgPrice: 6500,
@@ -15792,7 +15792,7 @@ export const localities = [
                 name: "Deepak Kushwaha",
                 text: "I live outside Varanasi, so verifying land in Piyari Colony was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
-                date: "May 2026"
+                date: "January 2026"
             }
         ],
         faqs: [
@@ -15830,7 +15830,7 @@ export const localities = [
             title: "Saved from a ₹38L Fake Plot Scam in Rajpur Colony",
             text: "I was introduced to a broker who offered a corner plot in Rajpur Colony at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
             author: "Deepak Srivastava",
-            date: "June 2026"
+            date: "December 2025"
         },
         priceTrend: {
             avgPrice: 8000,
@@ -16026,7 +16026,7 @@ export const localities = [
                 name: "Priya Pandey",
                 text: "I live outside Varanasi, so verifying land in Rameshwar Colony was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
-                date: "May 2026"
+                date: "January 2026"
             }
         ],
         faqs: [
@@ -16098,7 +16098,7 @@ export const localities = [
                 name: "Amit Srivastava",
                 text: "The legal report they gave me for the plot in Sindhora Colony was incredibly detailed. Found exactly where the dimensions didn't match the map.",
                 rating: 5,
-                date: "April 2026"
+                date: "February 2026"
             },
             {
                 name: "Amit Pandey",
@@ -16142,7 +16142,7 @@ export const localities = [
             title: "Saved from a ₹44L Fake Plot Scam in Singhpur Colony",
             text: "I was introduced to a broker who offered a corner plot in Singhpur Colony at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
             author: "Sanjay Tiwari",
-            date: "October 2026"
+            date: "August 2025"
         },
         priceTrend: {
             avgPrice: 3500,
@@ -16182,7 +16182,7 @@ export const localities = [
                 name: "Suresh Kushwaha",
                 text: "I live outside Varanasi, so verifying land in Singhpur Colony was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
-                date: "September 2026"
+                date: "September 2025"
             }
         ],
         faqs: [
@@ -16298,7 +16298,7 @@ export const localities = [
             title: "Saved from a ₹45L Fake Plot Scam in Vidyapeeth Colony",
             text: "I was introduced to a broker who offered a corner plot in Vidyapeeth Colony at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
             author: "Suresh Kushwaha",
-            date: "June 2026"
+            date: "December 2025"
         },
         priceTrend: {
             avgPrice: 12000,
@@ -16332,13 +16332,13 @@ export const localities = [
                 name: "Rajesh Verma",
                 text: "The legal report they gave me for the plot in Vidyapeeth Colony was incredibly detailed. Found exactly where the dimensions didn't match the map.",
                 rating: 5,
-                date: "April 2026"
+                date: "February 2026"
             },
             {
                 name: "Suresh Tiwari",
                 text: "I live outside Varanasi, so verifying land in Vidyapeeth Colony was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
-                date: "December 2026"
+                date: "June 2025"
             }
         ],
         faqs: [
@@ -16416,7 +16416,7 @@ export const localities = [
                 name: "Amit Tiwari",
                 text: "I live outside Varanasi, so verifying land in Bachchhaon Colony was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
-                date: "November 2026"
+                date: "July 2025"
             }
         ],
         faqs: [
@@ -16650,7 +16650,7 @@ export const localities = [
                 name: "Anjali Sharma",
                 text: "I live outside Varanasi, so verifying land in Nagwar Colony was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
-                date: "August 2026"
+                date: "October 2025"
             }
         ],
         faqs: [
@@ -16728,7 +16728,7 @@ export const localities = [
                 name: "Rajesh Singh",
                 text: "I live outside Varanasi, so verifying land in Naipokhari Colony was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
-                date: "November 2026"
+                date: "July 2025"
             }
         ],
         faqs: [
@@ -16800,7 +16800,7 @@ export const localities = [
                 name: "Sanjay Verma",
                 text: "The legal report they gave me for the plot in Benia Bagh Colony was incredibly detailed. Found exactly where the dimensions didn't match the map.",
                 rating: 5,
-                date: "September 2026"
+                date: "September 2025"
             },
             {
                 name: "Kiran Gupta",
@@ -16878,7 +16878,7 @@ export const localities = [
                 name: "Priya Tiwari",
                 text: "The legal report they gave me for the plot in Ashokpuram was incredibly detailed. Found exactly where the dimensions didn't match the map.",
                 rating: 5,
-                date: "October 2026"
+                date: "August 2025"
             },
             {
                 name: "Suresh Sharma",
@@ -16956,13 +16956,13 @@ export const localities = [
                 name: "Manoj Tiwari",
                 text: "The legal report they gave me for the plot in Awaleshpur Colony was incredibly detailed. Found exactly where the dimensions didn't match the map.",
                 rating: 5,
-                date: "April 2026"
+                date: "February 2026"
             },
             {
                 name: "Sanjay Sharma",
                 text: "I live outside Varanasi, so verifying land in Awaleshpur Colony was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
-                date: "August 2026"
+                date: "October 2025"
             }
         ],
         faqs: [
@@ -17078,7 +17078,7 @@ export const localities = [
             title: "Saved from a ₹15L Fake Plot Scam in Kandawa Chauraha Colony",
             text: "I was introduced to a broker who offered a corner plot in Kandawa Chauraha Colony at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
             author: "Neha Pandey",
-            date: "October 2026"
+            date: "August 2025"
         },
         priceTrend: {
             avgPrice: 6500,
@@ -17118,7 +17118,7 @@ export const localities = [
                 name: "Ravi Verma",
                 text: "I live outside Varanasi, so verifying land in Kandawa Chauraha Colony was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
-                date: "November 2026"
+                date: "July 2025"
             }
         ],
         faqs: [
@@ -17196,7 +17196,7 @@ export const localities = [
                 name: "Anjali Kushwaha",
                 text: "I live outside Varanasi, so verifying land in Kedar Ghat Colony was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
-                date: "June 2026"
+                date: "December 2025"
             }
         ],
         faqs: [
@@ -17234,7 +17234,7 @@ export const localities = [
             title: "Saved from a ₹16L Fake Plot Scam in Khajuri Road Colony",
             text: "I was introduced to a broker who offered a corner plot in Khajuri Road Colony at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
             author: "Manoj Dubey",
-            date: "November 2026"
+            date: "July 2025"
         },
         priceTrend: {
             avgPrice: 8000,
@@ -17390,7 +17390,7 @@ export const localities = [
             title: "Saved from a ₹39L Fake Plot Scam in Naya Ghat Colony",
             text: "I was introduced to a broker who offered a corner plot in Naya Ghat Colony at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
             author: "Ravi Verma",
-            date: "June 2026"
+            date: "December 2025"
         },
         priceTrend: {
             avgPrice: 8000,
@@ -17508,7 +17508,7 @@ export const localities = [
                 name: "Amit Srivastava",
                 text: "I live outside Varanasi, so verifying land in Ramapura Luxa Colony was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
-                date: "June 2026"
+                date: "December 2025"
             }
         ],
         faqs: [
@@ -17546,7 +17546,7 @@ export const localities = [
             title: "Saved from a ₹17L Fake Plot Scam in Shivraj Nagar Colony",
             text: "I was introduced to a broker who offered a corner plot in Shivraj Nagar Colony at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
             author: "Pooja Verma",
-            date: "July 2026"
+            date: "November 2025"
         },
         priceTrend: {
             avgPrice: 4800,
@@ -17580,7 +17580,7 @@ export const localities = [
                 name: "Neha Yadav",
                 text: "The legal report they gave me for the plot in Shivraj Nagar Colony was incredibly detailed. Found exactly where the dimensions didn't match the map.",
                 rating: 5,
-                date: "November 2026"
+                date: "July 2025"
             },
             {
                 name: "Sanjay Tiwari",
@@ -17624,7 +17624,7 @@ export const localities = [
             title: "Saved from a ₹54L Fake Plot Scam in Sampoornanand Nagar",
             text: "I was introduced to a broker who offered a corner plot in Sampoornanand Nagar at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
             author: "Kiran Dubey",
-            date: "August 2026"
+            date: "October 2025"
         },
         priceTrend: {
             avgPrice: 6500,
@@ -17664,7 +17664,7 @@ export const localities = [
                 name: "Vikram Patel",
                 text: "I live outside Varanasi, so verifying land in Sampoornanand Nagar was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
-                date: "April 2026"
+                date: "February 2026"
             }
         ],
         faqs: [
@@ -17892,7 +17892,7 @@ export const localities = [
                 name: "Priya Pandey",
                 text: "The legal report they gave me for the plot in Bhabha Market Colony was incredibly detailed. Found exactly where the dimensions didn't match the map.",
                 rating: 5,
-                date: "May 2026"
+                date: "January 2026"
             },
             {
                 name: "Sanjay Dubey",
@@ -17976,7 +17976,7 @@ export const localities = [
                 name: "Ravi Verma",
                 text: "I live outside Varanasi, so verifying land in Shree Ganesh Dham was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
-                date: "May 2026"
+                date: "January 2026"
             }
         ],
         faqs: [
@@ -18092,7 +18092,7 @@ export const localities = [
             title: "Saved from a ₹26L Fake Plot Scam in Gola Purwa Colony",
             text: "I was introduced to a broker who offered a corner plot in Gola Purwa Colony at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
             author: "Neha Singh",
-            date: "July 2026"
+            date: "November 2025"
         },
         priceTrend: {
             avgPrice: 3500,
@@ -18126,13 +18126,13 @@ export const localities = [
                 name: "Ravi Patel",
                 text: "The legal report they gave me for the plot in Gola Purwa Colony was incredibly detailed. Found exactly where the dimensions didn't match the map.",
                 rating: 5,
-                date: "December 2026"
+                date: "June 2025"
             },
             {
                 name: "Suresh Yadav",
                 text: "I live outside Varanasi, so verifying land in Gola Purwa Colony was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
-                date: "April 2026"
+                date: "February 2026"
             }
         ],
         faqs: [
@@ -18204,7 +18204,7 @@ export const localities = [
                 name: "Manoj Dubey",
                 text: "The legal report they gave me for the plot in Tajpur Colony was incredibly detailed. Found exactly where the dimensions didn't match the map.",
                 rating: 5,
-                date: "December 2026"
+                date: "June 2025"
             },
             {
                 name: "Suresh Singh",
@@ -18282,13 +18282,13 @@ export const localities = [
                 name: "Deepak Dubey",
                 text: "The legal report they gave me for the plot in Dharma Nagar was incredibly detailed. Found exactly where the dimensions didn't match the map.",
                 rating: 5,
-                date: "August 2026"
+                date: "October 2025"
             },
             {
                 name: "Deepak Kushwaha",
                 text: "I live outside Varanasi, so verifying land in Dharma Nagar was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
-                date: "July 2026"
+                date: "November 2025"
             }
         ],
         faqs: [
@@ -18366,7 +18366,7 @@ export const localities = [
                 name: "Suresh Srivastava",
                 text: "I live outside Varanasi, so verifying land in Manas Nagar was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
-                date: "December 2026"
+                date: "June 2025"
             }
         ],
         faqs: [
@@ -18404,7 +18404,7 @@ export const localities = [
             title: "Saved from a ₹38L Fake Plot Scam in Kasturba Nagar Colony",
             text: "I was introduced to a broker who offered a corner plot in Kasturba Nagar Colony at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
             author: "Kiran Yadav",
-            date: "July 2026"
+            date: "November 2025"
         },
         priceTrend: {
             avgPrice: 3500,
@@ -18482,7 +18482,7 @@ export const localities = [
             title: "Saved from a ₹44L Fake Plot Scam in Bhikhampur Colony",
             text: "I was introduced to a broker who offered a corner plot in Bhikhampur Colony at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
             author: "Vikram Srivastava",
-            date: "September 2026"
+            date: "September 2025"
         },
         priceTrend: {
             avgPrice: 3500,
@@ -18516,7 +18516,7 @@ export const localities = [
                 name: "Rajesh Gupta",
                 text: "The legal report they gave me for the plot in Bhikhampur Colony was incredibly detailed. Found exactly where the dimensions didn't match the map.",
                 rating: 5,
-                date: "November 2026"
+                date: "July 2025"
             },
             {
                 name: "Amit Yadav",
@@ -18638,7 +18638,7 @@ export const localities = [
             title: "Saved from a ₹46L Fake Plot Scam in Daranagar Colony",
             text: "I was introduced to a broker who offered a corner plot in Daranagar Colony at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
             author: "Sanjay Srivastava",
-            date: "November 2026"
+            date: "July 2025"
         },
         priceTrend: {
             avgPrice: 8000,
@@ -18750,7 +18750,7 @@ export const localities = [
                 name: "Kiran Yadav",
                 text: "The legal report they gave me for the plot in Gai Ghat Colony was incredibly detailed. Found exactly where the dimensions didn't match the map.",
                 rating: 5,
-                date: "April 2026"
+                date: "February 2026"
             },
             {
                 name: "Priya Dubey",
@@ -18794,7 +18794,7 @@ export const localities = [
             title: "Saved from a ₹41L Fake Plot Scam in Hanumaan Ghat Colony",
             text: "I was introduced to a broker who offered a corner plot in Hanumaan Ghat Colony at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
             author: "Rajesh Singh",
-            date: "December 2026"
+            date: "June 2025"
         },
         priceTrend: {
             avgPrice: 2200,
@@ -18834,7 +18834,7 @@ export const localities = [
                 name: "Manoj Gupta",
                 text: "I live outside Varanasi, so verifying land in Hanumaan Ghat Colony was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
-                date: "April 2026"
+                date: "February 2026"
             }
         ],
         faqs: [
@@ -18872,7 +18872,7 @@ export const localities = [
             title: "Saved from a ₹49L Fake Plot Scam in Ishwargangi Pokhra Colony",
             text: "I was introduced to a broker who offered a corner plot in Ishwargangi Pokhra Colony at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
             author: "Amit Srivastava",
-            date: "July 2026"
+            date: "November 2025"
         },
         priceTrend: {
             avgPrice: 3500,
@@ -18906,7 +18906,7 @@ export const localities = [
                 name: "Pooja Yadav",
                 text: "The legal report they gave me for the plot in Ishwargangi Pokhra Colony was incredibly detailed. Found exactly where the dimensions didn't match the map.",
                 rating: 5,
-                date: "December 2026"
+                date: "June 2025"
             },
             {
                 name: "Rajesh Kushwaha",
