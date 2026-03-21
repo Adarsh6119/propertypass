@@ -78,8 +78,8 @@ export default function Footer() {
                         <span>All rights reserved.</span>
                     </div>
                     <div className="flex items-center gap-6">
-                        <Link href="/terms-and-conditions" className="text-xs text-gray-400 hover:text-white uppercase tracking-widest">Terms</Link>
-                        <Link href="/privacy-policy" className="text-xs text-gray-400 hover:text-white uppercase tracking-widest">Privacy</Link>
+                        <Link href="/terms" className="text-xs text-gray-400 hover:text-white uppercase tracking-widest">Terms</Link>
+                        <Link href="/privacy" className="text-xs text-gray-400 hover:text-white uppercase tracking-widest">Privacy</Link>
                         <Link href="/vda-approved-hub" className="text-xs font-bold text-green-500 group flex items-center gap-1">
                             VDA HUB <Shield className="h-3 w-3" />
                         </Link>
