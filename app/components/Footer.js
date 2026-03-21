@@ -57,7 +57,7 @@ export default function Footer() {
                         <ul className="space-y-4 text-gray-400 text-sm">
                             <li className="flex items-center gap-3">
                                 <Mail className="h-5 w-5 text-green-500" />
-                                <a href="mailto:support@propertypass.in">support@propertypass.in</a>
+                                <a href="mailto:helppropertypass@gmail.com">helppropertypass@gmail.com</a>
                             </li>
                             <li className="flex items-center gap-3">
                                 <Phone className="h-5 w-5 text-green-500" />
@@ -78,8 +78,8 @@ export default function Footer() {
                         <span>All rights reserved.</span>
                     </div>
                     <div className="flex items-center gap-6">
-                        <Link href="/terms" className="text-xs text-gray-400 hover:text-white uppercase tracking-widest">Terms</Link>
-                        <Link href="/privacy" className="text-xs text-gray-400 hover:text-white uppercase tracking-widest">Privacy</Link>
+                        <Link href="/terms-and-conditions" className="text-xs text-gray-400 hover:text-white uppercase tracking-widest">Terms</Link>
+                        <Link href="/privacy-policy" className="text-xs text-gray-400 hover:text-white uppercase tracking-widest">Privacy</Link>
                         <Link href="/vda-approved-hub" className="text-xs font-bold text-green-500 group flex items-center gap-1">
                             VDA HUB <Shield className="h-3 w-3" />
                         </Link>
