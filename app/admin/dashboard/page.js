@@ -45,6 +45,7 @@ import {
   SelectTrigger,
   SelectValue,
 } from "@/components/ui/select"
+import { PieChart, Pie, Cell, Tooltip, Legend, ResponsiveContainer } from 'recharts'
 
 // Import React Quill dynamically to avoid SSR issues
 const ReactQuill = dynamic(() => import('react-quill'), {
@@ -87,6 +88,12 @@ export default function AdminDashboardPage() {
 
   // Buyer leads state
   const [buyerLeads, setBuyerLeads] = useState([])
+
+  // Global Delete/Confirm Dialog State
+  const [confirmDialog, setConfirmDialog] = useState(null)
+  
+  // Custom COLORS for Pie Chart
+  const COLORS = ['#10b981', '#3b82f6', '#ef4444', '#f59e0b', '#8b5cf6']
 
   useEffect(() => {
     checkAdminAuth()
@@ -166,6 +173,40 @@ export default function AdminDashboardPage() {
       }
     } catch (err) {
       console.error('Action failed:', err)
+    }
+  }
+
+  const handleAgentSubscription = async (agentId, status) => {
+    try {
+      const res = await fetch(`/api/admin/agents/${agentId}/subscription`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ subscription_status: status })
+      })
+      if (res.ok) {
+        loadDashboardData()
+      }
+    } catch (err) {
+      console.error('Subscription change failed:', err)
+    }
+  }
+
+  const handleDelete = async (endpoint, itemDesc) => {
+    if (!confirmDialog) return
+    try {
+      const res = await fetch(endpoint, {
+        method: 'DELETE'
+      })
+      if (res.ok) {
+        loadDashboardData()
+        setConfirmDialog(null)
+        // If the selected property was deleted, clear it
+        if (selectedProperty && confirmDialog.type === 'property' && selectedProperty.id === confirmDialog.id) {
+          setSelectedProperty(null)
+        }
+      }
+    } catch (err) {
+      console.error(`Failed to delete ${itemDesc}:`, err)
     }
   }
 
@@ -477,81 +518,73 @@ export default function AdminDashboardPage() {
 
       <main className="container mx-auto px-4 py-8">
         {/* Stats Cards */}
-        <div className="grid grid-cols-2 md:grid-cols-5 gap-4 mb-8">
-          <Card className="bg-gray-800 border-gray-700">
+        <div className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-8 gap-4 mb-8">
+          <Card className="bg-gray-800 border-gray-700 col-span-2 md:col-span-1 lg:col-span-1">
             <CardContent className="pt-6">
-              <div className="flex items-center justify-between">
-                <div>
-                  <p className="text-sm text-gray-400">Total Agents</p>
-                  <p className="text-3xl font-bold text-white">{stats?.totalAgents || 0}</p>
-                </div>
-                <Users className="h-10 w-10 text-blue-500" />
+              <div className="flex flex-col gap-2">
+                <Users className="h-6 w-6 text-blue-500" />
+                <p className="text-2xl font-bold text-white">{stats?.totalAgents || 0}</p>
+                <p className="text-xs text-gray-400">Total Agents</p>
               </div>
             </CardContent>
           </Card>
-          <Card className="bg-gray-800 border-gray-700">
+          <Card className="bg-gray-800 border-gray-700 col-span-2 md:col-span-1 lg:col-span-1">
             <CardContent className="pt-6">
-              <div className="flex items-center justify-between">
-                <div>
-                  <p className="text-sm text-gray-400">Total Properties</p>
-                  <p className="text-3xl font-bold text-white">{stats?.totalProperties || 0}</p>
-                </div>
-                <Building2 className="h-10 w-10 text-purple-500" />
+              <div className="flex flex-col gap-2">
+                <Building2 className="h-6 w-6 text-purple-500" />
+                <p className="text-2xl font-bold text-white">{stats?.totalProperties || 0}</p>
+                <p className="text-xs text-gray-400">Total Properties</p>
               </div>
             </CardContent>
           </Card>
-          <Card className="bg-gray-800 border-gray-700">
+          <Card className="bg-gray-800 border-gray-700 col-span-2 md:col-span-1 lg:col-span-1">
             <CardContent className="pt-6">
-              <div className="flex items-center justify-between">
-                <div>
-                  <p className="text-sm text-gray-400">Pending Review</p>
-                  <p className="text-3xl font-bold text-yellow-500">{stats?.pendingProperties || 0}</p>
-                </div>
-                <Clock className="h-10 w-10 text-yellow-500" />
+              <div className="flex flex-col gap-2">
+                <CheckCircle2 className="h-6 w-6 text-green-500" />
+                <p className="text-2xl font-bold text-green-500">{stats?.verifiedProperties || 0}</p>
+                <p className="text-xs text-gray-400">Verified</p>
               </div>
             </CardContent>
           </Card>
-          <Card className="bg-gray-800 border-gray-700">
+          <Card className="bg-gray-800 border-gray-700 col-span-2 md:col-span-1 lg:col-span-1">
             <CardContent className="pt-6">
-              <div className="flex items-center justify-between">
-                <div>
-                  <p className="text-sm text-gray-400">Verified</p>
-                  <p className="text-3xl font-bold text-green-500">{stats?.verifiedProperties || 0}</p>
-                </div>
-                <CheckCircle2 className="h-10 w-10 text-green-500" />
+              <div className="flex flex-col gap-2">
+                <Clock className="h-6 w-6 text-yellow-500" />
+                <p className="text-2xl font-bold text-yellow-500">{stats?.pendingProperties || 0}</p>
+                <p className="text-xs text-gray-400">Pending</p>
               </div>
             </CardContent>
           </Card>
-          <Card className="bg-gray-800 border-gray-700 border-orange-500/50">
+          <Card className="bg-gray-800 border-orange-500/50 col-span-2 md:col-span-1 lg:col-span-1">
             <CardContent className="pt-6">
-              <div className="flex items-center justify-between">
-                <div>
-                  <p className="text-sm text-orange-400">Flagged</p>
-                  <p className="text-3xl font-bold text-orange-500">{flaggedProperties.length}</p>
-                </div>
-                <AlertTriangle className="h-10 w-10 text-orange-500" />
+              <div className="flex flex-col gap-2">
+                <AlertTriangle className="h-6 w-6 text-orange-500" />
+                <p className="text-2xl font-bold text-orange-500">{flaggedProperties.length}</p>
+                <p className="text-xs text-orange-400">Flagged</p>
               </div>
             </CardContent>
           </Card>
-          <Card className="bg-gray-800 border-gray-700">
+          <Card className="bg-gray-800 border-red-500/30 col-span-2 md:col-span-1 lg:col-span-1">
             <CardContent className="pt-6">
-              <div className="flex items-center justify-between">
-                <div>
-                  <p className="text-sm text-gray-400">Blog Posts</p>
-                  <p className="text-3xl font-bold text-white">{blogPosts.length}</p>
-                </div>
-                <FilePlus2 className="h-10 w-10 text-emerald-500" />
+              <div className="flex flex-col gap-2">
+                <XCircle className="h-6 w-6 text-red-500" />
+                <p className="text-2xl font-bold text-red-400">{stats?.rejectedProperties || 0}</p>
+                <p className="text-xs text-red-400/80">Rejected</p>
               </div>
             </CardContent>
           </Card>
-          <Card className="bg-gray-800 border-gray-700 border-green-500/50">
+          <Card className="bg-gray-800 border-green-500/50 col-span-2 md:col-span-2 lg:col-span-2">
             <CardContent className="pt-6">
               <div className="flex items-center justify-between">
-                <div>
-                  <p className="text-sm text-green-400">Buyer Leads</p>
-                  <p className="text-3xl font-bold text-green-400">{stats?.totalBuyerLeads || buyerLeads.length}</p>
+                <div className="flex flex-col gap-2">
+                  <CreditCard className="h-6 w-6 text-green-400" />
+                  <p className="text-2xl font-bold text-green-400">{stats?.activeSubscriptions || 0}</p>
+                  <p className="text-xs text-green-400/80">Active Paid Subs</p>
                 </div>
-                <Phone className="h-10 w-10 text-green-400" />
+                <div className="flex flex-col justify-end text-right">
+                  <p className="text-sm font-bold text-white mt-8">₹{((stats?.activeSubscriptions || 0) * 899).toLocaleString()}</p>
+                  <p className="text-xs text-gray-500">Est. Monthly</p>
+                </div>
               </div>
             </CardContent>
           </Card>
@@ -592,37 +625,50 @@ export default function AdminDashboardPage() {
 
           {/* Overview Tab */}
           <TabsContent value="overview" className="space-y-6">
-            <div className="grid md:grid-cols-2 gap-6">
-              {/* Recent Agents */}
-              <Card className="bg-gray-800 border-gray-700">
+            <div className="grid lg:grid-cols-3 gap-6">
+              {/* Analytics Charts */}
+              <Card className="bg-gray-800 border-gray-700 lg:col-span-2">
                 <CardHeader>
                   <CardTitle className="text-white flex items-center gap-2">
-                    <Users className="h-5 w-5 text-blue-500" />
-                    Recent Agents
+                    <TrendingUp className="h-5 w-5 text-blue-500" />
+                    Agent Subscription Breakdown
                   </CardTitle>
                 </CardHeader>
-                <CardContent>
-                  <div className="space-y-4">
-                    {agents.slice(0, 5).map(agent => (
-                      <div key={agent.id} className="flex items-center justify-between p-3 bg-gray-700/50 rounded-lg">
-                        <div className="flex items-center gap-3">
-                          <div className="w-10 h-10 bg-green-500 rounded-full flex items-center justify-center text-white font-bold">
-                            {agent.name?.charAt(0) || 'A'}
-                          </div>
-                          <div>
-                            <p className="font-medium text-white">{agent.name || 'Unknown'}</p>
-                            <p className="text-xs text-gray-400">{agent.email}</p>
-                          </div>
-                        </div>
-                        {getSubscriptionBadge(agent.subscription_status)}
-                      </div>
-                    ))}
-                  </div>
+                <CardContent className="h-[300px]">
+                  {agents.length > 0 ? (
+                    <ResponsiveContainer width="100%" height="100%">
+                      <PieChart>
+                        <Pie
+                          data={[
+                            { name: 'Active (Paid)', value: agents.filter(a => a.subscription_status === 'active').length },
+                            { name: 'Trialing', value: agents.filter(a => a.subscription_status === 'trial').length },
+                            { name: 'Expired', value: agents.filter(a => a.subscription_status === 'expired').length }
+                          ]}
+                          cx="50%"
+                          cy="50%"
+                          innerRadius={60}
+                          outerRadius={100}
+                          paddingAngle={5}
+                          dataKey="value"
+                        >
+                          <Cell fill="#10b981" /> {/* Active */}
+                          <Cell fill="#3b82f6" /> {/* Trial */}
+                          <Cell fill="#ef4444" /> {/* Expired */}
+                        </Pie>
+                        <Tooltip
+                          contentStyle={{ backgroundColor: '#1f2937', border: 'none', borderRadius: '8px', color: '#fff' }}
+                        />
+                        <Legend verticalAlign="bottom" height={36} />
+                      </PieChart>
+                    </ResponsiveContainer>
+                  ) : (
+                    <div className="flex h-full items-center justify-center text-gray-500">No agent data available</div>
+                  )}
                 </CardContent>
               </Card>
 
               {/* Pending Verifications */}
-              <Card className="bg-gray-800 border-gray-700">
+              <Card className="bg-gray-800 border-gray-700 lg:col-span-1">
                 <CardHeader>
                   <CardTitle className="text-white flex items-center gap-2">
                     <Clock className="h-5 w-5 text-yellow-500" />
@@ -634,15 +680,18 @@ export default function AdminDashboardPage() {
                     {pendingProperties.slice(0, 5).map(prop => (
                       <div key={prop.id} className="flex items-center justify-between p-3 bg-gray-700/50 rounded-lg">
                         <div>
-                          <p className="font-medium text-white">{prop.title}</p>
-                          <p className="text-xs text-gray-400 flex items-center gap-1">
-                            <MapPin className="h-3 w-3" />{prop.location}
+                          <p className="font-medium text-white truncate max-w-[150px]">{prop.title}</p>
+                          <p className="text-xs text-gray-400 flex items-center gap-1 truncate max-w-[150px]">
+                            <MapPin className="h-3 w-3 flex-shrink-0" />{prop.location}
                           </p>
                         </div>
                         <Button
                           size="sm"
                           className="bg-green-600 hover:bg-green-700"
-                          onClick={() => setSelectedProperty(prop)}
+                          onClick={() => {
+                            setSelectedProperty(prop)
+                            setActiveTab('verification')
+                          }}
                         >
                           <Eye className="h-4 w-4 mr-1" />
                           Review
@@ -1015,19 +1064,42 @@ export default function AdminDashboardPage() {
                               </Button>
                             </DropdownMenuTrigger>
                             <DropdownMenuContent className="bg-gray-800 border-gray-700">
+                              <div className="px-2 py-1.5 text-xs font-semibold text-gray-400 uppercase tracking-wider">Subscription</div>
                               <DropdownMenuItem
                                 className="text-gray-300 focus:bg-gray-700"
-                                onClick={() => handleAgentAction(agent.id, 'activate')}
+                                onClick={() => handleAgentSubscription(agent.id, 'trial')}
                               >
-                                <CheckCircle2 className="h-4 w-4 mr-2 text-green-500" />
-                                Activate
+                                <Clock className="h-4 w-4 mr-2 text-blue-500" />
+                                Set Trial
                               </DropdownMenuItem>
                               <DropdownMenuItem
                                 className="text-gray-300 focus:bg-gray-700"
-                                onClick={() => handleAgentAction(agent.id, 'deactivate')}
+                                onClick={() => handleAgentSubscription(agent.id, 'active')}
                               >
-                                <XCircle className="h-4 w-4 mr-2 text-red-500" />
-                                Deactivate
+                                <CheckCircle2 className="h-4 w-4 mr-2 text-green-500" />
+                                Set Paid
+                              </DropdownMenuItem>
+                              <DropdownMenuItem
+                                className="text-gray-300 focus:bg-gray-700"
+                                onClick={() => handleAgentSubscription(agent.id, 'expired')}
+                              >
+                                <XCircle className="h-4 w-4 mr-2 text-orange-500" />
+                                Set Expired
+                              </DropdownMenuItem>
+                              <div className="h-px bg-gray-700 my-1" />
+                              <div className="px-2 py-1.5 text-xs font-semibold text-gray-400 uppercase tracking-wider">Danger Zone</div>
+                              <DropdownMenuItem
+                                className="text-red-400 focus:bg-red-500/10 focus:text-red-300"
+                                onClick={() => setConfirmDialog({
+                                  type: 'agent',
+                                  id: agent.id,
+                                  title: 'Delete Agent',
+                                  description: `Are you sure you want to delete ${agent.name}? This will permanently delete their account, all their properties, portfolio leads, and data. This action cannot be undone.`,
+                                  endpoint: `/api/admin/agents/${agent.id}`
+                                })}
+                              >
+                                <Trash2 className="h-4 w-4 mr-2" />
+                                Delete Agent
                               </DropdownMenuItem>
                             </DropdownMenuContent>
                           </DropdownMenu>
@@ -1108,15 +1180,31 @@ export default function AdminDashboardPage() {
                           {getStatusBadge(prop.verification_status)}
                         </TableCell>
                         <TableCell>
-                          <Button
-                            size="sm"
-                            variant="outline"
-                            className="border-gray-600 text-gray-300 hover:bg-gray-700"
-                            onClick={() => setSelectedProperty(prop)}
-                          >
-                            <Eye className="h-4 w-4 mr-1" />
-                            View
-                          </Button>
+                          <div className="flex gap-2">
+                            <Button
+                              size="sm"
+                              variant="outline"
+                              className="border-gray-600 text-gray-300 hover:bg-gray-700"
+                              onClick={() => setSelectedProperty(prop)}
+                            >
+                              <Eye className="h-4 w-4 mr-1" />
+                              View
+                            </Button>
+                            <Button
+                              size="sm"
+                              variant="outline"
+                              className="border-red-500/50 text-red-400 hover:bg-red-500/10 hover:text-red-300"
+                              onClick={() => setConfirmDialog({
+                                type: 'property',
+                                id: prop.id,
+                                title: 'Delete Property',
+                                description: `Are you sure you want to delete "${prop.title}"? This will permanently remove the property and all its uploaded documents.`,
+                                endpoint: `/api/admin/properties/${prop.id}`
+                              })}
+                            >
+                              <Trash2 className="h-4 w-4" />
+                            </Button>
+                          </div>
                         </TableCell>
                       </TableRow>
                     ))}
@@ -1150,6 +1238,7 @@ export default function AdminDashboardPage() {
                       <TableHead className="text-gray-400">Requirement</TableHead>
                       <TableHead className="text-gray-400">Site Visit</TableHead>
                       <TableHead className="text-gray-400">Date</TableHead>
+                      <TableHead className="text-gray-400 text-right">Actions</TableHead>
                     </TableRow>
                   </TableHeader>
                   <TableBody>
@@ -1186,6 +1275,22 @@ export default function AdminDashboardPage() {
                             )}
                           </TableCell>
                           <TableCell className="text-gray-400 text-xs">{formatDate(lead.created_at)}</TableCell>
+                          <TableCell className="text-right">
+                            <Button
+                              size="sm"
+                              variant="ghost"
+                              className="text-red-400 hover:text-red-300 hover:bg-red-500/10"
+                              onClick={() => setConfirmDialog({
+                                type: 'lead',
+                                id: lead.id,
+                                title: 'Delete Buyer Lead',
+                                description: `Are you sure you want to delete lead for ${lead.fullName}?`,
+                                endpoint: `/api/admin/buyer-leads/${lead.id}`
+                              })}
+                            >
+                              <Trash2 className="h-4 w-4" />
+                            </Button>
+                          </TableCell>
                         </TableRow>
                       ))
                     )}
@@ -1407,23 +1512,40 @@ export default function AdminDashboardPage() {
             </div>
 
             {/* Actions */}
-            <div className="flex gap-3 pt-4 border-t border-gray-700">
+            <div className="flex gap-3 pt-4 border-t border-gray-700 justify-between items-center">
               <Button
-                className="flex-1 bg-green-600 hover:bg-green-700"
-                onClick={() => handlePropertyVerification(selectedProperty?.id, 'verified')}
-                disabled={selectedProperty?.docs?.filter(d => d.verified).length < 3}
+                variant="outline"
+                className="border-red-500/50 text-red-500 hover:bg-red-500/10 hover:border-red-500"
+                onClick={() => {
+                  setConfirmDialog({
+                    type: 'property',
+                    id: selectedProperty?.id,
+                    title: 'Delete Property',
+                    description: `Are you sure you want to delete "${selectedProperty?.title}"? This cannot be undone.`,
+                    endpoint: `/api/admin/properties/${selectedProperty?.id}`
+                  })
+                }}
               >
-                <CheckCircle2 className="h-4 w-4 mr-2" />
-                Approve Property
+                <Trash2 className="h-4 w-4 mr-2" />
+                Delete Post
               </Button>
-              <Button
-                className="flex-1"
-                variant="destructive"
-                onClick={() => handlePropertyVerification(selectedProperty?.id, 'rejected')}
-              >
-                <XCircle className="h-4 w-4 mr-2" />
-                Reject Property
-              </Button>
+              <div className="flex gap-3">
+                <Button
+                  className="bg-green-600 hover:bg-green-700"
+                  onClick={() => handlePropertyVerification(selectedProperty?.id, 'verified')}
+                  disabled={selectedProperty?.docs?.filter(d => d.verified).length < 3}
+                >
+                  <CheckCircle2 className="h-4 w-4 mr-2" />
+                  Approve Property
+                </Button>
+                <Button
+                  variant="destructive"
+                  onClick={() => handlePropertyVerification(selectedProperty?.id, 'rejected')}
+                >
+                  <XCircle className="h-4 w-4 mr-2" />
+                  Reject Property
+                </Button>
+              </div>
             </div>
           </div>
         </DialogContent>
@@ -1777,6 +1899,38 @@ export default function AdminDashboardPage() {
               </Button>
             </DialogFooter>
           </form>
+        </DialogContent>
+      </Dialog>
+
+      {/* Global Confirmation Dialog */}
+      <Dialog open={!!confirmDialog} onOpenChange={(open) => !open && setConfirmDialog(null)}>
+        <DialogContent className="bg-gray-800 border-gray-700 text-white max-w-md">
+          <DialogHeader>
+            <DialogTitle className="flex items-center gap-2 text-red-500">
+              <AlertTriangle className="h-5 w-5" />
+              {confirmDialog?.title || 'Confirm Action'}
+            </DialogTitle>
+            <DialogDescription className="text-gray-400">
+              {confirmDialog?.description || 'Are you sure you want to proceed with this action?'}
+            </DialogDescription>
+          </DialogHeader>
+
+          <DialogFooter className="gap-2 mt-4 flex sm:justify-between">
+            <Button
+              variant="outline"
+              className="border-gray-600 text-gray-300 hover:bg-gray-700 hover:text-white"
+              onClick={() => setConfirmDialog(null)}
+            >
+              Cancel
+            </Button>
+            <Button
+              className="bg-red-600 hover:bg-red-700 text-white"
+              onClick={() => handleDelete(confirmDialog.endpoint, confirmDialog.type)}
+            >
+              <Trash2 className="h-4 w-4 mr-2" />
+              Yes, Delete
+            </Button>
+          </DialogFooter>
         </DialogContent>
       </Dialog>
     </div>
