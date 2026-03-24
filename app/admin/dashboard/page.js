@@ -12,7 +12,7 @@ import {
   LogOut, TrendingUp, IndianRupee, AlertCircle, Eye, Check, X,
   Search, Filter, MoreVertical, Mail, Phone, Calendar, MapPin,
   Flag, AlertTriangle, FileWarning, Download, ExternalLink, Loader2,
-  Plus, Trash2, Edit, FilePlus2, Megaphone
+  Plus, Trash2, Edit, FilePlus2, Megaphone, CreditCard
 } from 'lucide-react'
 import {
   Table,
