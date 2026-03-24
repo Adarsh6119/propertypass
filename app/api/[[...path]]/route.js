@@ -969,6 +969,57 @@ async function handleRoute(request, { params }) {
       return handleCORS(NextResponse.json({ success: true }))
     }
 
+    // POST /api/admin/agents/[id]/subscription — set subscription status
+    if (route.match(/^\/admin\/agents\/[^/]+\/subscription$/) && method === 'POST') {
+      const session = getAdminSession(cookieStore)
+      if (!session) {
+        return handleCORS(NextResponse.json({ error: 'Unauthorized' }, { status: 401 }))
+      }
+
+      const agentId = path[2]
+      const { subscription_status, subscription_expiry } = await safeJson(request)
+
+      if (!['trial', 'active', 'expired'].includes(subscription_status)) {
+        return handleCORS(NextResponse.json({ error: 'Invalid status. Must be trial, active, or expired' }, { status: 400 }))
+      }
+
+      const updateFields = { subscription_status, updated_at: new Date() }
+      if (subscription_expiry) {
+        updateFields.subscription_expiry = new Date(subscription_expiry)
+      }
+      if (subscription_status === 'active') {
+        updateFields.subscription_activated_at = new Date()
+      }
+
+      await db.collection('users').updateOne({ id: agentId }, { $set: updateFields })
+      return handleCORS(NextResponse.json({ success: true, message: `Agent subscription set to ${subscription_status}` }))
+    }
+
+    // DELETE /api/admin/agents/[id] — delete agent and all their data
+    if (route.match(/^\/admin\/agents\/[^/]+$/) && method === 'DELETE') {
+      const session = getAdminSession(cookieStore)
+      if (!session) {
+        return handleCORS(NextResponse.json({ error: 'Unauthorized' }, { status: 401 }))
+      }
+
+      const agentId = path[2]
+      const agent = await db.collection('users').findOne({ id: agentId })
+      if (!agent) {
+        return handleCORS(NextResponse.json({ error: 'Agent not found' }, { status: 404 }))
+      }
+
+      // Cascade delete: properties, portfolio, portfolio_leads, flag_logs
+      const deletedProperties = await db.collection('properties').deleteMany({ agent_id: agentId })
+      await db.collection('portfolios').deleteMany({ agent_id: agentId })
+      await db.collection('portfolio_leads').deleteMany({ agent_id: agentId })
+      await db.collection('users').deleteOne({ id: agentId })
+
+      return handleCORS(NextResponse.json({
+        success: true,
+        message: `Agent deleted along with ${deletedProperties.deletedCount} properties`,
+      }))
+    }
+
     // GET /api/admin/properties
     if (route === '/admin/properties' && method === 'GET') {
       const session = getAdminSession(cookieStore)
@@ -1167,6 +1218,37 @@ async function handleRoute(request, { params }) {
 
       const cleaned = leads.map(({ _id, ...rest }) => rest)
       return handleCORS(NextResponse.json({ leads: cleaned }))
+    }
+
+    // DELETE /api/admin/buyer-leads/[id]
+    if (route.match(/^\/admin\/buyer-leads\/[^/]+$/) && method === 'DELETE') {
+      const session = getAdminSession(cookieStore)
+      if (!session) {
+        return handleCORS(NextResponse.json({ error: 'Unauthorized' }, { status: 401 }))
+      }
+
+      const leadId = path[2]
+      await db.collection('buyer_leads').deleteOne({ id: leadId })
+      return handleCORS(NextResponse.json({ success: true, message: 'Buyer lead deleted' }))
+    }
+
+    // DELETE /api/admin/properties/[id] — delete a property
+    if (route.match(/^\/admin\/properties\/[^/]+$/) && method === 'DELETE') {
+      const session = getAdminSession(cookieStore)
+      if (!session) {
+        return handleCORS(NextResponse.json({ error: 'Unauthorized' }, { status: 401 }))
+      }
+
+      const propertyId = path[2]
+      const property = await db.collection('properties').findOne({ id: propertyId })
+      if (!property) {
+        return handleCORS(NextResponse.json({ error: 'Property not found' }, { status: 404 }))
+      }
+
+      await db.collection('properties').deleteOne({ id: propertyId })
+      await db.collection('flag_logs').deleteMany({ propertyId })
+
+      return handleCORS(NextResponse.json({ success: true, message: 'Property deleted' }))
     }
 
     // GET /api/admin/properties/[id]/doc/[docType]
