@@ -5713,7 +5713,25 @@ export const localities = [
                 q: "Does PropertyPass check old trust records for Taktakpur?",
                 a: "Yes, we scan the 1359-Fasli manual registers for any 'Devsthan' or 'Waqf' claims in the area."
             }
-        ]        premiumSEO: {
+        ]
+    },
+    {
+        slug: "amara-khaira-chak-varanasi",
+        name: "Amara Khaira Chak",
+        displayName: "Amara Khaira Chak, Varanasi",
+        lat: 25.2600,
+        lng: 82.9700,
+        verifiedPlots: 54,
+        riskFacts: [
+            "Fake mutation scams 2025",
+            "Forged legacy paper fraud"
+        ],
+        nearby: [
+            "taktakpur-varanasi",
+            "shivpur-varanasi",
+            "lanka-varanasi"
+        ],
+        premiumSEO: {
             intro: "Considering a plot in Amara Khaira Chak, Varanasi in 2026? As city's key extension of the Southern development hub near the DLW-Lanka belt, Amara Khaira Chak is witnessing a rapid real-estate surge. However, 'Amara Peripheral' has its share of deep legal traps. From 2025 fake mutation scams to high-frequency forged legacy paper fraud, the risks to your capital are substantial. PropertyPass provides a specialized 'Southern Cluster Audit' for Amara Khaira Chak. We verify plot coordinates against official VDA master plan markers and scan archival 'Chaspa' records to ensure absolute title clarity. Secure your high-ROI Amara Khaira Chak plot with PropertyPass today.",
             hyperlocal: {
                 landmarks: ["Amara Khaira Market", "DLW Colony Back Link", "Proposed Southern Metro Rail Extension", "IP Vijaya Peripheral Link Side", "Lanka-Kandwa Road Link", "Mount Litera School Link (2.5km)"],
