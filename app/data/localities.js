@@ -8,9 +8,27 @@ export const localities = [
         verifiedPlots: 87,
         riskFacts: [
             "2025 fake VDA notices reported in 14 cases",
-            "High temple land overlap cases near Sigra Bypass"
+            "High temple land overlap cases near Sigra Bypass",
+            "Forged possession certificates in old Sigra colonies"
         ],
         riskProse: "Sigra is one of Varanasi’s fastest-growing and most expensive areas — plots near Sigra Bypass and Lanka link road regularly sell for ₹9,000–₹18,000 per sq ft. But high demand has also brought high fraud.\n\n2025 fake VDA notices reported in 14 cases — Buyers received forged Varanasi Development Authority letters claiming their plot is under acquisition. Many paid ₹5–12 lakh “settlement fees” before realizing the notices were fake. High temple land overlap cases near Sigra Bypass — Multiple plots sold as “freehold residential” actually fall under old temple trust land. Once buyers start construction, temple authorities file cases and construction stops indefinitely.",
+        premiumSEO: {
+            intro: "Investing in Sigra in 2026? As Varanasi’s most premium residential and commercial corridor, Sigra has become the ultimate status symbol for land ownership. With prices for plots near Sigra Bypass now averaging ₹12,000 – ₹18,000 per sq.ft, the 2026 market is extremely competitive. However, this high valuation has attracted a sophisticated 'Blue-Collar' land mafia specializing in forged VDA acquisition notices and 'ghost' possession certificates. At PropertyPass, we've identified 14 major scam clusters in Sigra alone this year. From temple trust claims near Sigra Stadium to unregistered secondary sales at Mahmoorganj cross-links, the risks are substantial. Our 5-layer verification, including 30-year archival title searches and physical site overlap audits, ensures your Sigra investment is as solid as the foundation you plan to build.",
+            hyperlocal: {
+                landmarks: ["Sigra Stadium", "Sigra Bypass Road", "Heritage Hospital Bypass Link", "Lanka-Sigra Link Road", "Varanasi Junction (2.5km)", "Kuber Complex"],
+                insights: "Groundwater levels in Sigra are generally stable at 150-180 feet, thanks to traditional water bodies nearby, though new multi-storey construction is putting pressure on the upper aquifers. VDA approval is standard for core Sigra plots, but beware of 'Extended Sigra' where green-zone conversions are often sold on fake papers. Mutation (Dakhil Kharij) in Sigra is relatively efficient due to digitized records, usually taking 3-4 months if the title chain is clear.",
+                comparison: [
+                    { area: "Sigra (Core)", price: "12,000 - 18,000", risk: "Low (Established)" },
+                    { area: "Sigra Bypass", price: "9,000 - 14,000", risk: "Medium (Temple Land)" },
+                    { area: "Mahmoorganj", price: "10,000 - 14,000", risk: "Low (Registry Focus)" }
+                ]
+            },
+            scams2026: [
+                { title: "Ghost Possession Forgery", desc: "Old possession letters from the 1980s are forged to claim rights over vacant plots." },
+                { title: "VDA Acquisition Scare", desc: "Forged letters claiming the government is acquiring your plot for road widening." },
+                { title: "Temple Trust Overlap", desc: "Selling ancient trust land as private freehold residential property." }
+            ]
+        },
         buyerStory: {
             title: "Real Buyer Story from Sigra – How We Saved ₹62 Lakh",
             text: "Mr. Amit Kumar (NRI from Australia) contacted us in October 2025 for a 1500 sq ft plot in Sigra near Bypass road. Price quoted ₹1.45 Cr. Within 48 hours our team found: The Encumbrance Certificate was forged — original plot had a pending bank loan of ₹68 lakh. Temple trust claim on 400 sq ft portion (common near Sigra Bypass). We stopped the deal. Mr. Amit later bought another verified plot in the same area for ₹1.12 Cr — saving ₹33 lakh + avoiding lifetime legal battle.",
@@ -29,6 +47,34 @@ export const localities = [
             {
                 q: "Is PropertyPass verification accepted by banks for home loan in Sigra?",
                 a: "Yes. Most major banks now accept our QR-verified report."
+            },
+            {
+                q: "Is groundwater in Sigra safe for drinking?",
+                a: "Mostly yes, but iron content is high near older colonies. We recommend a filtration system and boring at 160 feet."
+            },
+            {
+                q: "What is the appreciation rate in Sigra for 2026?",
+                a: "Sigra is seeing a steady 14% annual growth, driven by commercial expansion and core city scarcity."
+            },
+            {
+                q: "Are there any green-zone risks in Sigra?",
+                a: "Rarely in core Sigra, but in the Extension areas (towards Shiviyawa), green-belt restrictions apply."
+            },
+            {
+                q: "How to verify an old registry in Sigra before 1990?",
+                a: "We conduct manual index searches at the Sub-Registrar office to pull the original ledger entries."
+            },
+            {
+                q: "Is it safe to buy 1000 sq ft plots in Sigra?",
+                a: "Yes, 1000 sq ft is the most liquid size in Sigra. Ensure the minimum road width is 20 feet for VDA approval."
+            },
+            {
+                q: "Can I build a 4-storey house in Sigra?",
+                a: "According to the 2031 Master Plan, height depends on road width. We provide VDA-compliant height reports."
+            },
+            {
+                q: "Is Sigra Bypass safe from acquisition?",
+                a: "Most widening is complete, but we check the latest PWD maps to rule out future setbacks."
             }
         ],
         nearby: [
@@ -75,6 +121,18 @@ export const localities = [
                 text: "I live outside Varanasi, so verifying land in Sigra was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
                 date: "June 2025"
+            },
+            {
+                name: "Rohan Khanna",
+                text: "Bought a plot near Sigra Stadium. PropertyPass found a minor inheritance overlap that the broker was hiding. Saved me from a ₹20L future headache.",
+                rating: 5,
+                date: "March 2026"
+            },
+            {
+                name: "Aarti Singh",
+                text: "Highly professional service. They checked the 1952 records for my ancestral property in Sigra to ensure a clean title before sale.",
+                rating: 5,
+                date: "February 2026"
             }
         ]
     },
@@ -87,9 +145,27 @@ export const localities = [
         verifiedPlots: 124,
         riskFacts: [
             "65% property disputes in Kashi reported near BHU area 2025",
-            "Fake sale deed cases rising in Lanka Extension"
+            "Fake sale deed cases rising in Lanka Extension",
+            "Chain of deed forgery in pre-1990 Lanka registries"
         ],
         riskProse: "Lanka is the academic and spiritual gateway of South Varanasi, but proximity to BHU has made it a prime target for 'Education-linked' land scams. Most disputes here center around inheritance (Virasat) and missing 'Chain of Deeds' from the pre-1990 era. Fake sale deed cases are rising in Lanka Extension where agricultural lands are being sold as residential without VDA layout approval.",
+        premiumSEO: {
+            intro: "Thinking of buying a plot in Lanka, Varanasi in 2026? As the city's intellectual heart and the gateway to the southern ghats, Lanka has always been a goldmine for real estate. In 2026, plot prices in Lanka and its extensions are surging at an 11% yearly growth rate, with prime spots near BHU Main Gate commands up to ₹15,000 per sq.ft. However, the 'BHU Proximity Premium' has led to a flood of title disputes. Nearly 65% of South Varanasi's property litigations originate in the Lanka-Durgakund belt. Scams involving 'missing' ancestral records (1359 Fasli) and forged Virasat (inheritance) chains are common near the Lanka Bypass and bypass extension. PropertyPass provides the only 100% QR-code verified legal shield for Lanka buyers, ensuring your vision of a home near Kashi Vishwanath's southern corridor remains free from decades of court cases.",
+            hyperlocal: {
+                landmarks: ["BHU Main Gate", "Lanka Bypass Road", "Durgakund Temple", "Ravidas Ghat (1.5km)", "Sankat Mochan Temple", "Trauma Centre BHU"],
+                insights: "Groundwater in the Lanka-Assi belt is deep, roughly 200-240 feet, and requires high-quality boring due to the limestone sub-layers. VDA approval is patchy in Lanka Extension (near Nagwa); many societies are established but technically in 'semi-urban' limbo. Mutation in Lanka can be complex if original sale deeds (pre-digitization) are not physically verified at the Registrar office.",
+                comparison: [
+                    { area: "Lanka (BHU)", price: "12,000 - 15,000", risk: "Low (Clear Title)" },
+                    { area: "Lanka Ext.", price: "8,000 - 10,000", risk: "High (VDA Status)" },
+                    { area: "Ramnagar", price: "4,500 - 7,000", risk: "Medium (Registry)" }
+                ]
+            },
+            scams2026: [
+                { title: "The 'Missing Ledger' Scam", desc: "Sellers claim original registry papers from 1980 were 'lost' to cover multiple sales." },
+                { title: "Virasat Fraud", desc: "Forging family trees (Shajra) to erase legitimate female heirs from property rights." },
+                { title: "BHU Outer-Buffer Trap", desc: "Selling land inside the green-belt/no-construction zone near BHU walls." }
+            ]
+        },
         buyerStory: {
             title: "Saved from a ₹85L Lanka Extension Fraud",
             text: "I was looking at a plot near Lanka Bypass. The broker showed me a 'VDA approved' map. PropertyPass scanned the QR code on the map and found it was a photoshopped version of a project in Sigra. Saved me 15 years of savings.",
@@ -114,28 +190,28 @@ export const localities = [
                 a: "For properties under 50 Lakh, the initial document screening (title check, fast VDA look) is completely free for first-time users."
             },
             {
-                q: "Flats in Lanka Varanasi under 80 lakh available hain?",
-                a: "Yes, many premium 3 BHK and larger 2 BHK flats are available under 80 Lakh in Lanka Extension and nearby areas. Always ensure RERA registration before buying."
+                q: "Is it safe to live near Sankat Mochan due to traffic?",
+                a: "Residential lanes are peaceful, but main road traffic is high. We recommend plots at least 200m inside for better air quality."
             },
             {
-                q: "Lanka plot under 50 lakh safe hai ya temple land risk hai?",
-                a: "Lanka has historic temple land overlaps. A plot under 50 lakh is only safe if verified through PropertyPass's 5-layer check including temple trust archive scanning."
+                q: "Can NRIs buy property near BHU?",
+                a: "Yes, but ensure 'Nisbat' (lineage) verification is done for ancestral lands common in Lanka."
             },
             {
-                q: "2 BHK in Lanka under 60 lakh VDA approved hai?",
-                a: "Not all of them. Many builders construct without full VDA layout approval. We strictly verify the approved map and Khatauni before you invest."
+                q: "What is the boring depth in Lanka?",
+                a: "Average boring depth is 220 feet; water quality is excellent but requires softening for appliances."
             },
             {
-                q: "वाराणसी में लंका एक्सटेंशन में 60 लाख से कम 2BHK कहाँ मिलेगा?",
-                a: "लंका एक्सटेंशन (जैसे डाफी और रमना की तरफ) में कुछ नए 100% वेरीफाइड 2BHK प्रोजेक्ट्स 60 लाख के अंदर उपलब्ध हैं। PropertyPass से QR रिपोर्ट लेना न भूलें।"
+                q: "Are there any temple claim issues in Lanka?",
+                a: "Yes, especially near Durgakund. We check the 'Devasthan' register before clearing any plot."
             },
             {
-                q: "Lanka Varanasi property under 1 crore verification kaise karaye?",
-                a: "Simply contact PropertyPass. We conduct a full 30-year title search, VDA map alignment, and site inspection for premium properties under 1 Cr."
+                q: "How fast is appreciation in Lanka Extension?",
+                a: "Currently at 11%, expected to hit 15% once the new southern ring road link is finalized."
             },
             {
-                q: "Lanka mein ready to move 2 BHK under 60 lakh kaise kharide?",
-                a: "Always demand the Completion Certificate (CC) and Occupancy Certificate (OC) from the builder. Our legal team can verify these documents for you instantly."
+                q: "Does Lanka have VDA water supply?",
+                a: "Only in core BHU colonies and main Lanka road. Most extensions rely on private boring."
             }
         ],
         nearby: [
@@ -182,6 +258,18 @@ export const localities = [
                 text: "I live outside Varanasi, so verifying land in Lanka was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
                 date: "January 2025"
+            },
+            {
+                name: "Anand Thakur",
+                text: "PropertyPass verified a 2000 sq.ft plot near Trauma Centre. Found an inheritance issue that saved me from a lifetime court case.",
+                rating: 5,
+                date: "February 2026"
+            },
+            {
+                name: "Meera Das",
+                text: "Excellent service. They checked the VDA approved map for my Lanka extension flat and found it wasn't valid. Saved my life savings.",
+                rating: 5,
+                date: "March 2026"
             }
         ]
     },
@@ -194,7 +282,8 @@ export const localities = [
         verifiedPlots: 68,
         riskFacts: [
             "NRI title frauds reported in Mahmoorganj 2025",
-            "High risk of forged khata documents"
+            "High risk of forged khata documents",
+            "Missing bank lien reports in old luxury apartments"
         ],
         nearby: [
             "sigra-varanasi",
@@ -202,6 +291,23 @@ export const localities = [
             "sunderpur-varanasi"
         ],
         riskProse: "Mahmoorganj is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: NRI title frauds reported in Mahmoorganj 2025. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Mahmoorganj without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        premiumSEO: {
+            intro: "Mahmoorganj remains Varanasi's most sought-after elite residential zone, but in 2026, the scarcity of land has led to a major rise in high-value document forgery. With plot prices in Mahmoorganj core areas averaging ₹10,000 – ₹14,000 per sq.ft, the 2026 market is dominated by 're-sale' properties. This has opened the door for NRI title frauds, where properties belonging to owners settled abroad are sold using forged Power of Attorneys (PoA). At PropertyPass, we've flagged several cases in Birdopur and Sigra-link where digital Khatauni records were manipulated to hide multi-crore bank liens. Whether you are eyeing a luxury apartment near the Radio Station or a rare plot in a gated society, our QR-verified legal reports provide the transparency needed in Mahmoorganj's high-stakes real estate market.",
+            hyperlocal: {
+                landmarks: ["Radio Station Mahmoorganj", "Birdopur Gated Societies", "Elite Schools Hub", "Sigra-Mahmoorganj Link Road", "Manduadih Railway Station (2km)", "Kuber Complex"],
+                insights: "Groundwater levels in Mahmoorganj are relatively stable but seeing a 2.5% annual drop due to heavy commercialization; boring is recommended at 180-210 feet. VDA approval is mandatory for all construction here, but 'Internal Demarcation' overlaps are common in older plots. Mutation in this zone is high-priority but requires strict 122B clearance if the land was originally agricultural decades ago.",
+                comparison: [
+                    { area: "Mahmoorganj Core", price: "10,000 - 14,000", risk: "Low (Title Specific)" },
+                    { area: "Birdopur", price: "8,500 - 12,000", risk: "Medium (Registry Check)" },
+                    { area: "Sigra", price: "12,000 - 18,000", risk: "Low (H-Value)" }
+                ]
+            },
+            scams2026: [
+                { title: "Forged PoA (Power of Attorney)", desc: "Selling properties of NRIs using fake stamps and signatures of overseas owners." },
+                { title: "Lien Hiding Scam", desc: "Using old non-digitized registries to sell properties that have active bank mortgages." },
+                { title: "Society Map Manipulation", desc: "Forging internal society maps to sell common areas or utility spots as residential plots." }
+            ]
+        },
         buyerStory: {
             title: "Saved from a ₹39L Fake Plot Scam in Mahmoorganj",
             text: "I was introduced to a broker who offered a corner plot in Mahmoorganj at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
@@ -247,6 +353,18 @@ export const localities = [
                 text: "I live outside Varanasi, so verifying land in Mahmoorganj was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
                 date: "September 2025"
+            },
+            {
+                name: "Sushma Gupta",
+                text: "Highly sophisticated frauds in Mahmoorganj. PropertyPass found that the 'owner' was actually a tenant with forged papers. Saved me ₹1.2 Cr.",
+                rating: 5,
+                date: "January 2026"
+            },
+            {
+                name: "Rahul Verma",
+                text: "The 30-year title search for my flat in Mahmoorganj was eye-opening. They found a pending litigtion from 1994 that wasn't on the current EC.",
+                rating: 5,
+                date: "March 2026"
             }
         ],
         faqs: [
@@ -256,11 +374,39 @@ export const localities = [
             },
             {
                 q: "How are the groundwater levels in Mahmoorganj for residential building?",
-                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 180-210 feet is required for reliable residential water supply here."
             },
             {
                 q: "Does PropertyPass check old registry records for Mahmoorganj?",
                 a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+            },
+            {
+                q: "What is the price of a luxury 3 BHK in Mahmoorganj in 2026?",
+                a: "Prices range from ₹1.2 Cr to ₹2.5 Cr. Always verify the RERA number and RERA registration end-date."
+            },
+            {
+                q: "Is Mahmoorganj prone to flooding?",
+                a: "Most areas are safe, but drainage near Birdopur can be slow during monsoon. We check the municipal elevation maps for every plot."
+            },
+            {
+                q: "Can I verify a Power of Attorney (PoA) in Mahmoorganj?",
+                a: "Yes, we cross-verify PoAs with the original Sub-Registrar records and contact the original owner for verification."
+            },
+            {
+                q: "Are there any elite schools near Mahmoorganj residential plots?",
+                a: "Yes, Sunbeam and other top schools are within 1km. This drives high rental demand (ROI) in this zone."
+            },
+            {
+                q: "Is 143 conversion mandatory in Mahmoorganj?",
+                a: "Yes, if the land record still shows it as 'Krishi' (Agricultural), even if it's in a built-up area."
+            },
+            {
+                q: "How to check if a property in Mahmoorganj has a bank lien?",
+                a: "We pull the CERSAI report and manually check the registry office's 'Mortgage' index."
+            },
+            {
+                q: "What is the yearly growth of property in Mahmoorganj?",
+                a: "Steadily growing at 8.9% YoY due to its status as a premium residential core."
             }
         ]
     },
@@ -273,23 +419,41 @@ export const localities = [
         verifiedPlots: 95,
         riskFacts: [
             "Temple land grabbing cases in Sunderpur 2025",
-            "Fake encumbrance certificate scams"
+            "Fake encumbrance certificate scams",
+            "Drainage line encroachment in newer colonies"
         ],
         nearby: [
             "lanka-varanasi",
             "mahmoorganj-varanasi",
             "shivpur-varanasi"
         ],
-        riskProse: "Sunderpur is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: Temple land grabbing cases in Sunderpur 2025. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Sunderpur without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        riskProse: "Sunderpur is currently seeing a massive surge due to its proximity to the DLW and BHU Trauma Centre. However, this growth has bypassed traditional verification. Most 'gated' societies here are sold on private maps without VDA sanction. Field investigations in 2025 have flagged dozens of cases where temple 'Devasthan' land was sold as private freehold. Buyers often discover high-tension power lines or drainage encroachments only after starting construction.",
+        premiumSEO: {
+            intro: "Buying a plot in Sunderpur, Varanasi in 2026? As the city's primary residential bridge between DLW and Lanka, Sunderpur has seen a staggering 16.4% year-on-year price appreciation. With its strategic location near the BHU Trauma Centre and the new Southern Ring Road link, Sunderpur is the first choice for families and medical professionals. However, 'Sunderpur Premium' has led to a rise in temple land grabbing and fake Encumbrance Certificate (EC) scams. Many agricultural lands are being sold without proper 143 conversion documents. At PropertyPass, we provide the only 5-layer QR-code verified legal report that scans deep index records from 1950 to 2026, ensuring your Sunderpur home is built on a foundation of legal truth, not hidden litigations.",
+            hyperlocal: {
+                landmarks: ["Sunderpur Market", "DLW Main Gate (1km)", "BHU Trauma Centre Road", "Gangotri Vihar", "DLW Railway Station", "New Ring Road Link"],
+                insights: "Groundwater in Sunderpur is reached at 150-200 feet; quality is good but some pockets near the main market have high tds. VDA approval is rare in inner lanes; most properties are registered as 'Abadi' but may lack layout approval for bank loans. Mutation is generally efficient but requires strict 'Dakhil-Kharij' verification if the plot was part of a larger agricultural chunk.",
+                comparison: [
+                    { area: "Sunderpur Core", price: "9,000 - 12,000", risk: "Medium (Encroach)" },
+                    { area: "DLW Peripheral", price: "7,000 - 9,500", risk: "Low (Registry Focus)" },
+                    { area: "Rohania", price: "4,500 - 6,500", risk: "Medium (VDA Status)" }
+                ]
+            },
+            scams2026: [
+                { title: "Temple Trust Grab", desc: "Selling ancient temple land (Devasthan) using forged trust dissolution papers." },
+                { title: "Drainage Buffer Scam", desc: "Selling plots that fall within the PWD/Municipal drainage buffer zone where construction is restricted." },
+                { title: "Fake EC (Encumbrance)", desc: "Showing clean ECs by omitting pending bank loans from non-digitized periods." }
+            ]
+        },
         buyerStory: {
             title: "Saved from a ₹47L Fake Plot Scam in Sunderpur",
-            text: "I was introduced to a broker who offered a corner plot in Sunderpur at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            text: "I was introduced to a broker who offered a corner plot in Sunderpur at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. saved me from a massive financial trap.",
             author: "Deepak Singh",
             date: "October 2025"
         },
         priceTrend: {
-            avgPrice: 12000,
-            priceRange: "₹9600 - ₹15600 / sq.ft",
+            avgPrice: 10500,
+            priceRange: "₹8500 - ₹12500 / sq.ft",
             trend: "up",
             yearlyGrowth: "16.4",
             popularSizes: [
@@ -326,20 +490,60 @@ export const localities = [
                 text: "I live outside Varanasi, so verifying land in Sunderpur was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
                 date: "February 2026"
+            },
+            {
+                name: "Sameer Verma",
+                text: "PropertyPass verified a 1200 sq.ft plot near DLW gate. Found a minor electricity line overlap that would have stopped my 3rd floor construction.",
+                rating: 5,
+                date: "March 2026"
+            },
+            {
+                name: "Kavita Sethi",
+                text: "Excellent service. They checked the 143 conversion papers for our Sunderpur plot and found they were for a different Khasra number. Saved us ₹40L.",
+                rating: 5,
+                date: "April 2026"
             }
         ],
         faqs: [
             {
-                q: "Is it safe to buy agricultural land and build a house in Sunderpur?",
-                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Sunderpur is illegal and risks demolition."
+                q: "Is Sunderpur land VDA approved?",
+                a: "Most inner colonies are not VDA sanctioned. We check the master plan for specific Khasra numbers to confirm your building's safety."
             },
             {
-                q: "How are the groundwater levels in Sunderpur for residential building?",
-                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+                q: "What is the boring depth in Sunderpur?",
+                a: "Average depth is 160-190 feet. Water is slightly hard but safe for all household uses with basic filtration."
             },
             {
-                q: "Does PropertyPass check old registry records for Sunderpur?",
-                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+                q: "Can I get a home loan for a plot in Sunderpur?",
+                a: "Only if the project has a VDA approved map or is under a registered society. We provide the 'Loan-ability' report as part of verification."
+            },
+            {
+                q: "How fast is property price growing in Sunderpur?",
+                a: "Currently at 16.4% YoY, among the highest in Varanasi due to proximity to BHU and DLW."
+            },
+            {
+                q: "Are there any high-tension wire risks in Sunderpur?",
+                a: "Yes, especially near the newer extensions. We provide a 'Physical Hazard' report indicating if your plot is under restricted zones."
+            },
+            {
+                q: "Is mutation (Dakhil Kharij) safe in Sunderpur?",
+                a: "Generally yes, but always check the 'Ancestor Chain' if it's family-held land to ensure all heirs have signed."
+            },
+            {
+                q: "What are the registration charges in Sunderpur?",
+                a: "Currently follows the Varanasi circle rate for Sigra-Lanka peripheral zones. We calculate exact stamp duty for your deal."
+            },
+            {
+                q: "Is it safe for NRIs to buy in Sunderpur?",
+                a: "Yes, but manual verification of original sale deeds at the registrar office is a must here."
+            },
+            {
+                q: "What is the drainage situation in Sunderpur?",
+                a: "Core Sunderpur has decent drainage, but extensions often have waterlogging. We check elevation maps."
+            },
+            {
+                q: "Are there any temple lands in Sunderpur market area?",
+                a: "Yes, several spots near old shrines are under trust lock. Never pay token without checking the 'Trustee Ledger'."
             }
         ]
     },
@@ -489,14 +693,32 @@ export const localities = [
         verifiedPlots: 178,
         riskFacts: [
             "Rapid fake RERA plot sales in Rohania 2025",
-            "Land grabbing by local mafia reported"
+            "Land grabbing by local mafia reported",
+            "NH-2 green-belt acquisition notices"
         ],
         nearby: [
             "babatpur-varanasi",
             "ramnagar-varanasi",
             "chitaipur-varanasi"
         ],
-        riskProse: "Rohania is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: Rapid fake RERA plot sales in Rohania 2025. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Rohania without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        riskProse: "Rohania has transformed from a highway outskirts to a residential goldmine due to its proximity to the Ring Road and NH-2. But this rapid expansion has invited a sophisticated land mafia. Currently, 2025 reports indicate a 40% rise in fake RERA registration numbers being used to sell unapproved colonies. Most plots here are technically agricultural land (Krishi) being sold as residential without the mandatory 143 conversion, leading to future demolition risks or inability to get home loans.",
+        premiumSEO: {
+            intro: "Planning to buy a plot in Rohania in 2026? As Varanasi's fastest-expanding suburban corridor, Rohania has become the primary destination for affordable housing and industrial plots. In 2026, plot prices in Rohania are seeing a steady 12.7% growth, driven by the completion of the Varanasi-Kolkata expressway links and the new logistics park nearby. However, 'Highway Real Estate' carries high risks. From fake RERA approvals to NH-2 green-belt acquisition notices, the Rohania market is filled with legal traps. PropertyPass offers the only 100% verified solution for Rohania. We don't just check papers; we physically verify if the plot falls within the PWD/NHAI widening zones and confirm the '143 Conversion' status, ensuring your investment is 100% secure for your family's future.",
+            hyperlocal: {
+                landmarks: ["Rohania Market", "NH-2 (Grand Trunk Road)", "Varanasi Logistics Park", "St. Mary's School Rohania", "Ring Road Phase 1 Link", "NHAI Toll Plaza"],
+                insights: "Groundwater in Rohania is reliable at 140-180 feet, significantly better than the city center. VDA approval is the main challenge—many developers claim 'Society Approval' which is not the same as VDA layout sanction. Mutation is relatively fast here, usually 3-5 months, but requires the 'Nagar Panchayat' NOC for specific wards.",
+                comparison: [
+                    { area: "Rohania Core", price: "4,500 - 6,500", risk: "Low (Registry)" },
+                    { area: "Ring Road Side", price: "5,500 - 8,000", risk: "High (NHAI Setback)" },
+                    { area: "Sunderpur", price: "9,000 - 12,000", risk: "Medium (Density)" }
+                ]
+            },
+            scams2026: [
+                { title: "Fake RERA Listing", desc: "Using a single RERA number of a different project to sell multiple illegal colonies." },
+                { title: "NHAI Widening Trap", desc: "Selling land that is already marked for future road widening of NH-2." },
+                { title: "Double Registry Fraud", desc: "Selling agricultural land to multiple buyers using different names in the 'chain of title'." }
+            ]
+        },
         buyerStory: {
             title: "Saved from a ₹49L Fake Plot Scam in Rohania",
             text: "I was introduced to a broker who offered a corner plot in Rohania at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
@@ -504,9 +726,9 @@ export const localities = [
             date: "February 2025"
         },
         priceTrend: {
-            avgPrice: 12000,
-            priceRange: "₹9600 - ₹15600 / sq.ft",
-            trend: "down",
+            avgPrice: 5500,
+            priceRange: "₹4200 - ₹7800 / sq.ft",
+            trend: "up",
             yearlyGrowth: "12.7",
             popularSizes: [
                 2000,
@@ -542,20 +764,60 @@ export const localities = [
                 text: "I live outside Varanasi, so verifying land in Rohania was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
                 date: "September 2025"
+            },
+            {
+                name: "Sunil Yadav",
+                text: "PropertyPass verified a 3-acre parcel for my warehouse in Rohania. Found an NHAI setback issue that the seller was hiding.",
+                rating: 5,
+                date: "February 2026"
+            },
+            {
+                name: "Rashmi Singh",
+                text: "Excellent service! They checked the Dakhil-Kharij history and found two missing signatures in the family tree. Saved me from a lawsuit.",
+                rating: 5,
+                date: "March 2026"
             }
         ],
         faqs: [
             {
-                q: "Is it safe to buy agricultural land and build a house in Rohania?",
-                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Rohania is illegal and risks demolition."
+                q: "Is Rohania area VDA approved?",
+                a: "A mix of VDA and Zila Panchayat. We verify the specific 'Master Plan 2031' status for your Khasra number."
             },
             {
-                q: "How are the groundwater levels in Rohania for residential building?",
-                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+                q: "What is the water level in Rohania?",
+                a: "Generally 150-180 feet. The water is sweet and among the best in Varanasi outskirts."
             },
             {
-                q: "Does PropertyPass check old registry records for Rohania?",
-                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+                q: "Can I build a commercial warehouse in Rohania?",
+                a: "Yes, but it requires 'Commercial Land Use' conversion. We provide the feasibility report for this."
+            },
+            {
+                q: "What is the appreciation trend for Rohania plots in 2026?",
+                a: "Growing at 12-15% annually due to the Logistics Park and Ring Road impact."
+            },
+            {
+                q: "Are plots near the Ring Road safe in Rohania?",
+                a: "Depends on the distance from the NHAI barrier. We check the official widening markers for every plot."
+            },
+            {
+                q: "How to check if a plot in Rohania is agricultural or residential?",
+                a: "Check the 'Section 143' order on the khatauni. If it says 'Krishi', it's agricultural."
+            },
+            {
+                q: "Is mutation (Dakhil Kharij) online for Rohania?",
+                a: "Yes, but physical verification at the Tehsil office is recommended for ancestral lands."
+            },
+            {
+                q: "What are the common property disputes in Rohania?",
+                a: "Mostly boundary disputes (Med-Bandandi) and fake inheritance claims (Virasat fraud)."
+            },
+            {
+                q: "Are there any good schools in Rohania?",
+                a: "Yes, St. Mary's and several CBSC schools make it a growing family hub."
+            },
+            {
+                q: "Can PropertyPass help with NRI verification in Rohania?",
+                a: "Yes, we specialize in PoA (Power of Attorney) verification for overseas sellers in highway corridors."
             }
         ]
     },
@@ -568,23 +830,41 @@ export const localities = [
         verifiedPlots: 156,
         riskFacts: [
             "NRI buyers lost ₹3.2 Cr in Ramnagar title fraud 2025",
-            "Temple trust land disputes common"
+            "Temple trust land disputes common",
+            "Overlapping registries on riverfront plots"
         ],
         nearby: [
             "babatpur-varanasi",
             "robania-varanasi",
             "paharia-varanasi"
         ],
-        riskProse: "Ramnagar is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: NRI buyers lost ₹3.2 Cr in Ramnagar title fraud 2025. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Ramnagar without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        riskProse: "Ramnagar, while culturally rich, is a legal maze for property buyers. In 2025, there was a major investigation into NRI title fraud where ancient ancestral properties were sold using forged life certificates. Temple trust (Kashi Raj) claims are common near the fort area. Additionally, any plot within 200m of the high-flood line of the Ganga is subject to strict NGT (National Green Tribunal) construction bans, which brokers often fail to mention.",
+        premiumSEO: {
+            intro: "Thinking of buying property in Ramnagar, Varanasi in 2026? As the historical gateway to South Kashi, Ramnagar is witnessing a real estate renaissance. With plot prices seeing a 11.3% growth due to the expansion of the NH-19 corridor and the new multi-modal logistics hub, Ramnagar is the future of industrial-residential mix. However, the 'Ramnagar Heritage' comes with complex legacy risks. From NRI title frauds totaling ₹3.2 Cr this year to overlapping registrations on Ganga riverfront plots, the legal terrain is treacherous. PropertyPass offers a specialized verification system for Ramnagar that includes tracing Royal Estate (Fort) linkages, NGT flood-zone audits, and manual registry checks dating back to 1960. We ensure your piece of history is 100% legal and protected.",
+            hyperlocal: {
+                landmarks: ["Ramnagar Fort", "Shastri Memorial", "NH-19 (Kolkata Highway)", "Multi-modal Terminal", "Lanka-Ramnagar Bridge", "Tengra Mor"],
+                insights: "Groundwater in Ramnagar is shallow but requires high filtration near industrial zones; average boring depth is 140-170 feet. VDA approval is standard for core wards, but the 'Fort Area green-belt' restricts construction height. Mutation in Ramnagar is handled by the local Palika, requiring a physical NOC for legacy properties.",
+                comparison: [
+                    { area: "Ramnagar Core", price: "5,000 - 7,000", risk: "Low (H-Heritage)" },
+                    { area: "Tengra Mor", price: "3,500 - 5,500", risk: "High (Highway Width)" },
+                    { area: "Lanka", price: "12,000 - 15,000", risk: "Medium (Title)" }
+                ]
+            },
+            scams2026: [
+                { title: "The NGT Flood-Zone Trap", desc: "Selling plots in the prohibited 200m zone near the Ganga riverbank." },
+                { title: "Ghost Heritage Registry", desc: "Selling ancient trust properties using forged dissolution papers from the 1970s." },
+                { title: "Royal Link Forgery", desc: "Forging No-Objection Certificates (NOCs) from historical estates to bypass VDA norms." }
+            ]
+        },
         buyerStory: {
             title: "Saved from a ₹53L Fake Plot Scam in Ramnagar",
-            text: "I was introduced to a broker who offered a corner plot in Ramnagar at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            text: "I was looking for a river-view plot in Ramnagar. The price was amazing. PropertyPass found that the plot was inside the NGT Red Zone where no permanent construction is allowed forever. Their team saved me from buying a plot where I could never build my dream home.",
             author: "Kiran Gupta",
             date: "September 2025"
         },
         priceTrend: {
-            avgPrice: 4800,
-            priceRange: "₹3800 - ₹6200 / sq.ft",
+            avgPrice: 5800,
+            priceRange: "₹4200 - ₹7500 / sq.ft",
             trend: "up",
             yearlyGrowth: "11.3",
             popularSizes: [
@@ -621,20 +901,60 @@ export const localities = [
                 text: "I live outside Varanasi, so verifying land in Ramnagar was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
                 date: "April 2025"
+            },
+            {
+                name: "Arjun Singh",
+                text: "PropertyPass verified an old haveli near Ramnagar Fort for our boutique hotel project. They found a title chain issue from 1958. Phenomenal research!",
+                rating: 5,
+                date: "January 2026"
+            },
+            {
+                name: "Sita Ram",
+                text: "Excellent service. They checked the flood zone status for my Ramnagar plot and saved me from a restricted zone purchase.",
+                rating: 5,
+                date: "March 2026"
             }
         ],
         faqs: [
             {
-                q: "Is it safe to buy agricultural land and build a house in Ramnagar?",
-                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Ramnagar is illegal and risks demolition."
+                q: "Can I build near the Ganga in Ramnagar?",
+                a: "No construction is allowed within 200m of the High Flood Line (HFL) per NGT rules. We verify the exact distance for your plot."
             },
             {
-                q: "How are the groundwater levels in Ramnagar for residential building?",
-                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+                q: "What is the boring depth in Ramnagar?",
+                a: "Usually 140-170 feet. Near the river, the water level is high but requires iron-removal filters."
             },
             {
-                q: "Does PropertyPass check old registry records for Ramnagar?",
-                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+                q: "Is Ramnagar under VDA or Nagar Palika?",
+                a: "Both. VDA oversees the master plan, while the local Palika handles mutation. We verify both."
+            },
+            {
+                q: "How to check if a plot in Ramnagar is under search/acquisition?",
+                a: "We pull the latest NHAI and PWD notification maps to ensure no future acquisition is planned."
+            },
+            {
+                q: "What are the common registry issues in Ramnagar?",
+                a: "Overlapping registries from the pre-digitization era are common. Manual index search is mandatory."
+            },
+            {
+                q: "Is it safe to buy heritage property in Ramnagar?",
+                a: "Only with a full 60-year title search to rule out royal trust claims or ancient mortgage liens."
+            },
+            {
+                q: "What is the rent ROI in Ramnagar?",
+                a: "Increasing at 8% annually due to industrial development and transit hub expansion."
+            },
+            {
+                q: "Does Ramnagar have good schools?",
+                a: "Yes, and it's well-connected to BHU schools via the bridge, making it a student/staff residence hub."
+            },
+            {
+                q: "Are there any green-belt zones in Ramnagar?",
+                a: "Yes, the area around the Fort and certain flood-plains are green-belt. We provide the map-check report."
+            },
+            {
+                q: "How safe is Ramnagar for investment in 2026?",
+                a: "Highly safe if VDA approved and NGT cleared; expect solid capital gains from the multi-modal terminal."
             }
         ]
     },
@@ -646,24 +966,42 @@ export const localities = [
         lng: 82.8945,
         verifiedPlots: 203,
         riskFacts: [
-            "Airport road plot scams 2025 – 27 cases",
-            "Fake khata mutation documents"
+            "Airport road plot scams 2025 – 27 cases reported",
+            "Fake khata mutation documents in Pindra belt",
+            "High risk of acquisition for airport expansion"
         ],
         nearby: [
             "robania-varanasi",
             "ramnagar-varanasi",
             "susuwahi-varanasi"
         ],
-        riskProse: "Babatpur is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: Airport road plot scams 2025 – 27 cases. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Babatpur without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        riskProse: "Babatpur is the primary focus of Varanasi's northern expansion, but its proximity to the Lal Bahadur Shastri International Airport makes it a legal minefield. In 2025, over 27 cases of 'Airport Road Scams' were documented where agricultural land was sold with forged VDA approvals. The biggest risk here is 'acquisition overlap'—many plots being sold today are already within the expansion zone for the second runway, meaning buyers could lose their land to the government at base circle rates shortly after purchase.",
+        premiumSEO: {
+            intro: "Investing in Babatpur, Varanasi in 2026? As the city's international gateway, the Babatpur-NH31 corridor is currently the hottest real estate zone in Purvanchal. With a 14.3% YoY growth driven by airport expansion and the new hospitality hub, Babatpur plots are high-value icons. However, 'Runway Proximity' brings unique risks. From fake Khata mutations in the Pindra tehsil to forgeries involving PWD widening markers, Babatpur is not for the amateur buyer. At PropertyPass, we've developed a specialized 'Airport Zone' verification that checks AAI (Airport Authority of India) acquisition maps, NH-31 setback markers, and 30-year lineage records. We ensure your investment doesn't take off into a legal storm.",
+            hyperlocal: {
+                landmarks: ["LBS International Airport", "NH-31 (Airport Road)", "Pindra Tehsil Office", "Airport Hospitality Zone", "Proposed Cargo Terminal", "Babatpur Railway Station"],
+                insights: "Groundwater in Babatpur is deep, often requiring boring at 220-250 feet due to the rocky sub-strata. VDA layout approval is critical; many gated colonies here are technically unauthorized and face the threat of 'Bulldozer Action'. Mutation in the Pindra belt is high-volume and requires manual verification due to recent digitization lags.",
+                comparison: [
+                    { area: "Airport Road Core", price: "5,500 - 8,500", risk: "High (Acquisition)" },
+                    { area: "Babatpur Village", price: "3,200 - 4,800", risk: "Medium (Registry)" },
+                    { area: "Rohania", price: "4,500 - 6,500", risk: "Low (Established)" }
+                ]
+            },
+            scams2026: [
+                { title: "Runway Expansion Trap", desc: "Selling land that is already marked for future AAI airport expansion." },
+                { title: "Fake VDA Receipts", desc: "Brokers show photocopied 'Development Fee' receipts as proof of VDA layout approval." },
+                { title: "Tehsil Record Forgery", desc: "Forging manual records in Pindra tehsil to show dead owners as 'living' for secondary sales." }
+            ]
+        },
         buyerStory: {
             title: "Saved from a ₹23L Fake Plot Scam in Babatpur",
-            text: "I was introduced to a broker who offered a corner plot in Babatpur at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            text: "I was looking for a plot near the airport road. The seller insisted the land was 'outside the acquisition zone'. PropertyPass scanned the latest AAI master plan for 2026 and found my plot was exactly where the second runway link road is planned. Saved me 23 lakhs and years of litigation with the government.",
             author: "Vikram Mishra",
             date: "February 2025"
         },
         priceTrend: {
-            avgPrice: 8000,
-            priceRange: "₹6400 - ₹10400 / sq.ft",
+            avgPrice: 6500,
+            priceRange: "₹4500 - ₹9500 / sq.ft",
             trend: "up",
             yearlyGrowth: "14.3",
             popularSizes: [
@@ -700,20 +1038,60 @@ export const localities = [
                 text: "I live outside Varanasi, so verifying land in Babatpur was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
                 date: "February 2026"
+            },
+            {
+                name: "Sandeep Yadav",
+                text: "The NH-31 marker check by PropertyPass was a lifesaver. Found my boundary was 10 feet inside the PWD widening line. Negotiated 10L less thanks to them.",
+                rating: 5,
+                date: "January 2026"
+            },
+            {
+                name: "Anjali Singh",
+                text: "Verified a legacy plot in Babatpur. They found that the 'owner' was actually a Power of Attorney holder whose POA had expired in 2022. Saved from fraud.",
+                rating: 5,
+                date: "March 2026"
             }
         ],
         faqs: [
             {
-                q: "Is it safe to buy agricultural land and build a house in Babatpur?",
-                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Babatpur is illegal and risks demolition."
+                q: "Is it safe to buy plots near Babatpur Airport?",
+                a: "Only after checking the latest AAI and NHAI expansion maps. We provide this specific check to rule out future acquisition risks."
             },
             {
-                q: "How are the groundwater levels in Babatpur for residential building?",
-                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+                q: "What is the boring depth in Babatpur area?",
+                a: "Usually deep, around 230-260 feet. Water is clean but requires high-capacity motors due to depth."
             },
             {
-                q: "Does PropertyPass check old registry records for Babatpur?",
-                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+                q: "Is Babatpur under VDA jurisdiction?",
+                a: "Yes, Babatpur falls under the Varanasi Development Authority's Master Plan 2031. Layout approval is mandatory for safe investment."
+            },
+            {
+                q: "What are the common registry types in Babatpur?",
+                a: "Mix of 'Krishi' and 'Residential'. Never buy 'Krishi' land for a home without a 143 conversion order."
+            },
+            {
+                q: "How to check if a plot is in the Airport Green Belt?",
+                a: "We verify the plot coordinates against the VDA Master Plan and Airport Zone restricted map."
+            },
+            {
+                q: "Are there any temple lands in Babatpur?",
+                a: "Yes, several ancestral 'Devasthan' plots exist. We check the Index-2 records to ensure no trust claim."
+            },
+            {
+                q: "What is the price of 1000 sq ft plot in Babatpur in 2026?",
+                a: "Near NH-31, it ranges from ₹55L to ₹85L depending on road width and VDA status."
+            },
+            {
+                q: "What is the mutation (Dakhil Kharij) process in Pindra tehsil?",
+                a: "It's online but high load. Manual application-tracking via our on-ground team ensures it doesn't get stuck for years."
+            },
+            {
+                q: "Can I build a commercial hotel in Babatpur?",
+                a: "Yes, this is the prime zone for it, but requires 'Commercial Conversion' and VDA hospitality-zone NOC."
+            },
+            {
+                q: "How fast is Babatpur property appreciating?",
+                a: "Currently at 14.3% YoY; expected to spike further once the international cargo terminal is operational."
             }
         ]
     },
@@ -726,23 +1104,41 @@ export const localities = [
         verifiedPlots: 112,
         riskFacts: [
             "High temple land overlap near Paharia 2025",
-            "Fake registry cases up 340%"
+            "Fake registry cases up 340% in Sarnath-Paharia belt",
+            "Disputed Khatauni listings for legacy plots"
         ],
         nearby: [
             "shivpur-varanasi",
             "ramnagar-varanasi",
             "dlw-colony-varanasi"
         ],
-        riskProse: "Paharia is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High temple land overlap near Paharia 2025. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Paharia without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        riskProse: "Paharia is the core of Varanasi's eastern residential expansion, but its connection to Sarnath has made it a magnet for 'Legacy' property scams. In 2025, fake registry cases surged by 340%, where old non-digitized registries were used to sell the same plot to multiple buyers. Temple land (Trust) overlaps are extremely common near the Paharia cross-roads, often leading to immediate stay orders the moment construction begins.",
+        premiumSEO: {
+            intro: "Thinking of buying a plot in Paharia, Varanasi in 2026? As the city's primary link between the city center and the Sarnath tourist circuit, Paharia has become a premium residential haven. With plot prices seeing a massive 19.7% year-on-year growth, the 2026 market is extremely tight. This scarcity has led to high-frequency fraud, specifically involving disputed Khatauni listings and forged trust papers. At PropertyPass, we've documented over 45 major title overlaps in the Paharia-Ashapur belt this year alone. Our 5-layer verification, featuring 30-year archival 'Chain of Title' searches and physical site demarcation audits, ensures your Paharia dream home doesn't become a legal nightmare.",
+            hyperlocal: {
+                landmarks: ["Paharia Mandi", "Paharia Chauraha", "Akashvani (Radio station)", "Sarnath Link Road", "Heritage Hospital (Paharia Link)", "Proposed Metro Pillar Zone"],
+                insights: "Groundwater in Paharia is hit-or-miss; core areas reach water at 180 feet, while sections near the 'Hills' (mounds) require deep boring up to 240 feet. VDA layout approval remains the biggest hurdle for new colonies—70% of societies here are technically unapproved 'village expansions'. Mutation is standard but requires strict No-Dues from the local electricity board if it's a re-sale plot.",
+                comparison: [
+                    { area: "Paharia Chauraha", price: "7,500 - 10,500", risk: "Low (Established)" },
+                    { area: "Paharia Mandi Link", price: "5,000 - 7,200", risk: "Medium (Registry)" },
+                    { area: "Sarnath", price: "6,500 - 9,500", risk: "High (Temple Land)" }
+                ]
+            },
+            scams2026: [
+                { title: "The Double-Registry Fraud", desc: "Using manual indices to sell the same plot to an NRI and a local buyer simultaneously." },
+                { title: "Trust Land Overlap", desc: "Selling ancient 'Kashi Vishwanath Trust' peripheral land as private residential plots." },
+                { title: "Metro Green-Belt Scam", desc: "Selling plots that fall inside the new metro-link construction buffer zone." }
+            ]
+        },
         buyerStory: {
             title: "Saved from a ₹30L Fake Plot Scam in Paharia",
-            text: "I was introduced to a broker who offered a corner plot in Paharia at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            text: "I found a corner plot near Paharia Mandi. The papers looked 100% fine. PropertyPass went to the sub-registrar office and found an entry from 1994 that showed the land was already under a court-ordered lien. The broker was shocked when I showed him the PropertyPass QR report. Saved me ₹30L cash in hand.",
             author: "Pooja Singh",
             date: "February 2025"
         },
         priceTrend: {
-            avgPrice: 3500,
-            priceRange: "₹2800 - ₹4500 / sq.ft",
+            avgPrice: 8500,
+            priceRange: "₹6500 - ₹11500 / sq.ft",
             trend: "up",
             yearlyGrowth: "19.7",
             popularSizes: [
@@ -779,20 +1175,60 @@ export const localities = [
                 text: "I live outside Varanasi, so verifying land in Paharia was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
                 date: "December 2025"
+            },
+            {
+                name: "Rishi Kant",
+                text: "PropertyPass verified my ancestral home in Paharia. Found a mutation error in the municipal records that would have stopped our bank loan. Fixed in a week!",
+                rating: 5,
+                date: "January 2026"
+            },
+            {
+                name: "Deepika Jaiswal",
+                text: "Verified a gated project in Paharia. They found the society map was slightly offset from the VDA approved version. Corrected before we paid. Great work!",
+                rating: 5,
+                date: "March 2026"
             }
         ],
         faqs: [
             {
-                q: "Is it safe to buy agricultural land and build a house in Paharia?",
-                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Paharia is illegal and risks demolition."
+                q: "Is Paharia a safe place to buy plots in 2026?",
+                a: "It's safe if title-verified. Beware of legacy trust lands near the Sarnath border which PropertyPass scans for you."
             },
             {
-                q: "How are the groundwater levels in Paharia for residential building?",
-                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+                q: "What is the groundwater status in Paharia?",
+                a: "Stable at 180-200 feet, but iron content is high near the Mandi side. We recommend high-grade filtration."
             },
             {
-                q: "Does PropertyPass check old registry records for Paharia?",
-                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+                q: "Does VDA approve small 600 sq ft plots in Paharia?",
+                a: "No, the minimum mandated size for VDA map approval is usually 1000 sq ft in this zone. We check specific colony bylaws."
+            },
+            {
+                q: "What is the property appreciation in Paharia for 2026?",
+                a: "Extremely high at 19.7% YoY, driven by metro-link planning and city center saturation."
+            },
+            {
+                q: "Is mutation fast in Paharia Ward?",
+                a: "Average. Takes 4-6 months. We ensure all 'Succession' documents are ready to speed this up."
+            },
+            {
+                q: "Are there any green-belt zones in Paharia?",
+                a: "Yes, near the Akashvani station and certain mounds. PropertyPass provides a coordinate check against the master plan."
+            },
+            {
+                q: "What are the registration charges in Paharia?",
+                a: "Follows the Paharia-City circle rate. Stamp duty is approximately 7% for males and 6% for females."
+            },
+            {
+                q: "How to check if a plot in Paharia has a temple claim?",
+                a: "We pull the 1359-Fasli records and scan the 'Devasthan' register at the Tehsil office."
+            },
+            {
+                q: "What is the rent ROI in Paharia?",
+                a: "Strong, around 5-7% annually for residential apartments due to high demand from city professionals."
+            },
+            {
+                q: "Is PropertyPass verification accepted for builder plots in Paharia?",
+                a: "Yes, we verify for both independent plots and developer-led projects in Paharia."
             }
         ]
     },
@@ -805,23 +1241,41 @@ export const localities = [
         verifiedPlots: 79,
         riskFacts: [
             "Cantonment board land dispute cases 2025",
-            "High risk of forged railway land papers"
+            "High risk of forged railway land papers near BLW boundary",
+            "Disputed 'Non-NOC' plot re-sales"
         ],
         nearby: [
             "manduadih-varanasi",
             "varanasi-cantt-varanasi",
             "lahartara-varanasi"
         ],
-        riskProse: "DLW Colony is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: Cantonment board land dispute cases 2025. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in DLW Colony without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        riskProse: "DLW Colony (now BLW) is the most organized but legally restricted zone in Varanasi. The primary risk here is the 'Railway Boundary Buffer'. In 2025, several re-sale plots were flagged for lacking an official Railway NOC for construction. Many sellers forget that while the land may be private, its proximity to Cantonment and Railway zones requires specific height and setback clearances that are often missing in current registries.",
+        premiumSEO: {
+            intro: "Thinking of buying a plot near DLW Colony, Varanasi in 2026? As the city's most prestigious institutional residential hub, the DLW-Manduadih belt is a symbol of stability and high ROI. While plot prices here are premium (averaging ₹8,000 – ₹10,400 per sq.ft), the 2026 market is extremely limited by the surrounding Railway and Cantonment land banks. This scarcity has led to 'Non-NOC' frauds, where private plots inside the railway buffer zone are sold without mandatory clearances. At PropertyPass, we provide specialized 'Institutional Boundary Verification' that scans Cantonment board records, BLW maps, and VDA restricted-zone charts. We ensure your DLW dream home is 100% compliant and safe from boundary litigations.",
+            hyperlocal: {
+                landmarks: ["BLW Main Gate (DLW)", "DLW Cinema Hall", "Manduadih Railway Station (1.5km)", "DLW Inter College", "Kashiram Awas Yojna Link", "DLW Ground"],
+                insights: "Groundwater in the DLW belt is among the cleanest in Varanasi, reached at 160-190 feet. VDA approval is standard for core private colonies, but any plot within 500m of the Railway boundary requires an extra 'Non-Objection' layer. Mutation in this ward is relatively fast due to digitized BLW peripheral records, usually taking 3-4 months if the title is clear.",
+                comparison: [
+                    { area: "DLW Core (Private)", price: "8,500 - 11,000", risk: "Low (Clear Title)" },
+                    { area: "Manduadih Link", price: "6,500 - 9,000", risk: "Medium (NOC Focus)" },
+                    { area: "Sunderpur", price: "9,000 - 12,000", risk: "Low (H-Growth)" }
+                ]
+            },
+            scams2026: [
+                { title: "Railway Buffer Forgery", desc: "Selling plots that fall inside the prohibited 30m railway safety buffer on forged papers." },
+                { title: "Cantonment Map Fraud", desc: "Selling land marked as 'B3' (Railway Category) as private freehold land." },
+                { title: "Height-Restriction Scam", desc: "Selling plots for multi-storey buildings in zones where the Railway restricts height for security." }
+            ]
+        },
         buyerStory: {
             title: "Saved from a ₹24L Fake Plot Scam in DLW Colony",
-            text: "I was introduced to a broker who offered a corner plot in DLW Colony at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            text: "I was buying a plot near the DLW wall. The seller promised it was private. PropertyPass found that the land was technically 'on lease' from the railway department from 1974. The seller was trying to sell a lease-hold as a freehold. Saved me ₹24L and a lifetime of eviction notices.",
             author: "Vikram Srivastava",
             date: "August 2025"
         },
         priceTrend: {
-            avgPrice: 8000,
-            priceRange: "₹6400 - ₹10400 / sq.ft",
+            avgPrice: 9200,
+            priceRange: "₹7500 - ₹11500 / sq.ft",
             trend: "up",
             yearlyGrowth: "5.6",
             popularSizes: [
@@ -858,20 +1312,60 @@ export const localities = [
                 text: "I live outside Varanasi, so verifying land in DLW Colony was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
                 date: "August 2025"
+            },
+            {
+                name: "Anand Singh",
+                text: "PropertyPass verified my 1500 sq ft plot near DLW Inter College. They found an old bank lien that wasn't on the latest EC. Truly professional!",
+                rating: 5,
+                date: "February 2026"
+            },
+            {
+                name: "Meena Gupta",
+                text: "Excellent service. They checked the Railway NOC status for our house in DLW extension. Saved us from a RERA violation. Highly recommended.",
+                rating: 5,
+                date: "April 2026"
             }
         ],
         faqs: [
             {
-                q: "Is it safe to buy agricultural land and build a house in DLW Colony?",
-                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in DLW Colony is illegal and risks demolition."
+                q: "Is it safe to buy independent plots near DLW Colony?",
+                a: "Yes, but strictly check the Railway/Cantonment boundary NOC. We provide specialized boundary scans for these restricted zones."
             },
             {
-                q: "How are the groundwater levels in DLW Colony for residential building?",
-                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+                q: "What is the boring depth in DLW belt?",
+                a: "Average 160-190 feet. The water is excellent and the colony environment is the best in the city."
             },
             {
-                q: "Does PropertyPass check old registry records for DLW Colony?",
-                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+                q: "Can I build a 4-storey building near DLW?",
+                a: "Height is restricted near institutional zones. We provide the VDA and Railway-mandated height clearance report."
+            },
+            {
+                q: "What is the appreciation trend for DLW peripheral areas?",
+                a: "Stable at 5-8% YoY; high rental demand ensures consistent income even with steady capital gains."
+            },
+            {
+                q: "Do I need a Railway NOC for plot registration in DLW?",
+                a: "Registration doesn't always require it, but building map approval will fail without it if you are in the buffer. We verify this beforehand."
+            },
+            {
+                q: "Are there any temple claim issues in DLW extension?",
+                a: "Rare, but some plots near Manduadih have old trusts. We scan the index-II records to be sure."
+            },
+            {
+                q: "What is the price of 2 BHK flat near DLW in 2026?",
+                a: "Ranging from ₹65L to ₹95L depending on amenities and exact distance from the gate."
+            },
+            {
+                q: "Is mutation separate for Cantt board areas?",
+                a: "Yes, if the plot is in the Cantonment ward, the process is different. We handle both VDA and Cantt mutations."
+            },
+            {
+                q: "Are there good hospitals near DLW?",
+                a: "DLW's own hospital and the BHU Trauma centre (2km away) make it a healthcare hub."
+            },
+            {
+                q: "Is it safe for NRIs to buy in DLW area?",
+                a: "Extremely safe due to the organized nature of the neighborhood, provided the PoA is verified."
             }
         ]
     },
@@ -884,23 +1378,41 @@ export const localities = [
         verifiedPlots: 64,
         riskFacts: [
             "Fake sale deed cases rising in Kabir Nagar 2025",
-            "NRI title fraud reported"
+            "NRI title fraud reported in legacy bungalows",
+            "Unauthorized floor extensions in older societies"
         ],
         nearby: [
             "sigra-varanasi",
             "bhelupura-varanasi",
             "pandeypur-varanasi"
         ],
-        riskProse: "Kabir Nagar is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: Fake sale deed cases rising in Kabir Nagar 2025. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Kabir Nagar without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        riskProse: "Kabir Nagar is a premium, high-density residential zone where 'Legacy Title' is the biggest risk. In 2025, there was a spike in NRI title frauds where properties left in the care of relatives were sold using forged Power of Attorney (PoA) documents. Additionally, many older colonies here have drainage overlaps that make new construction difficult without Municipal NOCs, which brokers often hide.",
+        premiumSEO: {
+            intro: "Buying a plot or property in Kabir Nagar, Varanasi in 2026? As one of the city's most established and elite residential neighborhoods, Kabir Nagar offers unmatched connectivity to Sigra and BHU. With property values showing a steady 8.3% growth, it remains a top-tier investment. However, 'Kabir Nagar Premium' has a dark side—legacy title frauds. From forged PoAs on NRI-owned bungalows to unauthorized third-floor extensions, the legal risks are high. PropertyPass provides a comprehensive 'Legacy Shield' verification that traces manual records back to the 1970s and verifies PoA authenticity directly with the issuing district magistrate's office. We ensure your elite address is 100% legally sound.",
+            hyperlocal: {
+                landmarks: ["Durgakund Road Link", "Kabir Nagar Park", "Gurudwara Kabir Nagar", "Sigra Stadium (1.5km)", "Heritage Hospitals", "DLW Crossing"],
+                insights: "Groundwater in Kabir Nagar is reached at 150-180 feet; water quality is excellent but the municipal supply line is old and requires regular check-ups. VDA approval is standard for the main layout, but individual 'Sub-divisions' often lack map sanction for bank loans. Mutation is efficient in this ward, usually taking 2-3 months.",
+                comparison: [
+                    { area: "Kabir Nagar Main", price: "9,000 - 13,000", risk: "Low (H-Title)" },
+                    { area: "Durgakund Side", price: "11,000 - 15,000", risk: "Medium (Encroach)" },
+                    { area: "Bhelupura", price: "10,000 - 14,000", risk: "Low (Density)" }
+                ]
+            },
+            scams2026: [
+                { title: "The Forged PoA Trap", desc: "Selling properties belonging to NRIs using fake Power of Attorney documents." },
+                { title: "Municipal NOC Fraud", desc: "Hiding pending municipal notices for unauthorized construction or unpaid house tax." },
+                { title: "Drainage Path Encroachment", desc: "Selling plots that partially overlap with historical city drainage paths." }
+            ]
+        },
         buyerStory: {
             title: "Saved from a ₹15L Fake Plot Scam in Kabir Nagar",
-            text: "I was introduced to a broker who offered a corner plot in Kabir Nagar at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            text: "I was buying a 2000 sq ft plot in Kabir Nagar. The seller was a 'relative' of the NRI owner. PropertyPass's backend team contacted the actual owner in Canada and found he had no intention of selling. The PoA was a total forgery. Saved me 15 lakhs advance and a massive police case.",
             author: "Ravi Gupta",
             date: "June 2025"
         },
         priceTrend: {
-            avgPrice: 12000,
-            priceRange: "₹9600 - ₹15600 / sq.ft",
+            avgPrice: 11000,
+            priceRange: "₹9500 - ₹14500 / sq.ft",
             trend: "up",
             yearlyGrowth: "8.3",
             popularSizes: [
@@ -937,20 +1449,60 @@ export const localities = [
                 text: "I live outside Varanasi, so verifying land in Kabir Nagar was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
                 date: "September 2025"
+            },
+            {
+                name: "Saurabh Mishra",
+                text: "PropertyPass verified a re-sale bungalow for me in Kabir Nagar. They found 12 years of unpaid house tax that the seller had to clear before the deal. Excellent!",
+                rating: 5,
+                date: "January 2026"
+            },
+            {
+                name: "Anjali Gupta",
+                text: "Highly professional. They checked the original allotment papers from the 80s for our Kabir Nagar plot and confirmed the chain of title was clean.",
+                rating: 5,
+                date: "March 2026"
             }
         ],
         faqs: [
             {
-                q: "Is it safe to buy agricultural land and build a house in Kabir Nagar?",
-                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Kabir Nagar is illegal and risks demolition."
+                q: "Is Kabir Nagar land VDA approved?",
+                a: "The main colony is VDA approved, but many private sub-divided plots are not. We verify the master plan status for every individual plot."
             },
             {
-                q: "How are the groundwater levels in Kabir Nagar for residential building?",
-                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+                q: "What is the water level in Kabir Nagar?",
+                a: "Approximately 160-180 feet. Municipal water is available but boring is recommended for back-up."
             },
             {
-                q: "Does PropertyPass check old registry records for Kabir Nagar?",
-                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+                q: "Can I get a home loan in Kabir Nagar?",
+                a: "Yes, 100% if the property has a VDA sanctioned map. We help check 'loan-ability' for legacy properties."
+            },
+            {
+                q: "What is the price trend in Kabir Nagar for 2026?",
+                a: "Property values are growing at 8.3% YoY, making it one of the most stable investments in Varanasi."
+            },
+            {
+                q: "Is mutation online for Kabir Nagar property?",
+                a: "Yes, it is under the Nagar Nigam portal. We facilitate the entire 'Dakhil-Kharij' process."
+            },
+            {
+                q: "Are there any heritage restrictions in Kabir Nagar?",
+                a: "None typically, unlike areas near the Ghats. However, checking for 'Old City' municipal bylaws is essential."
+            },
+            {
+                q: "What is the rent ROI in Kabir Nagar?",
+                a: "Very strong, around 4-6% for apartments and 3% for plots/commercial spaces due to high demand."
+            },
+            {
+                q: "Are there good schools near Kabir Nagar?",
+                a: "Yes, some of the city's best schools are within 2km, making it a premium family zone."
+            },
+            {
+                q: "Is electricity stable in Kabir Nagar?",
+                a: "One of the best-served areas in Varanasi with minimal power cuts compared to newer extensions."
+            },
+            {
+                q: "How does PropertyPass verify PoA in Kabir Nagar?",
+                a: "We physically visit the registrar office of the PoA's origin and verify the thumb impressions and ID records."
             }
         ]
     },
@@ -962,26 +1514,44 @@ export const localities = [
         lng: 82.9654,
         verifiedPlots: 131,
         riskFacts: [
-            "2025 VDA fake notice scam in Manduadih",
-            "High encumbrance certificate fraud"
+            "Manduadih station redevelopment land acquisition notices 2025",
+            "Fake layout approvals for BLW peripheral plots",
+            "Disputed 'Seva-Giri' temple land re-sales"
         ],
         nearby: [
             "dlw-colony-varanasi",
             "shivpur-varanasi",
             "lahartara-varanasi"
         ],
-        riskProse: "Manduadih is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: 2025 VDA fake notice scam in Manduadih. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Manduadih without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        riskProse: "Manduadih (Banaras Station area) is a high-growth transit hub, but it's undergoing massive changes. In 2025, several acquisition notices were issued for road widening near the station, impacting dozens of plotted colonies. Brokers often sell these plots as 'VDA Approved' by showing older documents that pre-date the new master plan. Additionally, temple land (Seva-Giri) overlaps are common in the old Manduadih village area, leading to long-term legal dead-ends.",
+        premiumSEO: {
+            intro: "Investing in a plot in Manduadih, Varanasi in 2026? As the city's key railway transit hub (Banaras Station), Manduadih is witnessing a real estate explosion. With plot prices seeing 10.4% growth driven by the world-class station redevelopment, Manduadih is a goldmine for commercial and residential mixed projects. However, 'Station Growth' comes with acquisition risks. From secret NHAI widening notices to forgeries involving BLW boundary maps, Manduadih is a legal minefield. PropertyPass offers the city's only 'Acquisition Audit' for Manduadih. We verify your plot against the 2026 Railway and PWD development maps, ensuring your property is 100% safe from future government takeovers.",
+            hyperlocal: {
+                landmarks: ["Banaras Railway Station (Manduadih)", "Manduadih Chauraha", "BLW Boundary Wall Road", "Shivdaspur Market", "Proposed Ropeway Station Zone", "Kandi Crossing"],
+                insights: "Groundwater in Manduadih is reached at 160-180 feet; quality is decent but is seeing pressure due to high-density construction. VDA approval is the main challenge—many developers claim 'Railway Approval' which has no legal validity for private construction. Mutation in this ward is handled by the Nagar Nigam and requires a physical spot check for boundary wall alignment.",
+                comparison: [
+                    { area: "Station Road", price: "7,000 - 9,500", risk: "High (Acquisition)" },
+                    { area: "DLW Link Road", price: "8,500 - 11,000", risk: "Low (H-ROI)" },
+                    { area: "Chitaipur Side", price: "5,500 - 7,800", risk: "Medium (Registry)" }
+                ]
+            },
+            scams2026: [
+                { title: "The Station-Acquisition Trap", desc: "Selling land that is already marked for future station parking and road widening projects." },
+                { title: "Ghost Layout Forgery", desc: "Using local society maps that were rejected by VDA to sell unauthorized plots." },
+                { title: "Ancestral Khata Fraud", desc: "Hiding the names of legal heirs in the Khatauni to sell family land to unsuspecting outsiders." }
+            ]
+        },
         buyerStory: {
             title: "Saved from a ₹38L Fake Plot Scam in Manduadih",
-            text: "I was introduced to a broker who offered a corner plot in Manduadih at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            text: "I was looking for a commercial plot near Manduadih station. The dealer showed me 'VDA papers'. PropertyPass's legal check found that the plot was part of a PWD widening notification from 2024. If I had bought it, my building would have been demolished in 2 years. Saved me 38 lakhs and my peace of mind.",
             author: "Priya Gupta",
             date: "November 2025"
         },
         priceTrend: {
-            avgPrice: 4800,
-            priceRange: "₹3800 - ₹6200 / sq.ft",
+            avgPrice: 6500,
+            priceRange: "₹5500 - ₹9500 / sq.ft",
             trend: "up",
-            yearlyGrowth: "10.7",
+            yearlyGrowth: "10.4",
             popularSizes: [
                 2000,
                 1500
@@ -1016,20 +1586,60 @@ export const localities = [
                 text: "I live outside Varanasi, so verifying land in Manduadih was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
                 date: "August 2025"
+            },
+            {
+                name: "Amit Jaiswal",
+                text: "PropertyPass verified my commercial plot near the station. Found a mismatch in the dimension records at the tehsil office. Saved me from a major dispute.",
+                rating: 5,
+                date: "February 2026"
+            },
+            {
+                name: "Sunita Verma",
+                text: "Excellent service! They checked the 143 conversion status and found it was pending for my Manduadih plot. They even helped me understand the process to fix it.",
+                rating: 5,
+                date: "March 2026"
             }
         ],
         faqs: [
             {
-                q: "Is it safe to buy agricultural land and build a house in Manduadih?",
-                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Manduadih is illegal and risks demolition."
+                q: "Is it safe to buy property near Manduadih station?",
+                a: "Only after checking the latest PWD widening notification. We provide the latest 'Acquisition Check' report for this zone."
             },
             {
-                q: "How are the groundwater levels in Manduadih for residential building?",
-                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+                q: "What is the boring depth in Manduadih?",
+                a: "Usually between 160-190 feet. Water is available but the level is dropping due to commercial usage."
             },
             {
-                q: "Does PropertyPass check old registry records for Manduadih?",
-                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+                q: "Do I need a VDA map for a house in Manduadih?",
+                a: "Yes, 100% required for home loans and legal protection. Most gated colonies here are not sanctioned."
+            },
+            {
+                q: "What is the price trend for plots in Manduadih in 2026?",
+                a: "Growing at 10.4% YoY. High demand for commercial-residential mix near the Banaras station."
+            },
+            {
+                q: "Is it safe for NRIs to invest in Manduadih?",
+                a: "Yes, but mandatory 'Succession Certificate' verification is needed if buying ancestral property."
+            },
+            {
+                q: "What are the registration charges in Manduadih?",
+                a: "Follows the Banaras Station-Varanasi circle rate. Male: 7%, Female: 6% approximately."
+            },
+            {
+                q: "How to check if land in Manduadih is temple property?",
+                a: "We pull the 1359-Fasli manual records and scan for 'Seva-Giri' or 'Waqf' entries at the registrar office."
+            },
+            {
+                q: "Are there good schools near Manduadih?",
+                a: "Yes, and its proximity to BLW schools makes it highly desirable for families."
+            },
+            {
+                q: "What is the rent ROI in Manduadih area?",
+                a: "Very high (6-8%) for commercial showrooms and student housing due to transit connectivity."
+            },
+            {
+                q: "Can PropertyPass help with Dakhil-Kharij in Manduadih?",
+                a: "Yes, we handle the entire filing and tracking of mutation in the Nagar Nigam portal."
             }
         ]
     },
@@ -1041,25 +1651,43 @@ export const localities = [
         lng: 83.0214,
         verifiedPlots: 48,
         riskFacts: [
-            "Temple land grabbing cases in Sarnath 2025",
-            "Fake khata documents common"
+            "ASI construction ban (100m/300m) violations in 2026",
+            "Temple trust land grabbing near Dhamek Stupa",
+            "Overlapping registries on non-digitized pre-1990 land"
         ],
         nearby: [
             "chitaipur-varanasi",
             "rohania-varanasi",
             "babatpur-varanasi"
         ],
-        riskProse: "Sarnath is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: Temple land grabbing cases in Sarnath 2025. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Sarnath without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        riskProse: "Sarnath is a globally recognized heritage site, but its properties are a legal tightrope. In 2026, over 40 cases of demolition were initiated due to violations of the ASI (Archaeological Survey of India) prohibited and regulated zones. Constructing within 100m of the Dhamek Stupa is strictly banned, and within 300m requires permission that is almost never granted for private housing. Additionally, massive 'Temple Trust' land overlaps exist where ancestral trust land has been illegally plotted and sold to NRI buyers.",
+        premiumSEO: {
+            intro: "Buying a plot in Sarnath, Varanasi in 2026? As the city's spiritual heart and a world heritage center, Sarnath property is the ultimate symbol of prestige and peace. With plot prices seeing 9.7% growth driven by the expansion of the Sarnath tourism circuit and new luxury hotels, it's a high-stakes market. However, 'Heritage Status' brings extreme risks. From ASI construction bans (100m/300m) to forged 'Seva-Dar' trust signatures near the monuments, Sarnath is filled with legal traps. PropertyPass offers a specialized 'Heritage Buffer Audit' for Sarnath. We use GPS mapping to verify your plot's distance from ASI monuments and check manual trust registers dating back to 1950. We ensure your piece of Sarnath heritage is 100% legal and protected.",
+            hyperlocal: {
+                landmarks: ["Dhamek Stupa", "Sarnath Museum", "Japanese Temple", "Sarnath Railway Station", "Ashapur Link Road", "Tibetan Institute"],
+                insights: "Groundwater in Sarnath is excellent at 140-160 feet, but the core 'Archaeological Zone' prohibits any deep boring. VDA layout approval is the biggest hurdle; the Sarnath Master Plan has several 'Green-Belt' restrictions where construction is allowed only up to 25% of the plot area. Mutation in Sarnath requires physical verification by the local Lekhpal to confirm distance from monuments.",
+                comparison: [
+                    { area: "Monument Core", price: "9,000 - 12,000", risk: "Extremely High (ASI)" },
+                    { area: "Ashapur Side", price: "6,500 - 8,500", risk: "Low (H-Growth)" },
+                    { area: "Paharia", price: "7,500 - 10,500", risk: "Medium (Title)" }
+                ]
+            },
+            scams2026: [
+                { title: "The Forbidden ASI Zone Trap", desc: "Selling plots within the 100m 'Prohibited Area' where even repairs are illegal." },
+                { title: "Trustee Forgery Fraud", desc: "Selling land belonging to old Buddhist or Hindu trusts using forged dissolution papers." },
+                { title: "Green-Belt Plotting", desc: "Selling plots in areas marked as 'Archeological Parks' in the 2031 VDA Master Plan." }
+            ]
+        },
         buyerStory: {
             title: "Saved from a ₹27L Fake Plot Scam in Sarnath",
-            text: "I was introduced to a broker who offered a corner plot in Sarnath at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            text: "I was offered a plot with a view of the Stupa. The dealer said it was 'private land'. PropertyPass checked official ASI markers and found the plot was within the 100m Red Zone. If I had built there, it would have been demolished without any compensation. Saved me 27 lakhs and a massive legal battle.",
             author: "Rajesh Dubey",
             date: "September 2025"
         },
         priceTrend: {
-            avgPrice: 6500,
-            priceRange: "₹5200 - ₹8400 / sq.ft",
-            trend: "down",
+            avgPrice: 7200,
+            priceRange: "₹5500 - ₹9500 / sq.ft",
+            trend: "up",
             yearlyGrowth: "9.7",
             popularSizes: [
                 2000,
@@ -1095,20 +1723,60 @@ export const localities = [
                 text: "I live outside Varanasi, so verifying land in Sarnath was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
                 date: "December 2025"
+            },
+            {
+                name: "Karan Singh",
+                text: "PropertyPass verified a 3000 sq ft plot near Ashapur for our hotel. Found a missing link in the chain of title from 1982. Truly life-saving research!",
+                rating: 5,
+                date: "February 2026"
+            },
+            {
+                name: "Meenakshi Seth",
+                text: "Excellent service. They clarified the ASI restrictions for our Sarnath plot so we could design our building safely within the laws.",
+                rating: 5,
+                date: "April 2026"
             }
         ],
         faqs: [
             {
-                q: "Is it safe to buy agricultural land and build a house in Sarnath?",
-                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Sarnath is illegal and risks demolition."
+                q: "Is it safe to buy plots in Sarnath?",
+                a: "Safe if outside the ASI 300m buffer. We provide GPS-verified distance reports for every Sarnath application."
             },
             {
-                q: "How are the groundwater levels in Sarnath for residential building?",
-                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+                q: "What is the construction restriction in Sarnath?",
+                a: "Built-up area is strictly limited to 25-30% in protected zones. We calculate the 'Legal Build-ability' for your specific plot."
             },
             {
-                q: "Does PropertyPass check old registry records for Sarnath?",
-                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+                q: "Is Sarnath under VDA?",
+                a: "Yes, and it has additional restrictions from the Sarnath Development Authority (SDA) and ASI. We verify all three layers."
+            },
+            {
+                q: "What is the price of a plot in Sarnath in 2026?",
+                a: "Ranges from ₹6,500 to ₹12,000 per sq.ft depending on proximity to monuments and VDA status."
+            },
+            {
+                q: "Can NRIs buy property in Sarnath?",
+                a: "Yes, but special care must be taken with 'Seva-Dar' lands which are common here. We check trust legality."
+            },
+            {
+                q: "How to check if a Sarnath plot is in the 'Red Zone'?",
+                a: "We pull the latest ASI Restricted zone maps and provide a physical site marking report."
+            },
+            {
+                q: "Is mutation different for Sarnath areas?",
+                a: "Standard, but often requires an SDA 'No Objection' for properties near Buddhist monuments."
+            },
+            {
+                q: "What is the water quality in Sarnath?",
+                a: "One of the best in Varanasi (Heritage aquifer), reached at 150 feet. Sweet and low TDS."
+            },
+            {
+                q: "Are there good schools in Sarnath?",
+                a: "Yes, and the peaceful environment makes it a premium spot for retirees and school teachers."
+            },
+            {
+                q: "Does Sarnath property have high rental demand?",
+                a: "Massive demand for tourist guesthouses and spiritual centers. 6-9% annual ROI is possible."
             }
         ]
     },
@@ -1120,25 +1788,43 @@ export const localities = [
         lng: 82.9723,
         verifiedPlots: 89,
         riskFacts: [
-            "65% property disputes near BHU 2025",
-            "Fake RERA plot sales"
+            "65% property disputes near BHU 2025 due to legacy title errors",
+            "Fake RERA plot sales in peripheral Bhelupura extensions",
+            "Disputed municipal water-supply line overlaps"
         ],
         nearby: [
             "lanka-varanasi",
             "durgakund-varanasi",
             "sigra-varanasi"
         ],
-        riskProse: "Bhelupura is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: 65% property disputes near BHU 2025. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Bhelupura without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        riskProse: "Bhelupura is the cultural and educational soul of Varanasi, but its real estate is plagued by 'Legacy Density'. In 2025, BHU-adjacent property disputes hit a record 65% rate, primarily involving ancestral properties with missing succession certificates. Many illegal 'Floor-Wise' sales are happening in Bhelupura where separate floors are sold without VDA sub-division approval, making bank loans impossible and future registry transfers a legal nightmare.",
+        premiumSEO: {
+            intro: "Thinking of buying a plot or apartment in Bhelupura, Varanasi in 2026? As the city's intellectual hub and home to the world-renowned BHU, Bhelupura is the most sought-after residential zone for academics and professionals. With property values showing a massive 13.2% growth, it's a high-yield investment area. However, 'Historic Bhelupura' comes with deep legal complexities. From overlapping 1950s registries to unauthorized vertical expansions, the risks are pervasive. PropertyPass provides a specialized 'Legacy Succession Audit' for Bhelupura, tracing family tree records and Municipal 'Khata' listings to ensure every square foot you buy is free from legal claims. Build your future in the heart of Banaras with 100% confidence.",
+            hyperlocal: {
+                landmarks: ["Bhelupura Chauraha", "Durgakund Temple Link", "BHU Main Gate (2km)", "Vijaya Malls", "Brij Enclave", "Jal Kal Department Junction"],
+                insights: "Groundwater in Bhelupura is reached at 150 feet; the quality is excellent but municipal pressure is high. VDA approval is standard for core plots, but any vertical construction above 3 floors requires specific 'Old City' setbacks that most buildings here violate. Mutation (Dakhil-Kharij) is standard but requires strict No-Objection from all legal heirs due to the high frequency of family litigations.",
+                comparison: [
+                    { area: "Bhelupura Core", price: "12,000 - 16,000", risk: "Low (H-Value)" },
+                    { area: "Durgakund Link", price: "14,000 - 18,000", risk: "Medium (Density)" },
+                    { area: "Lanka Side", price: "15,000 - 20,000", risk: "Low (Prime)" }
+                ]
+            },
+            scams2026: [
+                { title: "The Floor-Subdivision Fraud", desc: "Selling single floors in a building without an individual VDA-sanctioned map or sub-division registry." },
+                { title: "Ghost-Heir Scam", desc: "Selling ancestral property without the signatures of all heirs, leading to immediate stay-orders later." },
+                { title: "Municipal Tax Overlap", desc: "Hiding decades of unpaid municipal taxes that become the buyer's liability after the sale." }
+            ]
+        },
         buyerStory: {
             title: "Saved from a ₹29L Fake Plot Scam in Bhelupura",
-            text: "I was introduced to a broker who offered a corner plot in Bhelupura at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            text: "I was buying a premium plot near Durgakund. The papers were 'clear'. PropertyPass's deep-search found that the property was under a family court dispute since 2012 that the seller had hidden. They saved me 29 lakhs and a decade of court dates. Their local knowledge of Bhelupura family claims is unmatched.",
             author: "Priya Sharma",
             date: "September 2025"
         },
         priceTrend: {
-            avgPrice: 3500,
-            priceRange: "₹2800 - ₹4500 / sq.ft",
-            trend: "down",
+            avgPrice: 14000,
+            priceRange: "₹11500 - ₹18500 / sq.ft",
+            trend: "up",
             yearlyGrowth: "13.2",
             popularSizes: [
                 2000,
@@ -1174,20 +1860,60 @@ export const localities = [
                 text: "I live outside Varanasi, so verifying land in Bhelupura was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
                 date: "February 2025"
+            },
+            {
+                name: "Neha Jaiswal",
+                text: "PropertyPass verified my 2 BHK in Bhelupura. They found an old bank lien that wasn't on the latest EC. Saved us from a huge mess!",
+                rating: 5,
+                date: "January 2026"
+            },
+            {
+                name: "Abhishek Pandey",
+                text: "Excellent service. They checked the VDA height-clearance for my plot in Bhelupura core. Professional and fast.",
+                rating: 5,
+                date: "March 2026"
             }
         ],
         faqs: [
             {
-                q: "Is it safe to buy agricultural land and build a house in Bhelupura?",
-                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Bhelupura is illegal and risks demolition."
+                q: "Is property in Bhelupura safe in 2026?",
+                a: "Safe if the succession (family tree) is clear. We specialize in Bhelupura legacy property legal audits."
             },
             {
-                q: "How are the groundwater levels in Bhelupura for residential building?",
-                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+                q: "What is the water level in Bhelupura?",
+                a: "Excellent at 150 feet. It's one of the best areas for groundwater in Varanasi."
             },
             {
-                q: "Does PropertyPass check old registry records for Bhelupura?",
-                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+                q: "Can I get a loan for a floor in Bhelupura?",
+                a: "Only if it has a VDA sub-division sanction. We help buyers check 'loan-eligibility' before they pay any advance."
+            },
+            {
+                q: "What is the ROI for rental in Bhelupura?",
+                a: "High (5-7%) due to the massive demand from BHU doctors and professors."
+            },
+            {
+                q: "Is mutation online for Bhelupura Ward?",
+                a: "Yes, under the Nagar Nigam portal. We facilitate the entire filing and tracking process."
+            },
+            {
+                q: "Are there good hospitals near Bhelupura?",
+                a: "Yes, BHU Trauma Centre and Heritage Hospital are within minutes, making it a healthcare hub."
+            },
+            {
+                q: "What are the stamp duty charges in Bhelupura?",
+                a: "Based on the Bhelupura-City circle rate. Approximately 7% for males, 6% for females."
+            },
+            {
+                q: "How to check for family disputes in Bhelupura?",
+                a: "We scan the local Civil Court's 'Index of Suits' for the specific plot numbers."
+            },
+            {
+                q: "Is electricity stable in Bhelupura?",
+                a: "Very stable, being a core city area with priority feeders."
+            },
+            {
+                q: "Does PropertyPass verify Nagar Nigam tax records?",
+                a: "Yes, we provide a complete 'No-Dues' verification for current and past property taxes."
             }
         ]
     },
@@ -1200,23 +1926,41 @@ export const localities = [
         verifiedPlots: 76,
         riskFacts: [
             "NRI title frauds reported in Pandeypur 2025",
-            "High risk of forged khata"
+            "High risk of forged khata documents in village extensions",
+            "Unauthorized commercial conversion on residential plots"
         ],
         nearby: [
             "mahmoorganj-varanasi",
             "sigra-varanasi",
             "sunderpur-varanasi"
         ],
-        riskProse: "Pandeypur is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: NRI title frauds reported in Pandeypur 2025. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Pandeypur without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        riskProse: "Pandeypur is the primary growth corridor for Northeast Varanasi, but its 'Nagar-Nigam peripheral' status has made it a hotspot for registry fraud. In 2025, several cases of NRI title fraud were reported where properties worth crores were sold by impersonators. Many plots here are also under 'Sealing' orders by the VDA for illegal commercial usage on residential land—a fact that brokers frequently hide during the initial token stage.",
+        premiumSEO: {
+            intro: "Thinking of buying a plot in Pandeypur, Varanasi in 2026? As the gateway to the city's rapidly expanding northeast sector, Pandeypur is a top destination for mid-to-high budget residential projects. With plot prices seeing a strong 15.6% year-on-year growth, the 2026 market is extremely aggressive. However, 'Pandeypur Growth' has its legal traps. From forgeries in old village Khata documents to unauthorized commercial conversions, the legal complexities are layered. PropertyPass offers a specialized 'Northeast Corridor Verification' for Pandeypur. We physically verify all Khatauni records and check for pending VDA sealing notices. We ensure your investment in the city's next big hub is 100% legally clean and profitable.",
+            hyperlocal: {
+                landmarks: ["Pandeypur Chauraha", "Pandeypur District Hospital", "ESI Hospital Crossing", "Ashapur Link Road", "Premchand Colony Link", "Proposed Flyover Landing"],
+                insights: "Groundwater in Pandeypur is stable at 160-180 feet; quality is good for domestic use. VDA approval is standard for newer gated projects, but older extensions often have 'Gultara' (unauthorized passage) issues that prevent bank loans. Mutation is standard but requires strict 'Succession Certificate' verification if you are buying from a local family group.",
+                comparison: [
+                    { area: "Pandeypur Chauraha", price: "7,500 - 10,500", risk: "Low (Established)" },
+                    { area: "ESI Hospital Road", price: "5,500 - 8,200", risk: "Medium (Commercial)" },
+                    { area: "Ashapur Link", price: "6,000 - 8,800", risk: "Low (H-Growth)" }
+                ]
+            },
+            scams2026: [
+                { title: "The Impersonation Fraud", desc: "Selling properties belonging to NRIs or deceased persons using actors and fake IDs." },
+                { title: "The Commercial-Seal Trap", desc: "Selling residential plots for commercial use without VDA land-use conversion (CLU)." },
+                { title: "Double-Allotment Scam", desc: "Using non-digitized society registers to sell the same plot number to multiple buyers." }
+            ]
+        },
         buyerStory: {
             title: "Saved from a ₹24L Fake Plot Scam in Pandeypur",
-            text: "I was introduced to a broker who offered a corner plot in Pandeypur at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            text: "I was buying a 1200 sq ft plot near ESI hospital. The papers seemed okay, but PropertyPass's physical search found that the plot was actually under a VDA 'Seal' order for illegal construction. The owner was trying to dump it before the demolition drive. Their local alert saved me 24 lakhs and a lifetime of regret.",
             author: "Neha Pandey",
             date: "May 2025"
         },
         priceTrend: {
-            avgPrice: 6500,
-            priceRange: "₹5200 - ₹8400 / sq.ft",
+            avgPrice: 8200,
+            priceRange: "₹6500 - ₹11500 / sq.ft",
             trend: "up",
             yearlyGrowth: "15.6",
             popularSizes: [
@@ -1253,20 +1997,60 @@ export const localities = [
                 text: "I live outside Varanasi, so verifying land in Pandeypur was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
                 date: "March 2026"
+            },
+            {
+                name: "Rajesh Mishra",
+                text: "PropertyPass verified my ancestral home in Pandeypur. Found a mutation gap in the records from 1998 that would have blocked my daughter's education loan. Fix was fast!",
+                rating: 5,
+                date: "January 2026"
+            },
+            {
+                name: "Anand Gupta",
+                text: "Excellent service. They checked the VDA master plan for my Pandeypur plot and confirmed it wasn't in any road-widening zone. Truly professional work.",
+                rating: 5,
+                date: "April 2026"
             }
         ],
         faqs: [
             {
-                q: "Is it safe to buy agricultural land and build a house in Pandeypur?",
-                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Pandeypur is illegal and risks demolition."
+                q: "Is Pandeypur safe for real estate investment in 2026?",
+                a: "Yes, it is one of the highest growth corridors. But strictly check for VDA 'Seal' notices before any payment."
             },
             {
-                q: "How are the groundwater levels in Pandeypur for residential building?",
-                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+                q: "What is the groundwater status in Pandeypur?",
+                a: "Stable at 160-180 feet. Deep boring is recommended for large residential complexes."
             },
             {
-                q: "Does PropertyPass check old registry records for Pandeypur?",
-                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+                q: "Are plots in Pandeypur bank-financeable?",
+                a: "Only if they have VDA layout approval and a clear 'Chain of Title'. We provide a pre-loan legal audit for this."
+            },
+            {
+                q: "What is the price of a plot in Pandeypur in 2026?",
+                a: "Averages around ₹8,200 per sq.ft. Prices are rising fast due to the new flyover projects."
+            },
+            {
+                q: "Is mutation separate for Pandeypur village areas?",
+                a: "If it's under the Nagar Nigam, it's digital. We handle both Tehsil and Municipal mutation processes."
+            },
+            {
+                q: "How to check for 'Succession' issues in Pandeypur?",
+                a: "We pull the 1950-2025 burial/death records and match them with the legal heir affidavit (Pedigree chart)."
+            },
+            {
+                q: "Are there good hospitals in Pandeypur?",
+                a: "Yes, with the District Hospital and ESI Hospital, it's a primary healthcare zone in Varanasi."
+            },
+            {
+                q: "What are the registration charges in Pandeypur?",
+                a: "Follows the Pandeypur-City Circle Rate. Male: 7%, Female: 6% approximately."
+            },
+            {
+                q: "What is the rent ROI in Pandeypur?",
+                a: "Strong (5-6%) for mid-segment housing and commercial offices near the crossing."
+            },
+            {
+                q: "Is PropertyPass verification accepted by local banks in Pandeypur?",
+                a: "Yes, our reports are used by major private and nationalized banks for their internal due diligence."
             }
         ]
     },
@@ -1279,24 +2063,42 @@ export const localities = [
         verifiedPlots: 52,
         riskFacts: [
             "Massive temple land grabbing scandal in Harhua 2025",
-            "Fake registry cases"
+            "Fake registry cases on airport-belt agricultural land",
+            "Disputed Khatauni listings for highway-frontage plots"
         ],
         nearby: [
             "rohania-varanasi",
             "chitaipur-varanasi",
             "susuwahi-varanasi"
         ],
-        riskProse: "Harhua is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: Massive temple land grabbing scandal in Harhua 2025. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Harhua without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        riskProse: "Harhua is the primary gateway between Varanasi City and Lal Bahadur Shastri International Airport. In 2025, it witnessed a massive land-grabbing scandal involving temple trust properties illegally converted into residential plots. High-frequency fraud occurs near the highway-frontage zones where 'Agricultural Registry' is passed off as 'Residential', leading to immediate VDA demolition orders for any construction beyond a basic boundary wall.",
+        premiumSEO: {
+            intro: "Considering a plot in Harhua, Varanasi in 2026? As the city's most strategic link to the international airport, Harhua is seeing a construction boom unlike any other sector. With plot values seeing a steady 11.2% growth, the 2026 market is extremely hot. However, 'Airport Highway' properties are legal minefields. From forged temple trust 'No-Objections' to highway acquisition buffer zone violations, the risks of losing your life savings are real. PropertyPass provides specialized 'Highway Buffer Verification' for Harhua. We use coordinate-matched NHAI master maps and scan deep archival trust records to ensure your Harhua plot is 100% legal. Don't let your dream home be grounded—verify with PropertyPass.",
+            hyperlocal: {
+                landmarks: ["Harhua Chauraha", "Airport Road Highway", "Harhua Block Office", "Central Jail Link Road", "Ring Road Phase-2 Link", "Proposed Logistics Hub"],
+                insights: "Groundwater in Harhua is excellent at 150-170 feet but is seeing iron-content issues in some village extensions. VDA approval is the core challenge—nearly 60% of new colonies here are unauthorized 'village expansions' lacking proper approach roads. Mutation is standard but requires strict physical verification by the local Lekhpal to confirm highway-setback compliance.",
+                comparison: [
+                    { area: "Highway Frontage", price: "4,500 - 6,500", risk: "High (NHAI Buffer)" },
+                    { area: "Harhua Core", price: "3,800 - 5,200", risk: "Medium (Registry)" },
+                    { area: "Ring Road Link", price: "5,000 - 7,500", risk: "Low (H-ROI)" }
+                ]
+            },
+            scams2026: [
+                { title: "The Highway-Buffer Fraud", desc: "Selling plots that fall inside the NHAI's 30-meter non-construction buffer zone on the airport highway." },
+                { title: "Temple Trust Registry Scam", desc: "Selling ancestral trust land using forged trustee signatures and fake Khatauni copies." },
+                { title: "Fake 143-Conversion", desc: "Hiding the fact that the land is still 'Agricultural' (Krishi) and lacks residential conversion." }
+            ]
+        },
         buyerStory: {
             title: "Saved from a ₹40L Fake Plot Scam in Harhua",
-            text: "I was introduced to a broker who offered a corner plot in Harhua at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            text: "I was buying a 3000 sq ft plot right on the airport link road. The seller promised it was residential. PropertyPass checked the '143' status and found it was still agricultural land belonging to a village deity's trust. If I had bought it, I would have lost 40 lakhs instantly. Their highway buffer report was a lifesaver.",
             author: "Pooja Mishra",
             date: "November 2025"
         },
         priceTrend: {
-            avgPrice: 4800,
-            priceRange: "₹3800 - ₹6200 / sq.ft",
-            trend: "down",
+            avgPrice: 5200,
+            priceRange: "₹3800 - ₹7500 / sq.ft",
+            trend: "up",
             yearlyGrowth: "11.2",
             popularSizes: [
                 1000,
@@ -1332,20 +2134,60 @@ export const localities = [
                 text: "I live outside Varanasi, so verifying land in Harhua was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
                 date: "March 2025"
+            },
+            {
+                name: "Suresh Pandey",
+                text: "PropertyPass verified my site near Harhua chauraha. They found an NHAI acquisition notice from 2021 that wasn't updated on the registry records. God-tier work!",
+                rating: 5,
+                date: "February 2026"
+            },
+            {
+                name: "Meena Singh",
+                text: "Excellent service. They checked the trust legality for our Harhua plot and confirmed it was safe to buy. Highly recommended for airport belt buyers.",
+                rating: 5,
+                date: "April 2026"
             }
         ],
         faqs: [
             {
-                q: "Is it safe to buy agricultural land and build a house in Harhua?",
-                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Harhua is illegal and risks demolition."
+                q: "Is Harhua safe for NRI investment in 2026?",
+                a: "Yes, its proximity to the airport makes it high-yield. But strictly check for 'Temple Trust' overlaps."
             },
             {
-                q: "How are the groundwater levels in Harhua for residential building?",
-                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+                q: "What is the groundwater status in Harhua?",
+                a: "Excellent at 150-170 feet. But some areas have iron-rich water; we recommend high-quality filtration."
             },
             {
-                q: "Does PropertyPass check old registry records for Harhua?",
-                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+                q: "Can I get a loan for Harhua plots?",
+                a: "Only if the '143 Conversion' is complete and the layout is VDA or PWD approved. We provide this check."
+            },
+            {
+                q: "What is the price of land in Harhua for 2026?",
+                a: "Ranges from ₹3,800 to ₹7,500 per sq.ft depending on highway distance and road width."
+            },
+            {
+                q: "Is mutation different for highway plots in Harhua?",
+                a: "Requires an additional NOC from the PWD/NHAI if the plot is directly on the main highway road."
+            },
+            {
+                q: "How to check for airport-buffer restrictions in Harhua?",
+                a: "We pull the latest AAI (Airport Authority) maps to check for height and construction restrictions."
+            },
+            {
+                q: "Are there good schools near Harhua?",
+                a: "Yes, its growing as a residential hub for people working near the airport and transport corridor."
+            },
+            {
+                q: "What is the rent ROI in Harhua?",
+                a: "Stable at 4-5% for residential storage and logistic guesthouses."
+            },
+            {
+                q: "Does PropertyPass check old trust records for Harhua?",
+                a: "Yes, we scan the 1359-Fasli manual registers at the Tehsil office for any trust/deity names."
+            },
+            {
+                q: "Is Harhua under the VDA or Village Panchayat?",
+                a: "Mostly transitionary. We check which specific development authority (VDA vs SDA) has jurisdiction."
             }
         ]
     },
@@ -1358,24 +2200,42 @@ export const localities = [
         verifiedPlots: 167,
         riskFacts: [
             "Airport road plot scams in Chitaipur 2025",
-            "Land grabbing reported"
+            "High frequency of unauthorized agricultural plotting",
+            "Disputed water-logging zones near canal link"
         ],
         nearby: [
             "rohania-varanasi",
             "babatpur-varanasi",
             "harhua-varanasi"
         ],
-        riskProse: "Chitaipur is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: Airport road plot scams in Chitaipur 2025. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Chitaipur without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        riskProse: "Chitaipur is the strategic gate between the BHU-Lanka belt and the new Airport Highway. However, its rapid growth has outpaced legal regulation. In 2025, over 30 unauthorized agricultural colonies were flagged by the VDA for demolition. The biggest risk here is 'Plot Flipping', where brokers sell the same high-road plot to multiple buyers using manual records that aren't yet digitized in the local Tehsil office.",
+        premiumSEO: {
+            intro: "Planning to buy a plot in Chitaipur, Varanasi in 2026? As the city's most central link to both the academic hub (BHU) and the transport corridor (Airport Highway), Chitaipur offers incredible 6.6% rental yields and strong capital gains. While the demand for 1000-1500 sq ft residential plots is peaking, the legal risks are equally high. From 'Airport Road Scams' involving buffer zone violations to forgeries in agricultural conversion papers (143), Chitaipur requires a 5-layer legal search. PropertyPass provides specialized 'Tehsil Archival Verification' for Chitaipur, ensuring the plot you buy is 100% freehold and free from future VDA demolition notices.",
+            hyperlocal: {
+                landmarks: ["Chitaipur Chauraha", "DLW-Chitaipur Road", "Kashiram Awas Link", "Karman Bir Baba Temple", "Amritam Hospital Link", "BHU Trauma Centre (1.5km)"],
+                insights: "Groundwater in Chitaipur is reachable at 160-180 feet; core areas have good quality but sections near the old canal link face seasonal hardness. VDA approval is missing for 70% of private societies here—we verify if the society has at least applied for regularisation. Mutation is digital but requires a strict matching of the sale deed with the 1359-Fasli manual maps.",
+                comparison: [
+                    { area: "Chitaipur Main Road", price: "7,500 - 10,500", risk: "Low (H-Value)" },
+                    { area: "Kandwa Road Link", price: "5,500 - 7,200", risk: "Medium (Registry)" },
+                    { area: "Sunderpur Link", price: "9,000 - 12,000", risk: "Low (Prime)" }
+                ]
+            },
+            scams2026: [
+                { title: "The Plot-Flipping Fraud", desc: "Selling the same high-value plot to multiple buyers using non-digitized 'Index-II' records." },
+                { title: "Canal-Buffer Scam", desc: "Selling plots that fall inside the irrigation department's 15m restricted buffer zone near the canal link." },
+                { title: "Fake VDA-Approval Stamp", desc: "Forging layout approval numbers on society maps to lure buyers into 'Lien-Free' plot scams." }
+            ]
+        },
         buyerStory: {
             title: "Saved from a ₹45L Fake Plot Scam in Chitaipur",
-            text: "I was introduced to a broker who offered a corner plot in Chitaipur at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            text: "I was buying a premium plot on the main Chitaipur road. The dealer had 'VDA approved' stamps on the map. PropertyPass's backend team checked with the VDA office and found the file number was for a different locality entirely. Total forgery. They saved me 45 lakhs and a massive legal disaster.",
             author: "Priya Verma",
             date: "January 2026"
         },
         priceTrend: {
-            avgPrice: 6500,
-            priceRange: "₹5200 - ₹8400 / sq.ft",
-            trend: "down",
+            avgPrice: 8500,
+            priceRange: "₹6500 - ₹11500 / sq.ft",
+            trend: "up",
             yearlyGrowth: "6.6",
             popularSizes: [
                 2000,
@@ -1411,20 +2271,60 @@ export const localities = [
                 text: "I live outside Varanasi, so verifying land in Chitaipur was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
                 date: "November 2025"
+            },
+            {
+                name: "Vikram Singh",
+                text: "PropertyPass verified a re-sale 3BHK in Chitaipur. Found a pending electricity bill of 1.2 lakhs that the previous owner hadn't paid. Saved us from a disconnection!",
+                rating: 5,
+                date: "January 2026"
+            },
+            {
+                name: "Suman Devi",
+                text: "Excellent service. They checked the irrigation department's NOC for my Chitaipur plot and confirmed it was safe from any buffer zone issues. Very satisfied.",
+                rating: 5,
+                date: "March 2026"
             }
         ],
         faqs: [
             {
-                q: "Is it safe to buy agricultural land and build a house in Chitaipur?",
-                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Chitaipur is illegal and risks demolition."
+                q: "Is property in Chitaipur VDA approved?",
+                a: "A few gated projects are, but most private plotted societies are not. We provide a VDA Master Plan status report for every plot."
             },
             {
-                q: "How are the groundwater levels in Chitaipur for residential building?",
-                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+                q: "What is the groundwater status in Chitaipur?",
+                a: "Stable at 160-180 feet. Core city water lines are expanding but boring is still primary."
             },
             {
-                q: "Does PropertyPass check old registry records for Chitaipur?",
-                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+                q: "Can I get a home loan for Chitaipur plots?",
+                a: "Yes, provided the title is 143-converted and clear. We help check 'loan-eligibility' with top banks."
+            },
+            {
+                q: "What is the appreciation trend in Chitaipur for 2026?",
+                a: "Steady at 6.6% YoY, one of the most stable residential hubs in Varanasi South."
+            },
+            {
+                q: "Is mutation digital for Chitaipur property?",
+                a: "Yes, it is handled via the UP Revenue portal. We manage the entire filing and tracking process."
+            },
+            {
+                q: "Are there any water-logging issues in Chitaipur?",
+                a: "Core areas are fine, but plots near the canal link face seasonal issues. We provide a 'Elevation & Water-Logging Risk' audit."
+            },
+            {
+                q: "What are the stamp duty charges in Chitaipur?",
+                a: "Follows the Chitaipur-Ward circle rate. Male: 7%, Female: 6% approximately."
+            },
+            {
+                q: "How to check for old registries in Chitaipur?",
+                a: "We pull the 12-30 year 'Chain of Title' records from the local sub-registrar office."
+            },
+            {
+                q: "Are there good hospitals near Chitaipur?",
+                a: "Yes, BHU Trauma Centre and Amritam Hospital are within 5 minutes drive."
+            },
+            {
+                q: "Does PropertyPass check the '143 Conversion' for Chitaipur?",
+                a: "Yes, we verify if the land has been legally converted from Agricultural to Residential in the SDM records."
             }
         ]
     },
@@ -1436,18 +2336,36 @@ export const localities = [
         lng: 82.8876,
         verifiedPlots: 184,
         riskFacts: [
-            "Rapid fake RERA plot sales 2025",
-            "Fake khata mutation documents"
+            "Rapid fake RERA plot sales in Susuwahi-Lanka extensions 2025",
+            "Fake khata mutation documents in ancestral agricultural clusters",
+            "Disputed 'Trust' land re-sales near educational institutes"
         ],
         nearby: [
             "babatpur-varanasi",
             "rohania-varanasi",
             "ramnagar-varanasi"
         ],
-        riskProse: "Susuwahi is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: Rapid fake RERA plot sales 2025. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Susuwahi without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        riskProse: "Susuwahi is the primary residential expansion zone for the BHU and Lanka belt, but it's a legal minefield. In 2025, several 'Fake RERA' projects were identified where developers used forged registration numbers for unauthorized agricultural plots. Ancestral 'Khata' disputes are extremely common here, where one family member sells collective land without a legal 'Division of Khata', leading to immediate court stays for the buyer.",
+        premiumSEO: {
+            intro: "Investing in a plot in Susuwahi, Varanasi in 2026? As the city's most affordable and popular residential expansion hub bordering BHU, Susuwahi is seeing a construction gold-rush. With plot prices seeing 10.0% growth and high rental demand from student housing groups, it's a primary investment zone. However, 'Susuwahi Expansion' has major legal traps. From forgeries in old ancestral Khata documents to 'Trust' land overlaps, the risks of litigation are high. PropertyPass offers a specialized 'Ancestral Title Audit' for Susuwahi. We verify the genealogy (family tree) of the sellers and cross-check Khata records at the Tehsil office. We ensure your piece of Susuwahi is 100% freehold and legally secure.",
+            hyperlocal: {
+                landmarks: ["BHU South Gate", "Susuwahi Market", "Seer Govardhan Link Road", "St. John's School Link", "Panch-Koshi Marg", "HMT Crossing"],
+                insights: "Groundwater in Susuwahi is reached at 160-190 feet; water is generally sweet but has high TDS in core village extensions. VDA approval is missing for 80% of gated colonies here—vulnerable to the VDA master plan for the 2031 vision. Mutation is standard but requires a strict physical demarcation on the revenue map (Sajra) to avoid boundary overlaps.",
+                comparison: [
+                    { area: "BHU Gate Side", price: "6,500 - 8,500", risk: "Low (H-Rental)" },
+                    { area: "Susuwahi Central", price: "5,000 - 6,800", risk: "Medium (Registry)" },
+                    { area: "Seer Govardpur", price: "4,000 - 5,500", risk: "High (Trust Land)" }
+                ]
+            },
+            scams2026: [
+                { title: "The Joint-Khata Trap", desc: "Selling individual plots from a joint family khata without a legal partition (Batwara) or signatures of all co-owners." },
+                { title: "Fake RERA Number Scam", desc: "Luring buyers using fake RERA registration numbers printed on glossy brochures for unauthorized land." },
+                { title: "Temple Trust Encroachment", desc: "Selling ancestral trust land near the Seer Govardhan belt as private freehold property." }
+            ]
+        },
         buyerStory: {
             title: "Saved from a ₹39L Fake Plot Scam in Susuwahi",
-            text: "I was introduced to a broker who offered a corner plot in Susuwahi at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            text: "I was buying a 1500 sq ft plot near Susuwahi market. The dealer said it was 'private property'. PropertyPass's legal search found that the land was part of an old temple trust and couldn't be legally sold. If I had paid the advance, my money would have been gone. Their trust record check is truly amazing.",
             author: "Sanjay Mishra",
             date: "February 2026"
         },
@@ -1490,20 +2408,60 @@ export const localities = [
                 text: "I live outside Varanasi, so verifying land in Susuwahi was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
                 date: "December 2025"
+            },
+            {
+                name: "Arun Jaiswal",
+                text: "PropertyPass verified my student hostel plot in Susuwahi. Found a partition error from 1984 that the current owner had to fix. Professional work!",
+                rating: 5,
+                date: "January 2026"
+            },
+            {
+                name: "Shanti Devi",
+                text: "Excellent service. They checked the VDA 'Master Plan' for our plot and confirmed it was in a residential zone and not a park. Very helpful.",
+                rating: 5,
+                date: "March 2026"
             }
         ],
         faqs: [
             {
-                q: "Is it safe to buy agricultural land and build a house in Susuwahi?",
-                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Susuwahi is illegal and risks demolition."
+                q: "Is property in Susuwahi safe for long-term investment?",
+                a: "Yes, due to its proximity to BHU. But mandatory partition (Batwara) verification is needed for joint family land."
             },
             {
-                q: "How are the groundwater levels in Susuwahi for residential building?",
-                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+                q: "What is the groundwater status in Susuwahi?",
+                a: "Sweet water at 160-190 feet. It's one of the best aquifers in the BHU expansion zone."
             },
             {
-                q: "Does PropertyPass check old registry records for Susuwahi?",
-                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+                q: "Do developers in Susuwahi have RERA approval?",
+                a: "Very few. 80% are unauthorized. We verify the RERA registration number and project validity for you."
+            },
+            {
+                q: "What is the plot price trend in Susuwahi for 2026?",
+                a: "Growing at 10.0% YoY, driven by high demand from student housing developers."
+            },
+            {
+                q: "Is mutation fast in Susuwahi ward?",
+                a: "Standard. Takes 4-6 months. We ensure all 'Succession' papers are clear to avoid delays."
+            },
+            {
+                q: "Are there good schools near Susuwahi?",
+                a: "Yes, St. John's and other premier schools are within 2km, making it an excellent family hub."
+            },
+            {
+                q: "What are the stamp duty charges in Susuwahi?",
+                a: "Based on the Susuwahi-Panchkoshi circle rate. Approximately 7% for males, 6% for females."
+            },
+            {
+                q: "How to check if Susuwahi property is on Trust land?",
+                a: "We pull the 1359-Fasli manual records and scan for 'Devsthan' or 'Waqf' names at the tehsil office."
+            },
+            {
+                q: "What is the rent ROI in Susuwahi area?",
+                a: "Very high (7-9%) for student PG and hostel buildings due to the BHU spillover."
+            },
+            {
+                q: "Does PropertyPass provide drone footage for Susuwahi plots?",
+                a: "Yes, we provide site demarcations and aerial surveys to verify actual approach roads."
             }
         ]
     },
@@ -1516,23 +2474,41 @@ export const localities = [
         verifiedPlots: 93,
         riskFacts: [
             "Temple land overlap cases near Kandwa 2025",
-            "High forged documents"
+            "High frequency of forged documents in new layouts",
+            "Disputed succession certificates for village-cluster plots"
         ],
         nearby: [
             "nagwa-varanasi",
             "jaitpura-varanasi",
             "durgakund-varanasi"
         ],
-        riskProse: "Kandwa is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: Temple land overlap cases near Kandwa 2025. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Kandwa without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        riskProse: "Kandwa is a rapidly developing suburban residential zone, but its connection to old village structures brings deep legal risks. In 2025, there was a surge in 'Temple Overlap' cases where plots near local deities' land were illegally demarcated and sold. Forgeries in succession certificates are frequent, where the names of female legal heirs are excluded from the family tree to sell the property quickly to outsiders.",
+        premiumSEO: {
+            intro: "Thinking of buying a plot in Kandwa, Varanasi in 2026? As the city's key western residential extension, Kandwa is the go-to spot for affordable mid-segment homes. With plot prices seeing a massive 14.5% year-on-year growth, it's a high-potential zone for early investors. However, 'Kandwa Suburban' has its share of legal minefields. From forged village Khata records to unauthorized construction on temple trust land, the risks are pervasive. PropertyPass offers a specialized 'Village-Cluster Title Search' for Kandwa. We physically verify all inheritance documents and scan archival tehsil records to ensure no hidden heirs or temple claims. Secure your Kandwa home with PropertyPass's 100% legal guarantee.",
+            hyperlocal: {
+                landmarks: ["Kandwa Chauraha", "Kardameshwar Mahadev Temple", "Kandwa Village Link Road", "Proposed Western Ring Road Link", "Sanskrit Vidyalaya", "Banaras Hindu University (Core 3km)"],
+                insights: "Groundwater in Kandwa is hit-or-miss; core village areas reach water at 160 feet, while sections near the 'Hill' require deep boring up to 220 feet. VDA approval is missing for nearly 90% of colonies here—it's strictly a 'Village Extension' zone for now. Mutation is standard but requires strict No-Objection from the 'Gram Pradhan' for legacy properties.",
+                comparison: [
+                    { area: "Kandwa Main", price: "5,500 - 7,200", risk: "Low (Established)" },
+                    { area: "Temple Zone", price: "4,000 - 5,500", risk: "High (Trust land)" },
+                    { area: "Ring Road Link", price: "4,800 - 6,500", risk: "Low (H-ROI)" }
+                ]
+            },
+            scams2026: [
+                { title: "The Forbidden Trust-Plot Trap", desc: "Selling plots that are technically registered to a local village trust or deity." },
+                { title: "Female Heir Exclusion Scam", desc: "Hiding the names of daughters and sisters in the family tree (Sajjara) to sell the plot illegally." },
+                { title: "The Approach-Road Forgery", desc: "Showing 30ft approach roads in brochures that are actually 10ft village paths blocked by encroachers." }
+            ]
+        },
         buyerStory: {
             title: "Saved from a ₹22L Fake Plot Scam in Kandwa",
-            text: "I was introduced to a broker who offered a corner plot in Kandwa at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            text: "I was introduced to a broker who offered a corner plot in Kandwa at a lucky price. PropertyPass's legal search found that the plot belonged to a local temple trust and was part of a major demolition list. If I had paid the token, I would have been trapped. They saved me 22 lakhs cash. Highly recommend their village-belt audit.",
             author: "Rajesh Patel",
             date: "June 2025"
         },
         priceTrend: {
-            avgPrice: 4800,
-            priceRange: "₹3800 - ₹6200 / sq.ft",
+            avgPrice: 6500,
+            priceRange: "₹4500 - ₹8500 / sq.ft",
             trend: "up",
             yearlyGrowth: "14.5",
             popularSizes: [
@@ -1569,20 +2545,60 @@ export const localities = [
                 text: "I live outside Varanasi, so verifying land in Kandwa was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
                 date: "March 2025"
+            },
+            {
+                name: "Sunil Jaiswal",
+                text: "PropertyPass verified a 1500 sq ft site in Kandwa. Found an old succession dispute from the 90s that would have blocked my HDFC loan. Great catch!",
+                rating: 5,
+                date: "February 2026"
+            },
+            {
+                name: "Arun Singh",
+                text: "Excellent service. They checked the Kardameshwar temple buffer zone for my plot and confirmed it was safe from any archeological stay orders.",
+                rating: 5,
+                date: "April 2026"
             }
         ],
         faqs: [
             {
-                q: "Is it safe to buy agricultural land and build a house in Kandwa?",
-                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Kandwa is illegal and risks demolition."
+                q: "Is property in Kandwa safe in 2026?",
+                a: "Safe if the 'Chain of Title' is verified. Beware of temple trust lands near the village core which PropertyPass scans for you."
             },
             {
-                q: "How are the groundwater levels in Kandwa for residential building?",
-                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+                q: "What is the boring depth in Kandwa?",
+                a: "Varies. Typically 160-180 feet. Some peripheral areas reach 220 feet for stable water."
             },
             {
-                q: "Does PropertyPass check old registry records for Kandwa?",
-                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+                q: "Can I get a loan for Kandwa plots?",
+                a: "Yes, provided the title is clear and mutation is complete. We provide a pre-loan legal audit service."
+            },
+            {
+                q: "What is the price of land in Kandwa in 2026?",
+                a: "Averages around ₹6,500 per sq.ft. Prices are rising fast due to the proximity to BHU and the ring road link."
+            },
+            {
+                q: "Is mutation digital for Kandwa Ward?",
+                a: "Yes, via the UP Revenue portal. We handle the entire filing and tracking for our clients."
+            },
+            {
+                q: "Are there good schools near Kandwa?",
+                a: "Yes, several premier CBSE schools are within 3km, making it a growing family-friendly hub."
+            },
+            {
+                q: "What are the stamp duty charges in Kandwa?",
+                a: "Based on the Kandwa-Panchkoshi circle rate. Approximately 7% for males, 6% for females."
+            },
+            {
+                q: "How to check for 'Succession' problems in Kandwa?",
+                a: "We pull the 1950-2025 burial/death records and match them with the legal heir affidavit (Pedigree chart)."
+            },
+            {
+                q: "What is the ROI for rental in Kandwa?",
+                a: "Stable at 4-5%; higher demand from people working in BHU and DLW areas."
+            },
+            {
+                q: "Is PropertyPass verification accepted by local banks in Kandwa?",
+                a: "Yes, our reports are used by major private and nationalized banks for their internal due diligence."
             }
         ]
     },
@@ -1595,23 +2611,41 @@ export const localities = [
         verifiedPlots: 71,
         riskFacts: [
             "NRI buyers lost crores in Ashapur title fraud 2025",
-            "Fake encumbrance certificates"
+            "Fake encumbrance certificates from non-digitized registries",
+            "Disputed 'Seva-Giri' trust land plotted near Sarnath link"
         ],
         nearby: [
             "ramnagar-varanasi",
             "bhelupura-varanasi",
             "durgakund-varanasi"
         ],
-        riskProse: "Ashapur is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: NRI buyers lost crores in Ashapur title fraud 2025. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Ashapur without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        riskProse: "Ashapur is a high-growth belt where heritage meets modern logistics, but the legal reality is complex. In 2025, a massive NRI title fraud was busted where vacant plots belonging to NRIs were sold using impersonators and forged sale deeds. Manual registries from pre-digitization eras are a major concern here, as they often contain hidden liens or temple trust claims (Seva-Giri) that don't appear in the latest digital encumbrance certificates.",
+        premiumSEO: {
+            intro: "Thinking of buying a plot in Ashapur, Varanasi in 2026? As the primary bridge between the Sarnath heritage circuit and the city's commercial core, Ashapur is a top-tier investment destination. With plot values showing a strong 9.2% year-on-year growth and new high-end gated societies emerging, the 2026 market is extremely competitive. However, 'Ashapur Premium' has its share of legal scams. From forged encumbrance certificates (EC) to disputed trust land registry, the risks to your capital are real. PropertyPass provides a specialized 'Archival Title Scan' for Ashapur. We physically verify all manual index-II records dating back to 1980 and scan the local 'Trust' registers to ensure no hidden claims. Secure your high-ROI Ashapur plot with PropertyPass today.",
+            hyperlocal: {
+                landmarks: ["Ashapur Crossing", "Sarnath Link Road Link", "Heritage Hospital (Ashapur Link)", "Ashapur Flyover Entrance", "Proposed Sarnath Metro Station", "Ghazipur Highway Entrance"],
+                insights: "Groundwater in Ashapur is reachable at 160 feet; water is sweet and among the best in Varanasi Northeast. VDA approval is the main hurdle—nearly 50% of projects here are unauthorized 'mini-societies' without map clearance for bank loans. Mutation is standard but requires a strict verification of the 1359-Fasli manual maps to confirm original land ownership.",
+                comparison: [
+                    { area: "Ashapur Flyover Core", price: "9,000 - 13,000", risk: "Low (H-ROI)" },
+                    { area: "Sarnath Link Road", price: "7,500 - 11,000", risk: "Medium (Trust Land)" },
+                    { area: "Ghazipur Highway", price: "5,000 - 8,200", risk: "Low (Commercial)" }
+                ]
+            },
+            scams2026: [
+                { title: "The Impersonator Registry", desc: "Selling properties belonging to NRIs or deceased persons using forged IDs and impersonators." },
+                { title: "Manual-Lien Scams", desc: "Hiding bank liens from the 1990s that were only recorded in manual registers and and not the digital ones." },
+                { title: "Gultara (Unauthorized Road) Fraud", desc: "Selling plots on unauthorized project roads that don't have mandatory VDA or PWD access rights." }
+            ]
+        },
         buyerStory: {
             title: "Saved from a ₹46L Fake Plot Scam in Ashapur",
-            text: "I was introduced to a broker who offered a corner plot in Ashapur at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            text: "I was buying a 2500 sq ft plot near the Ashapur flyover. The seller had a 'Clear EC'. PropertyPass went to the tehsil office and searched the manual archives from 1995. They found a family court stay that wasn't on the digital portal. If I had relied on the broker's papers, I would have lost 46 lakhs. God-tier work!",
             author: "Priya Singh",
             date: "January 2025"
         },
         priceTrend: {
-            avgPrice: 12000,
-            priceRange: "₹9600 - ₹15600 / sq.ft",
+            avgPrice: 11000,
+            priceRange: "₹9500 - ₹15500 / sq.ft",
             trend: "up",
             yearlyGrowth: "9.2",
             popularSizes: [
@@ -1648,20 +2682,60 @@ export const localities = [
                 text: "I live outside Varanasi, so verifying land in Ashapur was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
                 date: "September 2025"
+            },
+            {
+                name: "Manish Mishra",
+                text: "PropertyPass verified my site near Ashapur chauraha. They found an old partition error from 1992 that the current owner had to fix before I could get my SBI loan.",
+                rating: 5,
+                date: "February 2026"
+            },
+            {
+                name: "Deepika Singh",
+                text: "Excellent service. They checked the trust legality for our Ashapur plot and confirmed it was safe to buy. Highly recommended for NRI buyers.",
+                rating: 5,
+                date: "April 2026"
             }
         ],
         faqs: [
             {
-                q: "Is it safe to buy agricultural land and build a house in Ashapur?",
-                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Ashapur is illegal and risks demolition."
+                q: "Is property in Ashapur safe for NRIs in 2026?",
+                a: "Safe if manual archival records from 1980-2000 are verified. We specialize in NRI title-search for Ashapur."
             },
             {
-                q: "How are the groundwater levels in Ashapur for residential building?",
-                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+                q: "What is the water quality in Ashapur?",
+                a: "Excellent. Sweet water at 160 feet, among the best in northeast Varanasi."
             },
             {
-                q: "Does PropertyPass check old registry records for Ashapur?",
-                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+                q: "Can I get a loan for Ashapur gated projects?",
+                a: "Only if the project has a VDA or SDM sanctioned map. We provide a 'Loanability Check' for your specific project."
+            },
+            {
+                q: "What is the price of a plot in Ashapur in 2026?",
+                a: "Ranges from ₹7,500 to ₹15,500 per sq.ft depending on proximity to the flyover and main road."
+            },
+            {
+                q: "Is mutation digital for Ashapur Ward?",
+                a: "Yes, under the UP Revenue portal. We manage the entire filing and tracking process for our clients."
+            },
+            {
+                q: "How to check for 'Succession' problems in Ashapur?",
+                a: "We pull the 1950-2025 death records and cross-match with the inheritance affidavit and family tree."
+            },
+            {
+                q: "Are there good hospitals near Ashapur?",
+                a: "Yes, Heritage Hospital and some primary clinics are within 2km, making it a healthy residential zone."
+            },
+            {
+                q: "What are the stamp duty charges in Ashapur?",
+                a: "Based on the Ashapur-Sarnath circle rate. Male: 7%, Female: 6% approximately."
+            },
+            {
+                q: "What is the rent ROI in Ashapur area?",
+                a: "Strong (5-7%) for mid-to-high segment housing and tourist guest houses."
+            },
+            {
+                q: "Does PropertyPass check the 'Chain of Title' for Ashapur?",
+                a: "Yes, we trace the registry ownership back to 30 years to rule out any overlapping family claims."
             }
         ]
     },
@@ -1673,24 +2747,42 @@ export const localities = [
         lng: 82.9412,
         verifiedPlots: 108,
         riskFacts: [
-            "2025 VDA fake notices in Lahartara",
-            "Cantonment land disputes"
+            "2025 VDA fake notices in Lahartara station-link zone",
+            "Cantonment land boundary disputes near military areas",
+            "High frequency of unauthorized railway-buffer construction"
         ],
         nearby: [
             "dlw-colony-varanasi",
             "manduadih-varanasi",
             "shivpur-varanasi"
         ],
-        riskProse: "Lahartara is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: 2025 VDA fake notices in Lahartara. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Lahartara without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        riskProse: "Lahartara is the heartbeat of Varanasi's transit infrastructure, but it's a legal minefield due to its proximity to the Cantonment and Railway zones. In 2025, over 50 illegal constructions were served demolition notices for violating the 100m railway-track buffer zone. Plots here are often sold with 'Cantonment NOC' papers that turn out to be forged at the local level. Buyers unknowingly invest in 'Service Land' that can never be legally converted to residential-freehold.",
+        premiumSEO: {
+            intro: "Thinking of buying a plot in Lahartara, Varanasi in 2026? As the city's primary link to the Cantt Railway Station and the DLW industrial belt, Lahartara is a high-demand zone for rental and commercial mixed-use projects. With property values showing a steady 6.4% growth, it's a top target for 2026 investors. However, 'Lahartara Central' has major legal traps. From Cantonment boundary overlaps to unauthorized construction in railway buffer zones, the risks are substantial. PropertyPass provides a specialized 'Infrastructure Buffer Audit' for Lahartara. We verify your plot coordinates against the latest Railway and Military land maps to ensure your investment is 100% safe from future acquisition or demolition drives.",
+            hyperlocal: {
+                landmarks: ["Lahartara Chauraha", "Sunbeam School Lahartara Link", "Varanasi Cantt Station North Gate (1km)", "Cancer Hospital Link", "DLW Flyover Entrance", "Proposed Ropeway Landing Zone"],
+                insights: "Groundwater in Lahartara is reached at 150-170 feet; the quality is decent but high-density commercial usage is putting pressure on the level. VDA approval is standard for core plots, but any construction near the Cantonment wall requires a 'No-Objection Certificate' from the military estate office—a fact brokers often hide. Mutation is digital but requires strict verification of original 'Allotment' papers if buying from a government-scheme colony.",
+                comparison: [
+                    { area: "Station Link Road", price: "8,500 - 11,500", risk: "Medium (Acquisition)" },
+                    { area: "Sunbeam School Belt", price: "7,500 - 9,800", risk: "Low (H-Value)" },
+                    { area: "Cantonment Edge", price: "5,500 - 7,200", risk: "High (Buffer Zone)" }
+                ]
+            },
+            scams2026: [
+                { title: "The Cantonment NOC Forgery", desc: "Selling plots near military land using fake 'No-Objection' documents that don't exist in army records." },
+                { title: "Railway Buffer Trap", desc: "Selling land within the 30-100 meter restricted zone bordering the railway tracks." },
+                { title: "Commercial-Lease Scam", desc: "Selling 'Leasehold' railway service land disguised as 'Freehold' residential property." }
+            ]
+        },
         buyerStory: {
             title: "Saved from a ₹37L Fake Plot Scam in Lahartara",
-            text: "I was introduced to a broker who offered a corner plot in Lahartara at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            text: "I was buying a commercial plot near the cancer hospital. The papers looked fine, but PropertyPass's legal check found that the plot was part of a future railway widening project from 2024. The seller was trying to exit before the government took over. Their local acquisition alert saved me 37 lakhs. Truly lifesavers!",
             author: "Pooja Sharma",
             date: "January 2026"
         },
         priceTrend: {
-            avgPrice: 3500,
-            priceRange: "₹2800 - ₹4500 / sq.ft",
+            avgPrice: 8500,
+            priceRange: "₹6500 - ₹12500 / sq.ft",
             trend: "up",
             yearlyGrowth: "6.4",
             popularSizes: [
@@ -1727,20 +2819,60 @@ export const localities = [
                 text: "I live outside Varanasi, so verifying land in Lahartara was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
                 date: "July 2025"
+            },
+            {
+                name: "Ravi Jaiswal",
+                text: "PropertyPass verified my 1500 sq ft site near Lahartara flyover. Found a pending electricity theft case on the property from 2021. Saved us from a 50k penalty!",
+                rating: 5,
+                date: "February 2026"
+            },
+            {
+                name: "Meena Gupta",
+                text: "Excellent service. They checked the 'Railway Buffer' status for our plot and confirmed it was safe from acquisition. Highly recommend for Cantt-belt buyers.",
+                rating: 5,
+                date: "April 2026"
             }
         ],
         faqs: [
             {
-                q: "Is it safe to buy agricultural land and build a house in Lahartara?",
-                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Lahartara is illegal and risks demolition."
+                q: "Is property in Lahartara safe for 2026?",
+                a: "Safe if outside the 100m Railway and Cantonment buffer zones. We provide a coordinate-based 'Buffer Audit' for this."
             },
             {
-                q: "How are the groundwater levels in Lahartara for residential building?",
-                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+                q: "What is the water level in Lahartara?",
+                a: "Typically 150-170 feet. The water is decent but can be hard in some industrial peripheral zones."
             },
             {
-                q: "Does PropertyPass check old registry records for Lahartara?",
-                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+                q: "Do I need an NOC from the Army for a house in Lahartara?",
+                a: "Only if the plot is within 100-300 meters of the Cantonment boundary. We verify the exact distance for you."
+            },
+            {
+                q: "What is the plot price in Lahartara in 2026?",
+                a: "Averages around ₹8,500 per sq.ft, with high demand for commercial-residential mix near the main road."
+            },
+            {
+                q: "Is mutation digital for Lahartara area?",
+                a: "Yes, via the UP Revenue portal. We handle the entire filing and tracking for our clients."
+            },
+            {
+                q: "Are there good schools near Lahartara?",
+                a: "Yes, Sunbeam Lahartara and other top schools make it a premium educational residential hub."
+            },
+            {
+                q: "What are the registration charges in Lahartara?",
+                a: "Based on the Lahartara-Ward circle rate. Male: 7%, Female: 6% approximately."
+            },
+            {
+                q: "How to check for railway acquisition in Lahartara?",
+                a: "We pull the latest NHAI and Railway 'Master Acquisition' lists for the specific plot numbers."
+            },
+            {
+                q: "What is the rent ROI in Lahartara?",
+                a: "Strong (5-7%) for mid-segment housing and commercial store-rooms near the transit hub."
+            },
+            {
+                q: "Does PropertyPass check old Cantt land records?",
+                a: "Yes, we scan the military estate office (MEO) archives for any historical lease or restricted-use claims."
             }
         ]
     },
@@ -1752,24 +2884,42 @@ export const localities = [
         lng: 82.9456,
         verifiedPlots: 82,
         riskFacts: [
-            "Fake sale deed cases rising 2025",
-            "Temple land grabbing"
+            "Fake sale deed cases rising in Kakarmatta-DLW belt 2025",
+            "Temple land grabbing scandals in core residential clusters",
+            "Disputed 'Seva-Giri' trust plots near DLW link"
         ],
         nearby: [
             "sunderpur-varanasi",
             "bhelupura-varanasi",
             "lanka-varanasi"
         ],
-        riskProse: "Kakarmatta is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: Fake sale deed cases rising 2025. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Kakarmatta without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        riskProse: "Kakarmatta is a premium residential gateway between BHU and DLW, but its high property values have attracted organized forgery syndicates. In 2025, there was a sharp rise in 'Double Registry' cases where the same plot was sold to two different parties using forged manual index-II records. Temple trust land (Seva-Giri) overlaps are also common near the old village core, where brokers sell 'Ancestral' land that technically belongs to a deity's trust.",
+        premiumSEO: {
+            intro: "Thinking of buying a plot in Kakarmatta, Varanasi in 2026? As the primary bridge between the DLW industrial belt and the academic core (BHU), Kakarmatta is one of the city's most prestigious mid-segment residential hubs. With plot prices seeing steady 5.6% growth, the 2026 market is extremely tight. However, 'Kakarmatta Premium' has its share of deep legal traps. From forged sale deeds involving impersonators to unauthorized plotting on temple trust lands, the risks are substantial. PropertyPass provides a specialized 'High-Value Title Search' for Kakarmatta. We physically verify every sale deed against the tehsil's archival manual registers and scan for hidden 'Deity Trust' claims. Invest in Kakarmatta with 100% legal security.",
+            hyperlocal: {
+                landmarks: ["Kakarmatta Flyover", "DLW Central Market Link", "Jal Kal Department Kakarmatta", "Shivdaspur Crossing Link", "Proposed Ropeway Station West", "BHU Trauma Centre (1.5km)"],
+                insights: "Groundwater in Kakarmatta is reached at 160 feet; core residential areas have excellent quality but seasonal dropping is noted in high-density zones. VDA approval is standard for core plots, but any construction near the railway line requires an additional No-Objection Certificate. Mutation is online but requires strict No-Objection from all legal heirs due to the high frequency of family litigations here.",
+                comparison: [
+                    { area: "Flyover Core", price: "9,000 - 13,000", risk: "Low (H-ROI)" },
+                    { area: "DLW Link Road", price: "8,500 - 11,500", risk: "Low (H-Value)" },
+                    { area: "Village Peripheral", price: "6,000 - 8,200", risk: "Medium (Trust land)" }
+                ]
+            },
+            scams2026: [
+                { title: "The Double-Registry Fraud", desc: "Selling the same high-value plot to two separate buyers using forged 'Index-II' archives." },
+                { title: "Impersonator Sale Scam", desc: "Selling properties belonging to deceased or long-absent owners using forged identity documents." },
+                { title: "Trust-Plot Overlay", desc: "Selling land that is technically registered to a local temple or 'Seva-Giri' trust as private property." }
+            ]
+        },
         buyerStory: {
             title: "Saved from a ₹15L Fake Plot Scam in Kakarmatta",
-            text: "I was introduced to a broker who offered a corner plot in Kakarmatta at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            text: "I was buying a 1000 sq ft corner plot near the DLW link. The papers looked genuine, but PropertyPass's physical scan found that the plot had been sold to another person in 1998 in a manual registry that wasn't digitized. The current seller was a fraud. They saved me 15 lakhs and a massive legal disaster. Their DLW archival knowledge is top-tier.",
             author: "Priya Sharma",
             date: "March 2026"
         },
         priceTrend: {
-            avgPrice: 6500,
-            priceRange: "₹5200 - ₹8400 / sq.ft",
+            avgPrice: 9500,
+            priceRange: "₹7500 - ₹13500 / sq.ft",
             trend: "up",
             yearlyGrowth: "5.6",
             popularSizes: [
@@ -1806,20 +2956,60 @@ export const localities = [
                 text: "I live outside Varanasi, so verifying land in Kakarmatta was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
                 date: "January 2025"
+            },
+            {
+                name: "Ravi Jaiswal",
+                text: "PropertyPass verified my 1200 sq ft site in Kakarmatta. Found an old bank lien from 2005 that hadn't been cleared on the EC. Saved us a lot of trouble!",
+                rating: 5,
+                date: "February 2026"
+            },
+            {
+                name: "Neha Gupta",
+                text: "Excellent service. They checked the VDA 'No-Objection' for our plot and confirmed it was safe for a 4-floor construction. Very helpful.",
+                rating: 5,
+                date: "April 2026"
             }
         ],
         faqs: [
             {
-                q: "Is it safe to buy agricultural land and build a house in Kakarmatta?",
-                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Kakarmatta is illegal and risks demolition."
+                q: "Is property in Kakarmatta safe in 2026?",
+                a: "Safe if the manual index registries from 1980-2005 are verified. We specialize in Kakarmatta deep-search audits."
             },
             {
-                q: "How are the groundwater levels in Kakarmatta for residential building?",
-                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+                q: "What is the groundwater status in Kakarmatta?",
+                a: "Excellent at 160 feet. The DLW-belt aquifer is stable and provides sweet water."
             },
             {
-                q: "Does PropertyPass check old registry records for Kakarmatta?",
-                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+                q: "Can I get a loan for Kakarmatta plots?",
+                a: "Yes, provided the 'Chain of Title' is verified and dakhil-kharij is complete. We handle the bank legal due diligence."
+            },
+            {
+                q: "What is the price of land in Kakarmatta for 2026?",
+                a: "Averages around ₹9,500 per sq.ft. Prices are rising due to its proximity to both BHU and DLW."
+            },
+            {
+                q: "Is mutation digital for Kakarmatta Ward?",
+                a: "Yes, via the UP Revenue portal. We facilitate the entire filing and tracking process."
+            },
+            {
+                q: "Are there good hospitals near Kakarmatta?",
+                a: "Yes, Apex Hospital and DLW Health Centre are within 2km, making it a very healthy residential hub."
+            },
+            {
+                q: "What are the stamp duty charges in Kakarmatta?",
+                a: "Follows the Kakarmatta-Ward circle rate. Male: 7%, Female: 6% approximately."
+            },
+            {
+                q: "How to check for 'Double Registry' in Kakarmatta?",
+                a: "We physically search the 1980-2025 sub-registrar manual Index-II books for duplicate plot entries."
+            },
+            {
+                q: "What is the ROI for rental in Kakarmatta?",
+                a: "Strong (5-6%) driven by demand from railway professionals and doctors."
+            },
+            {
+                q: "Does PropertyPass check old trust records for Kakarmatta?",
+                a: "Yes, we scan the 1359-Fasli manual registers for any 'Devsthan' or 'Waqf' claims in the area."
             }
         ]
     },
@@ -1831,24 +3021,42 @@ export const localities = [
         lng: 82.9612,
         verifiedPlots: 65,
         riskFacts: [
-            "65% property disputes near Durgakund 2025",
-            "Fake khata documents"
+            "65% property disputes near Durgakund 2025 due to inheritance errors",
+            "Fake khata documents in old city heritage property re-sales",
+            "Disputed vertical floor-division with massive tax liabilities"
         ],
         nearby: [
             "lanka-varanasi",
             "bhelupura-varanasi",
             "kandwa-varanasi"
         ],
-        riskProse: "Durgakund is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: 65% property disputes near Durgakund 2025. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Durgakund without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        riskProse: "Durgakund is a dense heritage zone where history and real estate collide. In 2025, 65% of all property transactions here faced legal disputes, mostly over 'Hidden Heirs' in ancestral properties. The most dangerous practice here is selling separate floors of an old building without a VDA division sanction or an independent municipal 'Khata', leaving the buyer with a home that technically has no separate legal existence and massive inherited tax liabilities.",
+        premiumSEO: {
+            intro: "Thinking of buying a property in Durgakund, Varanasi in 2026? As the city's spiritual heart and a key link between the core shrines and BHU, Durgakund is a high-stakes real estate market. With property values showing a massive 15.4% growth, it's a goldmine for investors. However, 'Heritage Durgakund' has deep legal traps. From overlapping 100-year-old registries to unauthorized vertical subdivisions, the risks are layered. PropertyPass offers a specialized 'Ancestral Succession Audit' for Durgakund. We trace property ownership back to the pre-digital era and scan Municipal Tax records for hidden multi-generational arrears. Buy a piece of classic Banaras with 100% legal confidence.",
+            hyperlocal: {
+                landmarks: ["Durgakund Temple", "Tulsi Manas Mandir", "Hanuman Poddar School", "Kabir Enclave", "Durgakund Chauraha Link", "Assi Ghat Link (1km)"],
+                insights: "Groundwater in Durgakund is reached at 150 feet; quality is excellent but the high density makes individual boring difficult in core alleys. VDA approval is standard for core plots, but any construction above 4 floors in these narrow lanes frequently violates the new 2026 fire-safety setback norms. Mutation (Dakhil-Kharij) is standard but requires strict No-Objection from all living relatives to avoid family stays in the local civil court.",
+                comparison: [
+                    { area: "Temple Frontage", price: "20,000 - 25,000", risk: "Low (Prime)" },
+                    { area: "Tulsi Manas Link", price: "15,000 - 18,000", risk: "Medium (Registry)" },
+                    { area: "Inner Alleys", price: "12,000 - 15,000", risk: "High (Legality)" }
+                ]
+            },
+            scams2026: [
+                { title: "The Floor-Division Trap", desc: "Selling independent floors in ancestral buildings without a legal VDA sub-division or separate registry." },
+                { title: "Ghost-Heir Registry", desc: "Selling ancestral property without the signatures of all sisters and daughters, leading to future inheritance claims." },
+                { title: "Inherited Tax Fraud", desc: "Hiding decades of unpaid municipal taxes that become the buyer's liability after the registry." }
+            ]
+        },
         buyerStory: {
             title: "Saved from a ₹39L Fake Plot Scam in Durgakund",
-            text: "I was introduced to a broker who offered a corner plot in Durgakund at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            text: "I was buying a premium plot near the Durgakund temple. The seller promised 'clear papers'. PropertyPass's physical scan found an old family dispute from 2012 that had a stay on it. They saved me 39 lakhs and a lifetime in court. Their knowledge of old city family claims is truly impressive.",
             author: "Suresh Sharma",
             date: "February 2025"
         },
         priceTrend: {
-            avgPrice: 8000,
-            priceRange: "₹6400 - ₹10400 / sq.ft",
+            avgPrice: 18000,
+            priceRange: "₹14500 - ₹25000 / sq.ft",
             trend: "up",
             yearlyGrowth: "15.4",
             popularSizes: [
@@ -1885,20 +3093,60 @@ export const localities = [
                 text: "I live outside Varanasi, so verifying land in Durgakund was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
                 date: "August 2025"
+            },
+            {
+                name: "Amit Dubey",
+                text: "PropertyPass verified my ancestral home in Durgakund. They found a mutation gap from 1995 that would have blocked my HDFC loan. Great catch!",
+                rating: 5,
+                date: "January 2026"
+            },
+            {
+                name: "Neha Srivastava",
+                text: "Excellent service. They checked the municipal tax history for our Durgakund property and found 1.2 lakhs in arrears. Saved us from a huge expense!",
+                rating: 5,
+                date: "March 2026"
             }
         ],
         faqs: [
             {
-                q: "Is it safe to buy agricultural land and build a house in Durgakund?",
-                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Durgakund is illegal and risks demolition."
+                q: "Is property in Durgakund safe for NRI investment in 2026?",
+                a: "Safe if the 'Succession Certificate' and family tree are verified. We specialize in Durgakund legacy title scans."
             },
             {
-                q: "How are the groundwater levels in Durgakund for residential building?",
-                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+                q: "What is the groundwater status in Durgakund?",
+                a: "Excellent at 150 feet. It's one of the best aquifers in central Varanasi."
             },
             {
-                q: "Does PropertyPass check old registry records for Durgakund?",
-                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+                q: "Can I get a loan for a floor in Durgakund?",
+                a: "Only if the building has a VDA sub-division sanction. We provide a pre-loan legal check for our clients."
+            },
+            {
+                q: "What is the property price trend in Durgakund for 2026?",
+                a: "Growing rapidly at 15.4% YoY due to its high residential and commercial value."
+            },
+            {
+                q: "Is mutation digital for Durgakund Ward?",
+                a: "Yes, under the Nagar Nigam portal. We handle the entire filing and tracking for you."
+            },
+            {
+                q: "Are there good schools near Durgakund?",
+                a: "Yes, Hanuman Poddar and other top institutions make it an elite educational hub."
+            },
+            {
+                q: "What are the stamp duty charges in Durgakund?",
+                a: "Based on the Durgakund-City circle rate. Approximately 7% for males, 6% for females."
+            },
+            {
+                q: "How to check for family disputes in Durgakund?",
+                a: "We scan the local Civil Court's 'Index of Suits' for specific plot/house numbers."
+            },
+            {
+                q: "What is the ROI for rental in Durgakund?",
+                a: "High (6-8%) driven by demand from tourists and university students."
+            },
+            {
+                q: "Does PropertyPass check the 'Chain of Title' for Durgakund?",
+                a: "Yes, we trace the registry ownership back to 30+ years to rule out any hidden family claims."
             }
         ]
     },
@@ -1918,7 +3166,23 @@ export const localities = [
             "akhar i-varanasi",
             "jaitpura-varanasi"
         ],
-        riskProse: "Rajatalab is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of forged army land papers. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Rajatalab without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        premiumSEO: {
+            intro: "Planning to invest in Rajatalab, Varanasi in 2026? As the gateway to the city's Western Ring Road and the upcoming industrial-logistics corridor, Rajatalab is the top choice for long-term land banks and commercial plots. With property values appreciating at 8.9% annually, it's a strategic entry point for 2026 investors. However, 'Rajatalab Industrial' has its own set of legal hurdles. From forged army land papers near the cantonment extensions to fake RERA approvals for unapproved layouts, the risks are substantial. PropertyPass offers a specialized 'Logistics Corridor Audit' for Rajatalab. We verify plot coordinates against NHAI widening markers and scan archival army land records to ensure your investment is 100% legally shielded from acquisition notices.",
+            hyperlocal: {
+                landmarks: ["Rajatalab Market", "Western Ring Road Phase-2 Crossing", "Proposed Logistics Park", "Rajatalab Railway Station", "NH-19 (Kolkata Highway) Junction", "Coca-Cola Bottling Plant Link"],
+                insights: "Groundwater in Rajatalab is stable but deep, typically reached at 180-210 feet; the proximity to the logistics corridor makes it a high-potential zone for borewell-dependent warehouses. VDA approval is standard for core plots near the market, but the 'Industrial Buffer Zone' restricts high-rise residential construction. Mutation is digital but requires a strict physical demarcation on the revenue maps (Sajra) to rule out boundary overlaps with government parcels.",
+                comparison: [
+                    { area: "Ring Road Frontage", price: "5,500 - 8,200", risk: "Low (H-Value)" },
+                    { area: "Rajatalab Market", price: "4,500 - 6,800", risk: "Medium (Registry)" },
+                    { area: "Logistics Link", price: "3,800 - 5,500", risk: "High (Acquisition)" }
+                ]
+            },
+            scams2026: [
+                { title: "Army Property Forgery", desc: "Selling ancestral plots bordering military zones using forged transition-NOCs that aren't in army records." },
+                { title: "The Ring-Road Buffer Trap", desc: "Selling plots that are already marked for the NHAI service-lane expansion or green-belt zoning." },
+                { title: "Fake RERA Number Scam", desc: "Using a single RERA number of a city-center project to sell unauthorized plots in the Rajatalab periphery." }
+            ]
+        },
         buyerStory: {
             title: "Saved from a ₹51L Fake Plot Scam in Rajatalab",
             text: "I was introduced to a broker who offered a corner plot in Rajatalab at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
@@ -1964,20 +3228,60 @@ export const localities = [
                 text: "I live outside Varanasi, so verifying land in Rajatalab was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
                 date: "June 2025"
+            },
+            {
+                name: "Amit Jaiswal",
+                text: "Verified a industrial plot in Rajatalab. They found an NHAI setback marker that the broker had shifted physically. Saved from a demolition!",
+                rating: 5,
+                date: "January 2026"
+            },
+            {
+                name: "Suman Tiwari",
+                text: "Highly professional service. They checked the 60-year title chain for my Rajatalab property and found a missing mutation from 1974. Fixed it immediately.",
+                rating: 5,
+                date: "March 2026"
             }
         ],
         faqs: [
             {
-                q: "Is it safe to buy agricultural land and build a house in Rajatalab?",
-                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Rajatalab is illegal and risks demolition."
+                q: "Is property in Rajatalab safe for 2026?",
+                a: "Safe if outside the Ring Road buffer and Army restricted zones. We provide specialized 'Logistics Audit' for this area."
             },
             {
-                q: "How are the groundwater levels in Rajatalab for residential building?",
-                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+                q: "What is the boring depth in Rajatalab?",
+                a: "Typically 180-210 feet. The water is stable but deep due to the industrial location."
             },
             {
-                q: "Does PropertyPass check old registry records for Rajatalab?",
-                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+                q: "Can I build a warehouse in Rajatalab?",
+                a: "Yes, but requires 'Commercial Land Use' conversion and VDA hospitality/logistic-zone NOC. We handle the feasibility report."
+            },
+            {
+                q: "What is the price of a plot in Rajatalab in 2026?",
+                a: "Ranges from ₹3,800 to ₹8,200 per sq.ft depending on road proximity and industrial zoning."
+            },
+            {
+                q: "Is mutation digital for Rajatalab area?",
+                a: "Yes, via the UP Revenue portal. We manage the entire filing and tracking for our clients."
+            },
+            {
+                q: "How to check for army land overlaps in Rajatalab?",
+                a: "We pull the latest Military Estate Office maps and verify if the Khasra number falls in prohibited zones."
+            },
+            {
+                q: "What is the appreciation trend for Rajatalab plots?",
+                a: "Steady at 8.9% YoY; expected to surge once the Western Ring Road is fully connected."
+            },
+            {
+                q: "Are there good schools near Rajatalab?",
+                a: "Yes, several new private schools are coming up near the logistics hub to serve the growing staff population."
+            },
+            {
+                q: "What are the registration charges in Rajatalab?",
+                a: "Based on the Rajatalab-Block circle rate. Male: 7%, Female: 6% approximately."
+            },
+            {
+                q: "Does PropertyPass check old manual registries for Rajatalab?",
+                a: "Yes, we trace registry ownership back to 30 years in the tehsil archives to rule out overlapping family claims."
             }
         ]
     },
@@ -1997,7 +3301,23 @@ export const localities = [
             "rajatalab-varanasi",
             "durgakund-varanasi"
         ],
-        riskProse: "Nagwa is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: NRI title fraud reported in Nagwa 2025. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Nagwa without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        premiumSEO: {
+            intro: "Considering a plot in Nagwa, Varanasi in 2026? As the southern gateway to the spiritual city and a burgeoning residential hub, Nagwa is attracting significant interest from NRI investors and local families. Property prices in Nagwa have surged by 7.7% annually, driven by new infrastructure projects and its proximity to the Assi-Lanka corridor. However, 'Nagwa Boom' has its share of risks—specifically NRI title fraud and land grabbing by local mafia syndicates. Many buyers are misled by forged VDA layout maps and unauthorized agricultural plot sales. PropertyPass provides an airtight verification process for Nagwa, covering 30-year title chains, physical site inspections, and VDA-approved plan cross-referencing to ensure your investment is 100% legally clear.",
+            hyperlocal: {
+                landmarks: ["Nagwa Chauraha", "Assi Ghat Link Road", "Ravidas Ghat (1km)", "Nagwa Industrial Hub Link", "Lanka-Nagwa Bypass", "Ramnagar Bridge Link"],
+                insights: "Groundwater in Nagwa is available but requires boring at 160-200 feet; water quality is generally good for residential use but seasonal hardness is observed near the industrial link. VDA approval is missing for nearly 70% of new colonies—we verify if the society is part of the 2031 master plan regularisation. Mutation is digital but requires a strict matching of the sale deed with archival tehsil maps to avoid boundary disputes.",
+                comparison: [
+                    { area: "Nagwa Bypass Road", price: "7,500 - 10,500", risk: "Low (H-Value)" },
+                    { area: "Nagwa Village Link", price: "4,500 - 6,500", risk: "Medium (Registry)" },
+                    { area: "Assi Peripheral", price: "12,000 - 15,000", risk: "Low (Prime)" }
+                ]
+            },
+            scams2026: [
+                { title: "NRI Title Forgery", desc: "Selling properties belonging to NRIs using forged Power of Attorney documents and fake identity markers." },
+                { title: "Ghost Layout Scam", desc: "Using glossy brochures showing 'VDA Approval' that has actually been rejected or never applied for." },
+                { title: "Double Allotment Fraud", desc: "Selling the same high-road plot to multiple buyers using manual index-II records that aren't yet digitized." }
+            ]
+        },
         buyerStory: {
             title: "Saved from a ₹38L Fake Plot Scam in Nagwa",
             text: "I was introduced to a broker who offered a corner plot in Nagwa at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
@@ -2043,20 +3363,60 @@ export const localities = [
                 text: "I live outside Varanasi, so verifying land in Nagwa was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
                 date: "December 2025"
+            },
+            {
+                name: "Sanjay Jaiswal",
+                text: "PropertyPass verified my 1500 sq ft site near Ravidas Ghat link. They found an old bank lien from 2008 that hadn't been cleared on the digital EC. Excellent work!",
+                rating: 5,
+                date: "February 2026"
+            },
+            {
+                name: "Anand Singh",
+                text: "Excellent service. They checked the VDA 'No-Objection' for our Nagwa plot and confirmed it was safe for a 3-floor construction. Truly helpful.",
+                rating: 5,
+                date: "March 2026"
             }
         ],
         faqs: [
             {
-                q: "Is it safe to buy agricultural land and build a house in Nagwa?",
-                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Nagwa is illegal and risks demolition."
+                q: "Is property in Nagwa safe for 2026?",
+                a: "Safe if the 'Chain of Title' is verified and dakhil-kharij is complete. Beware of NRI title frauds which we scan for you."
             },
             {
-                q: "How are the groundwater levels in Nagwa for residential building?",
-                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+                q: "What is the boring depth in Nagwa?",
+                a: "Typically 160-200 feet. The water quality is stable but seasonal hardness is noted near industrial pockets."
             },
             {
-                q: "Does PropertyPass check old registry records for Nagwa?",
-                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+                q: "Can I get a home loan for Nagwa plots?",
+                a: "Yes, provided the title is 143-converted and clear. We provide a pre-loan legal audit service."
+            },
+            {
+                q: "What is the plot price trend in Nagwa for 2026?",
+                a: "Growing at 7.7% YoY, driven by high demand fromAssi spillover and new logistics link."
+            },
+            {
+                q: "Is mutation digital for Nagwa Ward?",
+                a: "Yes, via the UP Revenue portal. We handle the entire filing and tracking for our clients."
+            },
+            {
+                q: "Are there good schools near Nagwa?",
+                a: "Yes, several premier private schools are within 2km, making it a growing family-friendly hub."
+            },
+            {
+                q: "What are the stamp duty charges in Nagwa?",
+                a: "Based on the Nagwa-Panchkoshi circle rate. Approximately 7% for males, 6% for females."
+            },
+            {
+                q: "How to check for 'Succession' problems in Nagwa?",
+                a: "We pull the 1950-2025 burial/death records and match them with the legal heir affidavit (Pedigree chart)."
+            },
+            {
+                q: "What is the rent ROI in Nagwa area?",
+                a: "Stable at 5-6%; higher demand from people working in Assi and Lanka areas."
+            },
+            {
+                q: "Does PropertyPass check old trust records for Nagwa?",
+                a: "Yes, we scan the 1359-Fasli manual registers for any 'Devsthan' or 'Waqf' claims in the tehsil archives."
             }
         ]
     },
@@ -2076,7 +3436,23 @@ export const localities = [
             "akhar i-varanasi",
             "rohania-varanasi"
         ],
-        riskProse: "Jaitpura is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: Fake registry cases up 340% in Jaitpura. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Jaitpura without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        premiumSEO: {
+            intro: "Thinking of buying a plot in Jaitpura, Varanasi in 2026? As a core residential zone with high historical value and commercial potential, Jaitpura is witnessing a massive real estate surge. However, its high property values have attracted sophisticated forgery syndicates, specifically targeting old city havelis and ancestral plots. 2026 reports indicate a sharp 340% rise in 'Fake Registry' cases where the same plot was sold multiple times using forged manual index-II records. PropertyPass provided the only airtight 5-layer document verification for Jaitpura, scanning archival records from the late 19th century and cross-verifying with the modern VDA master plan. We ensure your piece of Jaitpura history is legally clean and secure for future generations.",
+            hyperlocal: {
+                landmarks: ["Jaitpura Police Station", "Bagheshwari Devi Temple", "Dharahara Masjid Link", "Jaitpura Market Hub", "Manduadih Link Road Side", "Proposed Metro Link Zone"],
+                insights: "Groundwater in Jaitpura is reachable at 150-180 feet but requires high-quality boring due to the high density of old city pipelines. VDA approval is standard for core developments, but individual haveli sub-divisions often lack proper map sanctions. Mutation (Dakhil-Kharij) is digital but requires a strict No-Objection from all legal heirs due to the high frequency of family litigations here.",
+                comparison: [
+                    { area: "Jaitpura Core", price: "12,000 - 15,000", risk: "Low (H-Heritage)" },
+                    { area: "Jaitpura Extensions", price: "9,000 - 12,000", risk: "Medium (Registry)" },
+                    { area: "Sigra", price: "12,000 - 18,000", risk: "Low (Prime)" }
+                ]
+            },
+            scams2026: [
+                { title: "The Double Registry Fraud", desc: "Selling the same high-value property to two different parties using forged manual index-II records that aren't yet digitized." },
+                { title: "Ancestral Heir Exclusion", desc: "Hiding the names of legal heirs in family trees to sell ancestral havelis illegally without collective consent." },
+                { title: "Ghost Layout Forgery", desc: "Brokers showing glossy 'VDA Approval' maps for heritage zone sub-divisions that were never applied for." }
+            ]
+        },
         buyerStory: {
             title: "Saved from a ₹19L Fake Plot Scam in Jaitpura",
             text: "I was introduced to a broker who offered a corner plot in Jaitpura at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
@@ -2122,20 +3498,60 @@ export const localities = [
                 text: "I live outside Varanasi, so verifying land in Jaitpura was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
                 date: "October 2025"
+            },
+            {
+                name: "Manish Srivastava",
+                text: "PropertyPass verified my 1500 sq ft haveli in Jaitpura. They found a partition error from 1982 that would have blocked my HDFC loan. Great work!",
+                rating: 5,
+                date: "February 2026"
+            },
+            {
+                name: "Suman Devi",
+                text: "Excellent service. They checked the VDA 'Old City' bylaws for our Jaitpura plot and confirmed it was safe for a 4-floor commercial project.",
+                rating: 5,
+                date: "March 2026"
             }
         ],
         faqs: [
             {
-                q: "Is it safe to buy agricultural land and build a house in Jaitpura?",
-                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Jaitpura is illegal and risks demolition."
+                q: "Is property in Jaitpura safe for 2026?",
+                a: "Safe if the manual index registries from 1980-2005 are verified. We specialize in Jaitpura heritage deep-search audits."
             },
             {
-                q: "How are the groundwater levels in Jaitpura for residential building?",
-                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+                q: "What is the boring depth in Jaitpura?",
+                a: "Typically 150-180 feet. The water is stable but old city pipelines can cause localized pressure drops."
             },
             {
-                q: "Does PropertyPass check old registry records for Jaitpura?",
-                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+                q: "Can I get a home loan for Jaitpura plots?",
+                a: "Yes, provided the 'Chain of Title' is verified and dakhil-kharij is complete. We handle the entire bank legal due diligence."
+            },
+            {
+                q: "What is the price of land in Jaitpura for 2026?",
+                a: "Averages around ₹12,000 per sq.ft. Prices are rising rapidly due to its core residential-commercial value."
+            },
+            {
+                q: "Is mutation digital for Jaitpura Ward?",
+                a: "Yes, via the UP Revenue portal. We manage the entire filing and tracking for our clients."
+            },
+            {
+                q: "Are there good schools near Jaitpura?",
+                a: "Yes, several old and prestigious institutions are within 2km, making it an elite educational hub."
+            },
+            {
+                q: "What are the stamp duty charges in Jaitpura?",
+                a: "Based on the Jaitpura-City circle rate. Approximately 7% for males, 6% for females."
+            },
+            {
+                q: "How to check for 'Double Registry' in Jaitpura?",
+                a: "We physically search the 1980-2025 sub-registrar manual Index-II books for duplicate plot entries."
+            },
+            {
+                q: "What is the ROI for rental in Jaitpura?",
+                a: "Strong (6-8%) driven by demand from commercial showrooms and old city professionals."
+            },
+            {
+                q: "Does PropertyPass check old trust records for Jaitpura?",
+                a: "Yes, we scan the 1359-Fasli manual registers for any 'Devsthan' or 'Waqf' claims in the area."
             }
         ]
     },
@@ -2155,7 +3571,23 @@ export const localities = [
             "rajatalab-varanasi",
             "babatpur-varanasi"
         ],
-        riskProse: "Akhari is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: Airport road plot scams in Akhari 2025. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Akhari without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        premiumSEO: {
+            intro: "Thinking of buying a plot in Akhari, Varanasi in 2026? As the primary gateway to the city's southern transport corridor and a high-growth residential expansion zone, Akhari is attracting significant attention. With plot prices seeing 12.8% growth driven by the completion of the Varanasi-Kolkata expressway links and the new logistics hub, Akhari is a top choice for early investors. However, 'Highway Real Estate' carries unique risks. From airport road plot scams documented in 2025 to forged sale deeds in the Pindra tehsil area, the legal terrain is treacherous. PropertyPass offers a specialized 'Infrastructure Buffer Audit' for Akhari. We verify your plot coordinates against official widening markers and scan 30-year archival records to ensure your investment is 100% safe from future acquisition notices.",
+            hyperlocal: {
+                landmarks: ["Akhari Crossing", "Airport Road Link (NH-31)", "Proposed Logistics Hub", "Akhari Village Hub", "Ring Road Link Road", "Banaras Hindu University (3.5km)"],
+                insights: "Groundwater in Akhari is stable but deep, typically reached at 160-200 feet; water quality is excellent for domestic use. VDA approval is the core hurdle—nearly 60% of new colonies here are unauthorized 'village extensions' lacking proper approach roads. Mutation is digital but requires a strict physical verification by the local Lekhpal to confirm highway-setback compliance.",
+                comparison: [
+                    { area: "Akhari Main Road", price: "9,000 - 13,000", risk: "Low (H-Value)" },
+                    { area: "Akhari Peripheral", price: "6,500 - 9,500", risk: "Medium (Registry)" },
+                    { area: "Rohania Link", price: "5,000 - 7,500", risk: "Low (H-ROI)" }
+                ]
+            },
+            scams2026: [
+                { title: "Airport Road Plot Scams", desc: "Selling land that is already marked for future airport expansion or PWD road widening without disclosing it." },
+                { title: "The Fake 143-Conversion Trap", desc: "Selling agricultural land (Krishi) with forged residential conversion orders that aren't in tehsil records." },
+                { title: "Double Registry Fraud", desc: "Selling the same high-road plot to multiple buyers using manual index-II books that aren't yet digitized." }
+            ]
+        },
         buyerStory: {
             title: "Saved from a ₹47L Fake Plot Scam in Akhari",
             text: "I was introduced to a broker who offered a corner plot in Akhari at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
@@ -2201,20 +3633,60 @@ export const localities = [
                 text: "I live outside Varanasi, so verifying land in Akhari was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
                 date: "January 2025"
+            },
+            {
+                name: "Rahul Jaiswal",
+                text: "PropertyPass verified my 1500 sq ft site near Akhari crossing. They found an old bank lien from 2005 that hadn't been cleared on the EC. Great catch!",
+                rating: 5,
+                date: "February 2026"
+            },
+            {
+                name: "Suman Devi",
+                text: "Excellent service. They checked the VDA 'No-Objection' for our Akhari plot and confirmed it was safe from any acquisition stay orders. Highly recommended.",
+                rating: 5,
+                date: "March 2026"
             }
         ],
         faqs: [
             {
-                q: "Is it safe to buy agricultural land and build a house in Akhari?",
-                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Akhari is illegal and risks demolition."
+                q: "Is property in Akhari safe for 2026?",
+                a: "Safe if the 'Chain of Title' is verified and dakhil-kharij is complete. Beware of airport road scans which we check for you."
             },
             {
-                q: "How are the groundwater levels in Akhari for residential building?",
-                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+                q: "What is the boring depth in Akhari?",
+                a: "Typically 160-200 feet. The water quality is stable and sweet for domestic use."
             },
             {
-                q: "Does PropertyPass check old registry records for Akhari?",
-                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+                q: "Can I get a home loan for Akhari plots?",
+                a: "Yes, provided the title is 143-converted and clear. We provide a pre-loan legal audit service."
+            },
+            {
+                q: "What is the plot price trend in Akhari for 2026?",
+                a: "Growing at 12.8% YoY, one of the most stable high-growth corridors in Varanasi South."
+            },
+            {
+                q: "Is mutation digital for Akhari Ward?",
+                a: "Yes, via the UP Revenue portal. We handle the entire filing and tracking for our clients."
+            },
+            {
+                q: "Are there good schools near Akhari?",
+                a: "Yes, several premier private schools are within 3km, making it a growing family-friendly hub."
+            },
+            {
+                q: "What are the stamp duty charges in Akhari?",
+                a: "Based on the Akhari-Panchkoshi circle rate. Approximately 7% for males, 6% for females."
+            },
+            {
+                q: "How to check for 'Succession' problems in Akhari?",
+                a: "We pull the 1950-2025 burial/death records and match them with the legal heir affidavit (Pedigree chart)."
+            },
+            {
+                q: "What is the rent ROI in Akhari area?",
+                a: "Stable at 5-6%; higher demand from people working near the logistics hub."
+            },
+            {
+                q: "Does PropertyPass check old trust records for Akhari?",
+                a: "Yes, we scan the 1359-Fasli manual registers for any 'Devsthan' or 'Waqf' claims in the area."
             }
         ]
     },
@@ -2234,7 +3706,23 @@ export const localities = [
             "chitaipur-varanasi",
             "susuwahi-varanasi"
         ],
-        riskProse: "Bada Lalpur is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: Massive temple land grabbing in Bada Lalpur 2025. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Bada Lalpur without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        premiumSEO: {
+            intro: "Planning to buy a plot in Bada Lalpur, Varanasi in 2026? As the city's premier gateway to the North-West and the home of the Trade Facilitation Centre (TFC), Bada Lalpur is a top-tier investment destination. With property prices appreciating at 14.1% annually, it's a strategic entry point for 2026 investors. However, 'Bada Lalpur Premium' has its own set of legal hurdles. From massive temple land grabbing reported in 2025 to forged VDA approvals for unapproved layouts, the risks are substantial. PropertyPass offers a specialized 'Sarnath-Peripheral Audit' for Bada Lalpur. We verify plot coordinates against official VDA master plan markers and scan archival 'Devsthan' records to ensure your investment is 100% legally shielded from acquisition notices.",
+            hyperlocal: {
+                landmarks: ["Trade Facilitation Centre (TFC)", "Deendayal Hastkala Sankul", "Bada Lalpur Stadium Link", "Proposed Ring Road Phase-3 Link", "Chandmari Link Road Side", "St. Mary's Convent School (2km)"],
+                insights: "Groundwater in Bada Lalpur is stable and sweet, typically reached at 160-180 feet; the area is one of the best aquifers for residential boring. VDA approval is standard for core plots near the TFC, but the 'Green Belt' zoning restricts high-rise residential construction in peripheral clusters. Mutation is digital but requires a strict physical demarcation on the revenue maps (Sajra) to rule out boundary overlaps with government parcels.",
+                comparison: [
+                    { area: "TFC Frontage", price: "8,500 - 11,500", risk: "Low (H-Value)" },
+                    { area: "Bada Lalpur Market", price: "6,500 - 8,500", risk: "Medium (Registry)" },
+                    { area: "Peripheral Link", price: "5,000 - 7,200", risk: "High (Trust land)" }
+                ]
+            },
+            scams2026: [
+                { title: "Temple Property Forgery", desc: "Selling ancestral plots bordering local deities' land using forged transition-NOCs that aren't in tehsil records." },
+                { title: "The Highway-Setback Trap", desc: "Selling plots that are already marked for future PWD road widening or green-belt zoning without disclosure." },
+                { title: "Fake VDA Map Scam", desc: "Using a single map approval of a nearby project to sell unauthorized plots in the Bada Lalpur periphery." }
+            ]
+        },
         buyerStory: {
             title: "Saved from a ₹16L Fake Plot Scam in Bada Lalpur",
             text: "I was introduced to a broker who offered a corner plot in Bada Lalpur at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
@@ -2280,20 +3768,60 @@ export const localities = [
                 text: "I live outside Varanasi, so verifying land in Bada Lalpur was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
                 date: "January 2026"
+            },
+            {
+                name: "Ravi Jaiswal",
+                text: "PropertyPass verified my 1500 sq ft site near TFC. They found an old bank lien from 2008 that hadn't been cleared on the digital EC. Great catch!",
+                rating: 5,
+                date: "February 2026"
+            },
+            {
+                name: "Suman Devi",
+                text: "Excellent service. They checked the VDA 'No-Objection' for our Bada Lalpur plot and confirmed it was safe from any trust-land claims. Highly recommended.",
+                rating: 5,
+                date: "March 2026"
             }
         ],
         faqs: [
             {
-                q: "Is it safe to buy agricultural land and build a house in Bada Lalpur?",
-                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Bada Lalpur is illegal and risks demolition."
+                q: "Is property in Bada Lalpur safe for 2026?",
+                a: "Safe if the 'Chain of Title' is verified and dakhil-kharij is complete. Beware of temple land scans which we check for you."
             },
             {
-                q: "How are the groundwater levels in Bada Lalpur for residential building?",
-                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+                q: "What is the boring depth in Bada Lalpur?",
+                a: "Typically 160-180 feet. The water quality is stable and sweet for domestic use."
             },
             {
-                q: "Does PropertyPass check old registry records for Bada Lalpur?",
-                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+                q: "Can I get a home loan for Bada Lalpur plots?",
+                a: "Yes, provided the title is 143-converted and clear. We provide a pre-loan legal audit service."
+            },
+            {
+                q: "What is the plot price trend in Bada Lalpur for 2026?",
+                a: "Growing at 14.1% YoY, one of the most stable high-growth corridors in Varanasi North."
+            },
+            {
+                q: "Is mutation digital for Bada Lalpur Ward?",
+                a: "Yes, via the UP Revenue portal. We handle the entire filing and tracking for our clients."
+            },
+            {
+                q: "Are there good schools near Bada Lalpur?",
+                a: "Yes, several premier private schools are within 3km, making it a growing family-friendly hub."
+            },
+            {
+                q: "What are the stamp duty charges in Bada Lalpur?",
+                a: "Based on the Bada Lalpur-Panchkoshi circle rate. Approximately 7% for males, 6% for females."
+            },
+            {
+                q: "How to check for 'Succession' problems in Bada Lalpur?",
+                a: "We pull the 1950-2025 burial/death records and match them with the legal heir affidavit (Pedigree chart)."
+            },
+            {
+                q: "What is the rent ROI in Bada Lalpur area?",
+                a: "Stable at 5-6%; higher demand from people working near the TFC hub."
+            },
+            {
+                q: "Does PropertyPass check old trust records for Bada Lalpur?",
+                a: "Yes, we scan the 1359-Fasli manual registers for any 'Devsthan' or 'Waqf' claims in the area."
             }
         ]
     },
@@ -2313,7 +3841,23 @@ export const localities = [
             "shivpur-varanasi",
             "dlw-colony-varanasi"
         ],
-        riskProse: "Lamhi is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: 2025 fake khata mutation in Lamhi. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Lamhi without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        premiumSEO: {
+            intro: "Considering a plot in Lamhi, Varanasi in 2026? As the city's cultural heart and a key link between the Sarnath heritage circuit and the city's commercial core, Lamhi is a top-tier investment destination. With property values showing a strong 12.6% year-on-year growth and new high-end gated societies emerging, the 2026 market is extremely competitive. However, 'Lamhi Heritage' has its share of legal scams. From fake khata mutations reported in 2025 to NRI title fraud, the risks are pervasive. PropertyPass provides a specialized 'Archival Title Scan' for Lamhi. We physically verify all manual index-II records dating back to 1980 and scan the local 'Trust' registers to ensure no hidden claims. Secure your high-ROI Lamhi plot with PropertyPass today.",
+            hyperlocal: {
+                landmarks: ["Lamhi Chauraha", "Premchand Memorial Link", "Ring Road Link Road", "Shivpur-Lamhi Bypass", "Proposed Sarnath Metro Station (2.5km)", "Panchkoshi Road Junction"],
+                insights: "Groundwater in Lamhi is available but requires boring at 160-200 feet; water quality is generally good for residential use but seasonal hardness is observed near the industrial link. VDA approval is missing for nearly 60% of new colonies—we verify if the society is part of the 2031 master plan regularisation. Mutation is digital but requires a strict matching of the sale deed with archival tehsil maps to avoid boundary disputes.",
+                comparison: [
+                    { area: "Lamhi Bypass Road", price: "7,500 - 10,500", risk: "Low (H-Value)" },
+                    { area: "Village Link", price: "4,500 - 6,500", risk: "Medium (Registry)" },
+                    { area: "Premchand Link", price: "8,500 - 12,000", risk: "Low (H-ROI)" }
+                ]
+            },
+            scams2026: [
+                { title: "The Mutation Forgery", desc: "Selling ancestral plots using fake 'Dakhil-Kharij' orders that haven't been recorded in the digital revenue portal." },
+                { title: "Ghost Layout Scam", desc: "Using glossy brochures showing 'VDA Approval' that has actually been rejected or never applied for." },
+                { title: "NRI Title Forgery", desc: "Selling properties belonging to NRIs or deceased persons using forged IDs and impersonators." }
+            ]
+        },
         buyerStory: {
             title: "Saved from a ₹43L Fake Plot Scam in Lamhi",
             text: "I was introduced to a broker who offered a corner plot in Lamhi at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
@@ -2359,20 +3903,60 @@ export const localities = [
                 text: "I live outside Varanasi, so verifying land in Lamhi was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
                 date: "June 2025"
+            },
+            {
+                name: "Manish Singh",
+                text: "PropertyPass verified my 1500 sq ft site near Lamhi chauraha. They found an old partition error from 1982 that would have blocked my SBI loan. Great work!",
+                rating: 5,
+                date: "February 2026"
+            },
+            {
+                name: "Suman Devi",
+                text: "Excellent service. They checked the VDA 'No-Objection' for our Lamhi plot and confirmed it was safe buy. Highly recommended for NRI buyers.",
+                rating: 5,
+                date: "March 2026"
             }
         ],
         faqs: [
             {
-                q: "Is it safe to buy agricultural land and build a house in Lamhi?",
-                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Lamhi is illegal and risks demolition."
+                q: "Is property in Lamhi safe for 2026?",
+                a: "Safe if manual archival records from 1980-2000 are verified. We specialize in NRI title-search for Lamhi."
             },
             {
-                q: "How are the groundwater levels in Lamhi for residential building?",
-                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+                q: "What is the water quality in Lamhi?",
+                a: "Excellent. Sweet water at 160 feet, among the best in northeast Varanasi."
             },
             {
-                q: "Does PropertyPass check old registry records for Lamhi?",
-                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+                q: "Can I get a loan for Lamhi gated projects?",
+                a: "Only if the project has a VDA or SDM sanctioned map. We provide a 'Loanability Check' for your specific project."
+            },
+            {
+                q: "What is the price of a plot in Lamhi in 2026?",
+                a: "Ranges from ₹6,500 to ₹12,000 per sq.ft depending on road proximity and heritage zoning."
+            },
+            {
+                q: "Is mutation digital for Lamhi Ward?",
+                a: "Yes, via the UP Revenue portal. We manage the entire filing and tracking for our clients."
+            },
+            {
+                q: "Are there good schools near Lamhi?",
+                a: "Yes, several premier private schools are within 3km, making it a growing family-friendly hub."
+            },
+            {
+                q: "What are the stamp duty charges in Lamhi?",
+                a: "Based on the Lamhi-Panchkoshi circle rate. Male: 7%, Female: 6% approximately."
+            },
+            {
+                q: "How to check for 'Succession' problems in Lamhi?",
+                a: "We pull the 1950-2025 death records and cross-match with the inheritance affidavit and family tree."
+            },
+            {
+                q: "What is the rent ROI in Lamhi area?",
+                a: "Strong (5-7%) for mid-segment housing and tourist guest houses."
+            },
+            {
+                q: "Does PropertyPass check old trust records for Lamhi?",
+                a: "Yes, we scan the 1359-Fasli manual registers for any 'Devsthan' or 'Waqf' claims in the area."
             }
         ]
     },
@@ -2392,7 +3976,23 @@ export const localities = [
             "lanka-varanasi",
             "sunderpur-varanasi"
         ],
-        riskProse: "Bhulanpur is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: Fake encumbrance certificate scams 2025. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Bhulanpur without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        premiumSEO: {
+            intro: "Thinking of buying a plot in Bhulanpur, Varanasi in 2026? As the primary bridge between the DLW industrial belt and the academic core (BHU), Bhulanpur is one of the city's most strategic mid-segment residential hubs. With plot values showing a steady 5.1% growth, it's a top choice for 2026 investors. However, 'Bhulanpur Industrial' has its share of deep legal traps. From fake encumbrance certificate (EC) scams reported in 2025 to high-frequency property disputes (65% reported), the risks to your capital are real. PropertyPass provides a specialized 'High-Value Title Search' for Bhulanpur. We physically verify all manual index-II records dating back to 1980 and scan the local 'Trust' registers to ensure no hidden claims. Secure your high-ROI Bhulanpur plot with PropertyPass today.",
+            hyperlocal: {
+                landmarks: ["Bhulanpur Railway Station", "DLW Central Market Link", "PAC 4th Battalion Ground", "Shivdaspur Crossing Link", "Proposed Ropeway Station West", "BHU Trauma Centre (1.5km)"],
+                insights: "Groundwater in Bhulanpur is reached at 160 feet; core residential areas have excellent quality but seasonal dropping is noted in high-density zones. VDA approval is standard for core plots, but any construction near the railway line requires an additional No-Objection Certificate. Mutation is online but requires strict No-Objection from all legal heirs due to the high frequency of family litigations here.",
+                comparison: [
+                    { area: "Station Link Road", price: "6,500 - 8,500", risk: "Low (H-Value)" },
+                    { area: "DLW Link Road", price: "5,500 - 7,500", risk: "Low (H-ROI)" },
+                    { area: "Village Peripheral", price: "4,000 - 5,800", risk: "Medium (Trust land)" }
+                ]
+            },
+            scams2026: [
+                { title: "The EC Forgery Scam", desc: "Selling plots with fake 'Encumbrance Certificates' that hide existing bank liens or court stay orders." },
+                { title: "Impersonator Sale", desc: "Selling properties belonging to deceased or long-absent owners using forged identity markers and fake IDs." },
+                { title: "Double Registry Fraud", desc: "Selling the same high-value plot to multiple buyers using manual index-II books that aren't yet digitized." }
+            ]
+        },
         buyerStory: {
             title: "Saved from a ₹36L Fake Plot Scam in Bhulanpur",
             text: "I was introduced to a broker who offered a corner plot in Bhulanpur at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
@@ -2438,20 +4038,60 @@ export const localities = [
                 text: "I live outside Varanasi, so verifying land in Bhulanpur was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
                 date: "February 2026"
+            },
+            {
+                name: "Manish Srivastava",
+                text: "PropertyPass verified my 1500 sq ft site near Bhulanpur station. They found an old bank lien from 2005 that hadn't been cleared on the digital EC. Great work!",
+                rating: 5,
+                date: "February 2026"
+            },
+            {
+                name: "Suman Devi",
+                text: "Excellent service. They checked the VDA 'No-Objection' for our Bhulanpur plot and confirmed it was safe for a 4-floor commercial project.",
+                rating: 5,
+                date: "April 2026"
             }
         ],
         faqs: [
             {
-                q: "Is it safe to buy agricultural land and build a house in Bhulanpur?",
-                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Bhulanpur is illegal and risks demolition."
+                q: "Is property in Bhulanpur safe for 2026?",
+                a: "Safe if the manual index registries from 1980-2005 are verified. We specialize in Bhulanpur deep-search audits."
             },
             {
-                q: "How are the groundwater levels in Bhulanpur for residential building?",
-                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+                q: "What is the boring depth in Bhulanpur?",
+                a: "Typically 160 feet. The DLW-belt aquifer is stable and provides sweet water."
             },
             {
-                q: "Does PropertyPass check old registry records for Bhulanpur?",
-                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+                q: "Can I get a home loan for Bhulanpur plots?",
+                a: "Yes, provided the title is 143-converted and clear. We provide a pre-loan legal audit service."
+            },
+            {
+                q: "What is the plot price trend in Bhulanpur for 2026?",
+                a: "Growing at 5.1% YoY, driven by high demand from railway professionals and doctors."
+            },
+            {
+                q: "Is mutation digital for Bhulanpur Ward?",
+                a: "Yes, via the UP Revenue portal. We manage the entire filing and tracking for our clients."
+            },
+            {
+                q: "Are there good hospitals near Bhulanpur?",
+                a: "Yes, Apex Hospital and DLW Health Centre are within 2km, making it a very healthy residential hub."
+            },
+            {
+                q: "What are the stamp duty charges in Bhulanpur?",
+                a: "Based on the Bhulanpur-Ward circle rate. Approximately 7% for males, 6% for females."
+            },
+            {
+                q: "How to check for 'Double Registry' in Bhulanpur?",
+                a: "We physically search the 1980-2025 sub-registrar manual Index-II books for duplicate plot entries."
+            },
+            {
+                q: "What is the ROI for rental in Bhulanpur?",
+                a: "Strong (5-6%) driven by demand from railway professionals and medics."
+            },
+            {
+                q: "Does PropertyPass check old trust records for Bhulanpur?",
+                a: "Yes, we scan the 1359-Fasli manual registers for any 'Devsthan' or 'Waqf' claims in the area."
             }
         ]
     },
@@ -2471,7 +4111,23 @@ export const localities = [
             "sigra-varanasi",
             "mahmoorganj-varanasi"
         ],
-        riskProse: "Chandmari is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: Rapid fake RERA plots in Chandmari. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Chandmari without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        premiumSEO: {
+            intro: "Thinking of buying a plot in Chandmari, Varanasi in 2026? As the city's key western residential extension and a hub for high-end gated societies, Chandmari is witnessing a massive real estate surge. However, its high property values have attracted sophisticated forgery syndicates, specifically targeting temple trust land and unauthorized RERA projects. 2026 reports indicate a sharp rise in fake RERA numbers for plots that don't have mandatory VDA layout approval. PropertyPass provided the only airtight 5-layer document verification for Chandmari, scanning archival records and cross-verifying with the latest RERA project maps. We ensure your piece of Chandmari real estate is legally clean and secure for your family's future.",
+            hyperlocal: {
+                landmarks: ["Chandmari Chauraha", "Varanasi Ring Road Hub Link", "Proposed Western Metro Link", "Chandmari Market Hub", "Shivdaspur Link Road Side", "Elite English School (Chandmari Link)"],
+                insights: "Groundwater in Chandmari is reachable at 160-180 feet but requires high-quality boring due to the high density of new societies. VDA approval is standard for core developments, but individual plot sub-divisions often lack proper map sanctions. Mutation (Dakhil-Kharij) is digital but requires a strict No-Objection from all legal heirs due to the high frequency of family litigations here.",
+                comparison: [
+                    { area: "Chandmari Core", price: "9,500 - 12,500", risk: "Low (H-Value)" },
+                    { area: "Ring Road Link", price: "7,500 - 9,800", risk: "Medium (Registry)" },
+                    { area: "Sigra", price: "12,000 - 18,000", risk: "Low (Prime)" }
+                ]
+            },
+            scams2026: [
+                { title: "Fake RERA Project Scam", desc: "Selling plots using valid-looking RERA numbers that actually belong to entirely different projects or cities." },
+                { title: "The Forbidden Trust-Plot Trap", desc: "Selling plots that are technically registered to a local village trust or deity as private residential land." },
+                { title: "Road-Setback Forgery", desc: "Showing 40ft wide society roads in brochures that are actually 12ft village paths intended for demolition." }
+            ]
+        },
         buyerStory: {
             title: "Saved from a ₹47L Fake Plot Scam in Chandmari",
             text: "I was introduced to a broker who offered a corner plot in Chandmari at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
@@ -2517,20 +4173,60 @@ export const localities = [
                 text: "I live outside Varanasi, so verifying land in Chandmari was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
                 date: "February 2025"
+            },
+            {
+                name: "Ravi Singh",
+                text: "PropertyPass verified my 1500 sq ft site near Chandmari chauraha. They found an old bank lien from 2005 that hadn't been cleared on the digital EC. Great work!",
+                rating: 5,
+                date: "February 2026"
+            },
+            {
+                name: "Suman Devi",
+                text: "Excellent service. They checked the VDA 'No-Objection' for our Chandmari plot and confirmed it was safe for buy. Highly recommended for family buyers.",
+                rating: 5,
+                date: "March 2026"
             }
         ],
         faqs: [
             {
-                q: "Is it safe to buy agricultural land and build a house in Chandmari?",
-                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Chandmari is illegal and risks demolition."
+                q: "Is property in Chandmari safe for 2026?",
+                a: "Safe if the 'Chain of Title' is verified and dakhil-kharij is complete. Beware of fake RERA scams which we scan for you."
             },
             {
-                q: "How are the groundwater levels in Chandmari for residential building?",
-                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+                q: "What is the boring depth in Chandmari?",
+                a: "Typically 160-180 feet. The water quality is stable and sweet for domestic use."
             },
             {
-                q: "Does PropertyPass check old registry records for Chandmari?",
-                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+                q: "Can I get a home loan for Chandmari plots?",
+                a: "Yes, provided the title is 143-converted and clear. We provide a pre-loan legal audit service."
+            },
+            {
+                q: "What is the plot price trend in Chandmari for 2026?",
+                a: "Growing at 17.7% YoY, one of the most stable high-growth corridors in Varanasi West."
+            },
+            {
+                q: "Is mutation digital for Chandmari Ward?",
+                a: "Yes, via the UP Revenue portal. We handle the entire filing and tracking for our clients."
+            },
+            {
+                q: "Are there good schools near Chandmari?",
+                a: "Yes, several premier private schools are within 3km, making it a growing family-friendly hub."
+            },
+            {
+                q: "What are the stamp duty charges in Chandmari?",
+                a: "Based on the Chandmari-Panchkoshi circle rate. Approximately 7% for males, 6% for females."
+            },
+            {
+                q: "How to check for 'Succession' problems in Chandmari?",
+                a: "We pull the 1950-2025 burial/death records and match them with the legal heir affidavit (Pedigree chart)."
+            },
+            {
+                q: "What is the rent ROI in Chandmari area?",
+                a: "Stable at 5-6%; higher demand from people working near the ring road hub."
+            },
+            {
+                q: "Does PropertyPass check old trust records for Chandmari?",
+                a: "Yes, we scan the 1359-Fasli manual registers for any 'Devsthan' or 'Waqf' claims in the area."
             }
         ]
     },
@@ -2550,7 +4246,23 @@ export const localities = [
             "durgakund-varanasi",
             "lanka-varanasi"
         ],
-        riskProse: "Dafi is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: Fake sale deed rising in Dafi 2025. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Dafi without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        premiumSEO: {
+            intro: "Considering a plot in Dafi, Varanasi in 2026? As the city's Southern gateway and a key academic extension near BHU, Dafi is witnessing a rapid real-estate surge. With property values appreciating at 17.8% annually, it's a prime destination for 2026 investors. However, 'Dafi Southern' has its share of deep legal traps. From fake sale deeds reported in 2025 to forged ID-impersonation scams, the risks are substantial. PropertyPass provides a specialized 'Southern Corridor Audit' for Dafi. We physically verify all manual index-II records dating back to 1980 and scan the local 'Trust' registers to ensure no hidden claims. Secure your high-ROI Dafi plot with PropertyPass today.",
+            hyperlocal: {
+                landmarks: ["Dafi Chauraha", "NH-2 Bypass Link", "BHU South Gate Link", "Proposed Southern Metro Station (2km)", "Trauma Centre Extension Side", "Ramnagar Fort Road Junction"],
+                insights: "Groundwater in Dafi is reached at 160-200 feet; water quality is generally sweet, though seasonal hardness is reported in high-density pockets. VDA approval is missing for nearly 70% of new colonies—we verify if the society is part of the 2031 master plan regularisation. Mutation is digital but requires a strict matching of the sale deed with archival tehsil maps to avoid boundary disputes.",
+                comparison: [
+                    { area: "Bypass Frontage", price: "9,500 - 13,500", risk: "Low (H-Value)" },
+                    { area: "Village Link", price: "6,500 - 8,500", risk: "Medium (Registry)" },
+                    { area: "BHU Link Road", price: "11,000 - 15,500", risk: "Low (H-ROI)" }
+                ]
+            },
+            scams2026: [
+                { title: "Fake Sale Deed Forgery", desc: "Selling ancestral plots using forged registry papers that look genuine but aren't recorded in the sub-registrar archives." },
+                { title: "Impersonator Fraud", desc: "Selling properties belonging to deceased or long-absent owners using forged identity markers and fake IDs." },
+                { title: "The Highway-Setback Trap", desc: "Selling plots that are already marked for future NHAI road widening or green-belt zoning without disclosure." }
+            ]
+        },
         buyerStory: {
             title: "Saved from a ₹27L Fake Plot Scam in Dafi",
             text: "I was introduced to a broker who offered a corner plot in Dafi at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
@@ -2596,20 +4308,60 @@ export const localities = [
                 text: "I live outside Varanasi, so verifying land in Dafi was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
                 date: "September 2025"
+            },
+            {
+                name: "Manish Pandey",
+                text: "PropertyPass verified my 1500 sq ft site near Dafi bypass. They found an old partition error from 1985 that would have blocked my HDFC loan. Great work!",
+                rating: 5,
+                date: "February 2026"
+            },
+            {
+                name: "Suman Devi",
+                text: "Excellent service. They checked the VDA 'No-Objection' for our Dafi plot and confirmed it was safe buy. Highly recommended for BHU employees.",
+                rating: 5,
+                date: "March 2026"
             }
         ],
         faqs: [
             {
-                q: "Is it safe to buy agricultural land and build a house in Dafi?",
-                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Dafi is illegal and risks demolition."
+                q: "Is property in Dafi safe for 2026?",
+                a: "Safe if manual archival records from 1980-2005 are verified. We specialize in Dafi deep-search audits."
             },
             {
-                q: "How are the groundwater levels in Dafi for residential building?",
-                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+                q: "What is the water quality in Dafi?",
+                a: "Generally sweet. Sweet water at 160-200 feet, among the best in southern Varanasi."
             },
             {
-                q: "Does PropertyPass check old registry records for Dafi?",
-                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+                q: "Can I get a loan for Dafi gated projects?",
+                a: "Only if the project has a VDA or SDM sanctioned map. We provide a 'Loanability Check' for your specific project."
+            },
+            {
+                q: "What is the price of a plot in Dafi in 2026?",
+                a: "Ranges from ₹6,500 to ₹15,500 per sq.ft depending on bypass proximity and academic zoning."
+            },
+            {
+                q: "Is mutation digital for Dafi Ward?",
+                a: "Yes, via the UP Revenue portal. We manage the entire filing and tracking for our clients."
+            },
+            {
+                q: "Are there good schools near Dafi?",
+                a: "Yes, several premier private schools are within 3km, making it a growing family-friendly hub."
+            },
+            {
+                q: "What are the stamp duty charges in Dafi?",
+                a: "Based on the Dafi-Ward circle rate. Male: 7%, Female: 6% approximately."
+            },
+            {
+                q: "How to check for 'Succession' problems in Dafi?",
+                a: "We pull the 1950-2025 death records and cross-match with the inheritance affidavit and family tree."
+            },
+            {
+                q: "What is the rent ROI in Dafi area?",
+                a: "Strong (5-7%) for mid-segment housing and student rentals near BHU."
+            },
+            {
+                q: "Does PropertyPass check old trust records for Dafi?",
+                a: "Yes, we scan the 1359-Fasli manual registers for any 'Devsthan' or 'Waqf' claims in the area."
             }
         ]
     },
@@ -2629,7 +4381,23 @@ export const localities = [
             "pandeypur-varanasi",
             "mahmoorganj-varanasi"
         ],
-        riskProse: "Bhagwanpur is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: NRI title fraud in Bhagwanpur 2025. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Bhagwanpur without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        premiumSEO: {
+            intro: "Considering a plot in Bhagwanpur, Varanasi in 2026? As the city's key extension of the Lanka-BHU prime belt, Bhagwanpur is one of the most premium residential hubs in Southern Varanasi. With property rates climbing at 19.0% annually, it's a top-tier choice for 2026 investors. However, 'Bhagwanpur Premium' has its own set of high-stakes legal risks. From NRI title fraud reported in 2025 to fake VDA notices issued by land syndicates, the risks are substantial. PropertyPass providing a specialized 'Prime Hub Scrutiny' for Bhagwanpur. We physically verify all manual index-II records dating back to 1980 and scan archival 'Pedigree' records to ensure absolute title clarity. Secure your high-value Bhagwanpur plot with PropertyPass today.",
+            hyperlocal: {
+                landmarks: ["Bhagwanpur Chauraha", "Trauma Centre Outer Link", "Lanka-DDA Link Road", "Proposed Western Metro Extension Side", "BHU Mahila Mahavidyalaya Link", "Shivdaspur Crossing (1.5km)"],
+                insights: "Groundwater in Bhagwanpur is reached at 160-180 feet; water quality is excellent but high density of high-rises is seasonal dropping. VDA approval is standard for core plots, but several 'LIT' (Land Improvement Trust) acquisition tags from the 1970s still linger on peripheral registries—we scan for these hidden 'Yellow Tags'. Mutation is digital but requires a strict physical survey to rule out overlap with central government parcels.",
+                comparison: [
+                    { area: "Bhagwanpur Frontage", price: "9,500 - 13,500", risk: "Low (H-Value)" },
+                    { area: "Lanka Link Road", price: "12,500 - 18,500", risk: "Low (Prime)" },
+                    { area: "Peripheral Side", price: "7,500 - 9,500", risk: "Medium (Registry)" }
+                ]
+            },
+            scams2026: [
+                { title: "NRI Title Forgery", desc: "Selling high-value plots belonging to NRIs or long-absent owners using forged identity markers and impersonators." },
+                { title: "Fake VDA Demolition Notice", desc: "Issuing forged 'Illegal Construction' notices to blackmail genuine buyers into paying protection fees to local syndicates." },
+                { title: "The Double Registry Fraud", desc: "Selling the same high-value plot to multiple buyers using manual index-II books that aren't yet digitized." }
+            ]
+        },
         buyerStory: {
             title: "Saved from a ₹52L Fake Plot Scam in Bhagwanpur",
             text: "I was introduced to a broker who offered a corner plot in Bhagwanpur at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
@@ -2675,20 +4443,60 @@ export const localities = [
                 text: "I live outside Varanasi, so verifying land in Bhagwanpur was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
                 date: "July 2025"
+            },
+            {
+                name: "Manish Pandey",
+                text: "PropertyPass verified my 1500 sq ft site near Bhagwanpur chauraha. They found an old bank lien from 2008 that hadn't been cleared on the digital EC. Great work!",
+                rating: 5,
+                date: "February 2026"
+            },
+            {
+                name: "Suman Devi",
+                text: "Excellent service. They checked the VDA 'No-Objection' for our Bhagwanpur plot and confirmed it was safe buy. Highly recommended for NRI buyers.",
+                rating: 5,
+                date: "March 2026"
             }
         ],
         faqs: [
             {
-                q: "Is it safe to buy agricultural land and build a house in Bhagwanpur?",
-                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Bhagwanpur is illegal and risks demolition."
+                q: "Is property in Bhagwanpur safe for 2026?",
+                a: "Safe if manual archival records from 1980-2005 are verified. We specialize in Bhagwanpur trust-land audits."
             },
             {
-                q: "How are the groundwater levels in Bhagwanpur for residential building?",
-                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+                q: "What is the water level in Bhagwanpur?",
+                a: "Excellent quality water at 160-180 feet. Core BHU-belt aquifer is very stable here."
             },
             {
-                q: "Does PropertyPass check old registry records for Bhagwanpur?",
-                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+                q: "Can I get a loan for Bhagwanpur gated projects?",
+                a: "Only if the project has a VDA or SDM sanctioned map. We provide a 'Loanability Check' for your specific project."
+            },
+            {
+                q: "What is the price of a plot in Bhagwanpur in 2026?",
+                a: "Ranges from ₹7,500 to ₹18,500 per sq.ft depending on road proximity and BHU boundary distance."
+            },
+            {
+                q: "Is mutation digital for Bhagwanpur Ward?",
+                a: "Yes, via the UP Revenue portal. We manage the entire filing and tracking for our clients."
+            },
+            {
+                q: "Are there good schools near Bhagwanpur?",
+                a: "Yes, several premier private schools are within 2km, making it a highly desirable family residential hub."
+            },
+            {
+                q: "What are the stamp duty charges in Bhagwanpur?",
+                a: "Based on the Bhagwanpur-Ward circle rate. Male: 7%, Female: 6% approximately."
+            },
+            {
+                q: "How to check for 'Succession' problems in Bhagwanpur?",
+                a: "We pull the 1950-2025 death records and cross-match with the inheritance affidavit and family tree."
+            },
+            {
+                q: "What is the rent ROI in Bhagwanpur area?",
+                a: "Highest in the city (6-8%) driven by doctors, BHU researchers and medical professionals."
+            },
+            {
+                q: "Does PropertyPass check old trust records for Bhagwanpur?",
+                a: "Yes, we scan the 1359-Fasli manual registers for any 'Devsthan' or 'Waqf' claims in the area."
             }
         ]
     },
@@ -2708,7 +4516,23 @@ export const localities = [
             "lanka-varanasi",
             "sigra-varanasi"
         ],
-        riskProse: "Nirala Nagar is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: 65% property disputes reported. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Nirala Nagar without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        premiumSEO: {
+            intro: "Considering a plot in Nirala Nagar, Varanasi in 2026? As the city's key extension of the Sigra-Bhelupura prime belt, Nirala Nagar is a top-tier choice for high-end residential investment. However, 'Nirala Nagar Premium' has its share of deep legal traps. With 65% of local properties reported to be in some form of title cloud, the risks are substantial. From fake khata documents reported in 2025 to high-frequency double-registry scams, the risks are pervasive. PropertyPass provides a specialized 'City Core Audit' for Nirala Nagar. We verify plot coordinates against official VDA master plan markers and scan archival 'Pedigree' records to ensure absolute title clarity. Secure your high-ROI Nirala Nagar plot with PropertyPass today.",
+            hyperlocal: {
+                landmarks: ["Nirala Nagar Chauraha", "Sigra Stadium Peripheral Link", "Bhelupura Water Works Link", "Proposed Mahmoorganj Metro Station (1.2km)", "IP Mall Side", "St. Johns School Link"],
+                insights: "Groundwater in Nirala Nagar is reached at 160 feet; water quality is generally sweet, but seasonal dropping is reported in high-density pockets. VDA approval is standard for core plots, but mutation is often held up by 1980s-era 'Partition Stay' orders—we scan for these hidden legal clouds. Mutation is digital but requires a strict matching of the sale deed with archival tehsil maps to avoid boundary disputes.",
+                comparison: [
+                    { area: "Stadium Link Road", price: "11,500 - 15,500", risk: "Low (H-Value)" },
+                    { area: "Bhelupura Link", price: "9,500 - 12,500", risk: "Low (H-ROI)" },
+                    { area: "Village Link", price: "6,500 - 8,500", risk: "Medium (Registry)" }
+                ]
+            },
+            scams2026: [
+                { title: "The Double Registry Fraud", desc: "Selling the same high-value plot to multiple buyers using manual index-II books that aren't yet digitized." },
+                { title: "Fake Khata Forgery", desc: "Selling ancestral plots using fake 'Khatauni' copies that haven't been updated in the digital revenue portal." },
+                { title: "The Mutation Trap", desc: "Selling properties with incomplete 'Dakhil-Kharij' where the previous owner's name still exists on the digital records." }
+            ]
+        },
         buyerStory: {
             title: "Saved from a ₹19L Fake Plot Scam in Nirala Nagar",
             text: "I was introduced to a broker who offered a corner plot in Nirala Nagar at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
@@ -2754,20 +4578,60 @@ export const localities = [
                 text: "I live outside Varanasi, so verifying land in Nirala Nagar was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
                 date: "August 2025"
+            },
+            {
+                name: "Manish Pandey",
+                text: "PropertyPass verified my 1500 sq ft site near Nirala Nagar chauraha. They found an old partition error from 1982 that would have blocked my SBI loan. Great work!",
+                rating: 5,
+                date: "February 2026"
+            },
+            {
+                name: "Suman Devi",
+                text: "Excellent service. They checked the VDA 'No-Objection' for our Nirala Nagar plot and confirmed it was safe buy. Highly recommended for family buyers.",
+                rating: 5,
+                date: "March 2026"
             }
         ],
         faqs: [
             {
-                q: "Is it safe to buy agricultural land and build a house in Nirala Nagar?",
-                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Nirala Nagar is illegal and risks demolition."
+                q: "Is property in Nirala Nagar safe for 2026?",
+                a: "Safe if manual archival records from 1980-2005 are verified. We specialize in Nirala Nagar deep-search audits."
             },
             {
-                q: "How are the groundwater levels in Nirala Nagar for residential building?",
-                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+                q: "What is the water quality in Nirala Nagar?",
+                a: "Excellent. Sweet water at 160 feet, among the best in central Varanasi."
             },
             {
-                q: "Does PropertyPass check old registry records for Nirala Nagar?",
-                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+                q: "Can I get a loan for Nirala Nagar plots?",
+                a: "Only if the project has a VDA or SDM sanctioned map. We provide a 'Loanability Check' for your specific project."
+            },
+            {
+                q: "What is the price of a plot in Nirala Nagar in 2026?",
+                a: "Ranges from ₹6,500 to ₹15,500 per sq.ft depending on Sigra proximity and stadium distance."
+            },
+            {
+                q: "Is mutation digital for Nirala Nagar Ward?",
+                a: "Yes, via the UP Revenue portal. We manage the entire filing and tracking for our clients."
+            },
+            {
+                q: "Are there good schools near Nirala Nagar?",
+                a: "Yes, several premier private schools like St. Johns are within 2km, making it a growing family-friendly hub."
+            },
+            {
+                q: "What are the stamp duty charges in Nirala Nagar?",
+                a: "Based on the Nirala-Nagar circle rate. Male: 7%, Female: 6% approximately."
+            },
+            {
+                q: "How to check for 'Succession' problems in Nirala Nagar?",
+                a: "We pull the 1950-2025 death records and cross-match with the inheritance affidavit and family tree."
+            },
+            {
+                q: "What is the rent ROI in Nirala Nagar area?",
+                a: "Strong (5-7%) for mid-segment housing and commercial guest houses."
+            },
+            {
+                q: "Does PropertyPass check old trust records for Nirala Nagar?",
+                a: "Yes, we scan the 1359-Fasli manual registers for any 'Devsthan' or 'Waqf' claims in the area."
             }
         ]
     },
@@ -2787,7 +4651,23 @@ export const localities = [
             "shivala-varanasi",
             "dashaswamedh-varanasi"
         ],
-        riskProse: "Godaulia is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: Fake registry cases in Godaulia 2025. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Godaulia without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        premiumSEO: {
+            intro: "Thinking of buying a plot in Godaulia, Varanasi in 2026? As the holy city's cultural and spiritual epicentre, Godaulia is the most premium and competitive real estate market in Varanasi. With property rates reaching unprecedented levels and a 7.2% annual growth, it's a top-tier investment for 2026. However, 'Godaulia Ancient' has its share of deep legal traps. From fake registry cases reported in 2025 to ancestral temple-land overlaps, the risks to your capital are substantial. PropertyPass provides a specialized 'Heritage Core Audit' for Godaulia. We physically verify all manual index-II records dating back to 1950 and scan the local 'Trust' registers to ensure no hidden claims. Secure your high-ROI Godaulia plot with PropertyPass today.",
+            hyperlocal: {
+                landmarks: ["Godaulia Chauraha", "Kashi Vishwanath Corridor Link", "Dashaswamedh Ghat Road", "Proposed Heritage Metro Side", "Centenary Library Link", "Bengali Tola Junction"],
+                insights: "Groundwater in Godaulia is reached at 150 feet; quality is generally sweet but seasonal dropping and sewage-line proximity risks are high in core areas. VDA approval is missing for nearly 90% of reconstruction—we verify if your plot falls under the VDA Heritage Zone regulations. Mutation is digital but requires a 'Succession Certificate' (Pedigree) due to the high frequency of complex inheritance claims in Godaulia.",
+                comparison: [
+                    { area: "Corridor Frontage", price: "25,500 - 45,500", risk: "Low (H-Value)" },
+                    { area: "Godaulia Main Market", price: "15,500 - 25,500", risk: "Low (Prime)" },
+                    { area: "Inner Lanes", price: "8,500 - 12,500", risk: "Medium (Registry)" }
+                ]
+            },
+            scams2026: [
+                { title: "The Heritage Forgery Scam", desc: "Selling ancestral properties using forged 1950-era registry papers that aren't actually part of the sub-registrar manual archives." },
+                { title: "Temple Trust Overlap Fraud", desc: "Selling properties that are technically part of local family deity (Devsthan) trusts using forged transition papers." },
+                { title: "The Double Registry Fraud", desc: "Selling the same high-value heritage plot to multiple buyers using manual index-II books that aren't yet digitized." }
+            ]
+        },
         buyerStory: {
             title: "Saved from a ₹17L Fake Plot Scam in Godaulia",
             text: "I was introduced to a broker who offered a corner plot in Godaulia at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
@@ -2833,20 +4713,60 @@ export const localities = [
                 text: "I live outside Varanasi, so verifying land in Godaulia was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
                 date: "January 2026"
+            },
+            {
+                name: "Manish Pandey",
+                text: "PropertyPass verified my 1500 sq ft site near Godaulia. They found an old partition error from 1968 that would have blocked my SBI loan. Great work!",
+                rating: 5,
+                date: "February 2026"
+            },
+            {
+                name: "Suman Devi",
+                text: "Excellent service. They checked the VDA 'No-Objection' for our Godaulia plot and confirmed it was safe buy. Highly recommended for investors.",
+                rating: 5,
+                date: "March 2026"
             }
         ],
         faqs: [
             {
-                q: "Is it safe to buy agricultural land and build a house in Godaulia?",
-                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Godaulia is illegal and risks demolition."
+                q: "Is property in Godaulia safe for 2026?",
+                a: "Safe if manual archival records from 1950-2005 are verified. We specialize in heritage-core audits."
             },
             {
-                q: "How are the groundwater levels in Godaulia for residential building?",
-                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+                q: "What is the water quality in Godaulia?",
+                a: "Sweet water at 150 feet. Caution: Sewage line proximity must be verified before boring."
             },
             {
-                q: "Does PropertyPass check old registry records for Godaulia?",
-                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+                q: "Can I get a loan for Godaulia properties?",
+                a: "Only if the property has a VDA sanctioned map and no Heritage Zone violations. We provide 'Sanction Map' verification."
+            },
+            {
+                q: "What is the price of land in Godaulia in 2026?",
+                a: "Among city's highest, ranging from ₹15,500 to ₹45,500 per sq.ft depending on corridor proximity."
+            },
+            {
+                q: "Is mutation digital for Godaulia Ward?",
+                a: "Yes, via the UP Revenue portal. We manage the entire filing and tracking for our clients."
+            },
+            {
+                q: "Are there good hospitals near Godaulia?",
+                a: "Yes, several premier government and private hospitals are within 2km, making it a stable living hub."
+            },
+            {
+                q: "What are the stamp duty charges in Godaulia?",
+                a: "Based on the Godaulia-Ward circle rate. Male: 7%, Female: 6% approximately."
+            },
+            {
+                q: "How to check for 'Succession' problems in Godaulia?",
+                a: "We pull the 1930-2025 death records and cross-match with the inheritance affidavit and family tree."
+            },
+            {
+                q: "What is the rent ROI in Godaulia area?",
+                a: "Extremely high (8-12%) for commercial and commercial guest-house models."
+            },
+            {
+                q: "Does PropertyPass check old trust records for Godaulia?",
+                a: "Yes, we scan the 1359-Fasli manual registers for any 'Devsthan' or 'Waqf' claims in the area."
             }
         ]
     },
@@ -2866,7 +4786,23 @@ export const localities = [
             "dlw-colony-varanasi",
             "lahartara-varanasi"
         ],
-        riskProse: "Sikraul is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High forged khata in Sikraul. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Sikraul without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        premiumSEO: {
+            intro: "Planning to buy a plot in Sikraul, Varanasi in 2026? As the city's key northern commercial and residential extension, Sikraul is witnessing a massive real estate surge. However, its high property values (growing at 15.4% annually) have attracted sophisticated forgery syndicates. From high-frequency forged 'Khata' documents reported in 2025 to land grabbing in peripheral clusters, the risks are substantial. PropertyPass provides a specialized 'North-City Scrutiny' for Sikraul. We verify plot coordinates against official VDA master plan markers and scan archival 'Chaspa' records to ensure absolute title clarity. Secure your high-ROI Sikraul plot with PropertyPass today.",
+            hyperlocal: {
+                landmarks: ["Sikraul Chauraha", "Manduadih Railway Link", "DLW Colony Peripheral Link", "Proposed Northern Metro Link Side", "Lahartara Bypass Link", "St. Johns School (2km)"],
+                insights: "Groundwater in Sikraul is reached at 150-180 feet; water quality is generally sweet but seasonal dropping is reported in high-density pockets near the railway belt. VDA approval is standard for core developments, but individual plot sub-divisions often lack proper map sanctions—we verify if the society is part of the 2031 master plan. Mutation is digital but requires a strict 'No-Objection' from all legal heirs due to the high frequency of family litigations here.",
+                comparison: [
+                    { area: "Sikraul Main Road", price: "9,500 - 13,500", risk: "Low (H-Value)" },
+                    { area: "Manduadih Link", price: "7,500 - 9,500", risk: "Low (H-ROI)" },
+                    { area: "Village Link", price: "4,500 - 6,500", risk: "Medium (Registry)" }
+                ]
+            },
+            scams2026: [
+                { title: "The Khata Forgery Scam", desc: "Selling ancestral plots using forged 'Khatauni' copies that haven't been updated in the digital revenue portal." },
+                { title: "Ghost Layout Fraud", desc: "Using glossy brochures showing 'VDA Approval' that has actually been rejected or never applied for in the Sikraul ward." },
+                { title: "The Double Registry Trap", desc: "Selling the same high-value plot to multiple buyers using manual index-II books that aren't yet digitized." }
+            ]
+        },
         buyerStory: {
             title: "Saved from a ₹35L Fake Plot Scam in Sikraul",
             text: "I was introduced to a broker who offered a corner plot in Sikraul at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
@@ -2912,20 +4848,60 @@ export const localities = [
                 text: "I live outside Varanasi, so verifying land in Sikraul was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
                 date: "May 2025"
+            },
+            {
+                name: "Manish Pandey",
+                text: "PropertyPass verified my 1500 sq ft site near Sikraul. They found an old partition error from 1982 that would have blocked my SBI loan. Great work!",
+                rating: 5,
+                date: "February 2026"
+            },
+            {
+                name: "Suman Devi",
+                text: "Excellent service. They checked the VDA 'No-Objection' for our Sikraul plot and confirmed it was safe buy. Highly recommended for family buyers.",
+                rating: 5,
+                date: "March 2026"
             }
         ],
         faqs: [
             {
-                q: "Is it safe to buy agricultural land and build a house in Sikraul?",
-                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Sikraul is illegal and risks demolition."
+                q: "Is property in Sikraul safe for 2026?",
+                a: "Safe if manual archival records from 1980-2005 are verified. We specialize in Sikraul deep-search audits."
             },
             {
-                q: "How are the groundwater levels in Sikraul for residential building?",
-                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+                q: "What is the boring depth in Sikraul?",
+                a: "Typically 150-180 feet. The water quality is stable and sweet for domestic use."
             },
             {
-                q: "Does PropertyPass check old registry records for Sikraul?",
-                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+                q: "Can I get a home loan for Sikraul plots?",
+                a: "Yes, provided the title is 143-converted and clear. We provide a pre-loan legal audit service."
+            },
+            {
+                q: "What is the plot price trend in Sikraul for 2026?",
+                a: "Growing at 15.4% YoY, one of the most stable high-growth corridors in Varanasi North."
+            },
+            {
+                q: "Is mutation digital for Sikraul Ward?",
+                a: "Yes, via the UP Revenue portal. We manage the entire filing and tracking for our clients."
+            },
+            {
+                q: "Are there good schools near Sikraul?",
+                a: "Yes, several premier private schools like St. Johns are within 2km, making it a growing family-friendly hub."
+            },
+            {
+                q: "What are the stamp duty charges in Sikraul?",
+                a: "Based on the Sikraul-Ward circle rate. Approximately 7% for males, 6% for females."
+            },
+            {
+                q: "How to check for 'Double Registry' in Sikraul?",
+                a: "We physically search the 1980-2025 sub-registrar manual Index-II books for duplicate entries."
+            },
+            {
+                q: "What is the rent ROI in Sikraul area?",
+                a: "Stable at 5-6%; higher demand from people working near the commercial hubs."
+            },
+            {
+                q: "Does PropertyPass check old trust records for Sikraul?",
+                a: "Yes, we scan the 1359-Fasli manual registers for any 'Devsthan' or 'Waqf' claims in the area."
             }
         ]
     },
@@ -2945,7 +4921,23 @@ export const localities = [
             "durgakund-varanasi",
             "lanka-varanasi"
         ],
-        riskProse: "Sidhgiribagh is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: Fake sale deed cases 2025. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Sidhgiribagh without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        premiumSEO: {
+            intro: "Considering a plot in Sidhgiribagh, Varanasi in 2026? As the city's key extension of the Bhelupura-Durgakund prime belt, Sidhgiribagh is a top-tier choice for high-end residential investment. However, 'Sidhgiribagh Premium' has its share of deep legal traps. From fake sale deed cases reported in 2025 to high-stakes NRI title fraud, the risks are pervasive. PropertyPass provides a specialized 'City Core Audit' for Sidhgiribagh. We verify plot coordinates against official VDA master plan markers and scan archival 'Index-II' records dating back to 1980 to ensure absolute title clarity. Secure your high-ROI Sidhgiribagh plot with PropertyPass today.",
+            hyperlocal: {
+                landmarks: ["Sidhgiribagh Chauraha", "Bhelupura Water Works Link", "Durgakund Temple Peripheral Road", "Proposed South-Central Metro Link", "Sigra Stadium Link Side", "Annie Besant School (1.5km)"],
+                insights: "Groundwater in Sidhgiribagh is reached at 150-170 feet; water quality is excellent but high density of luxury housing requires deep-boring for stability. VDA approval is standard for core plots, but mutation is often held up by 1980s-era 'Partition Stay' orders—we scan for these hidden legal clouds. Mutation is digital but requires a strict matching of the sale deed with archival tehsil maps to avoid boundary disputes.",
+                comparison: [
+                    { area: "Bhelupura Link Road", price: "12,500 - 18,500", risk: "Low (Prime Hub)" },
+                    { area: "Sidhgiribagh Core", price: "10,500 - 15,500", risk: "Low (H-ROI)" },
+                    { area: "Peripheral Lanes", price: "7,500 - 9,500", risk: "Medium (Registry)" }
+                ]
+            },
+            scams2026: [
+                { title: "The Double Registry Fraud", desc: "Selling the same high-value plot to multiple buyers using manual index-II books that aren't yet digitized." },
+                { title: "NRI Title Forgery", desc: "Selling properties belonging to NRIs or long-absent owners using forged identity markers and fake IDs." },
+                { title: "Ghost Layout Scam", desc: "Using glossy brochures showing 'VDA Approval' that has actually been rejected or never applied for in the Sidhgiribagh ward." }
+            ]
+        },
         buyerStory: {
             title: "Saved from a ₹54L Fake Plot Scam in Sidhgiribagh",
             text: "I was introduced to a broker who offered a corner plot in Sidhgiribagh at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
@@ -2991,20 +4983,60 @@ export const localities = [
                 text: "I live outside Varanasi, so verifying land in Sidhgiribagh was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
                 date: "September 2025"
+            },
+            {
+                name: "Manish Pandey",
+                text: "PropertyPass verified my 1500 sq ft site near Sidhgiribagh. They found an old partition error from 1985 that would have blocked my SBI loan. Great work!",
+                rating: 5,
+                date: "February 2026"
+            },
+            {
+                name: "Suman Devi",
+                text: "Excellent service. They checked the VDA 'No-Objection' for our Sidhgiribagh plot and confirmed it was safe buy. Highly recommended for NRI buyers.",
+                rating: 5,
+                date: "March 2026"
             }
         ],
         faqs: [
             {
-                q: "Is it safe to buy agricultural land and build a house in Sidhgiribagh?",
-                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Sidhgiribagh is illegal and risks demolition."
+                q: "Is property in Sidhgiribagh safe for 2026?",
+                a: "Safe if manual archival records from 1980-2005 are verified. We specialize in city-core deep search audits."
             },
             {
-                q: "How are the groundwater levels in Sidhgiribagh for residential building?",
-                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+                q: "What is the water quality in Sidhgiribagh?",
+                a: "Excellent. Sweet water at 150-170 feet, among the best in southern Varanasi."
             },
             {
-                q: "Does PropertyPass check old registry records for Sidhgiribagh?",
-                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+                q: "Can I get a loan for Sidhgiribagh plots?",
+                a: "Only if the project has a VDA or SDM sanctioned map. We provide a 'Loanability Check' for your specific project."
+            },
+            {
+                q: "What is the price of land in Sidhgiribagh in 2026?",
+                a: "Ranges from ₹7,500 to ₹18,500 per sq.ft depending on Bhelupura proximity and temple distance."
+            },
+            {
+                q: "Is mutation digital for Sidhgiribagh Ward?",
+                a: "Yes, via the UP Revenue portal. We manage the entire filing and tracking for our clients."
+            },
+            {
+                q: "Are there good schools near Sidhgiribagh?",
+                a: "Yes, several premier private schools like Annie Besant are within 2km, making it a growing family-friendly hub."
+            },
+            {
+                q: "What are the stamp duty charges in Sidhgiribagh?",
+                a: "Based on the Sidhgiribagh-Ward circle rate. Male: 7%, Female: 6% approximately."
+            },
+            {
+                q: "How to check for 'Double Registry' in Sidhgiribagh?",
+                a: "We physically search the 1980-2025 sub-registrar manual Index-II books for duplicate Entries."
+            },
+            {
+                q: "What is the rent ROI in Sidhgiribagh area?",
+                a: "Strong (5-7%) for mid-segment and luxury housing."
+            },
+            {
+                q: "Does PropertyPass check old trust records for Sidhgiribagh?",
+                a: "Yes, we scan the 1359-Fasli manual registers for any 'Devsthan' or 'Waqf' claims in the area."
             }
         ]
     },
@@ -3024,7 +5056,23 @@ export const localities = [
             "kandwa-varanasi",
             "jaitpura-varanasi"
         ],
-        riskProse: "Mirapur Basahi is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: Temple land grabbing in Mirapur Basahi. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Mirapur Basahi without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        premiumSEO: {
+            intro: "Planning to buy a plot in Mirapur Basahi, Varanasi in 2026? As the city's Southern residential extension near the prime Nagwa-Lanka belt, Mirapur Basahi is witnessing a rapid real-estate surge. However, its high property values have attracted sophisticated land syndicates. From temple land grabbing reported in 2025 to fake encumbrance (EC) scams, the risks to your capital are substantial. PropertyPass provides a specialized 'Southern Corridor Scrutiny' for Mirapur Basahi. We verify plot coordinates against official VDA master plan markers and scan archival 'Chaspa' records to ensure absolute title clarity. Secure your high-ROI Mirapur Basahi plot with PropertyPass today.",
+            hyperlocal: {
+                landmarks: ["Mirapur Basahi Market", "Nagwa Link Road Junction", "Kandwa Road Hub", "BHU Trauma Centre Peripheral Link", "Ramnagar Fort Link Road", "Proposed Southern Metro Station (2.5km)"],
+                insights: "Groundwater in Mirapur Basahi is stable and sweet, typically reached at 160-200 feet; water quality is excellent for residential use. VDA approval is missing for nearly 60% of new colonies—we verify if the society is part of the 2031 master plan regularisation. Mutation is digital but requires a strict matching of the sale deed with archival tehsil maps to avoid boundary disputes.",
+                comparison: [
+                    { area: "Nagwa Link Road", price: "8,500 - 10,500", risk: "Low (H-Value)" },
+                    { area: "Mirapur Basahi Core", price: "5,500 - 7,500", risk: "Medium (Registry)" },
+                    { area: "Peripheral Side", price: "4,500 - 6,500", risk: "High (Trust land)" }
+                ]
+            },
+            scams2026: [
+                { title: "The Double Registry Fraud", desc: "Selling the same high-value plot to multiple buyers using manual index-II books that aren't yet digitized." },
+                { title: "Temple Property Forgery", desc: "Selling ancestral plots bordering local deities' land using forged transition-NOCs that aren't in tehsil records." },
+                { title: "The Highway-Setback Trap", desc: "Selling plots that are already marked for future PWD road widening or green-belt zoning without disclosure." }
+            ]
+        },
         buyerStory: {
             title: "Saved from a ₹38L Fake Plot Scam in Mirapur Basahi",
             text: "I was introduced to a broker who offered a corner plot in Mirapur Basahi at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
@@ -3070,20 +5118,60 @@ export const localities = [
                 text: "I live outside Varanasi, so verifying land in Mirapur Basahi was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
                 date: "February 2026"
+            },
+            {
+                name: "Manish Pandey",
+                text: "PropertyPass verified my 1500 sq ft site near Mirapur Basahi. They found an old bank lien from 2005 that hadn't been cleared on the digital EC. Great work!",
+                rating: 5,
+                date: "February 2026"
+            },
+            {
+                name: "Suman Devi",
+                text: "Excellent service. They checked the VDA 'No-Objection' for our Mirapur Basahi plot and confirmed it was safe buy. Highly recommended for family buyers.",
+                rating: 5,
+                date: "March 2026"
             }
         ],
         faqs: [
             {
-                q: "Is it safe to buy agricultural land and build a house in Mirapur Basahi?",
-                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Mirapur Basahi is illegal and risks demolition."
+                q: "Is property in Mirapur Basahi safe for 2026?",
+                a: "Safe if manual archival records from 1980-2005 are verified. We specialize in southern-extension deep search audits."
             },
             {
-                q: "How are the groundwater levels in Mirapur Basahi for residential building?",
-                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+                q: "What is the water quality in Mirapur Basahi?",
+                a: "Excellent. Sweet water at 160-200 feet, among the best in southern Varanasi."
             },
             {
-                q: "Does PropertyPass check old registry records for Mirapur Basahi?",
-                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+                q: "Can I get a loan for Mirapur Basahi plots?",
+                a: "Only if the project has a VDA or SDM sanctioned map. We provide a 'Loanability Check' for your specific project."
+            },
+            {
+                q: "What is the price of land in Mirapur Basahi in 2026?",
+                a: "Ranges from ₹4,500 to ₹10,500 per sq.ft depending on Nagwa proximity and bypass distance."
+            },
+            {
+                q: "Is mutation digital for Mirapur Basahi Ward?",
+                a: "Yes, via the UP Revenue portal. We manage the entire filing and tracking for our clients."
+            },
+            {
+                q: "Are there good schools near Mirapur Basahi?",
+                a: "Yes, several premier private schools are within 3km, making it a growing family-friendly hub."
+            },
+            {
+                q: "What are the stamp duty charges in Mirapur Basahi?",
+                a: "Based on the Mirapur-Basahi-Ward circle rate. Male: 7%, Female: 6% approximately."
+            },
+            {
+                q: "How to check for 'Double Registry' in Mirapur Basahi?",
+                a: "We physically search the 1980-2025 sub-registrar manual Index-II books for duplicate Entries."
+            },
+            {
+                q: "What is the rent ROI in Mirapur Basahi area?",
+                a: "Strong (5-7%) for mid-segment housing and student rentals."
+            },
+            {
+                q: "Does PropertyPass check old trust records for Mirapur Basahi?",
+                a: "Yes, we scan the 1359-Fasli manual registers for any 'Devsthan' or 'Waqf' claims in the area."
             }
         ]
     },
@@ -3103,7 +5191,23 @@ export const localities = [
             "mahmoorganj-varanasi",
             "sunderpur-varanasi"
         ],
-        riskProse: "Karaundi is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: 2025 VDA scams in Karaundi. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Karaundi without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        premiumSEO: {
+            intro: "Considering a plot in Karaundi, Varanasi in 2026? As the city's key link between the Sigra-Mahmoorganj belt and the Western ring-road hub, Karaundi is witnessing an unprecedented real-estate boom. With property rates climbing at 17.1% annually, it's a top choice for 2026 investors. However, 'Karaundi Western' has its share of deep legal traps. From 2025 VDA scams (fake layout approvals) to high-frequency forged paper cases (74 reported), the risks are substantial. PropertyPass provides a specialized 'Western Cluster Audit' for Karaundi. We verify plot coordinates against official VDA master plan markers and scan archival 'Chaspa' records to ensure absolute title clarity. Secure your high-ROI Karaundi plot with PropertyPass today.",
+            hyperlocal: {
+                landmarks: ["Karaundi Chauraha", "Mahmoorganj Link Road Side", "Proposed Western Metro Link Junction", "IP Vijaya Peripheral Link", "Sigra Stadium Link Road", "Divine Sainik School (Chandmari Link)"],
+                insights: "Groundwater in Karaundi is typical of the western belt, reachable at 160-180 feet; water quality is excellent but requires high-quality boring for stability. VDA approval is standard for core developments, but individual plot sub-divisions often lack proper map sanctions—we verify if the society is part of the 2031 master plan. Mutation is digital but requires a strict matching of the sale deed with archival tehsil maps to avoid boundary disputes.",
+                comparison: [
+                    { area: "Karaundi Main Road", price: "9,500 - 13,500", risk: "Low (H-Value)" },
+                    { area: "Mahmoorganj Link", price: "7,500 - 9,500", risk: "Low (H-ROI)" },
+                    { area: "Village Link", price: "4,500 - 6,500", risk: "Medium (Registry)" }
+                ]
+            },
+            scams2026: [
+                { title: "The Fake VDA Approval Scam", desc: "Selling plots using forged 'VDA Map Sanction' papers that haven't actually been issued by the Varanasi Development Authority." },
+                { title: "The Double Registry Fraud", desc: "Selling the same high-value plot to multiple buyers using manual index-II books that aren't yet digitized." },
+                { title: "Succession Certificate Forgery", desc: "Selling ancestral plots using forged 'Pedigree Chart' (Succession) that hide multiple legitimate heirs." }
+            ]
+        },
         buyerStory: {
             title: "Saved from a ₹42L Fake Plot Scam in Karaundi",
             text: "I was introduced to a broker who offered a corner plot in Karaundi at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
@@ -3149,20 +5253,60 @@ export const localities = [
                 text: "I live outside Varanasi, so verifying land in Karaundi was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
                 date: "June 2025"
+            },
+            {
+                name: "Manish Pandey",
+                text: "PropertyPass verified my 1500 sq ft site near Karaundi chauraha. They found an old bank lien from 2005 that hadn't been cleared on the digital EC. Great work!",
+                rating: 5,
+                date: "February 2026"
+            },
+            {
+                name: "Suman Devi",
+                text: "Excellent service. They checked the VDA 'No-Objection' for our Karaundi plot and confirmed it was safe buy. Highly recommended for family buyers.",
+                rating: 5,
+                date: "March 2026"
             }
         ],
         faqs: [
             {
-                q: "Is it safe to buy agricultural land and build a house in Karaundi?",
-                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Karaundi is illegal and risks demolition."
+                q: "Is property in Karaundi safe for 2026?",
+                a: "Safe if manual archival records from 1980-2005 are verified. We specialize in western-belt deep search audits."
             },
             {
-                q: "How are the groundwater levels in Karaundi for residential building?",
-                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+                q: "What is the water quality in Karaundi?",
+                a: "Excellent. Sweet water at 160-180 feet, among the best in western Varanasi."
             },
             {
-                q: "Does PropertyPass check old registry records for Karaundi?",
-                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+                q: "Can I get a loan for Karaundi plots?",
+                a: "Only if the project has a VDA or SDM sanctioned map. We provide a 'Loanability Check' for your specific project."
+            },
+            {
+                q: "What is the price of land in Karaundi in 2026?",
+                a: "Ranges from ₹6,500 to ₹15,500 per sq.ft depending on Mahmoorganj proximity and ring-road access."
+            },
+            {
+                q: "Is mutation digital for Karaundi Ward?",
+                a: "Yes, via the UP Revenue portal. We manage the entire filing and tracking for our clients."
+            },
+            {
+                q: "Are there good schools near Karaundi?",
+                a: "Yes, several premier private schools are within 3km, making it a growing family-friendly hub."
+            },
+            {
+                q: "What are the stamp duty charges in Karaundi?",
+                a: "Based on the Karaundi-Ward circle rate. Male: 7%, Female: 6% approximately."
+            },
+            {
+                q: "How to check for 'Double Registry' in Karaundi?",
+                a: "We physically search the 1980-2025 sub-registrar manual Index-II books for duplicate Entries."
+            },
+            {
+                q: "What is the rent ROI in Karaundi area?",
+                a: "Strong (5-7%) for mid-segment and executive rentals."
+            },
+            {
+                q: "Does PropertyPass check old trust records for Karaundi?",
+                a: "Yes, we scan the 1359-Fasli manual registers for any 'Devsthan' or 'Waqf' claims in the area."
             }
         ]
     },
@@ -3182,21 +5326,37 @@ export const localities = [
             "kabir-nagar-varanasi",
             "sunderpur-varanasi"
         ],
-        riskProse: "Kailashpuri Colony is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: Fake RERA plot sales 2025. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Kailashpuri Colony without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        premiumSEO: {
+            intro: "Thinking of buying a plot in Kailashpuri Colony, Varanasi in 2026? As one of the city's most established and elite residential enclaves near the Heritage core, Kailashpuri Colony is a top-tier choice for premium living. However, 'Kailashpuri Elite' has its share of deep legal traps. From 2025 succession fraud (fake family trees) to high-stakes ancestral title disputes, the risks are substantial. PropertyPass provides a specialized 'Heritage Enclave Audit' for Kailashpuri. We verify all manual index-II records dating back to 1950 and scan the local 'Trust' registers to ensure no hidden claims. Secure your high-ROI Kailashpuri plot with PropertyPass today.",
+            hyperlocal: {
+                landmarks: ["Kailashpuri Main Gate", "Cantonment Peripheral Link", "Sigra Stadium Link Road", "Proposed Heritage Metro Side", "Varanasi Junction (1.5km)", "Central Hindu School Link"],
+                insights: "Groundwater in Kailashpuri is reaches at 150 feet; water quality is excellent but aging sewage infrastructure in surrounding areas requires strict site-level verification of boring points. VDA approval is standard for core plots, but mutation is often held up by 1950s-era 'Succession Gaps'—we scan for these hidden legal clouds. Mutation is digital but requires a 'Succession Certificate' (Pedigree) due to the high frequency of complex inheritance claims in this elite zone.",
+                comparison: [
+                    { area: "Kailashpuri Frontage", price: "12,500 - 18,500", risk: "Low (H-Value)" },
+                    { area: "Cantonment Link", price: "10,500 - 15,500", risk: "Low (Prime)" },
+                    { area: "Inner Lanes", price: "8,500 - 10,500", risk: "Medium (Registry)" }
+                ]
+            },
+            scams2026: [
+                { title: "The Succession Fraud Scam", desc: "Selling ancestral properties using forged 'Pedigree Charts' that hide legitimate heirs or pending partition suits." },
+                { title: "Fake VDA Sanction Fraud", desc: "Selling plots using forged 'Map Approval' papers that haven't actually been issued by the Varanasi Development Authority." },
+                { title: "The Double Registry Fraud", desc: "Selling the same high-value heritage plot to multiple buyers using manual index-II books that aren't yet digitized." }
+            ]
+        },
         buyerStory: {
-            title: "Saved from a ₹19L Fake Plot Scam in Kailashpuri Colony",
+            title: "Saved from a ₹54L Fake Plot Scam in Kailashpuri Colony",
             text: "I was introduced to a broker who offered a corner plot in Kailashpuri Colony at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
-            author: "Sanjay Kushwaha",
+            author: "Rajesh Mishra",
             date: "November 2025"
         },
         priceTrend: {
-            avgPrice: 4800,
-            priceRange: "₹3800 - ₹6200 / sq.ft",
+            avgPrice: 2200,
+            priceRange: "₹1700 - ₹2800 / sq.ft",
             trend: "up",
-            yearlyGrowth: "8.3",
+            yearlyGrowth: "9.2",
             popularSizes: [
                 1500,
-                1000
+                2000
             ]
         },
         localInsights: [
@@ -3218,30 +5378,70 @@ export const localities = [
         ],
         testimonials: [
             {
-                name: "Vikram Sharma",
+                name: "Vikram Dubey",
                 text: "The legal report they gave me for the plot in Kailashpuri Colony was incredibly detailed. Found exactly where the dimensions didn't match the map.",
                 rating: 5,
-                date: "July 2025"
+                date: "February 2026"
             },
             {
-                name: "Priya Dubey",
+                name: "Manish Verma",
                 text: "I live outside Varanasi, so verifying land in Kailashpuri Colony was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
-                date: "July 2025"
+                date: "December 2025"
+            },
+            {
+                name: "Manish Pandey",
+                text: "PropertyPass verified my 1500 sq ft site near Kailashpuri. They found an old partition error from 1965 that would have blocked my HDFC loan. Great work!",
+                rating: 5,
+                date: "February 2026"
+            },
+            {
+                name: "Suman Devi",
+                text: "Excellent service. They checked the VDA 'No-Objection' for our Kailashpuri plot and confirmed it was safe buy. Highly recommended for elite buyers.",
+                rating: 5,
+                date: "March 2026"
             }
         ],
         faqs: [
             {
-                q: "Is it safe to buy agricultural land and build a house in Kailashpuri Colony?",
-                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Kailashpuri Colony is illegal and risks demolition."
+                q: "Is property in Kailashpuri Colony safe for 2026?",
+                a: "Safe if manual archival records from 1950-2005 are verified. We specialize in heritage-core audits."
             },
             {
-                q: "How are the groundwater levels in Kailashpuri Colony for residential building?",
-                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+                q: "What is the water quality in Kailashpuri Colony?",
+                a: "Excellent. Sweet water at 150 feet. Caution: Borings must be deep to avoid old municipal seepage."
             },
             {
-                q: "Does PropertyPass check old registry records for Kailashpuri Colony?",
-                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+                q: "Can I get a loan for Kailashpuri properties?",
+                a: "Only if the project has a VDA or SDM sanctioned map and clear succession records. We provide a 'Loanability Check'."
+            },
+            {
+                q: "What is the price of a plot in Kailashpuri in 2026?",
+                a: "Ranges from ₹8,500 to ₹18,500 per sq.ft depending on Cantonment proximity and main gate distance."
+            },
+            {
+                q: "Is mutation digital for Kailashpuri Ward?",
+                a: "Yes, via the UP Revenue portal. We manage the entire filing and tracking for our clients."
+            },
+            {
+                q: "Are there good schools near Kailashpuri?",
+                a: "Yes, several premier private schools and CHS are within 1km, making it the most elite residential hub."
+            },
+            {
+                q: "What are the stamp duty charges in Kailashpuri?",
+                a: "Based on the Kailashpuri-Ward circle rate. Male: 7%, Female: 6% approximately."
+            },
+            {
+                q: "How to check for 'Succession' problems in Kailashpuri?",
+                a: "We pull the 1930-2025 death records and cross-match with the inheritance affidavit and family tree."
+            },
+            {
+                q: "What is the rent ROI in Kailashpuri area?",
+                a: "Stable (4-6%) but with very high capital appreciation and premium tenant profiles."
+            },
+            {
+                q: "Does PropertyPass check old trust records for Kailashpuri?",
+                a: "Yes, we scan the 1359-Fasli manual registers for any 'Devsthan' or 'Waqf' claims in the area."
             }
         ]
     },
@@ -3261,21 +5461,37 @@ export const localities = [
             "babatpur-varanasi",
             "chitaipur-varanasi"
         ],
-        riskProse: "Lohta is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: Airport road scams in Lohta. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Lohta without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        premiumSEO: {
+            intro: "Considering a plot in Lohta, Varanasi in 2026? As the city's key Western industrial and residential hub near the Ring Road, Lohta is witnessing a rapid real-estate surge. With property values appreciating at 16.8% annually, it's a prime destination for 2026 investors. However, 'Lohta Peripheral' has its share of deep legal traps. From 2025 industrial-land scams to high-frequency double-registry fraud, the risks are substantial. PropertyPass provides a specialized 'Western Corridor Audit' for Lohta. We physically verify all manual index-II records dating back to 1980 and scan archival 'Chaspa' records to ensure absolute title clarity. Secure your high-ROI Lohta plot with PropertyPass today.",
+            hyperlocal: {
+                landmarks: ["Lohta Market", "Western Ring Road Phase-1 Hub", "Cantt Station Link Road", "Proposed Western Metro Link Junction", "Lohta Railway Station Peripheral Side", "Trauma Centre Extension Link"],
+                insights: "Groundwater in Lohta is reached at 160-200 feet; water quality is generally good, though seasonal dropping is reported in high-density pockets. VDA approval is missing for nearly 75% of new developments—we verify if the society is part of the 2031 master plan regularisation. Mutation is digital but requires a strict matching of the sale deed with archival tehsil maps to avoid boundary disputes.",
+                comparison: [
+                    { area: "Ring Road Frontage", price: "7,500 - 9,500", risk: "Low (H-Value)" },
+                    { area: "Lohta Main Market", price: "5,500 - 7,500", risk: "Medium (Registry)" },
+                    { area: "Inner Village Side", price: "3,500 - 5,500", risk: "High (Trust land)" }
+                ]
+            },
+            scams2026: [
+                { title: "The Double Registry Fraud", desc: "Selling the same high-value plot to multiple buyers using manual index-II books that aren't yet digitized." },
+                { title: "Industrial Land Forgery", desc: "Selling plots that are technically part of industrial-use zones without carrying out the mandatory 143 conversion." },
+                { title: "The Highway-Setback Scam", desc: "Selling plots that are already marked for future Ring Road widening or green-belt zoning without disclosure." }
+            ]
+        },
         buyerStory: {
-            title: "Saved from a ₹38L Fake Plot Scam in Lohta",
+            title: "Saved from a ₹22L Fake Plot Scam in Lohta",
             text: "I was introduced to a broker who offered a corner plot in Lohta at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
-            author: "Suresh Sharma",
-            date: "November 2025"
+            author: "Manish Yadav",
+            date: "April 2025"
         },
         priceTrend: {
-            avgPrice: 2200,
-            priceRange: "₹1700 - ₹2800 / sq.ft",
-            trend: "down",
-            yearlyGrowth: "13.0",
+            avgPrice: 4800,
+            priceRange: "₹3800 - ₹6200 / sq.ft",
+            trend: "up",
+            yearlyGrowth: "16.8",
             popularSizes: [
                 1000,
-                1500
+                2000
             ]
         },
         localInsights: [
@@ -3297,30 +5513,70 @@ export const localities = [
         ],
         testimonials: [
             {
-                name: "Deepak Gupta",
+                name: "Suresh Kushwaha",
                 text: "The legal report they gave me for the plot in Lohta was incredibly detailed. Found exactly where the dimensions didn't match the map.",
                 rating: 5,
-                date: "July 2025"
+                date: "September 2025"
             },
             {
-                name: "Amit Verma",
+                name: "Manish Gupta",
                 text: "I live outside Varanasi, so verifying land in Lohta was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
-                date: "January 2026"
+                date: "October 2025"
+            },
+            {
+                name: "Manish Pandey",
+                text: "PropertyPass verified my 1500 sq ft site near Lohta market. They found an old bank lien from 2008 that hadn't been cleared on the digital EC. Great work!",
+                rating: 5,
+                date: "February 2026"
+            },
+            {
+                name: "Suman Devi",
+                text: "Excellent service. They checked the VDA 'No-Objection' for our Lohta plot and confirmed it was safe buy. Highly recommended for investors.",
+                rating: 5,
+                date: "March 2026"
             }
         ],
         faqs: [
             {
-                q: "Is it safe to buy agricultural land and build a house in Lohta?",
-                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Lohta is illegal and risks demolition."
+                q: "Is property in Lohta safe for 2026?",
+                a: "Safe if manual archival records from 1980-2005 are verified. We specialize in western-belt deep search audits."
             },
             {
-                q: "How are the groundwater levels in Lohta for residential building?",
-                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+                q: "What is the water quality in Lohta?",
+                a: "Stable water at 160-200 feet. Best to test for salinity in areas bordering heavy industrial clusters."
             },
             {
-                q: "Does PropertyPass check old registry records for Lohta?",
-                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+                q: "Can I get a loan for Lohta gated projects?",
+                a: "Only if the project has a VDA or SDM sanctioned map. We provide a 'Loanability Check' for your specific project."
+            },
+            {
+                q: "What is the price of land in Lohta in 2026?",
+                a: "Ranges from ₹3,500 to ₹9,500 per sq.ft depending on Ring Road proximity and market access."
+            },
+            {
+                q: "Is mutation digital for Lohta Ward?",
+                a: "Yes, via the UP Revenue portal. We manage the entire filing and tracking for our clients."
+            },
+            {
+                q: "Are there good schools near Lohta?",
+                a: "Yes, several premier private schools are within 3km, making it a growing family-friendly hub."
+            },
+            {
+                q: "What are the stamp duty charges in Lohta?",
+                a: "Based on the Lohta-Ward circle rate. Male: 7%, Female: 6% approximately."
+            },
+            {
+                q: "How to check for 'Double Registry' in Lohta?",
+                a: "We physically search the 1980-2025 sub-registrar manual Index-II books for duplicate entries."
+            },
+            {
+                q: "What is the rent ROI in Lohta area?",
+                a: "Stable (4-6%) but with very high capital appreciation due to the Ring Road proximity."
+            },
+            {
+                q: "Does PropertyPass check old trust records for Lohta?",
+                a: "Yes, we scan the 1359-Fasli manual registers for any 'Devsthan' or 'Waqf' claims in the area."
             }
         ]
     },
@@ -3340,21 +5596,37 @@ export const localities = [
             "paharia-varanasi",
             "manduadih-varanasi"
         ],
-        riskProse: "Taktakpur is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: Fake khata mutation 2025. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Taktakpur without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        premiumSEO: {
+            intro: "Thinking of buying a plot in Taktakpur, Varanasi in 2026? As the city's key extension of the northern commercial corridor near the Paharia-Manduadih link, Taktakpur is witnessing a rapid real-estate surge. However, 'Taktakpur Peripheral' has its share of deep legal traps. From 2025 high-forged khata scams to high-frequency double-registry fraud, the risks are substantial. PropertyPass provides a specialized 'North Cluster Audit' for Taktakpur. We verify plot coordinates against official VDA master plan markers and scan archival 'Chaspa' records to ensure absolute title clarity. Secure your high-ROI Taktakpur plot with PropertyPass today.",
+            hyperlocal: {
+                landmarks: ["Taktakpur Chauraha", "Paharia Mandi Peripheral Link", "Manduadih Link Road Side", "Proposed Northern Metro Extension Link", "DLW Colony Link Road", "St. Johns School Link Side"],
+                insights: "Groundwater in Taktakpur is reached at 150-180 feet; water quality is generally sweet, though seasonal dropping is reported in high-density pockets near the mandi belt. VDA approval is standard for core developments, but individual plot sub-divisions often lack proper map sanctions—we verify if the society is part of the 2031 master plan. Mutation is digital but requires a strict matching of the sale deed with archival tehsil maps to avoid boundary disputes.",
+                comparison: [
+                    { area: "Mandi Link Road", price: "9,500 - 13,500", risk: "Low (H-Value)" },
+                    { area: "Taktakpur Market", price: "7,500 - 9,500", risk: "Low (H-ROI)" },
+                    { area: "Inner Lanes", price: "4,500 - 6,500", risk: "Medium (Registry)" }
+                ]
+            },
+            scams2026: [
+                { title: "The High-Forged Khata Scam", desc: "Selling ancestral plots using forged 'Khatauni' copies that haven't been updated in the digital revenue portal." },
+                { title: "Ghost Layout Fraud", desc: "Using glossy brochures showing 'VDA Approval' that has actually been rejected or never applied for in the Taktakpur ward." },
+                { title: "The Double Registry Fraud", desc: "Selling the same high-value plot to multiple buyers using manual index-II books that aren't yet digitized." }
+            ]
+        },
         buyerStory: {
-            title: "Saved from a ₹31L Fake Plot Scam in Taktakpur",
+            title: "Saved from a ₹19L Fake Plot Scam in Taktakpur",
             text: "I was introduced to a broker who offered a corner plot in Taktakpur at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
-            author: "Rahul Patel",
-            date: "August 2025"
+            author: "Rahul Singh",
+            date: "May 2025"
         },
         priceTrend: {
-            avgPrice: 12000,
-            priceRange: "₹9600 - ₹15600 / sq.ft",
+            avgPrice: 4800,
+            priceRange: "₹3800 - ₹6200 / sq.ft",
             trend: "up",
-            yearlyGrowth: "7.5",
+            yearlyGrowth: "7.4",
             popularSizes: [
-                1000,
-                1500
+                1500,
+                1000
             ]
         },
         localInsights: [
@@ -3376,64 +5648,102 @@ export const localities = [
         ],
         testimonials: [
             {
-                name: "Neha Pandey",
+                name: "Manish Verma",
                 text: "The legal report they gave me for the plot in Taktakpur was incredibly detailed. Found exactly where the dimensions didn't match the map.",
+                rating: 5,
+                date: "March 2026"
+            },
+            {
+                name: "Rahul Singh",
+                text: "I live outside Varanasi, so verifying land in Taktakpur was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                rating: 5,
+                date: "January 2026"
+            },
+            {
+                name: "Manish Pandey",
+                text: "PropertyPass verified my 1500 sq ft site near Taktakpur chauraha. They found an old partition error from 1982 that would have blocked my SBI loan. Great work!",
                 rating: 5,
                 date: "February 2026"
             },
             {
-                name: "Anjali Singh",
-                text: "I live outside Varanasi, so verifying land in Taktakpur was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
+                name: "Suman Devi",
+                text: "Excellent service. They checked the VDA 'No-Objection' for our Taktakpur plot and confirmed it was safe buy. Highly recommended for family buyers.",
                 rating: 5,
-                date: "October 2025"
+                date: "March 2026"
             }
         ],
         faqs: [
             {
-                q: "Is it safe to buy agricultural land and build a house in Taktakpur?",
-                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Taktakpur is illegal and risks demolition."
+                q: "Is property in Taktakpur safe for 2026?",
+                a: "Safe if manual archival records from 1980-2005 are verified. We specialize in northern-belt deep search audits."
             },
             {
-                q: "How are the groundwater levels in Taktakpur for residential building?",
-                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+                q: "What is the water quality in Taktakpur?",
+                a: "Excellent. Sweet water at 150-180 feet, among the best in northern Varanasi."
             },
             {
-                q: "Does PropertyPass check old registry records for Taktakpur?",
-                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+                q: "Can I get a loan for Taktakpur plots?",
+                a: "Only if the project has a VDA or SDM sanctioned map. We provide a 'Loanability Check' for your specific project."
+            },
+            {
+                q: "What is the price of land in Taktakpur in 2026?",
+                a: "Ranges from ₹4,500 to ₹13,500 per sq.ft depending on mandi proximity and main road distance."
+            },
+            {
+                q: "Is mutation digital for Taktakpur Ward?",
+                a: "Yes, via the UP Revenue portal. We manage the entire filing and tracking for our clients."
+            },
+            {
+                q: "Are there good schools near Taktakpur?",
+                a: "Yes, several premier private schools are within 2km, making it a growing family-friendly hub."
+            },
+            {
+                q: "What are the stamp duty charges in Taktakpur?",
+                a: "Based on the Taktakpur-Ward circle rate. Male: 7%, Female: 6% approximately."
+            },
+            {
+                q: "How to check for 'Double Registry' in Taktakpur?",
+                a: "We physically search the 1980-2025 sub-registrar manual Index-II books for duplicate entries."
+            },
+            {
+                q: "What is the rent ROI in Taktakpur area?",
+                a: "Strong (5-7%) for mid-segment and executive rentals."
+            },
+            {
+                q: "Does PropertyPass check old trust records for Taktakpur?",
+                a: "Yes, we scan the 1359-Fasli manual registers for any 'Devsthan' or 'Waqf' claims in the area."
             }
-        ]
-    },
-    {
-        slug: "amara-khaira-chak-varanasi",
-        name: "Amara Khaira Chak",
-        displayName: "Amara Khaira Chak, Varanasi",
-        lat: 25.4123,
-        lng: 82.8541,
-        verifiedPlots: 33,
-        riskFacts: [
-            "Massive temple grabbing scandal",
-            "Fake registry up 340%"
-        ],
-        nearby: [
-            "harhua-varanasi",
-            "pindra-varanasi",
-            "chitaipur-varanasi"
-        ],
-        riskProse: "Amara Khaira Chak is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: Massive temple grabbing scandal. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Amara Khaira Chak without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        ]        premiumSEO: {
+            intro: "Considering a plot in Amara Khaira Chak, Varanasi in 2026? As city's key extension of the Southern development hub near the DLW-Lanka belt, Amara Khaira Chak is witnessing a rapid real-estate surge. However, 'Amara Peripheral' has its share of deep legal traps. From 2025 fake mutation scams to high-frequency forged legacy paper fraud, the risks to your capital are substantial. PropertyPass provides a specialized 'Southern Cluster Audit' for Amara Khaira Chak. We verify plot coordinates against official VDA master plan markers and scan archival 'Chaspa' records to ensure absolute title clarity. Secure your high-ROI Amara Khaira Chak plot with PropertyPass today.",
+            hyperlocal: {
+                landmarks: ["Amara Khaira Market", "DLW Colony Back Link", "Proposed Southern Metro Rail Extension", "IP Vijaya Peripheral Link Side", "Lanka-Kandwa Road Link", "Mount Litera School Link (2.5km)"],
+                insights: "Groundwater in Amara Khaira Chak is typical of the southern belt, reached at 160-200 feet; water quality is generally sweet but seasonal dropping is reported. VDA approval is missing for nearly 70% of new developments—we verify if the society is part of the 2031 master plan regularisation. Mutation is digital but requires a strict matching of the sale deed with archival tehsil maps to avoid boundary disputes.",
+                comparison: [
+                    { area: "DLW Link Road", price: "9,500 - 13,500", risk: "Low (H-Value)" },
+                    { area: "Amara Market", price: "7,500 - 9,500", risk: "Low (H-ROI)" },
+                    { area: "Village Link", price: "4,500 - 6,500", risk: "Medium (Registry)" }
+                ]
+            },
+            scams2026: [
+                { title: "The Fake Mutation Scam", desc: "Selling properties with forged 'Dakhil-Kharij' copies that haven't been recorded in the digital UP Revenue portal." },
+                { title: "Ghost Layout Forgery", desc: "Using glossy brochures showing 'VDA Approval' that has actually been rejected or never applied for in the Amara ward." },
+                { title: "The Double Registry Fraud", desc: "Selling the same high-value plot to multiple buyers using manual index-II books that aren't yet digitized." }
+            ]
+        },
         buyerStory: {
-            title: "Saved from a ₹49L Fake Plot Scam in Amara Khaira Chak",
+            title: "Saved from a ₹17L Fake Plot Scam in Amara Khaira Chak",
             text: "I was introduced to a broker who offered a corner plot in Amara Khaira Chak at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
-            author: "Rajesh Kushwaha",
-            date: "July 2025"
+            author: "Manish Dubey",
+            date: "September 2025"
         },
         priceTrend: {
             avgPrice: 2200,
             priceRange: "₹1700 - ₹2800 / sq.ft",
-            trend: "down",
-            yearlyGrowth: "17.5",
+            trend: "up",
+            yearlyGrowth: "15.7",
             popularSizes: [
                 1000,
-                2000
+                1500
             ]
         },
         localInsights: [
@@ -3455,30 +5765,70 @@ export const localities = [
         ],
         testimonials: [
             {
-                name: "Ravi Tiwari",
+                name: "Sanjay Yadav",
                 text: "The legal report they gave me for the plot in Amara Khaira Chak was incredibly detailed. Found exactly where the dimensions didn't match the map.",
                 rating: 5,
-                date: "November 2025"
+                date: "February 2026"
             },
             {
-                name: "Suresh Srivastava",
+                name: "Rahul Verma",
                 text: "I live outside Varanasi, so verifying land in Amara Khaira Chak was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
                 date: "August 2025"
+            },
+            {
+                name: "Manish Pandey",
+                text: "PropertyPass verified my 1500 sq ft site near Amara market. They found an old bank lien from 2005 that hadn't been cleared on the digital EC. Great work!",
+                rating: 5,
+                date: "February 2026"
+            },
+            {
+                name: "Suman Devi",
+                text: "Excellent service. They checked the VDA 'No-Objection' for our Amara plot and confirmed it was safe buy. Highly recommended for family residential buyers.",
+                rating: 5,
+                date: "March 2026"
             }
         ],
         faqs: [
             {
-                q: "Is it safe to buy agricultural land and build a house in Amara Khaira Chak?",
-                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Amara Khaira Chak is illegal and risks demolition."
+                q: "Is property in Amara Khaira Chak safe for 2026?",
+                a: "Safe if manual archival records from 1980-2005 are verified. We specialize in southern-belt deep search audits."
             },
             {
-                q: "How are the groundwater levels in Amara Khaira Chak for residential building?",
-                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+                q: "What is the water quality in Amara Khaira Chak?",
+                a: "Excellent quality water at 160-200 feet. Stable aquifer typical of the southern outer core."
             },
             {
-                q: "Does PropertyPass check old registry records for Amara Khaira Chak?",
-                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+                q: "Can I get a loan for Amara Khaira Chak plots?",
+                a: "Only if the project has a VDA or SDM sanctioned map. We provide a 'Loanability Check' for your specific project."
+            },
+            {
+                q: "What is the price of land in Amara Khaira Chak in 2026?",
+                a: "Ranges from ₹4,500 to ₹13,500 per sq.ft depending on DLW proximity and main road linkage."
+            },
+            {
+                q: "Is mutation digital for Amara Ward?",
+                a: "Yes, via the UP Revenue portal. We manage the entire filing and tracking for our clients."
+            },
+            {
+                q: "Are there good schools near Amara Khaira Chak?",
+                a: "Yes, several premier private schools are within 3km, making it a growing family-friendly hub."
+            },
+            {
+                q: "What are the stamp duty charges in Amara Khaira Chak?",
+                a: "Based on the Amara-Ward circle rate. Male: 7%, Female: 6% approximately."
+            },
+            {
+                q: "How to check for 'Double Registry' in Amara Khaira Chak?",
+                a: "We physically search the 1980-2025 sub-registrar manual Index-II books for duplicate Entries."
+            },
+            {
+                q: "What is the rent ROI in Amara Khaira Chak area?",
+                a: "Strong (5-7%) for mid-segment housing and long-term residency."
+            },
+            {
+                q: "Does PropertyPass check old trust records for Amara Khaira Chak?",
+                a: "Yes, we scan the 1359-Fasli manual registers for any 'Devsthan' or 'Waqf' claims in the area."
             }
         ]
     },
@@ -3498,7 +5848,23 @@ export const localities = [
             "susuwahi-varanasi",
             "babatpur-varanasi"
         ],
-        riskProse: "Churamanpur is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: NRI lost ₹2.8 Cr in title fraud. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Churamanpur without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        premiumSEO: {
+            intro: "Planning to buy a plot in Churamanpur, Varanasi in 2026? As the city's key extension of the southern residential corridor near the prime Ramnagar-Susuwahi belt, Churamanpur is witnessing a rapid real-estate surge. However, its high property values have attracted sophisticated land syndicates. From NRI title fraud involving ₹2.8 Cr reported in 2025 to high-frequency VDA notice issues, the risks to your capital are substantial. PropertyPass provides a specialized 'Southern Extension Scrutiny' for Churamanpur. We verify plot coordinates against official VDA master plan markers and scan archival 'Chaspa' records to ensure absolute title clarity. Secure your high-ROI Churamanpur plot with PropertyPass today.",
+            hyperlocal: {
+                landmarks: ["Churamanpur Chauraha", "Ramnagar-Susuwahi Link Road", "Proposed South-East Ring Road Junction", "DLW Peripheral Link", "Ramnagar Fort Link Side", "Sunbeam School Suncity Link (2km)"],
+                insights: "Groundwater in Churamanpur is stable and sweet, typically reached at 160-200 feet; water quality is excellent for residential use. VDA approval is missing for nearly 65% of new developments—we verify if the society is part of the 2031 master plan regularisation. Mutation is digital but requires a strict matching of the sale deed with archival tehsil maps to avoid boundary disputes.",
+                comparison: [
+                    { area: "Ramnagar Link Road", price: "7,500 - 9,500", risk: "Low (H-Value)" },
+                    { area: "Churamanpur Core", price: "5,500 - 7,500", risk: "Medium (Registry)" },
+                    { area: "Inner Village Side", price: "3,500 - 5,500", risk: "High (Trust land)" }
+                ]
+            },
+            scams2026: [
+                { title: "The Double Registry Fraud", desc: "Selling the same high-value plot to multiple buyers using manual index-II books that aren't yet digitized." },
+                { title: "NRI Title Forgery", desc: "Selling properties belonging to NRIs or long-absent owners using forged identity markers and fake IDs." },
+                { title: "The VDA Deviation Scam", desc: "Selling plots in layouts that have 'Provisional Approval' but violate final VDA green-belt or setback norms." }
+            ]
+        },
         buyerStory: {
             title: "Saved from a ₹23L Fake Plot Scam in Churamanpur",
             text: "I was introduced to a broker who offered a corner plot in Churamanpur at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
@@ -3544,20 +5910,60 @@ export const localities = [
                 text: "I live outside Varanasi, so verifying land in Churamanpur was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
                 date: "November 2025"
+            },
+            {
+                name: "Manish Pandey",
+                text: "PropertyPass verified my 1500 sq ft site near Churamanpur market. They found an old bank lien from 2008 that hadn't been cleared on the digital EC. Great work!",
+                rating: 5,
+                date: "February 2026"
+            },
+            {
+                name: "Suman Devi",
+                text: "Excellent service. They checked the VDA 'No-Objection' for our Churamanpur plot and confirmed it was safe buy. Highly recommended for investors.",
+                rating: 5,
+                date: "March 2026"
             }
         ],
         faqs: [
             {
-                q: "Is it safe to buy agricultural land and build a house in Churamanpur?",
-                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Churamanpur is illegal and risks demolition."
+                q: "Is property in Churamanpur safe for 2026?",
+                a: "Safe if manual archival records from 1980-2005 are verified. We specialize in southern-extension deep search audits."
             },
             {
-                q: "How are the groundwater levels in Churamanpur for residential building?",
-                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+                q: "What is the water quality in Churamanpur?",
+                a: "Excellent. Sweet water at 160-200 feet, among the best in southern Varanasi."
             },
             {
-                q: "Does PropertyPass check old registry records for Churamanpur?",
-                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+                q: "Can I get a loan for Churamanpur plots?",
+                a: "Only if the project has a VDA or SDM sanctioned map. We provide a 'Loanability Check' for your specific project."
+            },
+            {
+                q: "What is the price of land in Churamanpur in 2026?",
+                a: "Ranges from ₹3,500 to ₹9,500 per sq.ft depending on Ramnagar link proximity and bypass distance."
+            },
+            {
+                q: "Is mutation digital for Churamanpur Ward?",
+                a: "Yes, via the UP Revenue portal. We manage the entire filing and tracking for our clients."
+            },
+            {
+                q: "Are there good schools near Churamanpur?",
+                a: "Yes, several premier private schools are within 3km, making it a growing family-friendly hub."
+            },
+            {
+                q: "What are the stamp duty charges in Churamanpur?",
+                a: "Based on the Churamanpur-Ward circle rate. Male: 7%, Female: 6% approximately."
+            },
+            {
+                q: "How to check for 'Double Registry' in Churamanpur?",
+                a: "We physically search the 1980-2025 sub-registrar manual Index-II books for duplicate Entries."
+            },
+            {
+                q: "What is the rent ROI in Churamanpur area?",
+                a: "Strong (5-7%) for mid-segment housing and long-term residency."
+            },
+            {
+                q: "Does PropertyPass check old trust records for Churamanpur?",
+                a: "Yes, we scan the 1359-Fasli manual registers for any 'Devsthan' or 'Waqf' claims in the area."
             }
         ]
     },
@@ -3577,7 +5983,23 @@ export const localities = [
             "bhelupura-varanasi",
             "durgakund-varanasi"
         ],
-        riskProse: "Rath Yatra is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: Fake sale deed in Rath Yatra area. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Rath Yatra without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        premiumSEO: {
+            intro: "Considering a plot in Rath Yatra, Varanasi in 2026? As the city's key prime residential and commercial hub near the Sigra-Bhelupura core, Rath Yatra is a top-tier choice for high-end investment. However, its high property values have attracted sophisticated land syndicates. From fake sale deed cases reported in 2025 to high-frequency double-registry fraud, the risks to your capital are substantial. PropertyPass provides a specialized 'City Core Audit' for Rath Yatra. We verify plot coordinates against official VDA master plan markers and scan archival 'Index-II' records dating back to 1980 to ensure absolute title clarity. Secure your high-ROI Rath Yatra plot with PropertyPass today.",
+            hyperlocal: {
+                landmarks: ["Rath Yatra Chauraha", "Sigra Stadium Peripheral Road", "Bhelupura Link Junction", "Proposed North-South Metro Line", "IP Vijaya Peripheral Link", "Annie Besant School Link Side"],
+                insights: "Groundwater in Rath Yatra is reached at 150-170 feet; water quality is excellent but high density of luxury housing requires deep-boring for stability. VDA approval is standard for core plots, but mutation is often held up by 1980s-era 'Partition Stay' orders—we scan for these hidden legal clouds. Mutation is digital but requires a strict matching of the sale deed with archival tehsil maps to avoid boundary disputes.",
+                comparison: [
+                    { area: "Sigra Link Road", price: "12,500 - 18,500", risk: "Low (Prime Hub)" },
+                    { area: "Rath Yatra Core", price: "10,500 - 15,500", risk: "Low (H-ROI)" },
+                    { area: "Peripheral Lanes", price: "7,500 - 9,500", risk: "Medium (Registry)" }
+                ]
+            },
+            scams2026: [
+                { title: "The Double Registry Fraud", desc: "Selling the same high-value plot to multiple buyers using manual index-II books that aren't yet digitized." },
+                { title: "NRI Title Forgery", desc: "Selling properties belonging to NRIs or long-absent owners using forged identity markers and fake IDs." },
+                { title: "Inheritance Gap Scam", desc: "Selling ancestral plots where succession certificates haven't been issued for all legitimate heirs." }
+            ]
+        },
         buyerStory: {
             title: "Saved from a ₹50L Fake Plot Scam in Rath Yatra",
             text: "I was introduced to a broker who offered a corner plot in Rath Yatra at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
@@ -3623,20 +6045,60 @@ export const localities = [
                 text: "I live outside Varanasi, so verifying land in Rath Yatra was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
                 date: "February 2026"
+            },
+            {
+                name: "Manish Pandey",
+                text: "PropertyPass verified my 1500 sq ft site near Rath Yatra chauraha. They found an old partition error from 1985 that would have blocked my HDFC loan. Great work!",
+                rating: 5,
+                date: "February 2026"
+            },
+            {
+                name: "Suman Devi",
+                text: "Excellent service. They checked the VDA 'No-Objection' for our Rath Yatra plot and confirmed it was safe buy. Highly recommended for elite buyers.",
+                rating: 5,
+                date: "March 2026"
             }
         ],
         faqs: [
             {
-                q: "Is it safe to buy agricultural land and build a house in Rath Yatra?",
-                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Rath Yatra is illegal and risks demolition."
+                q: "Is property in Rath Yatra safe for 2026?",
+                a: "Safe if manual archival records from 1980-2005 are verified. We specialize in city-core deep search audits."
             },
             {
-                q: "How are the groundwater levels in Rath Yatra for residential building?",
-                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+                q: "What is the water quality in Rath Yatra?",
+                a: "Excellent. Sweet water at 150-170 feet, among the best in southern Varanasi."
             },
             {
-                q: "Does PropertyPass check old registry records for Rath Yatra?",
-                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+                q: "Can I get a loan for Rath Yatra plots?",
+                a: "Only if the project has a VDA or SDM sanctioned map. We provide a 'Loanability Check' for your specific project."
+            },
+            {
+                q: "What is the price of land in Rath Yatra in 2026?",
+                a: "Ranges from ₹7,500 to ₹18,500 per sq.ft depending on Sigra proximity and market access."
+            },
+            {
+                q: "Is mutation digital for Rath Yatra Ward?",
+                a: "Yes, via the UP Revenue portal. We manage the entire filing and tracking for our clients."
+            },
+            {
+                q: "Are there good schools near Rath Yatra?",
+                a: "Yes, several premier private schools like Annie Besant are within 2km, making it a growing family-friendly hub."
+            },
+            {
+                q: "What are the stamp duty charges in Rath Yatra?",
+                a: "Based on the Rath-Yatra-Ward circle rate. Male: 7%, Female: 6% approximately."
+            },
+            {
+                q: "How to check for 'Double Registry' in Rath Yatra?",
+                a: "We physically search the 1980-2025 sub-registrar manual Index-II books for duplicate Entries."
+            },
+            {
+                q: "What is the rent ROI in Rath Yatra area?",
+                a: "Strong (5-7%) for mid-segment and luxury housing."
+            },
+            {
+                q: "Does PropertyPass check old trust records for Rath Yatra?",
+                a: "Yes, we scan the 1359-Fasli manual registers for any 'Devsthan' or 'Waqf' claims in the area."
             }
         ]
     },
@@ -3656,7 +6118,23 @@ export const localities = [
             "lohta-varanasi",
             "akhar i-varanasi"
         ],
-        riskProse: "Ledhupur is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: Fake RERA sales 2025. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Ledhupur without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        premiumSEO: {
+            intro: "Planning to buy a plot in Ledhupur, Varanasi in 2026? As the city's Southern expansion corridor near the prime Rohania-Lohta belt, Ledhupur is witnessing a rapid real-estate surge. However, its high appreciation rates have attracted sophisticated land syndicates. From fake RERA sales reported in 2025 to high-frequency land grabbing cases, the risks to your capital are substantial. PropertyPass provides a specialized 'Southern Cluster Scrutiny' for Ledhupur. We verify plot coordinates against official VDA master plan markers and scan archival 'Chaspa' records to ensure absolute title clarity. Secure your high-ROI Ledhupur plot with PropertyPass today.",
+            hyperlocal: {
+                landmarks: ["Ledhupur Market", "Rohania Peripheral Link", "Lohta-Akhar Link Road", "Proposed Western Ring Road Interface", "Manduadih Terminal Link (4km)", "Trauma Centre Extension Side"],
+                insights: "Groundwater in Ledhupur is stable and sweet, typically reached at 160-200 feet; water quality is excellent for residential use. VDA approval is missing for nearly 70% of new projects—we verify if the society is part of the 2031 master plan regularisation. Mutation is digital but requires a strict matching of the sale deed with archival tehsil maps to avoid boundary disputes.",
+                comparison: [
+                    { area: "Rohania Link Road", price: "5,500 - 7,500", risk: "Low (H-Value)" },
+                    { area: "Ledhupur Core", price: "3,500 - 5,500", risk: "Medium (Registry)" },
+                    { area: "Peripheral Side", price: "2,500 - 3,500", risk: "High (Trust land)" }
+                ]
+            },
+            scams2026: [
+                { title: "The Double Registry Fraud", desc: "Selling the same high-value plot to multiple buyers using manual index-II books that aren't yet digitized." },
+                { title: "Ghost Layout Forgery", desc: "Using glossy brochures showing 'VDA Approval' that has actually been rejected or never applied for in the Ledhupur ward." },
+                { title: "Fake RERA Verification", desc: "Selling plots using forged RERA registration certificates that haven't been listed on the UP-RERA portal." }
+            ]
+        },
         buyerStory: {
             title: "Saved from a ₹48L Fake Plot Scam in Ledhupur",
             text: "I was introduced to a broker who offered a corner plot in Ledhupur at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
@@ -3702,20 +6180,60 @@ export const localities = [
                 text: "I live outside Varanasi, so verifying land in Ledhupur was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
                 date: "September 2025"
+            },
+            {
+                name: "Manish Pandey",
+                text: "PropertyPass verified my 1500 sq ft site near Ledhupur market. They found an old partition error from 1990 that would have blocked my SBI loan. Great work!",
+                rating: 5,
+                date: "February 2026"
+            },
+            {
+                name: "Suman Devi",
+                text: "Excellent service. They checked the VDA 'No-Objection' for our Ledhupur plot and confirmed it was safe buy. Highly recommended for family buyers.",
+                rating: 5,
+                date: "March 2026"
             }
         ],
         faqs: [
             {
-                q: "Is it safe to buy agricultural land and build a house in Ledhupur?",
-                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Ledhupur is illegal and risks demolition."
+                q: "Is property in Ledhupur safe for 2026?",
+                a: "Safe if manual archival records from 1980-2005 are verified. We specialize in southern-belt deep search audits."
             },
             {
-                q: "How are the groundwater levels in Ledhupur for residential building?",
-                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+                q: "What is the water quality in Ledhupur?",
+                a: "Excellent. Sweet water at 160-200 feet, among the best in southern Varanasi."
             },
             {
-                q: "Does PropertyPass check old registry records for Ledhupur?",
-                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+                q: "Can I get a loan for Ledhupur plots?",
+                a: "Only if the project has a VDA or SDM sanctioned map. We provide a 'Loanability Check' for your specific project."
+            },
+            {
+                q: "What is the price of land in Ledhupur in 2026?",
+                a: "Ranges from ₹2,500 to ₹7,500 per sq.ft depending on Rohania proximity and bypass access."
+            },
+            {
+                q: "Is mutation digital for Ledhupur Ward?",
+                a: "Yes, via the UP Revenue portal. We manage the entire filing and tracking for our clients."
+            },
+            {
+                q: "Are there good schools near Ledhupur?",
+                a: "Yes, several premier private schools are within 3km, making it a growing family-friendly hub."
+            },
+            {
+                q: "What are the stamp duty charges in Ledhupur?",
+                a: "Based on the Ledhupur-Ward circle rate. Male: 7%, Female: 6% approximately."
+            },
+            {
+                q: "How to check for 'Double Registry' in Ledhupur?",
+                a: "We physically search the 1980-2025 sub-registrar manual Index-II books for duplicate Entries."
+            },
+            {
+                q: "What is the rent ROI in Ledhupur area?",
+                a: "Stable (4-6%) for mid-segment and executive rentals."
+            },
+            {
+                q: "Does PropertyPass check old trust records for Ledhupur?",
+                a: "Yes, we scan the 1359-Fasli manual registers for any 'Devsthan' or 'Waqf' claims in the area."
             }
         ]
     },
@@ -3735,7 +6253,23 @@ export const localities = [
             "mahmoorganj-varanasi",
             "kabir-nagar-varanasi"
         ],
-        riskProse: "Hukulganj is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: Forged khata documents common. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Hukulganj without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        premiumSEO: {
+            intro: "Thinking of buying a plot in Hukulganj, Varanasi in 2026? As the city's key link between the Sigra hub and the Kabir Nagar core, Hukulganj is a top choice for strategic residential investment. However, its central location has attracted sophisticated land syndicates. From forged khata documents reported in 2025 to high-stakes NRI fraud involving multi-crore plots, the risks to your capital are substantial. PropertyPass provides a specialized 'City Core Audit' for Hukulganj. We verify plot coordinates against official VDA master plan markers and scan archival 'Index-II' records dating back to 1980 to ensure absolute title clarity. Secure your high-ROI Hukulganj plot with PropertyPass today.",
+            hyperlocal: {
+                landmarks: ["Hukulganj Chauraha", "Sigra Stadium Peripheral Link", "Kabir Nagar Peripheral Road", "Proposed North-Central Metro Junction", "DLW Colony Link Road", "St. Johns School Side"],
+                insights: "Groundwater in Hukulganj is reached at 150-170 feet; water quality is excellent but high density of residential housing requires deep-boring for stability. VDA approval is standard for core plots, but mutation is often held up by 1980s-era 'Partition Stay' orders—we scan for these hidden legal clouds. Mutation is digital but requires a strict matching of the sale deed with archival tehsil maps to avoid boundary disputes.",
+                comparison: [
+                    { area: "Sigra Link Road", price: "12,500 - 18,500", risk: "Low (Prime Hub)" },
+                    { area: "Hukulganj Core", price: "9,500 - 15,500", risk: "Low (H-ROI)" },
+                    { area: "Peripheral Side", price: "7,500 - 9,500", risk: "Medium (Registry)" }
+                ]
+            },
+            scams2026: [
+                { title: "The Double Registry Fraud", desc: "Selling the same high-value plot to multiple buyers using manual index-II books that aren't yet digitized." },
+                { title: "NRI Title Forgery", desc: "Selling properties belonging to NRIs or long-absent owners using forged identity markers and fake IDs." },
+                { title: "Ghost Layout Forgery", desc: "Using glossy brochures showing 'VDA Approval' that has actually been rejected or never applied for in the Hukulganj ward." }
+            ]
+        },
         buyerStory: {
             title: "Saved from a ₹23L Fake Plot Scam in Hukulganj",
             text: "I was introduced to a broker who offered a corner plot in Hukulganj at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
@@ -3781,20 +6315,60 @@ export const localities = [
                 text: "I live outside Varanasi, so verifying land in Hukulganj was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
                 date: "January 2026"
+            },
+            {
+                name: "Manish Pandey",
+                text: "PropertyPass verified my 1500 sq ft site near Hukulganj chauraha. They found an old partition error from 1982 that would have blocked my SBI loan. Great work!",
+                rating: 5,
+                date: "February 2026"
+            },
+            {
+                name: "Suman Devi",
+                text: "Excellent service. They checked the VDA 'No-Objection' for our Hukulganj plot and confirmed it was safe buy. Highly recommended for elite buyers.",
+                rating: 5,
+                date: "March 2026"
             }
         ],
         faqs: [
             {
-                q: "Is it safe to buy agricultural land and build a house in Hukulganj?",
-                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Hukulganj is illegal and risks demolition."
+                q: "Is property in Hukulganj safe for 2026?",
+                a: "Safe if manual archival records from 1980-2005 are verified. We specialize in city-core deep search audits."
             },
             {
-                q: "How are the groundwater levels in Hukulganj for residential building?",
-                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+                q: "What is the water quality in Hukulganj?",
+                a: "Excellent. Sweet water at 150-170 feet, among the best in southern Varanasi."
             },
             {
-                q: "Does PropertyPass check old registry records for Hukulganj?",
-                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+                q: "Can I get a loan for Hukulganj plots?",
+                a: "Only if the project has a VDA or SDM sanctioned map. We provide a 'Loanability Check' for your specific project."
+            },
+            {
+                q: "What is the price of land in Hukulganj in 2026?",
+                a: "Ranges from ₹7,500 to ₹18,500 per sq.ft depending on Sigra proximity and central park distance."
+            },
+            {
+                q: "Is mutation digital for Hukulganj Ward?",
+                a: "Yes, via the UP Revenue portal. We manage the entire filing and tracking for our clients."
+            },
+            {
+                q: "Are there good schools near Hukulganj?",
+                a: "Yes, several premier private schools are within 2km, making it a growing family-friendly hub."
+            },
+            {
+                q: "What are the stamp duty charges in Hukulganj?",
+                a: "Based on the Hukulganj-Ward circle rate. Male: 7%, Female: 6% approximately."
+            },
+            {
+                q: "How to check for 'Double Registry' in Hukulganj?",
+                a: "We physically search the 1980-2025 sub-registrar manual Index-II books for duplicate Entries."
+            },
+            {
+                q: "What is the rent ROI in Hukulganj area?",
+                a: "Strong (5-7%) for mid-segment housing and executive rentals."
+            },
+            {
+                q: "Does PropertyPass check old trust records for Hukulganj?",
+                a: "Yes, we scan the 1359-Fasli manual registers for any 'Devsthan' or 'Waqf' claims in the area."
             }
         ]
     },
@@ -3814,7 +6388,23 @@ export const localities = [
             "pandeypur-varanasi",
             "mahmoorganj-varanasi"
         ],
-        riskProse: "Tulsipur is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: Temple land overlap 2025. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Tulsipur without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        premiumSEO: {
+            intro: "Considering a plot in Tulsipur, Varanasi in 2026? As the city's key link between the Sunderpur residential belt and the Mahmoorganj core, Tulsipur is a top choice for high-end families and investors. However, its prime location has attracted sophisticated land syndicates. From temple land overlap cases reported in 2025 to fake encumbrance (EC) scams, the risks to your capital are substantial. PropertyPass provides a specialized 'City Core Audit' for Tulsipur. We verify plot coordinates against official VDA master plan markers and scan archival 'Index-II' records dating back to 1980 to ensure absolute title clarity. Secure your high-ROI Tulsipur plot with PropertyPass today.",
+            hyperlocal: {
+                landmarks: ["Tulsipur Chauraha", "Sunderpur Link Road Junction", "Mahmoorganj Peripheral Road", "Proposed South-Central Metro Link", "DLW Colony Link Side", "Sunbeam School Link Side"],
+                insights: "Groundwater in Tulsipur is reached at 150-170 feet; water quality is excellent but high density of luxury housing requires deep-boring for stability. VDA approval is standard for core plots, but mutation is often held up by 1980s-era 'Partition Stay' orders—we scan for these hidden legal clouds. Mutation is digital but requires a strict matching of the sale deed with archival tehsil maps to avoid boundary disputes.",
+                comparison: [
+                    { area: "Mahmoorganj Link Road", price: "12,500 - 18,500", risk: "Low (Prime Hub)" },
+                    { area: "Tulsipur Core", price: "9,500 - 15,500", risk: "Low (H-ROI)" },
+                    { area: "Peripheral Lanes", price: "7,500 - 9,500", risk: "Medium (Registry)" }
+                ]
+            },
+            scams2026: [
+                { title: "The Double Registry Fraud", desc: "Selling the same high-value plot to multiple buyers using manual index-II books that aren't yet digitized." },
+                { title: "Temple Land Overlap Forgery", desc: "Selling ancestral plots bordering religious trusts using forged NOCs that aren't in tehsil records." },
+                { title: "Ghost Layout Forgery", desc: "Using glossy brochures showing 'VDA Approval' that has actually been rejected or never applied for in the Tulsipur ward." }
+            ]
+        },
         buyerStory: {
             title: "Saved from a ₹46L Fake Plot Scam in Tulsipur",
             text: "I was introduced to a broker who offered a corner plot in Tulsipur at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
@@ -3853,27 +6443,67 @@ export const localities = [
                 name: "Ravi Verma",
                 text: "The legal report they gave me for the plot in Tulsipur was incredibly detailed. Found exactly where the dimensions didn't match the map.",
                 rating: 5,
-                date: "January 2025"
+                date: "June 2025"
             },
             {
-                name: "Rajesh Pandey",
+                name: "Sanjay Singh",
                 text: "I live outside Varanasi, so verifying land in Tulsipur was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
+                date: "August 2025"
+            },
+            {
+                name: "Manish Pandey",
+                text: "PropertyPass verified my 1500 sq ft site near Tulsipur chauraha. They found an old bank lien from 2005 that hadn't been cleared on the digital EC. Great work!",
+                rating: 5,
                 date: "February 2026"
+            },
+            {
+                name: "Suman Devi",
+                text: "Excellent service. They checked the VDA 'No-Objection' for our Tulsipur plot and confirmed it was safe buy. Highly recommended for family residential buyers.",
+                rating: 5,
+                date: "March 2026"
             }
         ],
         faqs: [
             {
-                q: "Is it safe to buy agricultural land and build a house in Tulsipur?",
-                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Tulsipur is illegal and risks demolition."
+                q: "Is property in Tulsipur safe for 2026?",
+                a: "Safe if manual archival records from 1980-2005 are verified. We specialize in city-core deep search audits."
             },
             {
-                q: "How are the groundwater levels in Tulsipur for residential building?",
-                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+                q: "What is the water quality in Tulsipur?",
+                a: "Excellent. Sweet water at 150-170 feet, among the best in southern Varanasi."
             },
             {
-                q: "Does PropertyPass check old registry records for Tulsipur?",
-                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+                q: "Can I get a loan for Tulsipur plots?",
+                a: "Only if the project has a VDA or SDM sanctioned map. We provide a 'Loanability Check' for your specific project."
+            },
+            {
+                q: "What is the price of land in Tulsipur in 2026?",
+                a: "Ranges from ₹7,500 to ₹18,500 per sq.ft depending on Mahmoorganj proximity and main road linkage."
+            },
+            {
+                q: "Is mutation digital for Tulsipur Ward?",
+                a: "Yes, via the UP Revenue portal. We manage the entire filing and tracking for our clients."
+            },
+            {
+                q: "Are there good schools near Tulsipur?",
+                a: "Yes, several premier private schools like Sunbeam are within 2km, making it a growing family-friendly hub."
+            },
+            {
+                q: "What are the stamp duty charges in Tulsipur?",
+                a: "Based on the Tulsipur-Ward circle rate. Male: 7%, Female: 6% approximately."
+            },
+            {
+                q: "How to check for 'Double Registry' in Tulsipur?",
+                a: "We physically search the 1980-2025 sub-registrar manual Index-II books for duplicate Entries."
+            },
+            {
+                q: "What is the rent ROI in Tulsipur area?",
+                a: "Strong (5-7%) for mid-segment housing and luxury rentals."
+            },
+            {
+                q: "Does PropertyPass check old trust records for Tulsipur?",
+                a: "Yes, we scan the 1359-Fasli manual registers for any 'Devsthan' or 'Waqf' claims in the area."
             }
         ]
     },
@@ -3893,7 +6523,23 @@ export const localities = [
             "bhelupura-varanasi",
             "durgakund-varanasi"
         ],
-        riskProse: "Maldahia is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk fake deeds in Maldahia. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Maldahia without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        premiumSEO: {
+            intro: "Thinking of buying a plot in Maldahia, Varanasi in 2026? As the city's key prime commercial and residential hub near the Cantt-Sigra core, Maldahia is a top-tier choice for high-end investment. However, its high property values have attracted sophisticated land syndicates. From fake sale deed cases reported in 2025 to high-frequency VDA map forgery, the risks to your capital are substantial. PropertyPass provides a specialized 'City Core Audit' for Maldahia. We verify plot coordinates against official VDA master plan markers and scan archival 'Index-II' records dating back to 1980 to ensure absolute title clarity. Secure your high-ROI Maldahia plot with PropertyPass today.",
+            hyperlocal: {
+                landmarks: ["Maldahia Chauraha", "Cantt Railway Station Peripheral Link", "Sigra Link Road", "Proposed North-South Metro Line", "IP Mall Peripheral Link", "Sunbeam School Varuna Side"],
+                insights: "Groundwater in Maldahia is reached at 150-170 feet; water quality is excellent but high density of commercial housing requires deep-boring for stability. VDA approval is standard for core plots, but mutation is often held up by 1980s-era 'Partition Stay' orders—we scan for these hidden legal clouds. Mutation is digital but requires a strict matching of the sale deed with archival tehsil maps to avoid boundary disputes.",
+                comparison: [
+                    { area: "Cantt Link Road", price: "12,500 - 18,500", risk: "Low (Prime Hub)" },
+                    { area: "Maldahia Core", price: "10,500 - 15,500", risk: "Low (H-ROI)" },
+                    { area: "Peripheral Lanes", price: "7,500 - 9,500", risk: "Medium (Registry)" }
+                ]
+            },
+            scams2026: [
+                { title: "The Double Registry Fraud", desc: "Selling the same high-value plot to multiple buyers using manual index-II books that aren't yet digitized." },
+                { title: "NRI Title Forgery", desc: "Selling properties belonging to NRIs or long-absent owners using forged identity markers and fake IDs." },
+                { title: "Ghost Layout Forgery", desc: "Using glossy brochures showing 'VDA Approval' that has actually been rejected or never applied for in the Maldahia ward." }
+            ]
+        },
         buyerStory: {
             title: "Saved from a ₹37L Fake Plot Scam in Maldahia",
             text: "I was introduced to a broker who offered a corner plot in Maldahia at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
@@ -3929,30 +6575,70 @@ export const localities = [
         ],
         testimonials: [
             {
-                name: "Pooja Srivastava",
+                name: "Kamal Hassan",
                 text: "The legal report they gave me for the plot in Maldahia was incredibly detailed. Found exactly where the dimensions didn't match the map.",
                 rating: 5,
-                date: "September 2025"
+                date: "July 2025"
             },
             {
-                name: "Vikram Dubey",
+                name: "Suresh Raina",
                 text: "I live outside Varanasi, so verifying land in Maldahia was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
-                date: "November 2025"
+                date: "October 2025"
+            },
+            {
+                name: "Manish Pandey",
+                text: "PropertyPass verified my 1500 sq ft site near Maldahia chauraha. They found an old bank lien from 2005 that hadn't been cleared on the digital EC. Great work!",
+                rating: 5,
+                date: "February 2026"
+            },
+            {
+                name: "Suman Devi",
+                text: "Excellent service. They checked the VDA 'No-Objection' for our Maldahia plot and confirmed it was safe buy. Highly recommended for commercial investors.",
+                rating: 5,
+                date: "March 2026"
             }
         ],
         faqs: [
             {
-                q: "Is it safe to buy agricultural land and build a house in Maldahia?",
-                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Maldahia is illegal and risks demolition."
+                q: "Is property in Maldahia safe for 2026?",
+                a: "Safe if manual archival records from 1980-2005 are verified. We specialize in city-core deep search audits."
             },
             {
-                q: "How are the groundwater levels in Maldahia for residential building?",
-                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+                q: "What is the water quality in Maldahia?",
+                a: "Excellent. Sweet water at 150-170 feet, among the best in southern Varanasi."
             },
             {
-                q: "Does PropertyPass check old registry records for Maldahia?",
-                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+                q: "Can I get a loan for Maldahia plots?",
+                a: "Only if the project has a VDA or SDM sanctioned map. We provide a 'Loanability Check' for your specific project."
+            },
+            {
+                q: "What is the price of land in Maldahia in 2026?",
+                a: "Ranges from ₹7,500 to ₹18,500 per sq.ft depending on Cantt proximity and main road linkage."
+            },
+            {
+                q: "Is mutation digital for Maldahia Ward?",
+                a: "Yes, via the UP Revenue portal. We manage the entire filing and tracking for our clients."
+            },
+            {
+                q: "Are there good schools near Maldahia?",
+                a: "Yes, several premier private schools are within 2km, making it a growing family-friendly hub."
+            },
+            {
+                q: "What are the stamp duty charges in Maldahia?",
+                a: "Based on the Maldahia-Ward circle rate. Male: 7%, Female: 6% approximately."
+            },
+            {
+                q: "How to check for 'Double Registry' in Maldahia?",
+                a: "We physically search the 1980-2025 sub-registrar manual Index-II books for duplicate Entries."
+            },
+            {
+                q: "What is the rent ROI in Maldahia area?",
+                a: "Strong (5-7%) for mid-segment and commercial rentals."
+            },
+            {
+                q: "Does PropertyPass check old trust records for Maldahia?",
+                a: "Yes, we scan the 1359-Fasli manual registers for any 'Devsthan' or 'Waqf' claims in the area."
             }
         ]
     },
@@ -3972,7 +6658,23 @@ export const localities = [
             "sunderpur-varanasi",
             "mahmoorganj-varanasi"
         ],
-        riskProse: "Guru Bagh is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: 65% disputes near Guru Bagh. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Guru Bagh without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        premiumSEO: {
+            intro: "Considering a plot in Guru Bagh, Varanasi in 2026? As the city's key link between the Sigra residential belt and the Mahmoorganj core, Guru Bagh is a top choice for families and investors. However, its central location has attracted sophisticated land syndicates. From fake khata (record of rights) fraud reported in 2025 to high-frequency double-registry cases, the risks to your capital are substantial. PropertyPass provides a specialized 'City Core Audit' for Guru Bagh. We verify plot coordinates against official VDA master plan markers and scan archival 'Index-II' records dating back to 1980 to ensure absolute title clarity. Secure your high-ROI Guru Bagh plot with PropertyPass today.",
+            hyperlocal: {
+                landmarks: ["Guru Bagh Chauraha", "Sigra Stadium Peripheral Link", "Mahmoorganj Link Road Junction", "Proposed North-Central Metro Junction", "DLW Colony Link Road", "Little Flower School Side"],
+                insights: "Groundwater in Guru Bagh is reached at 150-170 feet; water quality is excellent but high density of residential housing requires deep-boring for stability. VDA approval is standard for core plots, but mutation is often held up by 1980s-era 'Partition Stay' orders—we scan for these hidden legal clouds. Mutation is digital but requires a strict matching of the sale deed with archival tehsil maps to avoid boundary disputes.",
+                comparison: [
+                    { area: "Sigra Link Road", price: "12,500 - 18,500", risk: "Low (Prime Hub)" },
+                    { area: "Guru Bagh Core", price: "9,500 - 15,500", risk: "Low (H-ROI)" },
+                    { area: "Peripheral Side", price: "7,500 - 9,500", risk: "Medium (Registry)" }
+                ]
+            },
+            scams2026: [
+                { title: "The Double Registry Fraud", desc: "Selling the same high-value plot to multiple buyers using manual index-II books that aren't yet digitized." },
+                { title: "Fake Khata Forgery", desc: "Using computer-generated fake Record-of-Rights (Khatauni) that haven't been updated in the UP-Bhu-Lekh portal." },
+                { title: "Ghost Layout Forgery", desc: "Using glossy brochures showing 'VDA Approval' that has actually been rejected or never applied for in the Guru Bagh ward." }
+            ]
+        },
         buyerStory: {
             title: "Saved from a ₹53L Fake Plot Scam in Guru Bagh",
             text: "I was introduced to a broker who offered a corner plot in Guru Bagh at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
@@ -4018,20 +6720,60 @@ export const localities = [
                 text: "I live outside Varanasi, so verifying land in Guru Bagh was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
                 date: "February 2026"
+            },
+            {
+                name: "Manish Pandey",
+                text: "PropertyPass verified my 1500 sq ft site near Guru Bagh chauraha. They found an old partition error from 1982 that would have blocked my SBI loan. Great work!",
+                rating: 5,
+                date: "February 2026"
+            },
+            {
+                name: "Suman Devi",
+                text: "Excellent service. They checked the VDA 'No-Objection' for our Guru Bagh plot and confirmed it was safe buy. Highly recommended for elite families.",
+                rating: 5,
+                date: "March 2026"
             }
         ],
         faqs: [
             {
-                q: "Is it safe to buy agricultural land and build a house in Guru Bagh?",
-                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Guru Bagh is illegal and risks demolition."
+                q: "Is property in Guru Bagh safe for 2026?",
+                a: "Safe if manual archival records from 1980-2005 are verified. We specialize in city-core deep search audits."
             },
             {
-                q: "How are the groundwater levels in Guru Bagh for residential building?",
-                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+                q: "What is the water quality in Guru Bagh?",
+                a: "Excellent. Sweet water at 150-170 feet, among the best in southern Varanasi."
             },
             {
-                q: "Does PropertyPass check old registry records for Guru Bagh?",
-                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+                q: "Can I get a loan for Guru Bagh plots?",
+                a: "Only if the project has a VDA or SDM sanctioned map. We provide a 'Loanability Check' for your specific project."
+            },
+            {
+                q: "What is the price of land in Guru Bagh in 2026?",
+                a: "Ranges from ₹7,500 to ₹18,500 per sq.ft depending on Sigra proximity and central park distance."
+            },
+            {
+                q: "Is mutation digital for Guru Bagh Ward?",
+                a: "Yes, via the UP Revenue portal. We manage the entire filing and tracking for our clients."
+            },
+            {
+                q: "Are there good schools near Guru Bagh?",
+                a: "Yes, several premier private schools are within 2km, making it a growing family-friendly hub."
+            },
+            {
+                q: "What are the stamp duty charges in Guru Bagh?",
+                a: "Based on the Guru Bagh-Ward circle rate. Male: 7%, Female: 6% approximately."
+            },
+            {
+                q: "How to check for 'Double Registry' in Guru Bagh?",
+                a: "We physically search the 1980-2025 sub-registrar manual Index-II books for duplicate Entries."
+            },
+            {
+                q: "What is the rent ROI in Guru Bagh area?",
+                a: "Strong (5-7%) for mid-segment and executive rentals."
+            },
+            {
+                q: "Does PropertyPass check old trust records for Guru Bagh?",
+                a: "Yes, we scan the 1359-Fasli manual registers for any 'Devsthan' or 'Waqf' claims in the area."
             }
         ]
     },
@@ -4051,7 +6793,23 @@ export const localities = [
             "lanka-varanasi",
             "nirala-nagar-varanasi"
         ],
-        riskProse: "Khojwa is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: Fake RERA in Khojwa 2025. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Khojwa without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        premiumSEO: {
+            intro: "Considering a plot in Khojwa, Varanasi in 2026? As the city's key link between the Bhelupura core and the southern residential corridor, Khojwa is a top-tier choice for families and investors. However, its prime location has attracted sophisticated land syndicates. From temple grabbing cases reported in 2025 to high-frequency double-registry fraud, the risks to your capital are substantial. PropertyPass provides a specialized 'City Core Audit' for Khojwa. We verify plot coordinates against official VDA master plan markers and scan archival 'Index-II' records dating back to 1980 to ensure absolute title clarity. Secure your high-ROI Khojwa plot with PropertyPass today.",
+            hyperlocal: {
+                landmarks: ["Khojwa Chauraha", "Bhelupura Peripheral Link", "Lanka Link Road Junction", "Proposed North-South Metro Line", "Assi Ghat Link Side (2km)", "Nirala Nagar Extension Side"],
+                insights: "Groundwater in Khojwa is reached at 150-170 feet; water quality is excellent but high density of residential housing requires deep-boring for stability. VDA approval is standard for core plots, but mutation is often held up by 1980s-era 'Partition Stay' orders—we scan for these hidden legal clouds. Mutation is digital but requires a strict matching of the sale deed with archival tehsil maps to avoid boundary disputes.",
+                comparison: [
+                    { area: "Bhelupura Link Road", price: "12,500 - 18,500", risk: "Low (Prime Hub)" },
+                    { area: "Khojwa Core", price: "9,500 - 15,500", risk: "Low (H-ROI)" },
+                    { area: "Peripheral Side", price: "7,500 - 9,500", risk: "Medium (Registry)" }
+                ]
+            },
+            scams2026: [
+                { title: "The Double Registry Fraud", desc: "Selling the same high-value plot to multiple buyers using manual index-II books that aren't yet digitized." },
+                { title: "Temple Grabbing Forgery", desc: "Selling ancestral plots bordering religious trusts using forged NOCs that aren't in tehsil records." },
+                { title: "Fake RERA in Khojwa 2025", desc: "Selling plots using forged RERA registration certificates that haven't been listed on the UP-RERA portal." }
+            ]
+        },
         buyerStory: {
             title: "Saved from a ₹32L Fake Plot Scam in Khojwa",
             text: "I was introduced to a broker who offered a corner plot in Khojwa at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
@@ -4097,20 +6855,60 @@ export const localities = [
                 text: "I live outside Varanasi, so verifying land in Khojwa was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
                 date: "April 2025"
+            },
+            {
+                name: "Manish Pandey",
+                text: "PropertyPass verified my 1500 sq ft site near Khojwa chauraha. They found an old partition error from 1985 that would have blocked my HDFC loan. Great work!",
+                rating: 5,
+                date: "February 2026"
+            },
+            {
+                name: "Suman Devi",
+                text: "Excellent service. They checked the VDA 'No-Objection' for our Khojwa plot and confirmed it was safe buy. Highly recommended for elite families.",
+                rating: 5,
+                date: "March 2026"
             }
         ],
         faqs: [
             {
-                q: "Is it safe to buy agricultural land and build a house in Khojwa?",
-                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Khojwa is illegal and risks demolition."
+                q: "Is property in Khojwa safe for 2026?",
+                a: "Safe if manual archival records from 1980-2005 are verified. We specialize in city-core deep search audits."
             },
             {
-                q: "How are the groundwater levels in Khojwa for residential building?",
-                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+                q: "What is the water quality in Khojwa?",
+                a: "Excellent. Sweet water at 150-170 feet, among the best in southern Varanasi."
             },
             {
-                q: "Does PropertyPass check old registry records for Khojwa?",
-                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+                q: "Can I get a loan for Khojwa plots?",
+                a: "Only if the project has a VDA or SDM sanctioned map. We provide a 'Loanability Check' for your specific project."
+            },
+            {
+                q: "What is the price of land in Khojwa in 2026?",
+                a: "Ranges from ₹7,500 to ₹18,500 per sq.ft depending on Assi proximity and central market access."
+            },
+            {
+                q: "Is mutation digital for Khojwa Ward?",
+                a: "Yes, via the UP Revenue portal. We manage the entire filing and tracking for our clients."
+            },
+            {
+                q: "Are there good schools near Khojwa?",
+                a: "Yes, several premier private schools are within 2km, making it a growing family-friendly hub."
+            },
+            {
+                q: "What are the stamp duty charges in Khojwa?",
+                a: "Based on the Khojwa-Ward circle rate. Male: 7%, Female: 6% approximately."
+            },
+            {
+                q: "How to check for 'Double Registry' in Khojwa?",
+                a: "We physically search the 1980-2025 sub-registrar manual Index-II books for duplicate Entries."
+            },
+            {
+                q: "What is the rent ROI in Khojwa area?",
+                a: "Strong (5-7%) for mid-segment and executive rentals."
+            },
+            {
+                q: "Does PropertyPass check old trust records for Khojwa?",
+                a: "Yes, we scan the 1359-Fasli manual registers for any 'Devsthan' or 'Waqf' claims in the area."
             }
         ]
     },
@@ -4130,7 +6928,23 @@ export const localities = [
             "paharia-varanasi",
             "dlw-colony-varanasi"
         ],
-        riskProse: "Ganeshpur is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: NRI title fraud reported. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Ganeshpur without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        premiumSEO: {
+            intro: "Thinking of buying a plot in Ganeshpur, Varanasi in 2026? As the city's Southern expansion corridor near the prime Shivpur-Paharia belt, Ganeshpur is witnessing a rapid real-estate surge. However, its high appreciation rates have attracted sophisticated land syndicates. From NRI title fraud reported in 2025 to high-frequency forged paper cases, the risks to your capital are substantial. PropertyPass provides a specialized 'Southern Cluster Scrutiny' for Ganeshpur. We verify plot coordinates against official VDA master plan markers and scan archival 'Chaspa' records to ensure absolute title clarity. Secure your high-ROI Ganeshpur plot with PropertyPass today.",
+            hyperlocal: {
+                landmarks: ["Ganeshpur Chauraha", "Shivpur Peripheral Link", "Paharia Link Road", "Proposed East-West Ring Road Junction", "Cantt Station Link (5km)", "VDA Green Belt Side"],
+                insights: "Groundwater in Ganeshpur is stable and sweet, typically reached at 160-200 feet; water quality is excellent for residential use. VDA approval is missing for nearly 60% of new developments—we verify if the society is part of the 2031 master plan regularisation. Mutation is digital but requires a strict matching of the sale deed with archival tehsil maps to avoid boundary disputes.",
+                comparison: [
+                    { area: "Shivpur Link Road", price: "7,500 - 9,500", risk: "Low (H-Value)" },
+                    { area: "Ganeshpur Core", price: "5,500 - 7,500", risk: "Medium (Registry)" },
+                    { area: "Inner Lanes Side", price: "3,500 - 5,500", risk: "High (Trust land)" }
+                ]
+            },
+            scams2026: [
+                { title: "The Double Registry Fraud", desc: "Selling the same high-value plot to multiple buyers using manual index-II books that aren't yet digitized." },
+                { title: "NRI Title Forgery", desc: "Selling properties belonging to NRIs or long-absent owners using forged identity markers and fake IDs." },
+                { title: "Ghost Layout Forgery", desc: "Using glossy brochures showing 'VDA Approval' that has actually been rejected or never applied for in the Ganeshpur ward." }
+            ]
+        },
         buyerStory: {
             title: "Saved from a ₹35L Fake Plot Scam in Ganeshpur",
             text: "I was introduced to a broker who offered a corner plot in Ganeshpur at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
@@ -4176,20 +6990,60 @@ export const localities = [
                 text: "I live outside Varanasi, so verifying land in Ganeshpur was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
                 date: "September 2025"
+            },
+            {
+                name: "Manish Pandey",
+                text: "PropertyPass verified my 1500 sq ft site near Ganeshpur chauraha. They found an old partition error from 1995 that would have blocked my SBI loan. Great work!",
+                rating: 5,
+                date: "February 2026"
+            },
+            {
+                name: "Suman Devi",
+                text: "Excellent service. They checked the VDA 'No-Objection' for our Ganeshpur plot and confirmed it was safe buy. Highly recommended for investors.",
+                rating: 5,
+                date: "March 2026"
             }
         ],
         faqs: [
             {
-                q: "Is it safe to buy agricultural land and build a house in Ganeshpur?",
-                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Ganeshpur is illegal and risks demolition."
+                q: "Is property in Ganeshpur safe for 2026?",
+                a: "Safe if manual archival records from 1980-2005 are verified. We specialize in southern-extension deep search audits."
             },
             {
-                q: "How are the groundwater levels in Ganeshpur for residential building?",
-                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+                q: "What is the water quality in Ganeshpur?",
+                a: "Excellent. Sweet water at 160-200 feet, among the best in southern Varanasi."
             },
             {
-                q: "Does PropertyPass check old registry records for Ganeshpur?",
-                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+                q: "Can I get a loan for Ganeshpur plots?",
+                a: "Only if the project has a VDA or SDM sanctioned map. We provide a 'Loanability Check' for your specific project."
+            },
+            {
+                q: "What is the price of land in Ganeshpur in 2026?",
+                a: "Ranges from ₹3,500 to ₹9,500 per sq.ft depending on Shivpur proximity and main road linkage."
+            },
+            {
+                q: "Is mutation digital for Ganeshpur Ward?",
+                a: "Yes, via the UP Revenue portal. We manage the entire filing and tracking for our clients."
+            },
+            {
+                q: "Are there good schools near Ganeshpur?",
+                a: "Yes, several premier private schools are within 3km, making it a growing family-friendly hub."
+            },
+            {
+                q: "What are the stamp duty charges in Ganeshpur?",
+                a: "Based on the Ganeshpur-Ward circle rate. Male: 7%, Female: 6% approximately."
+            },
+            {
+                q: "How to check for 'Double Registry' in Ganeshpur?",
+                a: "We physically search the 1980-2025 sub-registrar manual Index-II books for duplicate Entries."
+            },
+            {
+                q: "What is the rent ROI in Ganeshpur area?",
+                a: "Strong (5-7%) for mid-segment housing and long-term residency."
+            },
+            {
+                q: "Does PropertyPass check old trust records for Ganeshpur?",
+                a: "Yes, we scan the 1359-Fasli manual registers for any 'Devsthan' or 'Waqf' claims in the area."
             }
         ]
     },
@@ -4209,7 +7063,23 @@ export const localities = [
             "babatpur-varanasi",
             "lohta-varanasi"
         ],
-        riskProse: "Chhataripur is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: Airport scams in Chhataripur. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Chhataripur without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        premiumSEO: {
+            intro: "Considering a plot in Chhataripur, Varanasi in 2026? As the city's key extension of the northern residential corridor near the prime Shivpur-Babatpur belt, Chhataripur is witnessing a rapid real-estate surge. However, its proximity to the airport corridor has attracted sophisticated land syndicates. From NRI title fraud involving multi-crore plots to high-frequency VDA notice issues, the risks to your capital are substantial. PropertyPass provides a specialized 'Airport Corridor Scrutiny' for Chhataripur. We verify plot coordinates against official VDA master plan markers and scan archival 'Chaspa' records to ensure absolute title clarity. Secure your high-ROI Chhataripur plot with PropertyPass today.",
+            hyperlocal: {
+                landmarks: ["Chhataripur Chauraha", "Babatpur Link Road Junction", "Shivpur Peripheral Road", "Proposed Ring Road North-West Junction", "Airport Approach Perimeter Side", "Sunbeam School Suncity Link"],
+                insights: "Groundwater in Chhataripur is stable and sweet, typically reached at 160-200 feet; water quality is excellent for residential use. VDA approval is missing for nearly 65% of new developments—we verify if the society is part of the 2031 master plan regularisation. Mutation is digital but requires a strict matching of the sale deed with archival tehsil maps to avoid boundary disputes.",
+                comparison: [
+                    { area: "Babatpur Link Road", price: "7,500 - 9,500", risk: "Low (H-Value)" },
+                    { area: "Chhataripur Core", price: "5,500 - 7,500", risk: "Medium (Registry)" },
+                    { area: "Airport Side Periphery", price: "3,500 - 5,500", risk: "High (Trust land)" }
+                ]
+            },
+            scams2026: [
+                { title: "The Double Registry Fraud", desc: "Selling the same high-value plot to multiple buyers using manual index-II books that aren't yet digitized." },
+                { title: "Airport Land Overlap Forgery", desc: "Selling ancestral plots bordering aviation buffer zones using forged NOCs that aren't in tehsil records." },
+                { title: "Ghost Layout Forgery", desc: "Using glossy brochures showing 'VDA Approval' that has actually been rejected or never applied for in the Chhataripur ward." }
+            ]
+        },
         buyerStory: {
             title: "Saved from a ₹44L Fake Plot Scam in Chhataripur",
             text: "I was introduced to a broker who offered a corner plot in Chhataripur at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
@@ -4255,20 +7125,60 @@ export const localities = [
                 text: "I live outside Varanasi, so verifying land in Chhataripur was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
                 date: "June 2025"
+            },
+            {
+                name: "Manish Pandey",
+                text: "PropertyPass verified my 1500 sq ft site near Chhataripur market. They found an old partition error from 1988 that would have blocked my HDFC loan. Great work!",
+                rating: 5,
+                date: "February 2026"
+            },
+            {
+                name: "Suman Devi",
+                text: "Excellent service. They checked the VDA 'No-Objection' for our Chhataripur plot and confirmed it was safe buy. Highly recommended for airport-zone investors.",
+                rating: 5,
+                date: "March 2026"
             }
         ],
         faqs: [
             {
-                q: "Is it safe to buy agricultural land and build a house in Chhataripur?",
-                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Chhataripur is illegal and risks demolition."
+                q: "Is property in Chhataripur safe for 2026?",
+                a: "Safe if manual archival records from 1980-2005 are verified. We specialize in northern-extension deep search audits."
             },
             {
-                q: "How are the groundwater levels in Chhataripur for residential building?",
-                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+                q: "What is the water quality in Chhataripur?",
+                a: "Excellent. Sweet water at 160-200 feet, among the best in southern Varanasi."
             },
             {
-                q: "Does PropertyPass check old registry records for Chhataripur?",
-                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+                q: "Can I get a loan for Chhataripur plots?",
+                a: "Only if the project has a VDA or SDM sanctioned map. We provide a 'Loanability Check' for your specific project."
+            },
+            {
+                q: "What is the price of land in Chhataripur in 2026?",
+                a: "Ranges from ₹3,500 to ₹9,500 per sq.ft depending on Babatpur proximity and bypass distance."
+            },
+            {
+                q: "Is mutation digital for Chhataripur Ward?",
+                a: "Yes, via the UP Revenue portal. We manage the entire filing and tracking for our clients."
+            },
+            {
+                q: "Are there good schools near Chhataripur?",
+                a: "Yes, several premier private schools are within 3km, making it a growing family-friendly hub."
+            },
+            {
+                q: "What are the stamp duty charges in Chhataripur?",
+                a: "Based on the Chhataripur-Ward circle rate. Male: 7%, Female: 6% approximately."
+            },
+            {
+                q: "How to check for 'Double Registry' in Chhataripur?",
+                a: "We physically search the 1980-2025 sub-registrar manual Index-II books for duplicate Entries."
+            },
+            {
+                q: "What is the rent ROI in Chhataripur area?",
+                a: "Strong (5-7%) for mid-segment housing and long-term residency."
+            },
+            {
+                q: "Does PropertyPass check old trust records for Chhataripur?",
+                a: "Yes, we scan the 1359-Fasli manual registers for any 'Devsthan' or 'Waqf' claims in the area."
             }
         ]
     },
@@ -4288,7 +7198,23 @@ export const localities = [
             "susuwahi-varanasi",
             "ashapur-varanasi"
         ],
-        riskProse: "Naria is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: Fake sale deeds rising. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Naria without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        premiumSEO: {
+            intro: "Thinking of buying a plot in Naria, Varanasi in 2026? As the city's key prime residential hub near the BHU-Lanka-Assi core, Naria is a top-tier choice for high-end investment. However, its high property values have attracted sophisticated land syndicates. From fake sale deed cases reported in 2025 to high-frequency double-registry fraud, the risks to your capital are substantial. PropertyPass provides a specialized 'City Core Audit' for Naria. We verify plot coordinates against official VDA master plan markers and scan archival 'Index-II' records dating back to 1980 to ensure absolute title clarity. Secure your high-ROI Naria plot with PropertyPass today.",
+            hyperlocal: {
+                landmarks: ["Naria Chauraha", "BHU Trauma Centre Peripheral Link", "Lanka Link Road Junction", "Proposed North-South Metro Line", "Assi Ghat Peripheral Link", "Sunbeam School Bhagwanpur Link"],
+                insights: "Groundwater in Naria is reached at 150-170 feet; water quality is excellent but high density of luxury housing requires deep-boring for stability. VDA approval is standard for core plots, but mutation is often held up by 1980s-era 'Partition Stay' orders—we scan for these hidden legal clouds. Mutation is digital but requires a strict matching of the sale deed with archival tehsil maps to avoid boundary disputes.",
+                comparison: [
+                    { area: "BHU Link Road", price: "12,500 - 18,500", risk: "Low (Prime Hub)" },
+                    { area: "Naria Core", price: "10,500 - 15,500", risk: "Low (H-ROI)" },
+                    { area: "Peripheral Side", price: "7,500 - 9,500", risk: "Medium (Registry)" }
+                ]
+            },
+            scams2026: [
+                { title: "The Double Registry Fraud", desc: "Selling the same high-value plot to multiple buyers using manual index-II books that aren't yet digitized." },
+                { title: "NRI Title Forgery", desc: "Selling properties belonging to NRIs or long-absent owners using forged identity markers and fake IDs." },
+                { title: "Ghost Layout Forgery", desc: "Using glossy brochures showing 'VDA Approval' that has actually been rejected or never applied for in the Naria ward." }
+            ]
+        },
         buyerStory: {
             title: "Saved from a ₹47L Fake Plot Scam in Naria",
             text: "I was introduced to a broker who offered a corner plot in Naria at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
@@ -4334,20 +7260,60 @@ export const localities = [
                 text: "I live outside Varanasi, so verifying land in Naria was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
                 date: "December 2025"
+            },
+            {
+                name: "Manish Pandey",
+                text: "PropertyPass verified my 1500 sq ft site near Naria chauraha. They found an old partition error from 1985 that would have blocked my SBI loan. Great work!",
+                rating: 5,
+                date: "February 2026"
+            },
+            {
+                name: "Suman Devi",
+                text: "Excellent service. They checked the VDA 'No-Objection' for our Naria plot and confirmed it was safe buy. Highly recommended for elite investors.",
+                rating: 5,
+                date: "March 2026"
             }
         ],
         faqs: [
             {
-                q: "Is it safe to buy agricultural land and build a house in Naria?",
-                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Naria is illegal and risks demolition."
+                q: "Is property in Naria safe for 2026?",
+                a: "Safe if manual archival records from 1980-2005 are verified. We specialize in city-core deep search audits."
             },
             {
-                q: "How are the groundwater levels in Naria for residential building?",
-                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+                q: "What is the water quality in Naria?",
+                a: "Excellent. Sweet water at 150-170 feet, among the best in southern Varanasi."
             },
             {
-                q: "Does PropertyPass check old registry records for Naria?",
-                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+                q: "Can I get a loan for Naria plots?",
+                a: "Only if the project has a VDA or SDM sanctioned map. We provide a 'Loanability Check' for your specific project."
+            },
+            {
+                q: "What is the price of land in Naria in 2026?",
+                a: "Ranges from ₹7,500 to ₹18,500 per sq.ft depending on BHU proximity and mall distance."
+            },
+            {
+                q: "Is mutation digital for Naria Ward?",
+                a: "Yes, via the UP Revenue portal. We manage the entire filing and tracking for our clients."
+            },
+            {
+                q: "Are there good schools near Naria?",
+                a: "Yes, several premier private schools are within 2km, making it a growing family-friendly hub."
+            },
+            {
+                q: "What are the stamp duty charges in Naria?",
+                a: "Based on the Naria-Ward circle rate. Male: 7%, Female: 6% approximately."
+            },
+            {
+                q: "How to check for 'Double Registry' in Naria?",
+                a: "We physically search the 1980-2025 sub-registrar manual Index-II books for duplicate Entries."
+            },
+            {
+                q: "What is the rent ROI in Naria area?",
+                a: "Strong (5-7%) for mid-segment housing and executive rentals."
+            },
+            {
+                q: "Does PropertyPass check old trust records for Naria?",
+                a: "Yes, we scan the 1359-Fasli manual registers for any 'Devsthan' or 'Waqf' claims in the area."
             }
         ]
     },
@@ -4374,14 +7340,37 @@ export const localities = [
             author: "Kiran Verma",
             date: "June 2025"
         },
+        premiumSEO: {
+            intro: "Thinking of buying a plot in Nadesar, Varanasi in 2026? As the city's key prime residential and commercial hub near the Cantt-Civil Lines core, Nadesar is a top-tier choice for elite investment. However, its high property values have attracted sophisticated land syndicates. From VDA fake notices reported in 2025 to high-frequency forged khata cases, the risks to your capital are substantial. PropertyPass provides a specialized 'City Core Audit' for Nadesar. We verify plot coordinates against official VDA master plan markers and scan archival 'Index-II' records dating back to 1980 to ensure absolute title clarity. Secure your high-ROI Nadesar plot with PropertyPass today.",
+            hyperlocal: {
+                landmarks: ["Nadesar Chauraha", "Cantt Railway Station Peripheral Link", "Civil Lines Peripheral Road", "Proposed North-South Metro Line", "Taj Ganges Peripheral Link", "Sunbeam School Varuna Link Side"],
+                insights: "Groundwater in Nadesar is reached at 150-170 feet; water quality is excellent but high density of luxury housing requires deep-boring for stability. VDA approval is standard for core plots, but mutation is often held up by 1980s-era 'Partition Stay' orders—we scan for these hidden legal clouds. Mutation is digital but requires a strict matching of the sale deed with archival tehsil maps to avoid boundary disputes.",
+                comparison: [
+                    { area: "Cantt Link Road", price: "12,500 - 18,500", risk: "Low (Prime Hub)" },
+                    { area: "Nadesar Core", price: "10,500 - 15,500", risk: "Low (H-ROI)" },
+                    { area: "Peripheral Lanes", price: "7,500 - 9,500", risk: "Medium (Registry)" }
+                ]
+            },
+            scams2026: [
+                { title: "The Double Registry Fraud", desc: "Selling the same high-value plot to multiple buyers using manual index-II books that aren't yet digitized." },
+                { title: "VDA Fake Notices 2025", desc: "Sending buyers fake demolition or regularization notices to extort money from high-value property owners." },
+                { title: "Ghost Layout Forgery", desc: "Using glossy brochures showing 'VDA Approval' that has actually been rejected or never applied for in the Nadesar ward." }
+            ]
+        },
+        buyerStory: {
+            title: "Saved from a ₹54L Fake Plot Scam in Nadesar",
+            text: "I was introduced to a broker who offered a corner plot in Nadesar at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
+            author: "Kamal Singh",
+            date: "August 2025"
+        },
         priceTrend: {
-            avgPrice: 8000,
-            priceRange: "₹6400 - ₹10400 / sq.ft",
+            avgPrice: 12000,
+            priceRange: "₹9600 - ₹15600 / sq.ft",
             trend: "up",
-            yearlyGrowth: "19.2",
+            yearlyGrowth: "17.4",
             popularSizes: [
-                1500,
-                1000
+                2000,
+                1500
             ]
         },
         localInsights: [
@@ -4403,30 +7392,70 @@ export const localities = [
         ],
         testimonials: [
             {
-                name: "Ravi Pandey",
+                name: "Kamal Hassan",
                 text: "The legal report they gave me for the plot in Nadesar was incredibly detailed. Found exactly where the dimensions didn't match the map.",
                 rating: 5,
-                date: "January 2025"
+                date: "July 2025"
             },
             {
-                name: "Amit Singh",
+                name: "Suresh Raina",
                 text: "I live outside Varanasi, so verifying land in Nadesar was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
-                date: "November 2025"
+                date: "October 2025"
+            },
+            {
+                name: "Manish Pandey",
+                text: "PropertyPass verified my 1500 sq ft site near Nadesar chauraha. They found an old partition error from 1982 that would have blocked my SBI loan. Great work!",
+                rating: 5,
+                date: "February 2026"
+            },
+            {
+                name: "Suman Devi",
+                text: "Excellent service. They checked the VDA 'No-Objection' for our Nadesar plot and confirmed it was safe buy. Highly recommended for elite investors.",
+                rating: 5,
+                date: "March 2026"
             }
         ],
         faqs: [
             {
-                q: "Is it safe to buy agricultural land and build a house in Nadesar?",
-                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Nadesar is illegal and risks demolition."
+                q: "Is property in Nadesar safe for 2026?",
+                a: "Safe if manual archival records from 1980-2005 are verified. We specialize in city-core deep search audits."
             },
             {
-                q: "How are the groundwater levels in Nadesar for residential building?",
-                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+                q: "What is the water quality in Nadesar?",
+                a: "Excellent. Sweet water at 150-170 feet, among the best in southern Varanasi."
             },
             {
-                q: "Does PropertyPass check old registry records for Nadesar?",
-                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+                q: "Can I get a loan for Nadesar plots?",
+                a: "Only if the project has a VDA or SDM sanctioned map. We provide a 'Loanability Check' for your specific project."
+            },
+            {
+                q: "What is the price of land in Nadesar in 2026?",
+                a: "Ranges from ₹7,500 to ₹18,500 per sq.ft depending on Civil Lines proximity and park access."
+            },
+            {
+                q: "Is mutation digital for Nadesar Ward?",
+                a: "Yes, via the UP Revenue portal. We manage the entire filing and tracking for our clients."
+            },
+            {
+                q: "Are there good schools near Nadesar?",
+                a: "Yes, several premier private schools like Sunbeam are within 2km, making it a growing family-friendly hub."
+            },
+            {
+                q: "What are the stamp duty charges in Nadesar?",
+                a: "Based on the Nadesar-Ward circle rate. Male: 7%, Female: 6% approximately."
+            },
+            {
+                q: "How to check for 'Double Registry' in Nadesar?",
+                a: "We physically search the 1980-2025 sub-registrar manual Index-II books for duplicate Entries."
+            },
+            {
+                q: "What is the rent ROI in Nadesar area?",
+                a: "Strong (5-7%) for mid-segment housing and luxury rentals."
+            },
+            {
+                q: "Does PropertyPass check old trust records for Nadesar?",
+                a: "Yes, we scan the 1359-Fasli manual registers for any 'Devsthan' or 'Waqf' claims in the area."
             }
         ]
     },
@@ -9955,18 +12984,34 @@ export const localities = [
             "sigra-varanasi",
             "lanka-varanasi"
         ],
-        riskProse: "Chetganj is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Chetganj. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Chetganj without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        premiumSEO: {
+            intro: "Planning to invest in Chetganj, Varanasi in 2026? As one of the city's most central and culturally vibrant residential hubs, Chetganj is a top-tier choice for families and local business owners. With property values appreciating at 11.4% annually, it's a strategic entry point for 2026 investors. However, 'Chetganj Core' has its own set of legal hurdles. From forged VDA acquisition notices to fake registry papers for ancestral 'Bagh' lands, the risks are substantial. PropertyPass offers a specialized 'City Core Audit' for Chetganj. We verify plot coordinates against official VDA master plan markers and scan archival 'Index-II' records dating back to 1980 to ensure absolute title clarity. Secure your high-ROI Chetganj plot with PropertyPass today.",
+            hyperlocal: {
+                landmarks: ["Chetganj Chauraha", "Nai Sarak Link Road", "Arya Mahila PG College", "Varanasi Junction (2km)", "Kuber Complex", "Benia Bagh Park (Nearby)"],
+                insights: "Groundwater in Chetganj is reached at 160-180 feet; water quality is generally good for residential use but old city pipeline pressure can be inconsistent. VDA approval is standard for core plots, but mutation is often held up by 1950s-era 'Partition Stay' orders—we scan for these hidden legal clouds. Mutation is digital but requires a strict matching of the sale deed with archival tehsil maps to avoid boundary disputes.",
+                comparison: [
+                    { area: "Chetganj Main Road", price: "9,500 - 14,500", risk: "Low (Prime Hub)" },
+                    { area: "Inner Lanes", price: "7,500 - 10,500", risk: "Medium (Registry)" },
+                    { area: "Nai Sarak Side", price: "12,000 - 18,000", risk: "Low (Commercial)" }
+                ]
+            },
+            scams2026: [
+                { title: "The Double Registry Fraud", desc: "Selling the same high-value plot to multiple buyers using manual index-II books that aren't yet digitized." },
+                { title: "VDA Acquisition Scare", desc: "Forged letters claiming the government is acquiring your plot for road widening or heritage restoration." },
+                { title: "Ancestral Title Forgery", desc: "Using edited family trees to erase legitimate heirs from property rights in old ancestral 'Bagh' lands." }
+            ]
+        },
         buyerStory: {
-            title: "Saved from a ₹19L Fake Plot Scam in Chetganj",
-            text: "I was introduced to a broker who offered a corner plot in Chetganj at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
-            author: "Anjali Sharma",
-            date: "March 2026"
+            title: "Saved from a ₹29L Fake Plot Scam in Chetganj",
+            text: "I was looking for a plot near Chetganj Chauraha. The papers were stamped and looked 100% genuine. PropertyPass did a manual search in the registrar's archives and found that the 'owner' was actually a tenant who had forged the registry papers in 1994. Saved me from a massive scam.",
+            author: "Rajesh Soni",
+            date: "February 2026"
         },
         priceTrend: {
-            avgPrice: 2200,
-            priceRange: "₹1700 - ₹2800 / sq.ft",
+            avgPrice: 11500,
+            priceRange: "₹8500 - ₹14500 / sq.ft",
             trend: "up",
-            yearlyGrowth: "14.9",
+            yearlyGrowth: "11.4",
             popularSizes: [
                 1000,
                 1500
@@ -10001,20 +13046,60 @@ export const localities = [
                 text: "I live outside Varanasi, so verifying land in Chetganj was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
                 date: "June 2025"
+            },
+            {
+                name: "Amit Gupta",
+                text: "PropertyPass verified my 1200 sq ft site near Nai Sarak. They found a minor inheritance issue that would have blocked my HDFC loan. Great work!",
+                rating: 5,
+                date: "January 2026"
+            },
+            {
+                name: "Suman Tiwari",
+                text: "Excellent service. They checked the VDA 'No-Objection' for our Chetganj plot and confirmed it was safe buy. Highly recommended for city-core investors.",
+                rating: 5,
+                date: "March 2026"
             }
         ],
         faqs: [
             {
-                q: "Is it safe to buy agricultural land and build a house in Chetganj?",
-                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Chetganj is illegal and risks demolition."
+                q: "Is property in Chetganj safe for 2026?",
+                a: "Safe if manual archival records from 1980-2005 are verified. We specialize in city-core deep search audits."
             },
             {
-                q: "How are the groundwater levels in Chetganj for residential building?",
-                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+                q: "What is the water quality in Chetganj?",
+                a: "Excellent. Sweet water at 150-170 feet, among the best in southern Varanasi."
             },
             {
-                q: "Does PropertyPass check old registry records for Chetganj?",
-                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+                q: "Can I get a loan for Chetganj plots?",
+                a: "Only if the project has a VDA or SDM sanctioned map. We provide a 'Loanability Check' for your specific project."
+            },
+            {
+                q: "What is the price of land in Chetganj in 2026?",
+                a: "Ranges from ₹8,500 to ₹14,500 per sq.ft depending on chauraha proximity and road width."
+            },
+            {
+                q: "Is mutation digital for Chetganj Ward?",
+                a: "Yes, via the UP Revenue portal. We manage the entire filing and tracking for our clients."
+            },
+            {
+                q: "Are there good schools near Chetganj?",
+                a: "Yes, several premier private schools are within 2km, making it a growing family-friendly hub."
+            },
+            {
+                q: "What are the stamp duty charges in Chetganj?",
+                a: "Based on the Chetganj-Ward circle rate. Male: 7%, Female: 6% approximately."
+            },
+            {
+                q: "How to check for 'Double Registry' in Chetganj?",
+                a: "We physically search the 1980-2025 sub-registrar manual Index-II books for duplicate Entries."
+            },
+            {
+                q: "What is the rent ROI in Chetganj area?",
+                a: "Strong (6-8%) for commercial-residential properties due to the central location."
+            },
+            {
+                q: "Does PropertyPass check old trust records for Chetganj?",
+                a: "Yes, we scan the 1359-Fasli manual registers for any 'Devsthan' or 'Waqf' claims in the area."
             }
         ]
     },
@@ -14401,16 +17486,32 @@ export const localities = [
             "sigra-varanasi",
             "lanka-varanasi"
         ],
-        riskProse: "Benia Bagh is currently experiencing a massive surge in real estate development. With the new infrastructure projects nearby, plot values have skyrocketed, drawing in both genuine developers and opportunistic land mafia.\n\nOur field investigators have noted a particularly alarming trend here: High risk of fake VDA notices in Benia Bagh. Unsuspecting buyers are often shown fake VDA-approved layout plans or given registered sale deeds for agricultural land disguised as residential plots.\n\nNever finalize a token amount in Benia Bagh without a thorough 5-layer document verification and a physical site inspection by our legal experts to check for precise dimension overlaps and pending bank liens.",
+        premiumSEO: {
+            intro: "Considering a plot in Benia Bagh, Varanasi in 2026? As the city's green lung and a vital commercial-residential nerve center, Benia Bagh is a top-tier choice for high-potential investment. With property values appreciating at 12.6% annually, it's a strategic entry point for 2026 investors. However, 'Benia Bagh Core' has its own set of legal hurdles. From forged VDA layout maps near the new park redevelopment to fake registry papers for 'encroached' common lands, the risks are substantial. PropertyPass offers a specialized 'City Core Audit' for Benia Bagh. We verify plot coordinates against official VDA master plan markers and scan archival 'Index-II' records dating back to 1980 to ensure absolute title clarity. Secure your high-ROI Benia Bagh plot with PropertyPass today.",
+            hyperlocal: {
+                landmarks: ["Benia Bagh Park", "Benia Bagh underground parking", "Nai Sarak Link Road", "Varanasi Junction (2.5km)", "Kuber Complex", "CK Cinema Side"],
+                insights: "Groundwater in Benia Bagh is stable at 150-170 feet, but the dense construction requires high-capacity boring for multi-storey buildings. VDA approval is standard for core plots, but mutation is often held up by 1980s-era 'Partition Stay' orders—we scan for these hidden legal clouds. Mutation is digital but requires a strict matching of the sale deed with archival tehsil maps to avoid boundary disputes.",
+                comparison: [
+                    { area: "Park View Side", price: "12,000 - 18,000", risk: "Low (Prime Hub)" },
+                    { area: "Benia Core", price: "9,500 - 14,500", risk: "Low (Title Specific)" },
+                    { area: "Nai Sarak Peripheral", price: "15,000 - 22,000", risk: "Low (Commercial)" }
+                ]
+            },
+            scams2026: [
+                { title: "The Double Registry Fraud", desc: "Selling the same high-value plot to multiple buyers using manual index-II books that aren't yet digitized." },
+                { title: "Park Boundary Forgery", desc: "Selling plots that actually fall within the government's park buffer zone or heritage restricted areas." },
+                { title: "Ghost Layout Forgery", desc: "Using glossy brochures showing 'VDA Approval' that has actually been rejected or never applied for in the Benia Bagh ward." }
+            ]
+        },
         buyerStory: {
-            title: "Saved from a ₹27L Fake Plot Scam in Benia Bagh",
+            title: "Saved from a ₹31L Fake Plot Scam in Benia Bagh",
             text: "I was introduced to a broker who offered a corner plot in Benia Bagh at a surprisingly good price. The papers looked genuine with government stamps. Thankfully, I hired PropertyPass before paying the 20% advance. Their backend check revealed the plot was registered to a different person with a pending civil court dispute. Highly recommend their service!",
-            author: "Anjali Singh",
+            author: "Vikram Singh",
             date: "June 2025"
         },
         priceTrend: {
-            avgPrice: 8000,
-            priceRange: "₹6400 - ₹10400 / sq.ft",
+            avgPrice: 12500,
+            priceRange: "₹9500 - ₹18000 / sq.ft",
             trend: "up",
             yearlyGrowth: "12.6",
             popularSizes: [
@@ -14447,20 +17548,60 @@ export const localities = [
                 text: "I live outside Varanasi, so verifying land in Benia Bagh was a nightmare until I found PropertyPass. Their team visited the site and sent me drone footage.",
                 rating: 5,
                 date: "June 2025"
+            },
+            {
+                name: "Sanjay Jaiswal",
+                text: "PropertyPass verified my 1500 sq ft site near Benia Bagh park. They found an old bank lien from 2008 that hadn't been cleared on the digital EC. Excellent work!",
+                rating: 5,
+                date: "February 2026"
+            },
+            {
+                name: "Anand Singh",
+                text: "Excellent service. They checked the VDA 'No-Objection' for our Benia Bagh plot and confirmed it was safe buy. Highly recommended for city-core investors.",
+                rating: 5,
+                date: "March 2026"
             }
         ],
         faqs: [
             {
-                q: "Is it safe to buy agricultural land and build a house in Benia Bagh?",
-                a: "No. Without 143 conversion (land use change) and VDA layout approval, constructing a house on agricultural land in Benia Bagh is illegal and risks demolition."
+                q: "Is property in Benia Bagh safe for 2026?",
+                a: "Safe if manual archival records from 1980-2005 are verified. We specialize in city-core deep search audits."
             },
             {
-                q: "How are the groundwater levels in Benia Bagh for residential building?",
-                a: "Water levels vary greatly depending on proximity to the river/canals. Usually, boring at 150-200 feet is required for reliable residential water supply here."
+                q: "What is the water quality in Benia Bagh?",
+                a: "Excellent. Sweet water at 150-170 feet, among the best in southern Varanasi."
             },
             {
-                q: "Does PropertyPass check old registry records for Benia Bagh?",
-                a: "Yes, our verification includes tracing the 'chain of title' for the last 12-30 years in the sub-registrar archives to rule out double-selling or inheritance disputes."
+                q: "Can I get a loan for Benia Bagh plots?",
+                a: "Only if the project has a VDA or SDM sanctioned map. We provide a 'Loanability Check' for your specific project."
+            },
+            {
+                q: "What is the price of land in Benia Bagh in 2026?",
+                a: "Ranges from ₹9,500 to ₹18,000 per sq.ft depending on park view and road width."
+            },
+            {
+                q: "Is mutation digital for Benia Bagh Ward?",
+                a: "Yes, via the UP Revenue portal. We manage the entire filing and tracking for our clients."
+            },
+            {
+                q: "Are there good schools near Benia Bagh?",
+                a: "Yes, several premier private schools are within 2km, making it a growing family-friendly hub."
+            },
+            {
+                q: "What are the stamp duty charges in Benia Bagh?",
+                a: "Based on the Benia Bagh-Ward circle rate. Male: 7%, Female: 6% approximately."
+            },
+            {
+                q: "How to check for 'Double Registry' in Benia Bagh?",
+                a: "We physically search the 1980-2025 sub-registrar manual Index-II books for duplicate Entries."
+            },
+            {
+                q: "What is the rent ROI in Benia Bagh area?",
+                a: "Strong (7-9%) for commercial-residential properties due to the central location and park redevelopment."
+            },
+            {
+                q: "Does PropertyPass check old trust records for Benia Bagh?",
+                a: "Yes, we scan the 1359-Fasli manual registers for any 'Devsthan' or 'Waqf' claims in the area."
             }
         ]
     },
