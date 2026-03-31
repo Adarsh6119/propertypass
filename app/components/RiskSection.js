@@ -19,7 +19,7 @@ export default function RiskSection({ facts, prose, name, currentUrl = "" }) {
                         {prose ? (
                             <div className="text-lg text-gray-700 leading-relaxed space-y-6">
                                 {prose.split('\n\n').map((para, i) => (
-                                    <p key={i} dangerouslySetInnerHTML={{ __html: injectContextualLinks(para, 2, currentUrl) }} />
+                                    <p key={i} dangerouslySetInnerHTML={{ __html: injectContextualLinks(para, 5, currentUrl) }} />
                                 ))}
                             </div>
                         ) : (

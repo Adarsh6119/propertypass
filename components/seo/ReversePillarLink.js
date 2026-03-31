@@ -6,11 +6,11 @@ export default function ReversePillarLink({ type }) {
     let pillar = { url: '/', label: 'Home' };
     
     if (type === 'blog') {
-        pillar = { url: '/blog', label: 'PropertyPass Blog' };
+        pillar = { url: '/blog', label: 'Explore Our Property Buying Guides' };
     } else if (type === 'locality' || type === 'verification') {
-        pillar = { url: '/plot-verification-varanasi', label: 'Varanasi Plot Verification' };
+        pillar = { url: '/plot-verification-varanasi', label: 'Browse Verified Varanasi Plots' };
     } else if (type === 'vda') {
-        pillar = { url: '/vda-approved-hub', label: 'VDA Approved Hub' };
+        pillar = { url: '/vda-approved-hub', label: 'Check VDA Approved Layouts' };
     }
 
     return (
