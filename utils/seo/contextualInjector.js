@@ -4,9 +4,10 @@ import { getLinkGraph, getOptimizedAnchor } from './linkGraph';
  * Injects contextual internal links into a raw HTML string safely.
  * @param {string} html - The original raw HTML content (e.g., Blog Post Body)
  * @param {number} maxLinks - The maximum number of links to inject per page to prevent spam.
+ * @param {string} excludeUrl - Optional URL to exclude (current page URL) to avoid self-linking.
  * @returns {string} - The modified HTML string with SEO links inserted.
  */
-export function injectContextualLinks(html, maxLinks = 5) {
+export function injectContextualLinks(html, maxLinks = 5, excludeUrl = "") {
     if (!html) return html;
 
     const graph = getLinkGraph();
@@ -26,6 +27,7 @@ export function injectContextualLinks(html, maxLinks = 5) {
 
         const node = graph.get(keyword);
         if (usedUrls.has(node.url)) continue; // Keep topical focus spread out
+        if (excludeUrl && node.url === excludeUrl) continue; // Skip links pointing to the current page
 
         // Safe HTML text replacement RegExp:
         // Match the keyword as a whole word, BUT only if it is NOT inside an existing HTML tag (e.g., <...keyword...>)

@@ -51,6 +51,7 @@ export default function LocalityPage({ params }) {
                     facts={locality.riskFacts}
                     prose={locality.riskProse}
                     name={locality.name}
+                    currentUrl={`/plot-verification/${locality.slug}`}
                 />
 
                 <PriceTrends2026
