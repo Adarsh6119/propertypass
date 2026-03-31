@@ -1,0 +1,1573 @@
+import { MongoClient } from 'mongodb'
+import { v4 as uuidv4 } from 'uuid'
+import { NextResponse } from 'next/server'
+import { cookies } from 'next/headers'
+import { createServerClient } from '@supabase/ssr'
+import nodemailer from 'nodemailer'
+
+// ─── MongoDB connection (serverless-safe pooling) ───────────────────────────
+let cachedClient = null
+let cachedDb = null
+
+async function connectToMongo() {
+  // Return cached connection if available
+  if (cachedDb) {
+    return cachedDb
+  }
+
+  if (!process.env.MONGO_URL) {
+    throw new Error('MONGO_URL environment variable is not defined')
+  }
+
+  if (!process.env.DB_NAME) {
+    throw new Error('DB_NAME environment variable is not defined')
+  }
+
+  try {
+    if (!cachedClient) {
+      cachedClient = new MongoClient(process.env.MONGO_URL, {
+        serverSelectionTimeoutMS: 10000,
+        connectTimeoutMS: 10000,
+        socketTimeoutMS: 30000,
+        maxPoolSize: 10,
+      })
+      await cachedClient.connect()
+    }
+
+    cachedDb = cachedClient.db(process.env.DB_NAME)
+    return cachedDb
+  } catch (error) {
+    console.error('MongoDB connection error:', error)
+    // Reset cache on error
+    cachedClient = null
+    cachedDb = null
+    throw new Error('Failed to connect to database')
+  }
+}
+
+// ─── Supabase Server Client (created fresh per-request) ─────────────────────
+function createSupabaseServer(cookieStore) {
+  return createServerClient(
+    process.env.NEXT_PUBLIC_SUPABASE_URL || 'https://placeholder.supabase.co',
+    process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY || 'placeholder-key',
+    {
+      cookies: {
+        getAll() {
+          return cookieStore.getAll()
+        },
+        setAll(cookiesToSet) {
+          try {
+            cookiesToSet.forEach(({ name, value, options }) =>
+              cookieStore.set(name, value, options)
+            )
+          } catch {
+            // cookie setting errors are non-fatal
+          }
+        },
+      },
+    }
+  )
+}
+
+// ─── Helpers ─────────────────────────────────────────────────────────────────
+function isSupabaseConfigured() {
+  return (
+    process.env.NEXT_PUBLIC_SUPABASE_URL &&
+    process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY &&
+    !process.env.NEXT_PUBLIC_SUPABASE_URL.includes('placeholder')
+  )
+}
+
+const DEMO_SESSION_COOKIE = 'propertypass_session'
+
+async function getDemoUser(cookieStore, db) {
+  try {
+    const sessionCookie = cookieStore.get(DEMO_SESSION_COOKIE)
+    if (!sessionCookie) return null
+
+    const session = JSON.parse(sessionCookie.value)
+    if (session.userId) {
+      return await db.collection('users').findOne({ id: session.userId })
+    }
+  } catch (e) {
+    console.error('Session parse error:', e)
+  }
+  return null
+}
+
+function setDemoSession(cookieStore, userId) {
+  cookieStore.set(DEMO_SESSION_COOKIE, JSON.stringify({ userId }), {
+    httpOnly: true,
+    secure: process.env.NODE_ENV === 'production',
+    sameSite: 'lax',
+    maxAge: 60 * 60 * 24 * 7,
+  })
+}
+
+function clearDemoSession(cookieStore) {
+  cookieStore.delete(DEMO_SESSION_COOKIE)
+}
+
+// Simple hash – demo only, swap for bcrypt in production
+function hashPassword(password) {
+  let hash = 0
+  for (let i = 0; i < password.length; i++) {
+    const char = password.charCodeAt(i)
+    hash = ((hash << 5) - hash) + char
+    hash = hash & hash
+  }
+  return `demo_hash_${Math.abs(hash)}_${password.length}`
+}
+
+function verifyPassword(password, hash) {
+  return hashPassword(password) === hash
+}
+
+// ─── Nodemailer: Welcome Email via Gmail SMTP ────────────────────────────────
+async function sendWelcomeEmail(toEmail, agentName) {
+  try {
+    const gmailUser = process.env.GMAIL_USER
+    const gmailPass = process.env.GMAIL_APP_PASSWORD
+
+    if (!gmailUser || !gmailPass) {
+      console.warn('[EMAIL] GMAIL_USER or GMAIL_APP_PASSWORD not set – skipping welcome email')
+      return
+    }
+
+    const transporter = nodemailer.createTransport({
+      service: 'gmail',
+      auth: {
+        user: gmailUser,
+        pass: gmailPass,
+      },
+    })
+
+    const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || 'http://localhost:3000'
+    const dashboardLink = `${baseUrl}/dashboard`
+
+    const htmlBody = `
+      <div style="font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto; padding: 20px;">
+        <div style="text-align: center; margin-bottom: 30px;">
+          <h1 style="color: #16a34a; margin: 0;">Property Pass</h1>
+          <p style="color: #6b7280; margin-top: 5px;">Verified Plots. Trusted Deals.</p>
+        </div>
+        <p style="font-size: 16px; color: #374151;">Hi <strong>${agentName}</strong>,</p>
+        <p style="font-size: 16px; color: #374151;">Welcome to Property Pass!</p>
+        <p style="font-size: 16px; color: #374151;">Your account is active.</p>
+        <p style="font-size: 16px; color: #374151;">You can now upload plot documents for verification.</p>
+        <div style="background: #f0fdf4; border: 1px solid #bbf7d0; border-radius: 8px; padding: 15px; margin: 20px 0; text-align: center;">
+          <p style="font-size: 18px; font-weight: bold; color: #16a34a; margin: 0;">🎉 First plot is FREE!</p>
+        </div>
+        <div style="text-align: center; margin: 30px 0;">
+          <a href="${dashboardLink}" style="background: #16a34a; color: white; padding: 12px 30px; border-radius: 8px; text-decoration: none; font-size: 16px; font-weight: bold;">Go to Dashboard</a>
+        </div>
+        <hr style="border: none; border-top: 1px solid #e5e7eb; margin: 30px 0;" />
+        <p style="font-size: 14px; color: #6b7280;">Team Property Pass</p>
+        <p style="font-size: 12px; color: #9ca3af;">If you did not create this account, please ignore this email.</p>
+      </div>
+    `
+
+    await transporter.sendMail({
+      from: `"Property Pass" <${gmailUser}>`,
+      to: toEmail,
+      subject: 'Welcome to Property Pass',
+      html: htmlBody,
+    })
+
+    console.log(`[EMAIL] Welcome email sent to ${toEmail}`)
+  } catch (err) {
+    console.error('[EMAIL] Failed to send welcome email:', err.message)
+  }
+}
+
+// ─── Nodemailer: OTP Email via Gmail SMTP ─────────────────────────────────────
+async function sendOtpEmail(toEmail, otp) {
+  const gmailUser = process.env.GMAIL_USER
+  const gmailPass = process.env.GMAIL_APP_PASSWORD
+
+  if (!gmailUser || !gmailPass) {
+    console.error('[EMAIL] GMAIL_USER or GMAIL_APP_PASSWORD not set')
+    throw new Error('Email service not configured')
+  }
+
+  const transporter = nodemailer.createTransport({
+    service: 'gmail',
+    auth: {
+      user: gmailUser,
+      pass: gmailPass,
+    },
+  })
+
+  const htmlBody = `
+    <div style="font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto; padding: 20px;">
+      <div style="text-align: center; margin-bottom: 30px;">
+        <h1 style="color: #16a34a; margin: 0;">PropertyPass</h1>
+        <p style="color: #6b7280; margin-top: 5px;">Verified Plots. Trusted Deals.</p>
+      </div>
+      <p style="font-size: 16px; color: #374151;">Hello,</p>
+      <p style="font-size: 16px; color: #374151;">Your OTP for email verification is:</p>
+      <div style="background: #f0fdf4; border: 2px solid #16a34a; border-radius: 12px; padding: 20px; margin: 20px 0; text-align: center;">
+        <p style="font-size: 36px; font-weight: bold; color: #16a34a; margin: 0; letter-spacing: 8px;">${otp}</p>
+      </div>
+      <p style="font-size: 14px; color: #6b7280;">This OTP is valid for <strong>10 minutes</strong>. Do not share it with anyone.</p>
+      <hr style="border: none; border-top: 1px solid #e5e7eb; margin: 30px 0;" />
+      <p style="font-size: 14px; color: #6b7280;">Team PropertyPass</p>
+      <p style="font-size: 12px; color: #9ca3af;">If you did not request this OTP, please ignore this email.</p>
+    </div>
+  `
+
+  await transporter.sendMail({
+    from: `"PropertyPass" <${gmailUser}>`,
+    to: toEmail,
+    subject: 'Your PropertyPass Verification OTP',
+    html: htmlBody,
+  })
+
+  console.log(`[EMAIL] OTP email sent to ${toEmail}`)
+}
+
+// ─── CORS ────────────────────────────────────────────────────────────────────
+function handleCORS(response) {
+  response.headers.set('Access-Control-Allow-Origin', process.env.CORS_ORIGINS || '*')
+  response.headers.set('Access-Control-Allow-Methods', 'GET, POST, PUT, DELETE, OPTIONS')
+  response.headers.set('Access-Control-Allow-Headers', 'Content-Type, Authorization')
+  response.headers.set('Access-Control-Allow-Credentials', 'true')
+  return response
+}
+
+export async function OPTIONS() {
+  return handleCORS(new NextResponse(null, { status: 200 }))
+}
+
+// ─── Verification logic ─────────────────────────────────────────────────────
+function verifyProperty(docs) {
+  const uploadedDocs = docs?.filter((d) => d.uploaded) || []
+  const verifiedDocs = docs?.filter((d) => d.verified) || []
+  const flaggedDocs = docs?.filter((d) => d.flagged) || []
+
+  if (flaggedDocs.length > 0) return 'flagged'
+  if (verifiedDocs.length >= 3) return 'verified'
+  if (uploadedDocs.length > 0) return 'pending'
+  return 'pending'
+}
+
+function generateOTP() {
+  return Math.floor(100000 + Math.random() * 900000).toString()
+}
+
+// ─── Safe JSON body parser (never throws on empty / GET bodies) ─────────────
+async function safeJson(request) {
+  try {
+    return await request.json()
+  } catch {
+    return {}
+  }
+}
+
+// ─── Admin helpers ───────────────────────────────────────────────────────────
+const ADMIN_SESSION_COOKIE = 'propertypass_admin_session'
+const ADMIN_EMAIL = 'admin@propertypass.in'
+const ADMIN_PASSWORD = 'admin123'
+
+function getAdminSession(cookieStore) {
+  try {
+    const adminCookie = cookieStore.get(ADMIN_SESSION_COOKIE)
+    if (!adminCookie) return null
+
+    const session = JSON.parse(adminCookie.value)
+    if (session.isAdmin && session.email === ADMIN_EMAIL) return session
+  } catch {
+    // malformed cookie – treat as unauthenticated
+  }
+  return null
+}
+
+// ─── Resolve the authenticated user (works in both Supabase & demo mode) ────
+async function resolveUser(cookieStore, db) {
+  if (isSupabaseConfigured()) {
+    const supabase = createSupabaseServer(cookieStore)
+    const { data: { user: authUser } } = await supabase.auth.getUser()
+    if (authUser) {
+      return await db.collection('users').findOne({ email: authUser.email })
+    }
+    return null
+  }
+  return getDemoUser(cookieStore, db)
+}
+
+// ═════════════════════════════════════════════════════════════════════════════
+//  MAIN ROUTE HANDLER
+// ═════════════════════════════════════════════════════════════════════════════
+async function handleRoute(request, { params }) {
+  // ── cookies() must be called INSIDE the handler on every request ──────────
+  const cookieStore = await cookies()
+
+  // ── safely destructure params (path can be undefined on root) ────────────
+  const path = params?.path || []
+  const route = `/${path.join('/')}`
+  const method = request.method
+
+  try {
+    const db = await connectToMongo()
+
+    // ═══════ OTP ROUTES ══════════════════════════════════════════════════════
+
+    // POST /api/auth/send-otp
+    if (route === '/auth/send-otp' && method === 'POST') {
+      const { email } = await safeJson(request)
+
+      if (!email) {
+        return handleCORS(NextResponse.json({ error: 'Email is required' }, { status: 400 }))
+      }
+
+      const existingUser = await db.collection('users').findOne({ email })
+      if (existingUser) {
+        return handleCORS(NextResponse.json(
+          { error: 'Email already registered. Please sign in.' },
+          { status: 400 }
+        ))
+      }
+
+      const otp = generateOTP()
+      const expiresAt = new Date(Date.now() + 10 * 60 * 1000)
+
+      await db.collection('otps').updateOne(
+        { email },
+        {
+          $set: {
+            email,
+            otp,
+            expiresAt,
+            verified: false,
+            attempts: 0,
+            createdAt: new Date(),
+          },
+        },
+        { upsert: true }
+      )
+
+      // Send OTP via email
+      try {
+        await sendOtpEmail(email, otp)
+      } catch (emailErr) {
+        console.error('[EMAIL] send-otp failed:', emailErr.message)
+        return handleCORS(NextResponse.json(
+          { error: 'Failed to send OTP email. Please try again.' },
+          { status: 500 }
+        ))
+      }
+
+      return handleCORS(NextResponse.json({
+        success: true,
+        message: 'OTP sent to your email',
+      }))
+    }
+
+    // POST /api/auth/verify-otp
+    if (route === '/auth/verify-otp' && method === 'POST') {
+      const { email, otp } = await safeJson(request)
+
+      if (!email || !otp) {
+        return handleCORS(NextResponse.json(
+          { error: 'Email and OTP are required' },
+          { status: 400 }
+        ))
+      }
+
+      const storedOtp = await db.collection('otps').findOne({ email })
+
+      if (!storedOtp) {
+        return handleCORS(NextResponse.json(
+          { error: 'No OTP found. Please request a new OTP.' },
+          { status: 400 }
+        ))
+      }
+
+      if (storedOtp.attempts >= 5) {
+        return handleCORS(NextResponse.json(
+          { error: 'Too many attempts. Please request a new OTP.' },
+          { status: 400 }
+        ))
+      }
+
+      await db.collection('otps').updateOne({ email }, { $inc: { attempts: 1 } })
+
+      if (new Date() > new Date(storedOtp.expiresAt)) {
+        return handleCORS(NextResponse.json(
+          { error: 'OTP expired. Please request a new OTP.' },
+          { status: 400 }
+        ))
+      }
+
+      if (storedOtp.otp !== otp) {
+        return handleCORS(NextResponse.json(
+          { error: 'Invalid OTP. Please try again.' },
+          { status: 400 }
+        ))
+      }
+
+      await db.collection('otps').updateOne(
+        { email },
+        { $set: { verified: true, verifiedAt: new Date() } }
+      )
+
+      return handleCORS(NextResponse.json({
+        success: true,
+        verified: true,
+        message: 'Email verified successfully! You can now complete registration.',
+      }))
+    }
+
+    // POST /api/auth/resend-otp
+    if (route === '/auth/resend-otp' && method === 'POST') {
+      const { email } = await safeJson(request)
+
+      if (!email) {
+        return handleCORS(NextResponse.json({ error: 'Email is required' }, { status: 400 }))
+      }
+
+      const existingOtp = await db.collection('otps').findOne({ email })
+      if (existingOtp?.createdAt) {
+        const timeSinceLastOtp = Date.now() - new Date(existingOtp.createdAt).getTime()
+        if (timeSinceLastOtp < 60000) {
+          const waitSeconds = Math.ceil((60000 - timeSinceLastOtp) / 1000)
+          return handleCORS(NextResponse.json(
+            { error: `Please wait ${waitSeconds} seconds before requesting a new OTP` },
+            { status: 429 }
+          ))
+        }
+      }
+
+      const otp = generateOTP()
+      const expiresAt = new Date(Date.now() + 10 * 60 * 1000)
+
+      await db.collection('otps').updateOne(
+        { email },
+        {
+          $set: {
+            otp,
+            expiresAt,
+            verified: false,
+            attempts: 0,
+            createdAt: new Date(),
+          },
+        },
+        { upsert: true }
+      )
+
+      // Send OTP via email
+      try {
+        await sendOtpEmail(email, otp)
+      } catch (emailErr) {
+        console.error('[EMAIL] resend-otp failed:', emailErr.message)
+        return handleCORS(NextResponse.json(
+          { error: 'Failed to send OTP email. Please try again.' },
+          { status: 500 }
+        ))
+      }
+
+      return handleCORS(NextResponse.json({
+        success: true,
+        message: 'New OTP sent to your email',
+      }))
+    }
+
+    // ═══════ AUTH ROUTES ═════════════════════════════════════════════════════
+
+    // POST /api/auth/signup
+    if (route === '/auth/signup' && method === 'POST') {
+      const { email, password, name, phone, agency_name, skipOtpVerification } = await safeJson(request)
+
+      if (!email || !password) {
+        return handleCORS(NextResponse.json(
+          { error: 'Email and password are required' },
+          { status: 400 }
+        ))
+      }
+
+      if (!skipOtpVerification) {
+        const otpRecord = await db.collection('otps').findOne({ email, verified: true })
+        if (!otpRecord) {
+          return handleCORS(NextResponse.json(
+            { error: 'Please verify your email with OTP first' },
+            { status: 400 }
+          ))
+        }
+
+        const verificationAge = Date.now() - new Date(otpRecord.verifiedAt).getTime()
+        if (verificationAge > 30 * 60 * 1000) {
+          return handleCORS(NextResponse.json(
+            { error: 'OTP verification expired. Please verify again.' },
+            { status: 400 }
+          ))
+        }
+      }
+
+      if (isSupabaseConfigured()) {
+        const supabase = createSupabaseServer(cookieStore)
+        const { data, error } = await supabase.auth.signUp({
+          email,
+          password,
+          options: { data: { name, phone } },
+        })
+
+        if (error) {
+          return handleCORS(NextResponse.json({ error: error.message }, { status: 400 }))
+        }
+
+        const user = {
+          id: data.user?.id || uuidv4(),
+          email,
+          name: name || '',
+          phone: phone || '',
+          agency_name: agency_name || '',
+          subscription_status: 'trial',
+          email_verified: true,
+          created_at: new Date(),
+        }
+        await db.collection('users').insertOne(user)
+        await db.collection('otps').deleteOne({ email })
+
+        // Send welcome email (non-blocking)
+        sendWelcomeEmail(email, name || 'Agent').catch(() => { })
+
+        return handleCORS(NextResponse.json({ user, message: 'Account created successfully' }))
+      } else {
+        // Demo mode – local auth
+        const existingUser = await db.collection('users').findOne({ email })
+        if (existingUser) {
+          return handleCORS(NextResponse.json({ error: 'Email already registered' }, { status: 400 }))
+        }
+
+        const user = {
+          id: uuidv4(),
+          email,
+          password_hash: hashPassword(password),
+          name: name || '',
+          phone: phone || '',
+          agency_name: agency_name || '',
+          subscription_status: 'trial',
+          email_verified: true,
+          created_at: new Date(),
+        }
+        await db.collection('users').insertOne(user)
+        await db.collection('otps').deleteOne({ email })
+
+        // Send welcome email (non-blocking)
+        sendWelcomeEmail(email, name || 'Agent').catch(() => { })
+
+        setDemoSession(cookieStore, user.id)
+
+        const { password_hash, ...safeUser } = user
+        return handleCORS(NextResponse.json({ user: safeUser, message: 'Account created successfully' }))
+      }
+    }
+
+    // POST /api/auth/signin
+    if (route === '/auth/signin' && method === 'POST') {
+      const { email, password } = await safeJson(request)
+
+      if (!email || !password) {
+        return handleCORS(NextResponse.json(
+          { error: 'Email and password are required' },
+          { status: 400 }
+        ))
+      }
+
+      if (isSupabaseConfigured()) {
+        const supabase = createSupabaseServer(cookieStore)
+        const { data, error } = await supabase.auth.signInWithPassword({ email, password })
+
+        if (error) {
+          return handleCORS(NextResponse.json({ error: error.message }, { status: 401 }))
+        }
+
+        let user = await db.collection('users').findOne({ email })
+        if (!user) {
+          user = {
+            id: data.user?.id,
+            email,
+            name: data.user?.user_metadata?.name || '',
+            phone: data.user?.user_metadata?.phone || '',
+            subscription_status: 'trial',
+            created_at: new Date(),
+          }
+          await db.collection('users').insertOne(user)
+        }
+
+        return handleCORS(NextResponse.json({ user, message: 'Signed in successfully' }))
+      } else {
+        // Demo mode – local auth
+        const user = await db.collection('users').findOne({ email })
+        if (!user || !verifyPassword(password, user.password_hash)) {
+          return handleCORS(NextResponse.json({ error: 'Invalid email or password' }, { status: 401 }))
+        }
+
+        setDemoSession(cookieStore, user.id)
+
+        const { password_hash, ...safeUser } = user
+        return handleCORS(NextResponse.json({ user: safeUser, message: 'Signed in successfully' }))
+      }
+    }
+
+    // POST /api/auth/signout
+    if (route === '/auth/signout' && method === 'POST') {
+      if (isSupabaseConfigured()) {
+        const supabase = createSupabaseServer(cookieStore)
+        await supabase.auth.signOut()
+      }
+      clearDemoSession(cookieStore)
+      return handleCORS(NextResponse.json({ message: 'Signed out successfully' }))
+    }
+
+    // GET /api/auth/user
+    if (route === '/auth/user' && method === 'GET') {
+      if (isSupabaseConfigured()) {
+        const supabase = createSupabaseServer(cookieStore)
+        const { data: { user }, error } = await supabase.auth.getUser()
+
+        if (error || !user) {
+          return handleCORS(NextResponse.json({ user: null }))
+        }
+
+        const dbUser = await db.collection('users').findOne({ email: user.email })
+        return handleCORS(NextResponse.json({ user: dbUser || user }))
+      } else {
+        const user = await getDemoUser(cookieStore, db)
+        if (user) {
+          const { password_hash, ...safeUser } = user
+          return handleCORS(NextResponse.json({ user: safeUser }))
+        }
+        return handleCORS(NextResponse.json({ user: null }))
+      }
+    }
+
+    // ═══════ PROPERTY ROUTES ═════════════════════════════════════════════════
+
+    // GET /api/properties
+    if (route === '/properties' && method === 'GET') {
+      const user = await resolveUser(cookieStore, db)
+      if (!user) {
+        return handleCORS(NextResponse.json({ error: 'Unauthorized' }, { status: 401 }))
+      }
+
+      const properties = await db.collection('properties')
+        .find({ agent_id: user.id })
+        .sort({ created_at: -1 })
+        .toArray()
+
+      const cleaned = properties.map(({ _id, ...rest }) => rest)
+      return handleCORS(NextResponse.json({ properties: cleaned }))
+    }
+
+    // GET /api/properties/public
+    if (route === '/properties/public' && method === 'GET') {
+      const { searchParams } = new URL(request.url)
+      const locality = searchParams.get('locality')
+
+      let query = { verification_status: 'verified' }
+      if (locality) {
+        query.locality = locality
+      }
+
+      const properties = await db.collection('properties')
+        .find(query)
+        .sort({ created_at: -1 })
+        .toArray()
+
+      const cleaned = properties.map(({ _id, ...rest }) => rest)
+      return handleCORS(NextResponse.json({ properties: cleaned }))
+    }
+
+    // POST /api/properties
+    if (route === '/properties' && method === 'POST') {
+      const user = await resolveUser(cookieStore, db)
+      if (!user) {
+        return handleCORS(NextResponse.json({ error: 'Unauthorized' }, { status: 401 }))
+      }
+
+      const { title, location, price, description, docs, photos, locality, size } = await safeJson(request)
+
+      if (!title || !location || !price) {
+        return handleCORS(NextResponse.json(
+          { error: 'Title, location, and price are required' },
+          { status: 400 }
+        ))
+      }
+
+      const propertyId = uuidv4()
+      const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || 'http://localhost:3000'
+
+      const property = {
+        id: propertyId,
+        agent_id: user.id,
+        title,
+        location,
+        price: parseInt(price),
+        description: description || '',
+        docs: docs || [],
+        photos: photos || [],
+        locality: locality || '',
+        size: size || '',
+        verification_status: 'pending',
+        qr_url: `${baseUrl}/verify/${propertyId}`,
+        created_at: new Date(),
+        updated_at: new Date(),
+      }
+
+      await db.collection('properties').insertOne(property)
+
+      const { _id, ...cleanedProperty } = property
+      return handleCORS(NextResponse.json({
+        property: cleanedProperty,
+        message: 'Property created successfully',
+      }))
+    }
+
+    // POST /api/properties/[id]/upload-doc
+    if (route.match(/^\/properties\/[^/]+\/upload-doc$/) && method === 'POST') {
+      const user = await resolveUser(cookieStore, db)
+      if (!user) {
+        return handleCORS(NextResponse.json({ error: 'Unauthorized' }, { status: 401 }))
+      }
+
+      const propertyId = path[1]
+      const property = await db.collection('properties').findOne({ id: propertyId, agent_id: user.id })
+
+      if (!property) {
+        return handleCORS(NextResponse.json(
+          { error: 'Property not found or unauthorized' },
+          { status: 404 }
+        ))
+      }
+
+      const { docType, fileName, fileData, fileSize, mimeType } = await safeJson(request)
+
+      if (!docType || !fileData) {
+        return handleCORS(NextResponse.json(
+          { error: 'Document type and file data are required' },
+          { status: 400 }
+        ))
+      }
+
+      const updatedDocs = (property.docs || []).map((doc) => {
+        if (doc.type === docType) {
+          return {
+            ...doc,
+            uploaded: true,
+            verified: false,
+            flagged: false,
+            fileName,
+            fileData,
+            fileSize,
+            mimeType,
+            uploadedAt: new Date(),
+            uploadedBy: user.id,
+          }
+        }
+        return doc
+      })
+
+      await db.collection('properties').updateOne(
+        { id: propertyId },
+        { $set: { docs: updatedDocs, verification_status: 'pending', updated_at: new Date() } }
+      )
+
+      return handleCORS(NextResponse.json({ success: true, message: 'Document uploaded successfully' }))
+    }
+
+    // GET /api/properties/[id]/public
+    if (route.match(/^\/properties\/[^/]+\/public$/) && method === 'GET') {
+      const propertyId = path[1]
+      const property = await db.collection('properties').findOne({ id: propertyId })
+
+      if (!property) {
+        return handleCORS(NextResponse.json({ error: 'Property not found' }, { status: 404 }))
+      }
+
+      const agent = await db.collection('users').findOne({ id: property.agent_id })
+      const { password_hash, _id: _agentId, ...safeAgent } = agent || {}
+      const { _id, ...cleanedProperty } = property
+
+      return handleCORS(NextResponse.json({
+        property: cleanedProperty,
+        agent: safeAgent
+          ? { name: safeAgent.name, phone: safeAgent.phone, email: safeAgent.email }
+          : null,
+      }))
+    }
+
+    // POST /api/properties/[id]/verify
+    if (route.match(/^\/properties\/[^/]+\/verify$/) && method === 'POST') {
+      const propertyId = path[1]
+      const property = await db.collection('properties').findOne({ id: propertyId })
+
+      if (!property) {
+        return handleCORS(NextResponse.json({ error: 'Property not found' }, { status: 404 }))
+      }
+
+      const verificationStatus = verifyProperty(property.docs)
+
+      await db.collection('properties').updateOne(
+        { id: propertyId },
+        { $set: { verification_status: verificationStatus, updated_at: new Date() } }
+      )
+
+      return handleCORS(NextResponse.json({
+        status: verificationStatus,
+        message: `Property verification status: ${verificationStatus}`,
+      }))
+    }
+
+    // ═══════ BUYER LEAD ROUTES ═══════════════════════════════════════════════
+
+    // POST /api/buyer-leads
+    if (route === '/buyer-leads' && method === 'POST') {
+      const { fullName, mobile, whatsapp, email, sizeBudget, requirement, wantsSiteVisit, locality } = await safeJson(request)
+
+      if (!fullName || !mobile || !sizeBudget) {
+        return handleCORS(NextResponse.json(
+          { error: 'Full name, mobile number, and plot size & budget are required' },
+          { status: 400 }
+        ))
+      }
+
+      const lead = {
+        id: uuidv4(),
+        fullName,
+        mobile,
+        whatsapp: whatsapp || mobile,
+        email: email || '',
+        sizeBudget,
+        requirement: requirement || '',
+        wantsSiteVisit: wantsSiteVisit !== false,
+        locality: locality || '',
+        status: 'new',
+        created_at: new Date(),
+      }
+
+      await db.collection('buyer_leads').insertOne(lead)
+
+      const { _id, ...cleanedLead } = lead
+      return handleCORS(NextResponse.json({
+        lead: cleanedLead,
+        success: true,
+        message: 'Lead submitted successfully',
+      }))
+    }
+
+    // ═══════ ADMIN ROUTES ════════════════════════════════════════════════════
+
+    // POST /api/admin/login
+    if (route === '/admin/login' && method === 'POST') {
+      const { email, password } = await safeJson(request)
+
+      if (email === ADMIN_EMAIL && password === ADMIN_PASSWORD) {
+        cookieStore.set(ADMIN_SESSION_COOKIE, JSON.stringify({
+          isAdmin: true,
+          email: ADMIN_EMAIL,
+          loginAt: new Date().toISOString(),
+        }), {
+          httpOnly: true,
+          secure: process.env.NODE_ENV === 'production',
+          sameSite: 'lax',
+          maxAge: 60 * 60 * 24,
+        })
+        return handleCORS(NextResponse.json({ success: true, message: 'Admin logged in' }))
+      }
+
+      return handleCORS(NextResponse.json({ error: 'Invalid admin credentials' }, { status: 401 }))
+    }
+
+    // GET /api/admin/auth
+    if (route === '/admin/auth' && method === 'GET') {
+      const session = getAdminSession(cookieStore)
+      if (!session) {
+        return handleCORS(NextResponse.json({ error: 'Not authenticated' }, { status: 401 }))
+      }
+      return handleCORS(NextResponse.json({ authenticated: true }))
+    }
+
+    // POST /api/admin/logout
+    if (route === '/admin/logout' && method === 'POST') {
+      cookieStore.delete(ADMIN_SESSION_COOKIE)
+      return handleCORS(NextResponse.json({ success: true }))
+    }
+
+    // GET /api/admin/stats
+    if (route === '/admin/stats' && method === 'GET') {
+      const session = getAdminSession(cookieStore)
+      if (!session) {
+        return handleCORS(NextResponse.json({ error: 'Unauthorized' }, { status: 401 }))
+      }
+
+      const [totalAgents, totalProperties, pendingProperties, verifiedProperties, flaggedProperties, rejectedProperties, activeSubscriptions, totalBuyerLeads] =
+        await Promise.all([
+          db.collection('users').countDocuments(),
+          db.collection('properties').countDocuments(),
+          db.collection('properties').countDocuments({ verification_status: 'pending' }),
+          db.collection('properties').countDocuments({ verification_status: 'verified' }),
+          db.collection('properties').countDocuments({ verification_status: 'flagged' }),
+          db.collection('properties').countDocuments({ verification_status: 'rejected' }),
+          db.collection('users').countDocuments({ subscription_status: 'active' }),
+          db.collection('buyer_leads').countDocuments(),
+        ])
+
+      return handleCORS(NextResponse.json({
+        totalAgents,
+        totalProperties,
+        pendingProperties,
+        verifiedProperties,
+        flaggedProperties,
+        rejectedProperties,
+        activeSubscriptions,
+        totalBuyerLeads,
+      }))
+    }
+
+    // GET /api/admin/agents
+    if (route === '/admin/agents' && method === 'GET') {
+      const session = getAdminSession(cookieStore)
+      if (!session) {
+        return handleCORS(NextResponse.json({ error: 'Unauthorized' }, { status: 401 }))
+      }
+
+      const agents = await db.collection('users').find({}).sort({ created_at: -1 }).toArray()
+
+      const agentsWithCounts = await Promise.all(
+        agents.map(async (agent) => {
+          const propertyCount = await db.collection('properties').countDocuments({ agent_id: agent.id })
+          const { _id, password_hash, ...safeAgent } = agent
+          return { ...safeAgent, property_count: propertyCount }
+        })
+      )
+
+      return handleCORS(NextResponse.json({ agents: agentsWithCounts }))
+    }
+
+    // POST /api/admin/agents/[id]/activate
+    if (route.match(/^\/admin\/agents\/[^/]+\/activate$/) && method === 'POST') {
+      const session = getAdminSession(cookieStore)
+      if (!session) {
+        return handleCORS(NextResponse.json({ error: 'Unauthorized' }, { status: 401 }))
+      }
+
+      const agentId = path[2]
+      await db.collection('users').updateOne({ id: agentId }, { $set: { subscription_status: 'active' } })
+      return handleCORS(NextResponse.json({ success: true }))
+    }
+
+    // POST /api/admin/agents/[id]/deactivate
+    if (route.match(/^\/admin\/agents\/[^/]+\/deactivate$/) && method === 'POST') {
+      const session = getAdminSession(cookieStore)
+      if (!session) {
+        return handleCORS(NextResponse.json({ error: 'Unauthorized' }, { status: 401 }))
+      }
+
+      const agentId = path[2]
+      await db.collection('users').updateOne({ id: agentId }, { $set: { subscription_status: 'expired' } })
+      return handleCORS(NextResponse.json({ success: true }))
+    }
+
+    // POST /api/admin/agents/[id]/subscription — set subscription status
+    if (route.match(/^\/admin\/agents\/[^/]+\/subscription$/) && method === 'POST') {
+      const session = getAdminSession(cookieStore)
+      if (!session) {
+        return handleCORS(NextResponse.json({ error: 'Unauthorized' }, { status: 401 }))
+      }
+
+      const agentId = path[2]
+      const { subscription_status, subscription_expiry } = await safeJson(request)
+
+      if (!['trial', 'active', 'expired'].includes(subscription_status)) {
+        return handleCORS(NextResponse.json({ error: 'Invalid status. Must be trial, active, or expired' }, { status: 400 }))
+      }
+
+      const updateFields = { subscription_status, updated_at: new Date() }
+      if (subscription_expiry) {
+        updateFields.subscription_expiry = new Date(subscription_expiry)
+      }
+      if (subscription_status === 'active') {
+        updateFields.subscription_activated_at = new Date()
+      }
+
+      await db.collection('users').updateOne({ id: agentId }, { $set: updateFields })
+      return handleCORS(NextResponse.json({ success: true, message: `Agent subscription set to ${subscription_status}` }))
+    }
+
+    // DELETE /api/admin/agents/[id] — delete agent and all their data
+    if (route.match(/^\/admin\/agents\/[^/]+$/) && method === 'DELETE') {
+      const session = getAdminSession(cookieStore)
+      if (!session) {
+        return handleCORS(NextResponse.json({ error: 'Unauthorized' }, { status: 401 }))
+      }
+
+      const agentId = path[2]
+      const agent = await db.collection('users').findOne({ id: agentId })
+      if (!agent) {
+        return handleCORS(NextResponse.json({ error: 'Agent not found' }, { status: 404 }))
+      }
+
+      // Cascade delete: properties, portfolio, portfolio_leads, flag_logs
+      const deletedProperties = await db.collection('properties').deleteMany({ agent_id: agentId })
+      await db.collection('portfolios').deleteMany({ agent_id: agentId })
+      await db.collection('portfolio_leads').deleteMany({ agent_id: agentId })
+      await db.collection('users').deleteOne({ id: agentId })
+
+      return handleCORS(NextResponse.json({
+        success: true,
+        message: `Agent deleted along with ${deletedProperties.deletedCount} properties`,
+      }))
+    }
+
+    // GET /api/admin/properties
+    if (route === '/admin/properties' && method === 'GET') {
+      const session = getAdminSession(cookieStore)
+      if (!session) {
+        return handleCORS(NextResponse.json({ error: 'Unauthorized' }, { status: 401 }))
+      }
+
+      const properties = await db.collection('properties').find({}).sort({ created_at: -1 }).toArray()
+
+      const propertiesWithAgents = await Promise.all(
+        properties.map(async (prop) => {
+          const agent = await db.collection('users').findOne({ id: prop.agent_id })
+          const { _id, ...cleanProp } = prop
+          return { ...cleanProp, agent_name: agent?.name || 'Unknown' }
+        })
+      )
+
+      return handleCORS(NextResponse.json({ properties: propertiesWithAgents }))
+    }
+
+    // GET /api/admin/properties/[id]
+    if (route.match(/^\/admin\/properties\/[^/]+$/) && method === 'GET') {
+      const session = getAdminSession(cookieStore)
+      if (!session) {
+        return handleCORS(NextResponse.json({ error: 'Unauthorized' }, { status: 401 }))
+      }
+
+      const propertyId = path[2]
+      const property = await db.collection('properties').findOne({ id: propertyId })
+
+      if (!property) {
+        return handleCORS(NextResponse.json({ error: 'Property not found' }, { status: 404 }))
+      }
+
+      const agent = await db.collection('users').findOne({ id: property.agent_id })
+      const { _id, ...cleanProp } = property
+
+      return handleCORS(NextResponse.json({
+        property: { ...cleanProp, agent_name: agent?.name || 'Unknown' },
+      }))
+    }
+
+    // POST /api/admin/properties/[id]/verify
+    if (route.match(/^\/admin\/properties\/[^/]+\/verify$/) && method === 'POST') {
+      const session = getAdminSession(cookieStore)
+      if (!session) {
+        return handleCORS(NextResponse.json({ error: 'Unauthorized' }, { status: 401 }))
+      }
+
+      const propertyId = path[2]
+      const { status } = await safeJson(request)
+
+      await db.collection('properties').updateOne(
+        { id: propertyId },
+        {
+          $set: {
+            verification_status: status,
+            verified_by_admin: true,
+            verified_at: new Date(),
+            updated_at: new Date(),
+          },
+        }
+      )
+
+      return handleCORS(NextResponse.json({ success: true, status }))
+    }
+
+    // POST /api/admin/properties/[id]/verify-doc
+    if (route.match(/^\/admin\/properties\/[^/]+\/verify-doc$/) && method === 'POST') {
+      const session = getAdminSession(cookieStore)
+      if (!session) {
+        return handleCORS(NextResponse.json({ error: 'Unauthorized' }, { status: 401 }))
+      }
+
+      const propertyId = path[2]
+      const { docType, verified, flagged, flagReason, adminNotes } = await safeJson(request)
+
+      const property = await db.collection('properties').findOne({ id: propertyId })
+      if (!property) {
+        return handleCORS(NextResponse.json({ error: 'Property not found' }, { status: 404 }))
+      }
+
+      const updatedDocs = (property.docs || []).map((doc) => {
+        if (doc.type === docType) {
+          return {
+            ...doc,
+            verified: verified || false,
+            flagged: flagged || false,
+            flagReason: flagReason || null,
+            adminNotes: adminNotes || doc.adminNotes || null,
+            reviewedAt: new Date(),
+            reviewedBy: 'admin',
+          }
+        }
+        return doc
+      })
+
+      const verifiedDocsCount = updatedDocs.filter((d) => d.verified).length
+      const flaggedDocsCount = updatedDocs.filter((d) => d.flagged).length
+
+      let newStatus = property.verification_status
+      if (flaggedDocsCount > 0) newStatus = 'flagged'
+      else if (verifiedDocsCount >= 3) newStatus = 'verified'
+
+      await db.collection('properties').updateOne(
+        { id: propertyId },
+        { $set: { docs: updatedDocs, verification_status: newStatus, updated_at: new Date() } }
+      )
+
+      return handleCORS(NextResponse.json({ success: true, verifiedDocsCount, flaggedDocsCount, newStatus }))
+    }
+
+    // POST /api/admin/properties/[id]/flag-doc
+    if (route.match(/^\/admin\/properties\/[^/]+\/flag-doc$/) && method === 'POST') {
+      const session = getAdminSession(cookieStore)
+      if (!session) {
+        return handleCORS(NextResponse.json({ error: 'Unauthorized' }, { status: 401 }))
+      }
+
+      const propertyId = path[2]
+      const { docType, flagReason, severity } = await safeJson(request)
+
+      const property = await db.collection('properties').findOne({ id: propertyId })
+      if (!property) {
+        return handleCORS(NextResponse.json({ error: 'Property not found' }, { status: 404 }))
+      }
+
+      const updatedDocs = (property.docs || []).map((doc) => {
+        if (doc.type === docType) {
+          return {
+            ...doc,
+            verified: false,
+            flagged: true,
+            flagReason,
+            flagSeverity: severity || 'medium',
+            flaggedAt: new Date(),
+            flaggedBy: 'admin',
+          }
+        }
+        return doc
+      })
+
+      await db.collection('flag_logs').insertOne({
+        id: uuidv4(),
+        propertyId,
+        docType,
+        flagReason,
+        severity: severity || 'medium',
+        flaggedAt: new Date(),
+        flaggedBy: 'admin',
+      })
+
+      await db.collection('properties').updateOne(
+        { id: propertyId },
+        { $set: { docs: updatedDocs, verification_status: 'flagged', updated_at: new Date() } }
+      )
+
+      return handleCORS(NextResponse.json({ success: true, message: 'Document flagged' }))
+    }
+
+    // GET /api/admin/flagged-properties
+    if (route === '/admin/flagged-properties' && method === 'GET') {
+      const session = getAdminSession(cookieStore)
+      if (!session) {
+        return handleCORS(NextResponse.json({ error: 'Unauthorized' }, { status: 401 }))
+      }
+
+      const flaggedProperties = await db.collection('properties')
+        .find({ verification_status: 'flagged' })
+        .sort({ updated_at: -1 })
+        .toArray()
+
+      const propertiesWithAgents = await Promise.all(
+        flaggedProperties.map(async (prop) => {
+          const agent = await db.collection('users').findOne({ id: prop.agent_id })
+          const { _id, ...cleanProp } = prop
+          const docsWithoutData = (cleanProp.docs || []).map(({ fileData, ...d }) => d)
+          return { ...cleanProp, docs: docsWithoutData, agent_name: agent?.name || 'Unknown' }
+        })
+      )
+
+      return handleCORS(NextResponse.json({ properties: propertiesWithAgents }))
+    }
+
+    // GET /api/admin/buyer-leads
+    if (route === '/admin/buyer-leads' && method === 'GET') {
+      const session = getAdminSession(cookieStore)
+      if (!session) {
+        return handleCORS(NextResponse.json({ error: 'Unauthorized' }, { status: 401 }))
+      }
+
+      const leads = await db.collection('buyer_leads')
+        .find({})
+        .sort({ created_at: -1 })
+        .toArray()
+
+      const cleaned = leads.map(({ _id, ...rest }) => rest)
+      return handleCORS(NextResponse.json({ leads: cleaned }))
+    }
+
+    // DELETE /api/admin/buyer-leads/[id]
+    if (route.match(/^\/admin\/buyer-leads\/[^/]+$/) && method === 'DELETE') {
+      const session = getAdminSession(cookieStore)
+      if (!session) {
+        return handleCORS(NextResponse.json({ error: 'Unauthorized' }, { status: 401 }))
+      }
+
+      const leadId = path[2]
+      await db.collection('buyer_leads').deleteOne({ id: leadId })
+      return handleCORS(NextResponse.json({ success: true, message: 'Buyer lead deleted' }))
+    }
+
+    // DELETE /api/admin/properties/[id] — delete a property
+    if (route.match(/^\/admin\/properties\/[^/]+$/) && method === 'DELETE') {
+      const session = getAdminSession(cookieStore)
+      if (!session) {
+        return handleCORS(NextResponse.json({ error: 'Unauthorized' }, { status: 401 }))
+      }
+
+      const propertyId = path[2]
+      const property = await db.collection('properties').findOne({ id: propertyId })
+      if (!property) {
+        return handleCORS(NextResponse.json({ error: 'Property not found' }, { status: 404 }))
+      }
+
+      await db.collection('properties').deleteOne({ id: propertyId })
+      await db.collection('flag_logs').deleteMany({ propertyId })
+
+      return handleCORS(NextResponse.json({ success: true, message: 'Property deleted' }))
+    }
+
+    // GET /api/admin/properties/[id]/doc/[docType]
+    if (route.match(/^\/admin\/properties\/[^/]+\/doc\/[^/]+$/) && method === 'GET') {
+      const session = getAdminSession(cookieStore)
+      if (!session) {
+        return handleCORS(NextResponse.json({ error: 'Unauthorized' }, { status: 401 }))
+      }
+
+      const propertyId = path[2]
+      const docType = path[4]
+
+      const property = await db.collection('properties').findOne({ id: propertyId })
+      if (!property) {
+        return handleCORS(NextResponse.json({ error: 'Property not found' }, { status: 404 }))
+      }
+
+      const doc = (property.docs || []).find((d) => d.type === docType)
+      if (!doc || !doc.uploaded) {
+        return handleCORS(NextResponse.json({ error: 'Document not found' }, { status: 404 }))
+      }
+
+      return handleCORS(NextResponse.json({
+        document: {
+          type: doc.type,
+          name: doc.name,
+          fileName: doc.fileName,
+          fileData: doc.fileData,
+          fileSize: doc.fileSize,
+          mimeType: doc.mimeType,
+          uploadedAt: doc.uploadedAt,
+          verified: doc.verified,
+          flagged: doc.flagged,
+          flagReason: doc.flagReason,
+          adminNotes: doc.adminNotes,
+        },
+      }))
+    }
+
+    // ═══════ PORTFOLIO ROUTES ═════════════════════════════════════════════════
+
+    // PUT /api/portfolio — Save / update agent portfolio
+    if (route === '/portfolio' && method === 'PUT') {
+      const user = await resolveUser(cookieStore, db)
+      if (!user) {
+        return handleCORS(NextResponse.json({ error: 'Unauthorized' }, { status: 401 }))
+      }
+
+      const {
+        firm_name, specialties, bio, whatsapp, office_address,
+        profile_photo, testimonials, happy_buyers, years_experience, slug
+      } = await safeJson(request)
+
+      // Validate slug if provided
+      let finalSlug = slug?.toLowerCase().replace(/[^a-z0-9-]/g, '-') || ''
+      if (finalSlug) {
+        const existing = await db.collection('portfolios').findOne({
+          slug: finalSlug,
+          agent_id: { $ne: user.id }
+        })
+        if (existing) {
+          return handleCORS(NextResponse.json({ error: 'This handle is already taken' }, { status: 400 }))
+        }
+      }
+
+      const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || 'http://localhost:3000'
+      const portfolioData = {
+        agent_id: user.id,
+        slug: finalSlug,
+        firm_name: firm_name || '',
+        specialties: specialties || '',
+        bio: bio || '',
+        whatsapp: whatsapp || user.phone || '',
+        office_address: office_address || '',
+        profile_photo: profile_photo || '',
+        testimonials: testimonials || [],
+        happy_buyers: parseInt(happy_buyers) || 0,
+        years_experience: parseInt(years_experience) || 0,
+        portfolio_url: `${baseUrl}/agent/${finalSlug || user.id}`,
+        updated_at: new Date(),
+      }
+
+      await db.collection('portfolios').updateOne(
+        { agent_id: user.id },
+        { $set: portfolioData, $setOnInsert: { created_at: new Date() } },
+        { upsert: true }
+      )
+
+      return handleCORS(NextResponse.json({
+        portfolio: portfolioData,
+        success: true,
+        message: 'Portfolio saved successfully',
+      }))
+    }
+
+    // GET /api/portfolio — Fetch current agent's portfolio
+    if (route === '/portfolio' && method === 'GET') {
+      const user = await resolveUser(cookieStore, db)
+      if (!user) {
+        return handleCORS(NextResponse.json({ error: 'Unauthorized' }, { status: 401 }))
+      }
+
+      const portfolio = await db.collection('portfolios').findOne({ agent_id: user.id })
+      if (portfolio) {
+        const { _id, ...cleaned } = portfolio
+        return handleCORS(NextResponse.json({ portfolio: cleaned }))
+      }
+
+      return handleCORS(NextResponse.json({ portfolio: null }))
+    }
+
+    // GET /api/portfolio/[slug] — Public portfolio page data
+    if (route.match(/^\/portfolio\/[^/]+$/) && method === 'GET') {
+      const slugOrId = path[1]
+
+      // Try find by slug first, then ID
+      let portfolio = await db.collection('portfolios').findOne({ slug: slugOrId })
+      if (!portfolio) {
+        portfolio = await db.collection('portfolios').findOne({ agent_id: slugOrId })
+      }
+
+      if (!portfolio) {
+        return handleCORS(NextResponse.json({ error: 'Portfolio not found' }, { status: 404 }))
+      }
+
+      const agentId = portfolio.agent_id
+      const agent = await db.collection('users').findOne({ id: agentId })
+      if (!agent) {
+        return handleCORS(NextResponse.json({ error: 'Agent not found' }, { status: 404 }))
+      }
+
+      const properties = await db.collection('properties')
+        .find({ agent_id: agentId, verification_status: 'verified' })
+        .sort({ created_at: -1 })
+        .toArray()
+
+      const cleanedProperties = properties.map(({ _id, ...rest }) => rest)
+      const { _id: _pId, ...cleanedPortfolio } = portfolio
+      const { password_hash, _id: _aId, ...safeAgent } = agent
+
+      return handleCORS(NextResponse.json({
+        portfolio: cleanedPortfolio,
+        agent: {
+          name: safeAgent.name,
+          phone: safeAgent.phone,
+          email: safeAgent.email,
+          agency_name: safeAgent.agency_name,
+        },
+        properties: cleanedProperties,
+      }))
+    }
+
+    // POST /api/portfolio/leads — Callback request from public portfolio
+    if (route === '/portfolio/leads' && method === 'POST') {
+      const { name, phone, agent_id } = await safeJson(request)
+
+      if (!name || !phone || !agent_id) {
+        return handleCORS(NextResponse.json(
+          { error: 'Name, phone, and agent ID are required' },
+          { status: 400 }
+        ))
+      }
+
+      const lead = {
+        id: uuidv4(),
+        name,
+        phone,
+        agent_id,
+        source: 'portfolio',
+        status: 'new',
+        created_at: new Date(),
+      }
+
+      await db.collection('portfolio_leads').insertOne(lead)
+
+      return handleCORS(NextResponse.json({
+        success: true,
+        message: 'Callback request submitted successfully',
+      }))
+    }
+
+    // ═══════ BLOG ROUTES ══════════════════════════════════════════════════════
+
+    // GET /api/blog/posts (Public listing)
+    if (route === '/blog/posts' && method === 'GET') {
+      const posts = await db.collection('blog_posts')
+        .find({ status: 'published' })
+        .sort({ published_at: -1 })
+        .toArray()
+
+      const cleaned = posts.map(({ _id, ...rest }) => rest)
+      return handleCORS(NextResponse.json({ posts: cleaned }))
+    }
+
+    // GET /api/blog/posts/[slug] (Public detail)
+    if (route.match(/^\/blog\/posts\/[^/]+$/) && method === 'GET') {
+      const slug = path[2]
+      const post = await db.collection('blog_posts').findOne({ slug, status: 'published' })
+
+      if (!post) {
+        return handleCORS(NextResponse.json({ error: 'Post not found' }, { status: 404 }))
+      }
+
+      const { _id, ...cleaned } = post
+      return handleCORS(NextResponse.json({ post: cleaned }))
+    }
+
+    // GET /api/admin/blog/posts (Admin only)
+    if (route === '/admin/blog/posts' && method === 'GET') {
+      const session = getAdminSession(cookieStore)
+      if (!session) {
+        return handleCORS(NextResponse.json({ error: 'Unauthorized' }, { status: 401 }))
+      }
+
+      const posts = await db.collection('blog_posts').find({}).sort({ created_at: -1 }).toArray()
+      const cleaned = posts.map(({ _id, ...rest }) => rest)
+      return handleCORS(NextResponse.json({ posts: cleaned }))
+    }
+
+    // POST /api/admin/blog/posts
+    if (route === '/admin/blog/posts' && method === 'POST') {
+      const session = getAdminSession(cookieStore)
+      if (!session) {
+        return handleCORS(NextResponse.json({ error: 'Unauthorized' }, { status: 401 }))
+      }
+
+      const { title, slug: providedSlug, excerpt, content, coverImage, category, tags, status } = await safeJson(request)
+
+      if (!title || !content) {
+        return handleCORS(NextResponse.json({ error: 'Title and content are required' }, { status: 400 }))
+      }
+
+      const id = uuidv4()
+      const slugTarget = providedSlug && providedSlug.trim() !== '' ? providedSlug : title
+      const slug = slugTarget.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '')
+
+      const post = {
+        id,
+        title,
+        slug,
+        excerpt: excerpt || '',
+        content,
+        coverImage: coverImage || '',
+        category: category || 'General',
+        tags: tags || [],
+        status: status || 'draft',
+        author: 'PropertyPass Team',
+        created_at: new Date(),
+        updated_at: new Date(),
+        published_at: status === 'published' ? new Date() : null
+      }
+
+      await db.collection('blog_posts').insertOne(post)
+      const { _id, ...cleaned } = post
+      return handleCORS(NextResponse.json({ post: cleaned, success: true }))
+    }
+
+    // PUT /api/admin/blog/posts/[id]
+    if (route.match(/^\/admin\/blog\/posts\/[^/]+$/) && method === 'PUT') {
+      const session = getAdminSession(cookieStore)
+      if (!session) {
+        return handleCORS(NextResponse.json({ error: 'Unauthorized' }, { status: 401 }))
+      }
+
+      const id = path[3]
+      const updates = await safeJson(request)
+
+      if (updates.slug && updates.slug.trim() !== '') {
+        updates.slug = updates.slug.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '')
+      } else if (updates.title) {
+        updates.slug = updates.title.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '')
+      }
+
+      if (updates.status === 'published' && !updates.published_at) {
+        updates.published_at = new Date()
+      }
+
+      updates.updated_at = new Date()
+
+      await db.collection('blog_posts').updateOne({ id }, { $set: updates })
+      return handleCORS(NextResponse.json({ success: true }))
+    }
+
+    // DELETE /api/admin/blog/posts/[id]
+    if (route.match(/^\/admin\/blog\/posts\/[^/]+$/) && method === 'DELETE') {
+      const session = getAdminSession(cookieStore)
+      if (!session) {
+        return handleCORS(NextResponse.json({ error: 'Unauthorized' }, { status: 401 }))
+      }
+
+      const id = path[3]
+      await db.collection('blog_posts').deleteOne({ id })
+      return handleCORS(NextResponse.json({ success: true }))
+    }
+
+    // ═══════ ROOT ════════════════════════════════════════════════════════════
+    if (route === '/' && method === 'GET') {
+      return handleCORS(NextResponse.json({
+        message: 'PropertyPass API',
+        version: '1.0.0',
+        status: 'running',
+      }))
+    }
+
+    // ─── 404 ─────────────────────────────────────────────────────────────────
+    return handleCORS(NextResponse.json({ error: `Route ${route} not found` }, { status: 404 }))
+
+  } catch (error) {
+    console.error('API Error:', error)
+    return handleCORS(NextResponse.json(
+      { error: 'Internal server error', details: error.message },
+      { status: 500 }
+    ))
+  }
+}
+
+// ─── Export all HTTP methods ─────────────────────────────────────────────────
+export const GET = handleRoute
+export const POST = handleRoute
+export const PUT = handleRoute
+export const DELETE = handleRoute
+export const PATCH = handleRoute
