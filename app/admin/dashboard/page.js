@@ -47,12 +47,11 @@ import {
 } from "@/components/ui/select"
 import { PieChart, Pie, Cell, Tooltip, Legend, ResponsiveContainer } from 'recharts'
 
-// Import React Quill dynamically to avoid SSR issues
-const ReactQuill = dynamic(() => import('react-quill'), {
+// Import Jodit Editor dynamically to avoid SSR issues
+const JoditEditor = dynamic(() => import('jodit-react'), {
   ssr: false,
   loading: () => <div className="h-[300px] bg-gray-700 animate-pulse rounded-lg" />
 })
-import 'react-quill/dist/quill.snow.css'
 
 export default function AdminDashboardPage() {
   const router = useRouter()
@@ -1890,22 +1889,22 @@ export default function AdminDashboardPage() {
                     placeholder="<p>Write your raw HTML here...</p>"
                   />
                 ) : (
-                  <ReactQuill
-                    theme="snow"
-                    value={blogFormData.content}
-                    onChange={(val) => setBlogFormData({ ...blogFormData, content: val })}
-                    className="h-[350px]"
-                    modules={{
-                      toolbar: [
-                        [{ 'header': [1, 2, 3, 4, false] }],
-                        ['bold', 'italic', 'underline', 'strike', 'blockquote'],
-                        [{ 'list': 'ordered' }, { 'list': 'bullet' }, { 'indent': '-1' }, { 'indent': '+1' }],
-                        [{ 'align': [] }],
-                        ['link', 'image', 'video'],
-                        ['clean']
-                      ],
-                    }}
-                  />
+                  <div className="h-[350px] overflow-y-auto w-full">
+                    <JoditEditor
+                      value={blogFormData.content}
+                      config={{
+                        readonly: false,
+                        height: 350,
+                        placeholder: 'Start writing your professional blog post...',
+                        style: {
+                          background: '#fff',
+                          color: '#000'
+                        }
+                      }}
+                      onBlur={(newContent) => setBlogFormData({ ...blogFormData, content: newContent })}
+                      onChange={() => {}}
+                    />
+                  </div>
                 )}
               </div>
             </div>
