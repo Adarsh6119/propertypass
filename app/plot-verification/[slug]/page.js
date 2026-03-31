@@ -17,6 +17,7 @@ import PriceTrends2026 from '@/app/components/PriceTrends2026';
 import GoogleMapEmbed from '@/app/components/GoogleMapEmbed';
 import BuyerTestimonials from '@/app/components/BuyerTestimonials';
 import LocalInsights from '@/app/components/LocalInsights';
+import DeepSEOContent from '@/app/components/DeepSEOContent';
 
 export async function generateStaticParams() {
     return localities.map((loc) => ({ slug: loc.slug }));
@@ -53,6 +54,11 @@ export default function LocalityPage({ params }) {
 
                 <PriceTrends2026
                     priceTrend={locality.priceTrend}
+                    localityName={locality.name}
+                />
+
+                <DeepSEOContent 
+                    premiumSEO={locality.premiumSEO}
                     localityName={locality.name}
                 />
 
@@ -131,7 +137,7 @@ export default function LocalityPage({ params }) {
 
                 {/* Last Updated Date */}
                 <div className="text-center py-6 bg-gray-50 border-t border-gray-100">
-                    <p className="text-sm text-gray-400 font-medium">Last updated: 16 March 2026</p>
+                    <p className="text-sm text-gray-400 font-medium">Last updated: 28 March 2026</p>
                 </div>
 
                 <FloatingWhatsAppCTA />
