@@ -12,7 +12,7 @@ import {
   LogOut, TrendingUp, IndianRupee, AlertCircle, Eye, Check, X,
   Search, Filter, MoreVertical, Mail, Phone, Calendar, MapPin,
   Flag, AlertTriangle, FileWarning, Download, ExternalLink, Loader2,
-  Plus, Trash2, Edit, FilePlus2, Megaphone, CreditCard
+  Plus, Trash2, Edit, FilePlus2, Megaphone, CreditCard, Code, Type
 } from 'lucide-react'
 import {
   Table,
@@ -75,8 +75,10 @@ export default function AdminDashboardPage() {
   const [blogPosts, setBlogPosts] = useState([])
   const [blogEditorOpen, setBlogEditorOpen] = useState(false)
   const [editingPost, setEditingPost] = useState(null)
+  const [isHtmlMode, setIsHtmlMode] = useState(false)
   const [blogFormData, setBlogFormData] = useState({
     title: '',
+    slug: '',
     excerpt: '',
     content: '',
     coverImage: '',
@@ -306,10 +308,12 @@ export default function AdminDashboardPage() {
   }
 
   const handleOpenBlogEditor = (post = null) => {
+    setIsHtmlMode(false)
     if (post) {
       setEditingPost(post)
       setBlogFormData({
         title: post.title,
+        slug: post.slug || '',
         excerpt: post.excerpt,
         content: post.content,
         coverImage: post.coverImage,
@@ -321,6 +325,7 @@ export default function AdminDashboardPage() {
       setEditingPost(null)
       setBlogFormData({
         title: '',
+        slug: '',
         excerpt: '',
         content: '',
         coverImage: '',
@@ -1739,6 +1744,15 @@ export default function AdminDashboardPage() {
                   />
                 </div>
                 <div>
+                  <label className="text-sm text-gray-400 block mb-2">URL / Slug</label>
+                  <Input
+                    placeholder="e.g. varanasi-property-guide (optional)"
+                    className="bg-gray-700 border-gray-600 text-white"
+                    value={blogFormData.slug}
+                    onChange={(e) => setBlogFormData({ ...blogFormData, slug: e.target.value })}
+                  />
+                </div>
+                <div>
                   <label className="text-sm text-gray-400 block mb-2">Category *</label>
                   <Select
                     value={blogFormData.category}
@@ -1837,8 +1851,18 @@ export default function AdminDashboardPage() {
 
             <div className="space-y-4">
               <div className="flex items-center justify-between mb-2">
-                <label className="text-sm text-gray-400 block">Full Content (Visual Editor) *</label>
+                <label className="text-sm text-gray-400 block">Full Content {isHtmlMode ? '(HTML Editor)' : '(Visual Editor)'} *</label>
                 <div className="flex gap-2">
+                  <Button
+                    type="button"
+                    size="sm"
+                    variant="ghost"
+                    className="text-xs text-blue-400 hover:text-blue-300 mr-2"
+                    onClick={() => setIsHtmlMode(!isHtmlMode)}
+                  >
+                    {isHtmlMode ? <Type className="h-3 w-3 mr-1" /> : <Code className="h-3 w-3 mr-1" />}
+                    {isHtmlMode ? 'Visual Editor' : 'HTML Editor'}
+                  </Button>
                   <input
                     type="file"
                     accept="image/*"
@@ -1857,22 +1881,32 @@ export default function AdminDashboardPage() {
                   </Button>
                 </div>
               </div>
-              <div className="bg-white rounded-lg overflow-hidden text-gray-900 min-h-[400px]">
-                <ReactQuill
-                  theme="snow"
-                  value={blogFormData.content}
-                  onChange={(val) => setBlogFormData({ ...blogFormData, content: val })}
-                  className="h-[350px]"
-                  modules={{
-                    toolbar: [
-                      [{ 'header': [1, 2, 3, false] }],
-                      ['bold', 'italic', 'underline', 'strike', 'blockquote'],
-                      [{ 'list': 'ordered' }, { 'list': 'bullet' }, { 'indent': '-1' }, { 'indent': '+1' }],
-                      ['link', 'image'],
-                      ['clean']
-                    ],
-                  }}
-                />
+              <div className={`rounded-lg overflow-hidden min-h-[400px] ${isHtmlMode ? 'bg-gray-900 border border-gray-700' : 'bg-white text-gray-900'}`}>
+                {isHtmlMode ? (
+                  <Textarea
+                    className="w-full h-[390px] p-4 bg-transparent text-gray-300 font-mono text-sm border-none focus-visible:ring-0 focus-visible:ring-offset-0 resize-none min-h-[400px]"
+                    value={blogFormData.content}
+                    onChange={(e) => setBlogFormData({ ...blogFormData, content: e.target.value })}
+                    placeholder="<p>Write your raw HTML here...</p>"
+                  />
+                ) : (
+                  <ReactQuill
+                    theme="snow"
+                    value={blogFormData.content}
+                    onChange={(val) => setBlogFormData({ ...blogFormData, content: val })}
+                    className="h-[350px]"
+                    modules={{
+                      toolbar: [
+                        [{ 'header': [1, 2, 3, 4, false] }],
+                        ['bold', 'italic', 'underline', 'strike', 'blockquote'],
+                        [{ 'list': 'ordered' }, { 'list': 'bullet' }, { 'indent': '-1' }, { 'indent': '+1' }],
+                        [{ 'align': [] }],
+                        ['link', 'image', 'video'],
+                        ['clean']
+                      ],
+                    }}
+                  />
+                )}
               </div>
             </div>
 

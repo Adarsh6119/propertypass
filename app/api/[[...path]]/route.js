@@ -1475,14 +1475,15 @@ async function handleRoute(request, { params }) {
         return handleCORS(NextResponse.json({ error: 'Unauthorized' }, { status: 401 }))
       }
 
-      const { title, excerpt, content, coverImage, category, tags, status } = await safeJson(request)
+      const { title, slug: providedSlug, excerpt, content, coverImage, category, tags, status } = await safeJson(request)
 
       if (!title || !content) {
         return handleCORS(NextResponse.json({ error: 'Title and content are required' }, { status: 400 }))
       }
 
       const id = uuidv4()
-      const slug = title.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '')
+      const slugTarget = providedSlug && providedSlug.trim() !== '' ? providedSlug : title
+      const slug = slugTarget.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '')
 
       const post = {
         id,
@@ -1515,7 +1516,9 @@ async function handleRoute(request, { params }) {
       const id = path[3]
       const updates = await safeJson(request)
 
-      if (updates.title) {
+      if (updates.slug && updates.slug.trim() !== '') {
+        updates.slug = updates.slug.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '')
+      } else if (updates.title) {
         updates.slug = updates.title.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '')
       }
 
