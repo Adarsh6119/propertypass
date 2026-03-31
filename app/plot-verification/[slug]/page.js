@@ -17,6 +17,8 @@ import PriceTrends2026 from '@/app/components/PriceTrends2026';
 import GoogleMapEmbed from '@/app/components/GoogleMapEmbed';
 import BuyerTestimonials from '@/app/components/BuyerTestimonials';
 import LocalInsights from '@/app/components/LocalInsights';
+import NearbyClusters from '@/components/seo/NearbyClusters';
+import ReversePillarLink from '@/components/seo/ReversePillarLink';
 
 export async function generateStaticParams() {
     return localities.map((loc) => ({ slug: loc.slug }));
@@ -99,6 +101,12 @@ export default function LocalityPage({ params }) {
                 />
 
                 <ProcessSection localityName={locality.name} />
+
+                {/* Nearby Localities linking cluster */}
+                <NearbyClusters currentSlug={locality.slug} />
+
+                {/* SEO Reverse Linking */}
+                <ReversePillarLink type="locality" />
 
                 {/* Author / Company Credibility Section */}
                 <section className="py-12 bg-white">

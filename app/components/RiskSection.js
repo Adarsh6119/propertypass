@@ -1,4 +1,5 @@
 import { AlertTriangle, Info } from 'lucide-react';
+import { injectContextualLinks } from '@/utils/seo/contextualInjector';
 
 export default function RiskSection({ facts, prose, name }) {
     return (
@@ -18,7 +19,7 @@ export default function RiskSection({ facts, prose, name }) {
                         {prose ? (
                             <div className="text-lg text-gray-700 leading-relaxed space-y-6">
                                 {prose.split('\n\n').map((para, i) => (
-                                    <p key={i}>{para}</p>
+                                    <p key={i} dangerouslySetInnerHTML={{ __html: injectContextualLinks(para, 2) }} />
                                 ))}
                             </div>
                         ) : (
