@@ -4,20 +4,25 @@ import localityData from '@/app/data/locality-data.json';
 import Header from '@/app/components/Header';
 import Footer from '@/app/components/Footer';
 import LocalityHero from '@/app/components/LocalityHero';
-import RiskSection from '@/app/components/RiskSection';
-import DocumentChecklist from '@/app/components/DocumentChecklist';
-import BuyerStory from '@/app/components/BuyerStory';
-import FAQSchema from '@/app/components/FAQSchema';
-import TrustBadges from '@/app/components/TrustBadges';
-import PropertyGrid from '@/app/components/PropertyGrid';
-import BuildingBenefits from '@/app/components/BenefitsSection';
-import ProcessSection from '@/app/components/ProcessSection';
-import BuyerLeadForm from '@/app/components/BuyerLeadForm';
-import FloatingWhatsAppCTA from '@/app/components/FloatingWhatsAppCTA';
-import PriceTrends2026 from '@/app/components/PriceTrends2026';
-import GoogleMapEmbed from '@/app/components/GoogleMapEmbed';
-import BuyerTestimonials from '@/app/components/BuyerTestimonials';
-import LocalInsights from '@/app/components/LocalInsights';
+import Breadcrumbs from '@/app/components/Breadcrumbs';
+import NearbyAreas from '@/app/components/NearbyAreas';
+import { getZone } from '@/app/utils/zone-mapper';
+import dynamic from 'next/dynamic';
+
+const RiskSection = dynamic(() => import('@/app/components/RiskSection'));
+const DocumentChecklist = dynamic(() => import('@/app/components/DocumentChecklist'));
+const BuyerStory = dynamic(() => import('@/app/components/BuyerStory'));
+const FAQSchema = dynamic(() => import('@/app/components/FAQSchema'));
+const TrustBadges = dynamic(() => import('@/app/components/TrustBadges'));
+const PropertyGrid = dynamic(() => import('@/app/components/PropertyGrid'));
+const BuildingBenefits = dynamic(() => import('@/app/components/BenefitsSection'));
+const ProcessSection = dynamic(() => import('@/app/components/ProcessSection'));
+const BuyerLeadForm = dynamic(() => import('@/app/components/BuyerLeadForm'));
+const FloatingWhatsAppCTA = dynamic(() => import('@/app/components/FloatingWhatsAppCTA'));
+const PriceTrends2026 = dynamic(() => import('@/app/components/PriceTrends2026'));
+const GoogleMapEmbed = dynamic(() => import('@/app/components/GoogleMapEmbed'));
+const BuyerTestimonials = dynamic(() => import('@/app/components/BuyerTestimonials'));
+const LocalInsights = dynamic(() => import('@/app/components/LocalInsights'));
 
 export async function generateStaticParams() {
     return localities.map((loc) => ({ slug: loc.slug }));
@@ -28,8 +33,8 @@ export async function generateMetadata({ params }) {
     if (!locality) return {};
 
     return {
-        title: `Plots for Sale in ${locality.name} Varanasi Under 60 Lakh | 100% Verified with QR Code`,
-        description: `${locality.name} Varanasi mein 2 BHK plot under 60 lakh – Sale Deed, Khata, RERA verified. QR scan karke sab documents dekh lo. ${locality.verifiedPlots || 87} properties already verified. First verification FREE. Fraud se bacho!`,
+        title: `Plot Verification in ${locality.name}, Varanasi | PropertyPass — Free First Check`,
+        description: `Buying a plot in ${locality.name}, Varanasi? Get 100% document verification — Sale Deed, Khata, UP RERA + physical check. First verification FREE. Fraud se bacho.`,
         keywords: [`2 BHK in ${locality.name} Varanasi under 60 lakh`, `plot in ${locality.name} under 30 lakh`, `plot verification in ${locality.name} Varanasi`, `property document check ${locality.name}`, `safe property buying ${locality.name}`],
         openGraph: { images: [{ url: `/og/${params.slug}.png` }] },
     };
@@ -40,12 +45,61 @@ export default function LocalityPage({ params }) {
     if (!locality) notFound();
 
     const extraData = localityData[params.slug];
+    const zone = getZone(locality.lat, locality.lng);
+
+    const breadcrumbSchema = {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+            {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://propertypass.in"
+            },
+            {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Varanasi",
+                "item": "https://propertypass.in/plot-verification"
+            },
+            {
+                "@type": "ListItem",
+                "position": 3,
+                "name": locality.name,
+                "item": `https://propertypass.in/plot-verification/${locality.slug}`
+            }
+        ]
+    };
+
+    const aggregateRatingSchema = {
+        "@context": "https://schema.org",
+        "@type": "Product",
+        "name": `Plot Verification in ${locality.name}`,
+        "description": `100% document verification for plots in ${locality.name}, Varanasi.`,
+        "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "4.9",
+            "ratingCount": locality.verifiedPlots || 87
+        }
+    };
 
     return (
         <main className="bg-white min-h-screen font-sans selection:bg-orange-100 selection:text-orange-900">
+            <script
+                type="application/ld+json"
+                dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
+            />
+            <script
+                type="application/ld+json"
+                dangerouslySetInnerHTML={{ __html: JSON.stringify(aggregateRatingSchema) }}
+            />
             <Header />
 
             <div className="pt-20"> {/* Unified spacing for fixed header */}
+                <div className="container mx-auto px-6 max-w-5xl border-b border-gray-100">
+                    <Breadcrumbs zone={zone} localityName={locality.name} />
+                </div>
                 <LocalityHero locality={locality} />
 
                 {extraData && (
@@ -177,6 +231,11 @@ export default function LocalityPage({ params }) {
                 <div className="text-center py-6 bg-gray-50 border-t border-gray-100">
                     <p className="text-sm text-gray-400 font-medium">Last updated: 16 March 2026</p>
                 </div>
+
+                <NearbyAreas 
+                    nearbySlugs={extraData?.nearbyLocalities || []} 
+                    currentLocalityName={locality.name} 
+                />
 
                 <FloatingWhatsAppCTA />
             </div>

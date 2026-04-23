@@ -3,8 +3,11 @@
 import React from 'react'
 import Link from 'next/link'
 import { Shield, Mail, Phone, MapPin, ExternalLink } from 'lucide-react'
+import { localities } from '@/app/data/localities'
+import { groupLocalitiesByZone } from '@/app/utils/zone-mapper'
 
 export default function Footer() {
+    const zones = groupLocalitiesByZone(localities);
     return (
         <footer className="bg-gray-950 text-white py-16 border-t border-gray-900">
             <div className="container mx-auto px-4">
@@ -68,6 +71,36 @@ export default function Footer() {
                                 <span>Varanasi, Uttar Pradesh, India</span>
                             </li>
                         </ul>
+                    </div>
+                </div>
+
+                {/* Zone Localities Link Block */}
+                <div className="border-t border-gray-900 pt-12 pb-8 mb-8">
+                    <h4 className="text-lg font-bold mb-8 text-white flex items-center gap-2">
+                        <MapPin className="h-5 w-5 text-green-500" /> Areas We Serve in Varanasi
+                    </h4>
+                    <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                        {Object.entries(zones).map(([zoneName, zoneLocalities]) => (
+                            <div key={zoneName}>
+                                <h5 className="text-green-500 font-semibold mb-4 text-sm uppercase tracking-wider">{zoneName}</h5>
+                                <ul className="space-y-2.5 text-sm text-gray-400 flex flex-col flex-wrap max-h-[300px]">
+                                    {zoneLocalities.slice(0, 15).map(loc => (
+                                        <li key={loc.slug}>
+                                            <Link href={`/plot-verification/${loc.slug}`} className="hover:text-white transition-colors">
+                                                {loc.name}
+                                            </Link>
+                                        </li>
+                                    ))}
+                                    {zoneLocalities.length > 15 && (
+                                        <li>
+                                            <Link href={`/varanasi-property-verification#${zoneName.toLowerCase().replace(/\s+/g, '-')}`} className="text-green-500 hover:text-green-400 italic text-xs mt-1 inline-block font-medium">
+                                                + {zoneLocalities.length - 15} more areas →
+                                            </Link>
+                                        </li>
+                                    )}
+                                </ul>
+                            </div>
+                        ))}
                     </div>
                 </div>
 
