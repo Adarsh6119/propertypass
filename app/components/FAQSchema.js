@@ -50,11 +50,6 @@ export default function FAQSchema({ faqs, localityName }) {
                         </div>
                     </div>
 
-                    <div className="mt-16 text-center text-sm text-gray-500 font-medium">
-                        Also serving nearby: <a href="/plot-verification/lanka-varanasi" className="hover:text-orange-600 underline">Lanka</a> •
-                        <a href="/plot-verification/mahmoorganj-varanasi" className="hover:text-orange-600 underline">Mahmoorganj</a> •
-                        <a href="/plot-verification/sunderpur-varanasi" className="hover:text-orange-600 underline">Sunderpur</a>
-                    </div>
                 </div>
             </section>
         </>
