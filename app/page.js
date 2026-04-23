@@ -2,6 +2,8 @@
 
 import { useState, useEffect, useRef } from 'react'
 import { useRouter } from 'next/navigation'
+import Image from 'next/image'
+import dynamic from 'next/dynamic'
 import { Button } from '@/components/ui/button'
 import { Input } from '@/components/ui/input'
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card'
@@ -364,8 +366,30 @@ export default function HomePage() {
     )
   }
 
+  const localBusinessSchema = {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "PropertyPass",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Varanasi",
+      "addressRegion": "UP",
+      "addressCountry": "IN"
+    },
+    "telephone": "+918400565666",
+    "url": "https://propertypass.in",
+    "areaServed": "Varanasi",
+    "priceRange": "₹₹",
+    "description": "Property Verification platform providing 100% document checks including Sale Deed, Khata, and UP RERA.",
+    "serviceType": "Property Verification"
+  };
+
   return (
     <div className="min-h-screen bg-white">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessSchema) }}
+      />
       <Navbar />
 
       {/* Hero Section */}
@@ -426,11 +450,14 @@ export default function HomePage() {
             {/* Hero Image/Visual */}
             <div className="relative">
               <div className="relative z-10 bg-white rounded-3xl shadow-2xl p-6 border">
-                <div className="aspect-[4/3] rounded-2xl overflow-hidden mb-4">
-                  <img
+                <div className="aspect-[4/3] rounded-2xl overflow-hidden mb-4 relative">
+                  <Image
                     src="https://images.pexels.com/photos/8469931/pexels-photo-8469931.jpeg"
                     alt="Property Verification"
-                    className="w-full h-full object-cover"
+                    fill
+                    priority
+                    sizes="(max-width: 768px) 100vw, 50vw"
+                    className="object-cover"
                   />
                 </div>
                 <div className="flex items-center justify-between">
@@ -560,10 +587,12 @@ export default function HomePage() {
 
             <div className="relative">
               <div className="bg-gradient-to-br from-green-100 to-emerald-100 rounded-3xl p-8">
-                <img
+                <Image
                   src="https://images.pexels.com/photos/7103150/pexels-photo-7103150.jpeg"
                   alt="Property Verification Process"
-                  className="rounded-2xl shadow-xl w-full"
+                  width={800}
+                  height={600}
+                  className="rounded-2xl shadow-xl w-full h-auto"
                 />
                 <div className="absolute -bottom-6 left-1/2 transform -translate-x-1/2 bg-white rounded-2xl shadow-xl p-4 flex items-center gap-4">
                   <div className="w-14 h-14 bg-green-500 rounded-xl flex items-center justify-center">
@@ -639,11 +668,13 @@ export default function HomePage() {
                   </div>
                   <p className="text-gray-700 mb-6 italic">"{review.text}"</p>
                   <div className="flex items-center gap-4 pt-4 border-t">
-                    <div className="w-14 h-14 rounded-full overflow-hidden bg-gray-100">
-                      <img
+                    <div className="w-14 h-14 rounded-full overflow-hidden bg-gray-100 relative">
+                      <Image
                         src={review.image}
                         alt={review.name}
-                        className="w-full h-full object-cover"
+                        fill
+                        sizes="56px"
+                        className="object-cover"
                       />
                     </div>
                     <div className="flex-1">

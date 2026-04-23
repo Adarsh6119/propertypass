@@ -1,6 +1,11 @@
-import { Map as MapIcon, Navigation } from 'lucide-react';
+'use client';
+
+import { useState } from 'react';
+import { Map as MapIcon, Navigation, Play } from 'lucide-react';
 
 export default function GoogleMapEmbed({ lat, lng, localityName }) {
+    const [showMap, setShowMap] = useState(false);
+
     if (!lat || !lng) return null;
 
     // Default to Varanasi coordinates if missing, but typically we have these
@@ -38,26 +43,28 @@ export default function GoogleMapEmbed({ lat, lng, localityName }) {
                     </a>
                 </div>
 
-                <div className="w-full h-[400px] md:h-[500px] rounded-[2rem] overflow-hidden shadow-2xl border-4 border-gray-100 relative">
-                    <iframe
-                        title={`Map of ${localityName}`}
-                        src={mapUrl}
-                        width="100%"
-                        height="100%"
-                        style={{ border: 0 }}
-                        allowFullScreen=""
-                        loading="lazy"
-                        referrerPolicy="no-referrer-when-downgrade"
-                        className="absolute inset-0 z-10"
-                    ></iframe>
-
-                    {/* Placeholder while loading */}
-                    <div className="absolute inset-0 bg-gray-100 flex items-center justify-center -z-0">
-                        <div className="animate-pulse w-full h-full flex flex-col items-center justify-center text-gray-400">
-                            <MapIcon className="h-16 w-16 mb-4 opacity-20" />
-                            <p>Loading Map View...</p>
+                <div className="w-full h-[400px] md:h-[500px] rounded-[2rem] overflow-hidden shadow-2xl border-4 border-gray-100 relative bg-gray-100 flex items-center justify-center cursor-pointer group" onClick={() => setShowMap(true)}>
+                    {!showMap ? (
+                        <div className="w-full h-full flex flex-col items-center justify-center text-gray-500 hover:bg-gray-50 transition-colors">
+                            <div className="bg-white p-4 rounded-full shadow-md mb-4 group-hover:scale-110 transition-transform">
+                                <MapIcon className="h-10 w-10 text-indigo-600" />
+                            </div>
+                            <p className="font-semibold text-lg mb-2">Click to load interactive map</p>
+                            <p className="text-sm text-gray-400">Map data loaded on demand to save data</p>
                         </div>
-                    </div>
+                    ) : (
+                        <iframe
+                            title={`Map of ${localityName}`}
+                            src={mapUrl}
+                            width="100%"
+                            height="100%"
+                            style={{ border: 0 }}
+                            allowFullScreen=""
+                            loading="lazy"
+                            referrerPolicy="no-referrer-when-downgrade"
+                            className="absolute inset-0 z-10"
+                        ></iframe>
+                    )}
                 </div>
             </div>
         </section>

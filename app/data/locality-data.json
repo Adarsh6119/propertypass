@@ -1,0 +1,3135 @@
+{
+  "sigra-varanasi": {
+    "fraudAlertType": "Fake VDA Notices",
+    "verifiedCount": 72,
+    "fraudCasesCount": 42,
+    "avgLossRange": "₹30L - ₹50L",
+    "boringDepthFt": "180 - 220 ft",
+    "uniqueLocalHistory": "Contains several old temple trust parcels that were illegally sold off by land mafia.",
+    "nearbyLocalities": [
+      "lanka-varanasi",
+      "mahmoorganj-varanasi",
+      "sunderpur-varanasi"
+    ]
+  },
+  "lanka-varanasi": {
+    "fraudAlertType": "Temple Land Overlap",
+    "verifiedCount": 57,
+    "fraudCasesCount": 27,
+    "avgLossRange": "₹30L - ₹50L",
+    "boringDepthFt": "180 - 220 ft",
+    "uniqueLocalHistory": "Contains several old temple trust parcels that were illegally sold off by land mafia.",
+    "nearbyLocalities": [
+      "mahmoorganj-varanasi",
+      "sunderpur-varanasi",
+      "shivpur-varanasi"
+    ]
+  },
+  "mahmoorganj-varanasi": {
+    "fraudAlertType": "Cantonment Board Dispute",
+    "verifiedCount": 109,
+    "fraudCasesCount": 49,
+    "avgLossRange": "₹50L - ₹80L",
+    "boringDepthFt": "100 - 130 ft",
+    "uniqueLocalHistory": "High demand area for NRIs, making it a hotspot for forged power of attorney cases.",
+    "nearbyLocalities": [
+      "sunderpur-varanasi",
+      "shivpur-varanasi",
+      "rohania-varanasi"
+    ]
+  },
+  "sunderpur-varanasi": {
+    "fraudAlertType": "NRI Title Fraud",
+    "verifiedCount": 138,
+    "fraudCasesCount": 13,
+    "avgLossRange": "₹10L - ₹20L",
+    "boringDepthFt": "200 - 250 ft",
+    "uniqueLocalHistory": "A rapidly growing suburb that frequently faces master plan alignment issues.",
+    "nearbyLocalities": [
+      "shivpur-varanasi",
+      "rohania-varanasi",
+      "ramnagar-varanasi"
+    ]
+  },
+  "shivpur-varanasi": {
+    "fraudAlertType": "Forged Khatauni",
+    "verifiedCount": 123,
+    "fraudCasesCount": 23,
+    "avgLossRange": "₹10L - ₹20L",
+    "boringDepthFt": "200 - 250 ft",
+    "uniqueLocalHistory": "A rapidly growing suburb that frequently faces master plan alignment issues.",
+    "nearbyLocalities": [
+      "rohania-varanasi",
+      "ramnagar-varanasi",
+      "babatpur-varanasi"
+    ]
+  },
+  "rohania-varanasi": {
+    "fraudAlertType": "Agricultural Land Sold as Residential",
+    "verifiedCount": 76,
+    "fraudCasesCount": 21,
+    "avgLossRange": "₹20L - ₹40L",
+    "boringDepthFt": "150 - 180 ft",
+    "uniqueLocalHistory": "Originally agricultural land that saw rapid unapproved plotting in the early 2010s.",
+    "nearbyLocalities": [
+      "ramnagar-varanasi",
+      "babatpur-varanasi",
+      "paharia-varanasi"
+    ]
+  },
+  "ramnagar-varanasi": {
+    "fraudAlertType": "Forged Khatauni",
+    "verifiedCount": 179,
+    "fraudCasesCount": 34,
+    "avgLossRange": "₹50L - ₹80L",
+    "boringDepthFt": "100 - 130 ft",
+    "uniqueLocalHistory": "High demand area for NRIs, making it a hotspot for forged power of attorney cases.",
+    "nearbyLocalities": [
+      "babatpur-varanasi",
+      "paharia-varanasi",
+      "dlw-colony-varanasi"
+    ]
+  },
+  "babatpur-varanasi": {
+    "fraudAlertType": "Forged Khatauni",
+    "verifiedCount": 187,
+    "fraudCasesCount": 42,
+    "avgLossRange": "₹30L - ₹50L",
+    "boringDepthFt": "180 - 220 ft",
+    "uniqueLocalHistory": "Contains several old temple trust parcels that were illegally sold off by land mafia.",
+    "nearbyLocalities": [
+      "paharia-varanasi",
+      "dlw-colony-varanasi",
+      "kabir-nagar-varanasi"
+    ]
+  },
+  "paharia-varanasi": {
+    "fraudAlertType": "Fake VDA Notices",
+    "verifiedCount": 64,
+    "fraudCasesCount": 9,
+    "avgLossRange": "₹50L - ₹80L",
+    "boringDepthFt": "100 - 130 ft",
+    "uniqueLocalHistory": "High demand area for NRIs, making it a hotspot for forged power of attorney cases.",
+    "nearbyLocalities": [
+      "dlw-colony-varanasi",
+      "kabir-nagar-varanasi",
+      "manduadih-varanasi"
+    ]
+  },
+  "dlw-colony-varanasi": {
+    "fraudAlertType": "NRI Title Fraud",
+    "verifiedCount": 170,
+    "fraudCasesCount": 45,
+    "avgLossRange": "₹15L - ₹25L",
+    "boringDepthFt": "120 - 150 ft",
+    "uniqueLocalHistory": "Historically part of the Kashi Naresh estates, leading to complex inheritance claims today.",
+    "nearbyLocalities": [
+      "kabir-nagar-varanasi",
+      "manduadih-varanasi",
+      "sarnath-varanasi"
+    ]
+  },
+  "kabir-nagar-varanasi": {
+    "fraudAlertType": "Temple Land Overlap",
+    "verifiedCount": 225,
+    "fraudCasesCount": 10,
+    "avgLossRange": "₹15L - ₹25L",
+    "boringDepthFt": "120 - 150 ft",
+    "uniqueLocalHistory": "Historically part of the Kashi Naresh estates, leading to complex inheritance claims today.",
+    "nearbyLocalities": [
+      "manduadih-varanasi",
+      "sarnath-varanasi",
+      "bhelupur-varanasi"
+    ]
+  },
+  "manduadih-varanasi": {
+    "fraudAlertType": "Cantonment Board Dispute",
+    "verifiedCount": 77,
+    "fraudCasesCount": 42,
+    "avgLossRange": "₹30L - ₹50L",
+    "boringDepthFt": "180 - 220 ft",
+    "uniqueLocalHistory": "Contains several old temple trust parcels that were illegally sold off by land mafia.",
+    "nearbyLocalities": [
+      "sarnath-varanasi",
+      "bhelupur-varanasi",
+      "pandeypur-varanasi"
+    ]
+  },
+  "sarnath-varanasi": {
+    "fraudAlertType": "Forged Khatauni",
+    "verifiedCount": 91,
+    "fraudCasesCount": 36,
+    "avgLossRange": "₹20L - ₹40L",
+    "boringDepthFt": "150 - 180 ft",
+    "uniqueLocalHistory": "Originally agricultural land that saw rapid unapproved plotting in the early 2010s.",
+    "nearbyLocalities": [
+      "bhelupur-varanasi",
+      "pandeypur-varanasi",
+      "harhua-varanasi"
+    ]
+  },
+  "bhelupur-varanasi": {
+    "fraudAlertType": "Temple Land Overlap",
+    "verifiedCount": 209,
+    "fraudCasesCount": 19,
+    "avgLossRange": "₹50L - ₹80L",
+    "boringDepthFt": "100 - 130 ft",
+    "uniqueLocalHistory": "High demand area for NRIs, making it a hotspot for forged power of attorney cases.",
+    "nearbyLocalities": [
+      "pandeypur-varanasi",
+      "harhua-varanasi",
+      "chitaipur-varanasi"
+    ]
+  },
+  "pandeypur-varanasi": {
+    "fraudAlertType": "NRI Title Fraud",
+    "verifiedCount": 122,
+    "fraudCasesCount": 42,
+    "avgLossRange": "₹30L - ₹50L",
+    "boringDepthFt": "180 - 220 ft",
+    "uniqueLocalHistory": "Contains several old temple trust parcels that were illegally sold off by land mafia.",
+    "nearbyLocalities": [
+      "harhua-varanasi",
+      "chitaipur-varanasi",
+      "susuwahi-varanasi"
+    ]
+  },
+  "harhua-varanasi": {
+    "fraudAlertType": "Forged Khatauni",
+    "verifiedCount": 171,
+    "fraudCasesCount": 6,
+    "avgLossRange": "₹20L - ₹40L",
+    "boringDepthFt": "150 - 180 ft",
+    "uniqueLocalHistory": "Originally agricultural land that saw rapid unapproved plotting in the early 2010s.",
+    "nearbyLocalities": [
+      "chitaipur-varanasi",
+      "susuwahi-varanasi",
+      "kandwa-varanasi"
+    ]
+  },
+  "chitaipur-varanasi": {
+    "fraudAlertType": "Forged Khatauni",
+    "verifiedCount": 107,
+    "fraudCasesCount": 27,
+    "avgLossRange": "₹30L - ₹50L",
+    "boringDepthFt": "180 - 220 ft",
+    "uniqueLocalHistory": "Contains several old temple trust parcels that were illegally sold off by land mafia.",
+    "nearbyLocalities": [
+      "susuwahi-varanasi",
+      "kandwa-varanasi",
+      "ashapur-varanasi"
+    ]
+  },
+  "susuwahi-varanasi": {
+    "fraudAlertType": "Forged Khatauni",
+    "verifiedCount": 227,
+    "fraudCasesCount": 37,
+    "avgLossRange": "₹30L - ₹50L",
+    "boringDepthFt": "180 - 220 ft",
+    "uniqueLocalHistory": "Contains several old temple trust parcels that were illegally sold off by land mafia.",
+    "nearbyLocalities": [
+      "kandwa-varanasi",
+      "ashapur-varanasi",
+      "lahartara-varanasi"
+    ]
+  },
+  "kandwa-varanasi": {
+    "fraudAlertType": "Fake VDA Notices",
+    "verifiedCount": 168,
+    "fraudCasesCount": 48,
+    "avgLossRange": "₹10L - ₹20L",
+    "boringDepthFt": "200 - 250 ft",
+    "uniqueLocalHistory": "A rapidly growing suburb that frequently faces master plan alignment issues.",
+    "nearbyLocalities": [
+      "ashapur-varanasi",
+      "lahartara-varanasi",
+      "kakarmatta-varanasi"
+    ]
+  },
+  "ashapur-varanasi": {
+    "fraudAlertType": "Double Registry Scams",
+    "verifiedCount": 94,
+    "fraudCasesCount": 39,
+    "avgLossRange": "₹50L - ₹80L",
+    "boringDepthFt": "100 - 130 ft",
+    "uniqueLocalHistory": "High demand area for NRIs, making it a hotspot for forged power of attorney cases.",
+    "nearbyLocalities": [
+      "lahartara-varanasi",
+      "kakarmatta-varanasi",
+      "durgakund-varanasi"
+    ]
+  },
+  "lahartara-varanasi": {
+    "fraudAlertType": "NRI Title Fraud",
+    "verifiedCount": 82,
+    "fraudCasesCount": 47,
+    "avgLossRange": "₹30L - ₹50L",
+    "boringDepthFt": "180 - 220 ft",
+    "uniqueLocalHistory": "Contains several old temple trust parcels that were illegally sold off by land mafia.",
+    "nearbyLocalities": [
+      "kakarmatta-varanasi",
+      "durgakund-varanasi",
+      "rajatalab-varanasi"
+    ]
+  },
+  "kakarmatta-varanasi": {
+    "fraudAlertType": "Forged Khatauni",
+    "verifiedCount": 195,
+    "fraudCasesCount": 25,
+    "avgLossRange": "₹15L - ₹25L",
+    "boringDepthFt": "120 - 150 ft",
+    "uniqueLocalHistory": "Historically part of the Kashi Naresh estates, leading to complex inheritance claims today.",
+    "nearbyLocalities": [
+      "durgakund-varanasi",
+      "rajatalab-varanasi",
+      "nagwa-varanasi"
+    ]
+  },
+  "durgakund-varanasi": {
+    "fraudAlertType": "Missing Chain of Deeds",
+    "verifiedCount": 103,
+    "fraudCasesCount": 23,
+    "avgLossRange": "₹10L - ₹20L",
+    "boringDepthFt": "200 - 250 ft",
+    "uniqueLocalHistory": "A rapidly growing suburb that frequently faces master plan alignment issues.",
+    "nearbyLocalities": [
+      "rajatalab-varanasi",
+      "nagwa-varanasi",
+      "jaitpura-varanasi"
+    ]
+  },
+  "rajatalab-varanasi": {
+    "fraudAlertType": "Agricultural Land Sold as Residential",
+    "verifiedCount": 68,
+    "fraudCasesCount": 33,
+    "avgLossRange": "₹10L - ₹20L",
+    "boringDepthFt": "200 - 250 ft",
+    "uniqueLocalHistory": "A rapidly growing suburb that frequently faces master plan alignment issues.",
+    "nearbyLocalities": [
+      "nagwa-varanasi",
+      "jaitpura-varanasi",
+      "akhari-varanasi"
+    ]
+  },
+  "nagwa-varanasi": {
+    "fraudAlertType": "Fake VDA Notices",
+    "verifiedCount": 64,
+    "fraudCasesCount": 34,
+    "avgLossRange": "₹50L - ₹80L",
+    "boringDepthFt": "100 - 130 ft",
+    "uniqueLocalHistory": "High demand area for NRIs, making it a hotspot for forged power of attorney cases.",
+    "nearbyLocalities": [
+      "jaitpura-varanasi",
+      "akhari-varanasi",
+      "bada-lalpur-varanasi"
+    ]
+  },
+  "jaitpura-varanasi": {
+    "fraudAlertType": "NRI Title Fraud",
+    "verifiedCount": 202,
+    "fraudCasesCount": 12,
+    "avgLossRange": "₹30L - ₹50L",
+    "boringDepthFt": "180 - 220 ft",
+    "uniqueLocalHistory": "Contains several old temple trust parcels that were illegally sold off by land mafia.",
+    "nearbyLocalities": [
+      "akhari-varanasi",
+      "bada-lalpur-varanasi",
+      "lamhi-varanasi"
+    ]
+  },
+  "akhari-varanasi": {
+    "fraudAlertType": "NRI Title Fraud",
+    "verifiedCount": 162,
+    "fraudCasesCount": 42,
+    "avgLossRange": "₹30L - ₹50L",
+    "boringDepthFt": "180 - 220 ft",
+    "uniqueLocalHistory": "Contains several old temple trust parcels that were illegally sold off by land mafia.",
+    "nearbyLocalities": [
+      "bada-lalpur-varanasi",
+      "lamhi-varanasi",
+      "bhulanpur-varanasi"
+    ]
+  },
+  "bada-lalpur-varanasi": {
+    "fraudAlertType": "Missing Chain of Deeds",
+    "verifiedCount": 231,
+    "fraudCasesCount": 16,
+    "avgLossRange": "₹20L - ₹40L",
+    "boringDepthFt": "150 - 180 ft",
+    "uniqueLocalHistory": "Originally agricultural land that saw rapid unapproved plotting in the early 2010s.",
+    "nearbyLocalities": [
+      "lamhi-varanasi",
+      "bhulanpur-varanasi",
+      "chandmari-varanasi"
+    ]
+  },
+  "lamhi-varanasi": {
+    "fraudAlertType": "Cantonment Board Dispute",
+    "verifiedCount": 61,
+    "fraudCasesCount": 31,
+    "avgLossRange": "₹20L - ₹40L",
+    "boringDepthFt": "150 - 180 ft",
+    "uniqueLocalHistory": "Originally agricultural land that saw rapid unapproved plotting in the early 2010s.",
+    "nearbyLocalities": [
+      "bhulanpur-varanasi",
+      "chandmari-varanasi",
+      "dafi-varanasi"
+    ]
+  },
+  "bhulanpur-varanasi": {
+    "fraudAlertType": "Forged Khatauni",
+    "verifiedCount": 115,
+    "fraudCasesCount": 35,
+    "avgLossRange": "₹15L - ₹25L",
+    "boringDepthFt": "120 - 150 ft",
+    "uniqueLocalHistory": "Historically part of the Kashi Naresh estates, leading to complex inheritance claims today.",
+    "nearbyLocalities": [
+      "chandmari-varanasi",
+      "dafi-varanasi",
+      "bhagwanpur-varanasi"
+    ]
+  },
+  "chandmari-varanasi": {
+    "fraudAlertType": "Temple Land Overlap",
+    "verifiedCount": 73,
+    "fraudCasesCount": 38,
+    "avgLossRange": "₹10L - ₹20L",
+    "boringDepthFt": "200 - 250 ft",
+    "uniqueLocalHistory": "A rapidly growing suburb that frequently faces master plan alignment issues.",
+    "nearbyLocalities": [
+      "dafi-varanasi",
+      "bhagwanpur-varanasi",
+      "nirala-nagar-varanasi"
+    ]
+  },
+  "dafi-varanasi": {
+    "fraudAlertType": "Double Registry Scams",
+    "verifiedCount": 142,
+    "fraudCasesCount": 47,
+    "avgLossRange": "₹30L - ₹50L",
+    "boringDepthFt": "180 - 220 ft",
+    "uniqueLocalHistory": "Contains several old temple trust parcels that were illegally sold off by land mafia.",
+    "nearbyLocalities": [
+      "bhagwanpur-varanasi",
+      "nirala-nagar-varanasi",
+      "godaulia-varanasi"
+    ]
+  },
+  "bhagwanpur-varanasi": {
+    "fraudAlertType": "Temple Land Overlap",
+    "verifiedCount": 209,
+    "fraudCasesCount": 39,
+    "avgLossRange": "₹50L - ₹80L",
+    "boringDepthFt": "100 - 130 ft",
+    "uniqueLocalHistory": "High demand area for NRIs, making it a hotspot for forged power of attorney cases.",
+    "nearbyLocalities": [
+      "nirala-nagar-varanasi",
+      "godaulia-varanasi",
+      "sikraul-varanasi"
+    ]
+  },
+  "nirala-nagar-varanasi": {
+    "fraudAlertType": "Missing Chain of Deeds",
+    "verifiedCount": 135,
+    "fraudCasesCount": 30,
+    "avgLossRange": "₹15L - ₹25L",
+    "boringDepthFt": "120 - 150 ft",
+    "uniqueLocalHistory": "Historically part of the Kashi Naresh estates, leading to complex inheritance claims today.",
+    "nearbyLocalities": [
+      "godaulia-varanasi",
+      "sikraul-varanasi",
+      "sidhgiribagh-varanasi"
+    ]
+  },
+  "godaulia-varanasi": {
+    "fraudAlertType": "Fake VDA Notices",
+    "verifiedCount": 176,
+    "fraudCasesCount": 31,
+    "avgLossRange": "₹20L - ₹40L",
+    "boringDepthFt": "150 - 180 ft",
+    "uniqueLocalHistory": "Originally agricultural land that saw rapid unapproved plotting in the early 2010s.",
+    "nearbyLocalities": [
+      "sikraul-varanasi",
+      "sidhgiribagh-varanasi",
+      "mirapur-basahi-varanasi"
+    ]
+  },
+  "sikraul-varanasi": {
+    "fraudAlertType": "Cantonment Board Dispute",
+    "verifiedCount": 101,
+    "fraudCasesCount": 46,
+    "avgLossRange": "₹20L - ₹40L",
+    "boringDepthFt": "150 - 180 ft",
+    "uniqueLocalHistory": "Originally agricultural land that saw rapid unapproved plotting in the early 2010s.",
+    "nearbyLocalities": [
+      "sidhgiribagh-varanasi",
+      "mirapur-basahi-varanasi",
+      "karaundi-varanasi"
+    ]
+  },
+  "sidhgiribagh-varanasi": {
+    "fraudAlertType": "Missing Chain of Deeds",
+    "verifiedCount": 191,
+    "fraudCasesCount": 41,
+    "avgLossRange": "₹20L - ₹40L",
+    "boringDepthFt": "150 - 180 ft",
+    "uniqueLocalHistory": "Originally agricultural land that saw rapid unapproved plotting in the early 2010s.",
+    "nearbyLocalities": [
+      "mirapur-basahi-varanasi",
+      "karaundi-varanasi",
+      "kailashpuri-colony-varanasi"
+    ]
+  },
+  "mirapur-basahi-varanasi": {
+    "fraudAlertType": "Missing Chain of Deeds",
+    "verifiedCount": 167,
+    "fraudCasesCount": 37,
+    "avgLossRange": "₹30L - ₹50L",
+    "boringDepthFt": "180 - 220 ft",
+    "uniqueLocalHistory": "Contains several old temple trust parcels that were illegally sold off by land mafia.",
+    "nearbyLocalities": [
+      "karaundi-varanasi",
+      "kailashpuri-colony-varanasi",
+      "lohta-varanasi"
+    ]
+  },
+  "karaundi-varanasi": {
+    "fraudAlertType": "Temple Land Overlap",
+    "verifiedCount": 185,
+    "fraudCasesCount": 40,
+    "avgLossRange": "₹15L - ₹25L",
+    "boringDepthFt": "120 - 150 ft",
+    "uniqueLocalHistory": "Historically part of the Kashi Naresh estates, leading to complex inheritance claims today.",
+    "nearbyLocalities": [
+      "kailashpuri-colony-varanasi",
+      "lohta-varanasi",
+      "taktakpur-varanasi"
+    ]
+  },
+  "kailashpuri-colony-varanasi": {
+    "fraudAlertType": "Fake VDA Notices",
+    "verifiedCount": 224,
+    "fraudCasesCount": 44,
+    "avgLossRange": "₹50L - ₹80L",
+    "boringDepthFt": "100 - 130 ft",
+    "uniqueLocalHistory": "High demand area for NRIs, making it a hotspot for forged power of attorney cases.",
+    "nearbyLocalities": [
+      "lohta-varanasi",
+      "taktakpur-varanasi",
+      "amara-khaira-chak-varanasi"
+    ]
+  },
+  "lohta-varanasi": {
+    "fraudAlertType": "NRI Title Fraud",
+    "verifiedCount": 74,
+    "fraudCasesCount": 44,
+    "avgLossRange": "₹50L - ₹80L",
+    "boringDepthFt": "100 - 130 ft",
+    "uniqueLocalHistory": "High demand area for NRIs, making it a hotspot for forged power of attorney cases.",
+    "nearbyLocalities": [
+      "taktakpur-varanasi",
+      "amara-khaira-chak-varanasi",
+      "churamanpur-varanasi"
+    ]
+  },
+  "taktakpur-varanasi": {
+    "fraudAlertType": "Temple Land Overlap",
+    "verifiedCount": 121,
+    "fraudCasesCount": 41,
+    "avgLossRange": "₹20L - ₹40L",
+    "boringDepthFt": "150 - 180 ft",
+    "uniqueLocalHistory": "Originally agricultural land that saw rapid unapproved plotting in the early 2010s.",
+    "nearbyLocalities": [
+      "amara-khaira-chak-varanasi",
+      "churamanpur-varanasi",
+      "rath-yatra-varanasi"
+    ]
+  },
+  "amara-khaira-chak-varanasi": {
+    "fraudAlertType": "Cantonment Board Dispute",
+    "verifiedCount": 173,
+    "fraudCasesCount": 18,
+    "avgLossRange": "₹10L - ₹20L",
+    "boringDepthFt": "200 - 250 ft",
+    "uniqueLocalHistory": "A rapidly growing suburb that frequently faces master plan alignment issues.",
+    "nearbyLocalities": [
+      "churamanpur-varanasi",
+      "rath-yatra-varanasi",
+      "ledhupur-varanasi"
+    ]
+  },
+  "churamanpur-varanasi": {
+    "fraudAlertType": "Fake VDA Notices",
+    "verifiedCount": 128,
+    "fraudCasesCount": 23,
+    "avgLossRange": "₹10L - ₹20L",
+    "boringDepthFt": "200 - 250 ft",
+    "uniqueLocalHistory": "A rapidly growing suburb that frequently faces master plan alignment issues.",
+    "nearbyLocalities": [
+      "rath-yatra-varanasi",
+      "ledhupur-varanasi",
+      "hukulganj-varanasi"
+    ]
+  },
+  "rath-yatra-varanasi": {
+    "fraudAlertType": "Missing Chain of Deeds",
+    "verifiedCount": 159,
+    "fraudCasesCount": 34,
+    "avgLossRange": "₹50L - ₹80L",
+    "boringDepthFt": "100 - 130 ft",
+    "uniqueLocalHistory": "High demand area for NRIs, making it a hotspot for forged power of attorney cases.",
+    "nearbyLocalities": [
+      "ledhupur-varanasi",
+      "hukulganj-varanasi",
+      "tulsipur-varanasi"
+    ]
+  },
+  "ledhupur-varanasi": {
+    "fraudAlertType": "Forged Khatauni",
+    "verifiedCount": 211,
+    "fraudCasesCount": 21,
+    "avgLossRange": "₹20L - ₹40L",
+    "boringDepthFt": "150 - 180 ft",
+    "uniqueLocalHistory": "Originally agricultural land that saw rapid unapproved plotting in the early 2010s.",
+    "nearbyLocalities": [
+      "hukulganj-varanasi",
+      "tulsipur-varanasi",
+      "maldahia-varanasi"
+    ]
+  },
+  "hukulganj-varanasi": {
+    "fraudAlertType": "Forged Khatauni",
+    "verifiedCount": 107,
+    "fraudCasesCount": 27,
+    "avgLossRange": "₹30L - ₹50L",
+    "boringDepthFt": "180 - 220 ft",
+    "uniqueLocalHistory": "Contains several old temple trust parcels that were illegally sold off by land mafia.",
+    "nearbyLocalities": [
+      "tulsipur-varanasi",
+      "maldahia-varanasi",
+      "guru-bagh-varanasi"
+    ]
+  },
+  "tulsipur-varanasi": {
+    "fraudAlertType": "NRI Title Fraud",
+    "verifiedCount": 42,
+    "fraudCasesCount": 7,
+    "avgLossRange": "₹30L - ₹50L",
+    "boringDepthFt": "180 - 220 ft",
+    "uniqueLocalHistory": "Contains several old temple trust parcels that were illegally sold off by land mafia.",
+    "nearbyLocalities": [
+      "maldahia-varanasi",
+      "guru-bagh-varanasi",
+      "khojwa-varanasi"
+    ]
+  },
+  "maldahia-varanasi": {
+    "fraudAlertType": "Forged Khatauni",
+    "verifiedCount": 155,
+    "fraudCasesCount": 10,
+    "avgLossRange": "₹15L - ₹25L",
+    "boringDepthFt": "120 - 150 ft",
+    "uniqueLocalHistory": "Historically part of the Kashi Naresh estates, leading to complex inheritance claims today.",
+    "nearbyLocalities": [
+      "guru-bagh-varanasi",
+      "khojwa-varanasi",
+      "ganeshpur-varanasi"
+    ]
+  },
+  "guru-bagh-varanasi": {
+    "fraudAlertType": "Agricultural Land Sold as Residential",
+    "verifiedCount": 236,
+    "fraudCasesCount": 46,
+    "avgLossRange": "₹20L - ₹40L",
+    "boringDepthFt": "150 - 180 ft",
+    "uniqueLocalHistory": "Originally agricultural land that saw rapid unapproved plotting in the early 2010s.",
+    "nearbyLocalities": [
+      "khojwa-varanasi",
+      "ganeshpur-varanasi",
+      "chhataripur-varanasi"
+    ]
+  },
+  "khojwa-varanasi": {
+    "fraudAlertType": "Double Registry Scams",
+    "verifiedCount": 182,
+    "fraudCasesCount": 17,
+    "avgLossRange": "₹30L - ₹50L",
+    "boringDepthFt": "180 - 220 ft",
+    "uniqueLocalHistory": "Contains several old temple trust parcels that were illegally sold off by land mafia.",
+    "nearbyLocalities": [
+      "ganeshpur-varanasi",
+      "chhataripur-varanasi",
+      "naria-varanasi"
+    ]
+  },
+  "ganeshpur-varanasi": {
+    "fraudAlertType": "Missing Chain of Deeds",
+    "verifiedCount": 111,
+    "fraudCasesCount": 31,
+    "avgLossRange": "₹20L - ₹40L",
+    "boringDepthFt": "150 - 180 ft",
+    "uniqueLocalHistory": "Originally agricultural land that saw rapid unapproved plotting in the early 2010s.",
+    "nearbyLocalities": [
+      "chhataripur-varanasi",
+      "naria-varanasi",
+      "nadesar-varanasi"
+    ]
+  },
+  "chhataripur-varanasi": {
+    "fraudAlertType": "Cantonment Board Dispute",
+    "verifiedCount": 117,
+    "fraudCasesCount": 12,
+    "avgLossRange": "₹30L - ₹50L",
+    "boringDepthFt": "180 - 220 ft",
+    "uniqueLocalHistory": "Contains several old temple trust parcels that were illegally sold off by land mafia.",
+    "nearbyLocalities": [
+      "naria-varanasi",
+      "nadesar-varanasi",
+      "kesharipur-varanasi"
+    ]
+  },
+  "naria-varanasi": {
+    "fraudAlertType": "Cantonment Board Dispute",
+    "verifiedCount": 61,
+    "fraudCasesCount": 31,
+    "avgLossRange": "₹20L - ₹40L",
+    "boringDepthFt": "150 - 180 ft",
+    "uniqueLocalHistory": "Originally agricultural land that saw rapid unapproved plotting in the early 2010s.",
+    "nearbyLocalities": [
+      "nadesar-varanasi",
+      "kesharipur-varanasi",
+      "kazi-sarai-varanasi"
+    ]
+  },
+  "nadesar-varanasi": {
+    "fraudAlertType": "Fake VDA Notices",
+    "verifiedCount": 72,
+    "fraudCasesCount": 17,
+    "avgLossRange": "₹30L - ₹50L",
+    "boringDepthFt": "180 - 220 ft",
+    "uniqueLocalHistory": "Contains several old temple trust parcels that were illegally sold off by land mafia.",
+    "nearbyLocalities": [
+      "kesharipur-varanasi",
+      "kazi-sarai-varanasi",
+      "samne-ghat-varanasi"
+    ]
+  },
+  "kesharipur-varanasi": {
+    "fraudAlertType": "Fake VDA Notices",
+    "verifiedCount": 224,
+    "fraudCasesCount": 9,
+    "avgLossRange": "₹50L - ₹80L",
+    "boringDepthFt": "100 - 130 ft",
+    "uniqueLocalHistory": "High demand area for NRIs, making it a hotspot for forged power of attorney cases.",
+    "nearbyLocalities": [
+      "kazi-sarai-varanasi",
+      "samne-ghat-varanasi",
+      "ashok-vihar-colony-varanasi"
+    ]
+  },
+  "kazi-sarai-varanasi": {
+    "fraudAlertType": "Double Registry Scams",
+    "verifiedCount": 142,
+    "fraudCasesCount": 17,
+    "avgLossRange": "₹30L - ₹50L",
+    "boringDepthFt": "180 - 220 ft",
+    "uniqueLocalHistory": "Contains several old temple trust parcels that were illegally sold off by land mafia.",
+    "nearbyLocalities": [
+      "samne-ghat-varanasi",
+      "ashok-vihar-colony-varanasi",
+      "darekhu-varanasi"
+    ]
+  },
+  "samne-ghat-varanasi": {
+    "fraudAlertType": "Missing Chain of Deeds",
+    "verifiedCount": 135,
+    "fraudCasesCount": 10,
+    "avgLossRange": "₹15L - ₹25L",
+    "boringDepthFt": "120 - 150 ft",
+    "uniqueLocalHistory": "Historically part of the Kashi Naresh estates, leading to complex inheritance claims today.",
+    "nearbyLocalities": [
+      "ashok-vihar-colony-varanasi",
+      "darekhu-varanasi",
+      "kamaccha-varanasi"
+    ]
+  },
+  "ashok-vihar-colony-varanasi": {
+    "fraudAlertType": "Fake VDA Notices",
+    "verifiedCount": 160,
+    "fraudCasesCount": 25,
+    "avgLossRange": "₹15L - ₹25L",
+    "boringDepthFt": "120 - 150 ft",
+    "uniqueLocalHistory": "Historically part of the Kashi Naresh estates, leading to complex inheritance claims today.",
+    "nearbyLocalities": [
+      "darekhu-varanasi",
+      "kamaccha-varanasi",
+      "pindra-varanasi"
+    ]
+  },
+  "darekhu-varanasi": {
+    "fraudAlertType": "Double Registry Scams",
+    "verifiedCount": 78,
+    "fraudCasesCount": 23,
+    "avgLossRange": "₹10L - ₹20L",
+    "boringDepthFt": "200 - 250 ft",
+    "uniqueLocalHistory": "A rapidly growing suburb that frequently faces master plan alignment issues.",
+    "nearbyLocalities": [
+      "kamaccha-varanasi",
+      "pindra-varanasi",
+      "shivala-varanasi"
+    ]
+  },
+  "kamaccha-varanasi": {
+    "fraudAlertType": "Forged Khatauni",
+    "verifiedCount": 147,
+    "fraudCasesCount": 47,
+    "avgLossRange": "₹30L - ₹50L",
+    "boringDepthFt": "180 - 220 ft",
+    "uniqueLocalHistory": "Contains several old temple trust parcels that were illegally sold off by land mafia.",
+    "nearbyLocalities": [
+      "pindra-varanasi",
+      "shivala-varanasi",
+      "mirzamurad-varanasi"
+    ]
+  },
+  "pindra-varanasi": {
+    "fraudAlertType": "Fake VDA Notices",
+    "verifiedCount": 176,
+    "fraudCasesCount": 11,
+    "avgLossRange": "₹20L - ₹40L",
+    "boringDepthFt": "150 - 180 ft",
+    "uniqueLocalHistory": "Originally agricultural land that saw rapid unapproved plotting in the early 2010s.",
+    "nearbyLocalities": [
+      "shivala-varanasi",
+      "mirzamurad-varanasi",
+      "ravindrapuri-colony-varanasi"
+    ]
+  },
+  "shivala-varanasi": {
+    "fraudAlertType": "NRI Title Fraud",
+    "verifiedCount": 82,
+    "fraudCasesCount": 27,
+    "avgLossRange": "₹30L - ₹50L",
+    "boringDepthFt": "180 - 220 ft",
+    "uniqueLocalHistory": "Contains several old temple trust parcels that were illegally sold off by land mafia.",
+    "nearbyLocalities": [
+      "mirzamurad-varanasi",
+      "ravindrapuri-colony-varanasi",
+      "sudhakar-road-varanasi"
+    ]
+  },
+  "mirzamurad-varanasi": {
+    "fraudAlertType": "Double Registry Scams",
+    "verifiedCount": 222,
+    "fraudCasesCount": 7,
+    "avgLossRange": "₹30L - ₹50L",
+    "boringDepthFt": "180 - 220 ft",
+    "uniqueLocalHistory": "Contains several old temple trust parcels that were illegally sold off by land mafia.",
+    "nearbyLocalities": [
+      "ravindrapuri-colony-varanasi",
+      "sudhakar-road-varanasi",
+      "lahurabir-varanasi"
+    ]
+  },
+  "ravindrapuri-colony-varanasi": {
+    "fraudAlertType": "NRI Title Fraud",
+    "verifiedCount": 146,
+    "fraudCasesCount": 31,
+    "avgLossRange": "₹20L - ₹40L",
+    "boringDepthFt": "150 - 180 ft",
+    "uniqueLocalHistory": "Originally agricultural land that saw rapid unapproved plotting in the early 2010s.",
+    "nearbyLocalities": [
+      "sudhakar-road-varanasi",
+      "lahurabir-varanasi",
+      "bhiti-varanasi"
+    ]
+  },
+  "sudhakar-road-varanasi": {
+    "fraudAlertType": "Fake VDA Notices",
+    "verifiedCount": 56,
+    "fraudCasesCount": 16,
+    "avgLossRange": "₹20L - ₹40L",
+    "boringDepthFt": "150 - 180 ft",
+    "uniqueLocalHistory": "Originally agricultural land that saw rapid unapproved plotting in the early 2010s.",
+    "nearbyLocalities": [
+      "lahurabir-varanasi",
+      "bhiti-varanasi",
+      "mawaiya-varanasi"
+    ]
+  },
+  "lahurabir-varanasi": {
+    "fraudAlertType": "Agricultural Land Sold as Residential",
+    "verifiedCount": 92,
+    "fraudCasesCount": 12,
+    "avgLossRange": "₹30L - ₹50L",
+    "boringDepthFt": "180 - 220 ft",
+    "uniqueLocalHistory": "Contains several old temple trust parcels that were illegally sold off by land mafia.",
+    "nearbyLocalities": [
+      "bhiti-varanasi",
+      "mawaiya-varanasi",
+      "kadipur-varanasi"
+    ]
+  },
+  "bhiti-varanasi": {
+    "fraudAlertType": "NRI Title Fraud",
+    "verifiedCount": 66,
+    "fraudCasesCount": 36,
+    "avgLossRange": "₹20L - ₹40L",
+    "boringDepthFt": "150 - 180 ft",
+    "uniqueLocalHistory": "Originally agricultural land that saw rapid unapproved plotting in the early 2010s.",
+    "nearbyLocalities": [
+      "mawaiya-varanasi",
+      "kadipur-varanasi",
+      "daulatpur-varanasi"
+    ]
+  },
+  "mawaiya-varanasi": {
+    "fraudAlertType": "Forged Khatauni",
+    "verifiedCount": 83,
+    "fraudCasesCount": 28,
+    "avgLossRange": "₹10L - ₹20L",
+    "boringDepthFt": "200 - 250 ft",
+    "uniqueLocalHistory": "A rapidly growing suburb that frequently faces master plan alignment issues.",
+    "nearbyLocalities": [
+      "kadipur-varanasi",
+      "daulatpur-varanasi",
+      "nai-basti-varanasi"
+    ]
+  },
+  "kadipur-varanasi": {
+    "fraudAlertType": "NRI Title Fraud",
+    "verifiedCount": 90,
+    "fraudCasesCount": 35,
+    "avgLossRange": "₹15L - ₹25L",
+    "boringDepthFt": "120 - 150 ft",
+    "uniqueLocalHistory": "Historically part of the Kashi Naresh estates, leading to complex inheritance claims today.",
+    "nearbyLocalities": [
+      "daulatpur-varanasi",
+      "nai-basti-varanasi",
+      "birdopur-varanasi"
+    ]
+  },
+  "daulatpur-varanasi": {
+    "fraudAlertType": "Agricultural Land Sold as Residential",
+    "verifiedCount": 116,
+    "fraudCasesCount": 36,
+    "avgLossRange": "₹20L - ₹40L",
+    "boringDepthFt": "150 - 180 ft",
+    "uniqueLocalHistory": "Originally agricultural land that saw rapid unapproved plotting in the early 2010s.",
+    "nearbyLocalities": [
+      "nai-basti-varanasi",
+      "birdopur-varanasi",
+      "bari-gaibi-varanasi"
+    ]
+  },
+  "nai-basti-varanasi": {
+    "fraudAlertType": "NRI Title Fraud",
+    "verifiedCount": 226,
+    "fraudCasesCount": 36,
+    "avgLossRange": "₹20L - ₹40L",
+    "boringDepthFt": "150 - 180 ft",
+    "uniqueLocalHistory": "Originally agricultural land that saw rapid unapproved plotting in the early 2010s.",
+    "nearbyLocalities": [
+      "birdopur-varanasi",
+      "bari-gaibi-varanasi",
+      "baraipur-varanasi"
+    ]
+  },
+  "birdopur-varanasi": {
+    "fraudAlertType": "Temple Land Overlap",
+    "verifiedCount": 209,
+    "fraudCasesCount": 19,
+    "avgLossRange": "₹50L - ₹80L",
+    "boringDepthFt": "100 - 130 ft",
+    "uniqueLocalHistory": "High demand area for NRIs, making it a hotspot for forged power of attorney cases.",
+    "nearbyLocalities": [
+      "bari-gaibi-varanasi",
+      "baraipur-varanasi",
+      "tarna-varanasi"
+    ]
+  },
+  "bari-gaibi-varanasi": {
+    "fraudAlertType": "Temple Land Overlap",
+    "verifiedCount": 105,
+    "fraudCasesCount": 25,
+    "avgLossRange": "₹15L - ₹25L",
+    "boringDepthFt": "120 - 150 ft",
+    "uniqueLocalHistory": "Historically part of the Kashi Naresh estates, leading to complex inheritance claims today.",
+    "nearbyLocalities": [
+      "baraipur-varanasi",
+      "tarna-varanasi",
+      "soniabagh-varanasi"
+    ]
+  },
+  "baraipur-varanasi": {
+    "fraudAlertType": "Fake VDA Notices",
+    "verifiedCount": 192,
+    "fraudCasesCount": 47,
+    "avgLossRange": "₹30L - ₹50L",
+    "boringDepthFt": "180 - 220 ft",
+    "uniqueLocalHistory": "Contains several old temple trust parcels that were illegally sold off by land mafia.",
+    "nearbyLocalities": [
+      "tarna-varanasi",
+      "soniabagh-varanasi",
+      "varanasi-cantt-varanasi"
+    ]
+  },
+  "tarna-varanasi": {
+    "fraudAlertType": "Fake VDA Notices",
+    "verifiedCount": 72,
+    "fraudCasesCount": 42,
+    "avgLossRange": "₹30L - ₹50L",
+    "boringDepthFt": "180 - 220 ft",
+    "uniqueLocalHistory": "Contains several old temple trust parcels that were illegally sold off by land mafia.",
+    "nearbyLocalities": [
+      "soniabagh-varanasi",
+      "varanasi-cantt-varanasi",
+      "ramdatpur-varanasi"
+    ]
+  },
+  "soniabagh-varanasi": {
+    "fraudAlertType": "Double Registry Scams",
+    "verifiedCount": 78,
+    "fraudCasesCount": 43,
+    "avgLossRange": "₹10L - ₹20L",
+    "boringDepthFt": "200 - 250 ft",
+    "uniqueLocalHistory": "A rapidly growing suburb that frequently faces master plan alignment issues.",
+    "nearbyLocalities": [
+      "varanasi-cantt-varanasi",
+      "ramdatpur-varanasi",
+      "hiramanpur-varanasi"
+    ]
+  },
+  "varanasi-cantt-varanasi": {
+    "fraudAlertType": "Double Registry Scams",
+    "verifiedCount": 174,
+    "fraudCasesCount": 44,
+    "avgLossRange": "₹50L - ₹80L",
+    "boringDepthFt": "100 - 130 ft",
+    "uniqueLocalHistory": "High demand area for NRIs, making it a hotspot for forged power of attorney cases.",
+    "nearbyLocalities": [
+      "ramdatpur-varanasi",
+      "hiramanpur-varanasi",
+      "anaula-varanasi"
+    ]
+  },
+  "ramdatpur-varanasi": {
+    "fraudAlertType": "NRI Title Fraud",
+    "verifiedCount": 114,
+    "fraudCasesCount": 34,
+    "avgLossRange": "₹50L - ₹80L",
+    "boringDepthFt": "100 - 130 ft",
+    "uniqueLocalHistory": "High demand area for NRIs, making it a hotspot for forged power of attorney cases.",
+    "nearbyLocalities": [
+      "hiramanpur-varanasi",
+      "anaula-varanasi",
+      "kotwa-kapildhara-varanasi"
+    ]
+  },
+  "hiramanpur-varanasi": {
+    "fraudAlertType": "Temple Land Overlap",
+    "verifiedCount": 217,
+    "fraudCasesCount": 47,
+    "avgLossRange": "₹30L - ₹50L",
+    "boringDepthFt": "180 - 220 ft",
+    "uniqueLocalHistory": "Contains several old temple trust parcels that were illegally sold off by land mafia.",
+    "nearbyLocalities": [
+      "anaula-varanasi",
+      "kotwa-kapildhara-varanasi",
+      "salarpur-varanasi"
+    ]
+  },
+  "anaula-varanasi": {
+    "fraudAlertType": "Agricultural Land Sold as Residential",
+    "verifiedCount": 164,
+    "fraudCasesCount": 44,
+    "avgLossRange": "₹50L - ₹80L",
+    "boringDepthFt": "100 - 130 ft",
+    "uniqueLocalHistory": "High demand area for NRIs, making it a hotspot for forged power of attorney cases.",
+    "nearbyLocalities": [
+      "kotwa-kapildhara-varanasi",
+      "salarpur-varanasi",
+      "brahmanand-colony-varanasi"
+    ]
+  },
+  "kotwa-kapildhara-varanasi": {
+    "fraudAlertType": "Double Registry Scams",
+    "verifiedCount": 174,
+    "fraudCasesCount": 19,
+    "avgLossRange": "₹50L - ₹80L",
+    "boringDepthFt": "100 - 130 ft",
+    "uniqueLocalHistory": "High demand area for NRIs, making it a hotspot for forged power of attorney cases.",
+    "nearbyLocalities": [
+      "salarpur-varanasi",
+      "brahmanand-colony-varanasi",
+      "habib-ganj-varanasi"
+    ]
+  },
+  "salarpur-varanasi": {
+    "fraudAlertType": "Agricultural Land Sold as Residential",
+    "verifiedCount": 212,
+    "fraudCasesCount": 22,
+    "avgLossRange": "₹30L - ₹50L",
+    "boringDepthFt": "180 - 220 ft",
+    "uniqueLocalHistory": "Contains several old temple trust parcels that were illegally sold off by land mafia.",
+    "nearbyLocalities": [
+      "brahmanand-colony-varanasi",
+      "habib-ganj-varanasi",
+      "adampur-varanasi"
+    ]
+  },
+  "brahmanand-colony-varanasi": {
+    "fraudAlertType": "Missing Chain of Deeds",
+    "verifiedCount": 79,
+    "fraudCasesCount": 34,
+    "avgLossRange": "₹50L - ₹80L",
+    "boringDepthFt": "100 - 130 ft",
+    "uniqueLocalHistory": "High demand area for NRIs, making it a hotspot for forged power of attorney cases.",
+    "nearbyLocalities": [
+      "habib-ganj-varanasi",
+      "adampur-varanasi",
+      "saket-nagar-colony-varanasi"
+    ]
+  },
+  "habib-ganj-varanasi": {
+    "fraudAlertType": "Cantonment Board Dispute",
+    "verifiedCount": 101,
+    "fraudCasesCount": 21,
+    "avgLossRange": "₹20L - ₹40L",
+    "boringDepthFt": "150 - 180 ft",
+    "uniqueLocalHistory": "Originally agricultural land that saw rapid unapproved plotting in the early 2010s.",
+    "nearbyLocalities": [
+      "adampur-varanasi",
+      "saket-nagar-colony-varanasi",
+      "bhojuveer-varanasi"
+    ]
+  },
+  "adampur-varanasi": {
+    "fraudAlertType": "Agricultural Land Sold as Residential",
+    "verifiedCount": 84,
+    "fraudCasesCount": 29,
+    "avgLossRange": "₹50L - ₹80L",
+    "boringDepthFt": "100 - 130 ft",
+    "uniqueLocalHistory": "High demand area for NRIs, making it a hotspot for forged power of attorney cases.",
+    "nearbyLocalities": [
+      "saket-nagar-colony-varanasi",
+      "bhojuveer-varanasi",
+      "parao-varanasi"
+    ]
+  },
+  "saket-nagar-colony-varanasi": {
+    "fraudAlertType": "Temple Land Overlap",
+    "verifiedCount": 145,
+    "fraudCasesCount": 10,
+    "avgLossRange": "₹15L - ₹25L",
+    "boringDepthFt": "120 - 150 ft",
+    "uniqueLocalHistory": "Historically part of the Kashi Naresh estates, leading to complex inheritance claims today.",
+    "nearbyLocalities": [
+      "bhojuveer-varanasi",
+      "parao-varanasi",
+      "raja-talab-varanasi"
+    ]
+  },
+  "bhojuveer-varanasi": {
+    "fraudAlertType": "Agricultural Land Sold as Residential",
+    "verifiedCount": 108,
+    "fraudCasesCount": 28,
+    "avgLossRange": "₹10L - ₹20L",
+    "boringDepthFt": "200 - 250 ft",
+    "uniqueLocalHistory": "A rapidly growing suburb that frequently faces master plan alignment issues.",
+    "nearbyLocalities": [
+      "parao-varanasi",
+      "raja-talab-varanasi",
+      "mahamanapuri-colony-varanasi"
+    ]
+  },
+  "parao-varanasi": {
+    "fraudAlertType": "Cantonment Board Dispute",
+    "verifiedCount": 69,
+    "fraudCasesCount": 39,
+    "avgLossRange": "₹50L - ₹80L",
+    "boringDepthFt": "100 - 130 ft",
+    "uniqueLocalHistory": "High demand area for NRIs, making it a hotspot for forged power of attorney cases.",
+    "nearbyLocalities": [
+      "raja-talab-varanasi",
+      "mahamanapuri-colony-varanasi",
+      "ardaly-bazar-varanasi"
+    ]
+  },
+  "raja-talab-varanasi": {
+    "fraudAlertType": "Temple Land Overlap",
+    "verifiedCount": 113,
+    "fraudCasesCount": 33,
+    "avgLossRange": "₹10L - ₹20L",
+    "boringDepthFt": "200 - 250 ft",
+    "uniqueLocalHistory": "A rapidly growing suburb that frequently faces master plan alignment issues.",
+    "nearbyLocalities": [
+      "mahamanapuri-colony-varanasi",
+      "ardaly-bazar-varanasi",
+      "sear-govardhan-dafi-varanasi"
+    ]
+  },
+  "mahamanapuri-colony-varanasi": {
+    "fraudAlertType": "Missing Chain of Deeds",
+    "verifiedCount": 111,
+    "fraudCasesCount": 41,
+    "avgLossRange": "₹20L - ₹40L",
+    "boringDepthFt": "150 - 180 ft",
+    "uniqueLocalHistory": "Originally agricultural land that saw rapid unapproved plotting in the early 2010s.",
+    "nearbyLocalities": [
+      "ardaly-bazar-varanasi",
+      "sear-govardhan-dafi-varanasi",
+      "bari-bazar-varanasi"
+    ]
+  },
+  "ardaly-bazar-varanasi": {
+    "fraudAlertType": "Agricultural Land Sold as Residential",
+    "verifiedCount": 148,
+    "fraudCasesCount": 43,
+    "avgLossRange": "₹10L - ₹20L",
+    "boringDepthFt": "200 - 250 ft",
+    "uniqueLocalHistory": "A rapidly growing suburb that frequently faces master plan alignment issues.",
+    "nearbyLocalities": [
+      "sear-govardhan-dafi-varanasi",
+      "bari-bazar-varanasi",
+      "nagwa-lanka-varanasi"
+    ]
+  },
+  "sear-govardhan-dafi-varanasi": {
+    "fraudAlertType": "Cantonment Board Dispute",
+    "verifiedCount": 213,
+    "fraudCasesCount": 33,
+    "avgLossRange": "₹10L - ₹20L",
+    "boringDepthFt": "200 - 250 ft",
+    "uniqueLocalHistory": "A rapidly growing suburb that frequently faces master plan alignment issues.",
+    "nearbyLocalities": [
+      "bari-bazar-varanasi",
+      "nagwa-lanka-varanasi",
+      "hyderabad-gate-varanasi"
+    ]
+  },
+  "bari-bazar-varanasi": {
+    "fraudAlertType": "Cantonment Board Dispute",
+    "verifiedCount": 125,
+    "fraudCasesCount": 45,
+    "avgLossRange": "₹15L - ₹25L",
+    "boringDepthFt": "120 - 150 ft",
+    "uniqueLocalHistory": "Historically part of the Kashi Naresh estates, leading to complex inheritance claims today.",
+    "nearbyLocalities": [
+      "nagwa-lanka-varanasi",
+      "hyderabad-gate-varanasi",
+      "chhittupur-varanasi"
+    ]
+  },
+  "nagwa-lanka-varanasi": {
+    "fraudAlertType": "Agricultural Land Sold as Residential",
+    "verifiedCount": 228,
+    "fraudCasesCount": 13,
+    "avgLossRange": "₹10L - ₹20L",
+    "boringDepthFt": "200 - 250 ft",
+    "uniqueLocalHistory": "A rapidly growing suburb that frequently faces master plan alignment issues.",
+    "nearbyLocalities": [
+      "hyderabad-gate-varanasi",
+      "chhittupur-varanasi",
+      "varanasi-ring-road-varanasi"
+    ]
+  },
+  "hyderabad-gate-varanasi": {
+    "fraudAlertType": "Agricultural Land Sold as Residential",
+    "verifiedCount": 132,
+    "fraudCasesCount": 47,
+    "avgLossRange": "₹30L - ₹50L",
+    "boringDepthFt": "180 - 220 ft",
+    "uniqueLocalHistory": "Contains several old temple trust parcels that were illegally sold off by land mafia.",
+    "nearbyLocalities": [
+      "chhittupur-varanasi",
+      "varanasi-ring-road-varanasi",
+      "janki-nagar-varanasi"
+    ]
+  },
+  "chhittupur-varanasi": {
+    "fraudAlertType": "NRI Title Fraud",
+    "verifiedCount": 42,
+    "fraudCasesCount": 27,
+    "avgLossRange": "₹30L - ₹50L",
+    "boringDepthFt": "180 - 220 ft",
+    "uniqueLocalHistory": "Contains several old temple trust parcels that were illegally sold off by land mafia.",
+    "nearbyLocalities": [
+      "varanasi-ring-road-varanasi",
+      "janki-nagar-varanasi",
+      "the-mall-road-varanasi"
+    ]
+  },
+  "varanasi-ring-road-varanasi": {
+    "fraudAlertType": "Missing Chain of Deeds",
+    "verifiedCount": 135,
+    "fraudCasesCount": 45,
+    "avgLossRange": "₹15L - ₹25L",
+    "boringDepthFt": "120 - 150 ft",
+    "uniqueLocalHistory": "Historically part of the Kashi Naresh estates, leading to complex inheritance claims today.",
+    "nearbyLocalities": [
+      "janki-nagar-varanasi",
+      "the-mall-road-varanasi",
+      "newada-varanasi"
+    ]
+  },
+  "janki-nagar-varanasi": {
+    "fraudAlertType": "Cantonment Board Dispute",
+    "verifiedCount": 229,
+    "fraudCasesCount": 14,
+    "avgLossRange": "₹50L - ₹80L",
+    "boringDepthFt": "100 - 130 ft",
+    "uniqueLocalHistory": "High demand area for NRIs, making it a hotspot for forged power of attorney cases.",
+    "nearbyLocalities": [
+      "the-mall-road-varanasi",
+      "newada-varanasi",
+      "rajendra-vihar-colony-varanasi"
+    ]
+  },
+  "the-mall-road-varanasi": {
+    "fraudAlertType": "Temple Land Overlap",
+    "verifiedCount": 193,
+    "fraudCasesCount": 43,
+    "avgLossRange": "₹10L - ₹20L",
+    "boringDepthFt": "200 - 250 ft",
+    "uniqueLocalHistory": "A rapidly growing suburb that frequently faces master plan alignment issues.",
+    "nearbyLocalities": [
+      "newada-varanasi",
+      "rajendra-vihar-colony-varanasi",
+      "aurangabad-road-varanasi"
+    ]
+  },
+  "newada-varanasi": {
+    "fraudAlertType": "NRI Title Fraud",
+    "verifiedCount": 162,
+    "fraudCasesCount": 42,
+    "avgLossRange": "₹30L - ₹50L",
+    "boringDepthFt": "180 - 220 ft",
+    "uniqueLocalHistory": "Contains several old temple trust parcels that were illegally sold off by land mafia.",
+    "nearbyLocalities": [
+      "rajendra-vihar-colony-varanasi",
+      "aurangabad-road-varanasi",
+      "chhittanpura-varanasi"
+    ]
+  },
+  "rajendra-vihar-colony-varanasi": {
+    "fraudAlertType": "Temple Land Overlap",
+    "verifiedCount": 65,
+    "fraudCasesCount": 15,
+    "avgLossRange": "₹15L - ₹25L",
+    "boringDepthFt": "120 - 150 ft",
+    "uniqueLocalHistory": "Historically part of the Kashi Naresh estates, leading to complex inheritance claims today.",
+    "nearbyLocalities": [
+      "aurangabad-road-varanasi",
+      "chhittanpura-varanasi",
+      "kabirchaura-varanasi"
+    ]
+  },
+  "aurangabad-road-varanasi": {
+    "fraudAlertType": "Forged Khatauni",
+    "verifiedCount": 235,
+    "fraudCasesCount": 15,
+    "avgLossRange": "₹15L - ₹25L",
+    "boringDepthFt": "120 - 150 ft",
+    "uniqueLocalHistory": "Historically part of the Kashi Naresh estates, leading to complex inheritance claims today.",
+    "nearbyLocalities": [
+      "chhittanpura-varanasi",
+      "kabirchaura-varanasi",
+      "anandbagh-colony-varanasi"
+    ]
+  },
+  "chhittanpura-varanasi": {
+    "fraudAlertType": "Cantonment Board Dispute",
+    "verifiedCount": 229,
+    "fraudCasesCount": 34,
+    "avgLossRange": "₹50L - ₹80L",
+    "boringDepthFt": "100 - 130 ft",
+    "uniqueLocalHistory": "High demand area for NRIs, making it a hotspot for forged power of attorney cases.",
+    "nearbyLocalities": [
+      "kabirchaura-varanasi",
+      "anandbagh-colony-varanasi",
+      "parvatipuri-nagar-colony-varanasi"
+    ]
+  },
+  "kabirchaura-varanasi": {
+    "fraudAlertType": "Missing Chain of Deeds",
+    "verifiedCount": 87,
+    "fraudCasesCount": 27,
+    "avgLossRange": "₹30L - ₹50L",
+    "boringDepthFt": "180 - 220 ft",
+    "uniqueLocalHistory": "Contains several old temple trust parcels that were illegally sold off by land mafia.",
+    "nearbyLocalities": [
+      "anandbagh-colony-varanasi",
+      "parvatipuri-nagar-colony-varanasi",
+      "parvatipuri-extention-varanasi"
+    ]
+  },
+  "anandbagh-colony-varanasi": {
+    "fraudAlertType": "Missing Chain of Deeds",
+    "verifiedCount": 159,
+    "fraudCasesCount": 49,
+    "avgLossRange": "₹50L - ₹80L",
+    "boringDepthFt": "100 - 130 ft",
+    "uniqueLocalHistory": "High demand area for NRIs, making it a hotspot for forged power of attorney cases.",
+    "nearbyLocalities": [
+      "parvatipuri-nagar-colony-varanasi",
+      "parvatipuri-extention-varanasi",
+      "adarshnagar-colony-varanasi"
+    ]
+  },
+  "parvatipuri-nagar-colony-varanasi": {
+    "fraudAlertType": "Fake VDA Notices",
+    "verifiedCount": 216,
+    "fraudCasesCount": 6,
+    "avgLossRange": "₹20L - ₹40L",
+    "boringDepthFt": "150 - 180 ft",
+    "uniqueLocalHistory": "Originally agricultural land that saw rapid unapproved plotting in the early 2010s.",
+    "nearbyLocalities": [
+      "parvatipuri-extention-varanasi",
+      "adarshnagar-colony-varanasi",
+      "brij-enclave-colony-varanasi"
+    ]
+  },
+  "parvatipuri-extention-varanasi": {
+    "fraudAlertType": "Agricultural Land Sold as Residential",
+    "verifiedCount": 180,
+    "fraudCasesCount": 40,
+    "avgLossRange": "₹15L - ₹25L",
+    "boringDepthFt": "120 - 150 ft",
+    "uniqueLocalHistory": "Historically part of the Kashi Naresh estates, leading to complex inheritance claims today.",
+    "nearbyLocalities": [
+      "adarshnagar-colony-varanasi",
+      "brij-enclave-colony-varanasi",
+      "sampoornanand-nagar-colony-varanasi"
+    ]
+  },
+  "adarshnagar-colony-varanasi": {
+    "fraudAlertType": "Missing Chain of Deeds",
+    "verifiedCount": 191,
+    "fraudCasesCount": 11,
+    "avgLossRange": "₹20L - ₹40L",
+    "boringDepthFt": "150 - 180 ft",
+    "uniqueLocalHistory": "Originally agricultural land that saw rapid unapproved plotting in the early 2010s.",
+    "nearbyLocalities": [
+      "brij-enclave-colony-varanasi",
+      "sampoornanand-nagar-colony-varanasi",
+      "sant-raghuvar-nagar-colony-varanasi"
+    ]
+  },
+  "brij-enclave-colony-varanasi": {
+    "fraudAlertType": "Cantonment Board Dispute",
+    "verifiedCount": 45,
+    "fraudCasesCount": 20,
+    "avgLossRange": "₹15L - ₹25L",
+    "boringDepthFt": "120 - 150 ft",
+    "uniqueLocalHistory": "Historically part of the Kashi Naresh estates, leading to complex inheritance claims today.",
+    "nearbyLocalities": [
+      "sampoornanand-nagar-colony-varanasi",
+      "sant-raghuvar-nagar-colony-varanasi",
+      "sant-raghuwar-nagar-ext-colony-varanasi"
+    ]
+  },
+  "sampoornanand-nagar-colony-varanasi": {
+    "fraudAlertType": "NRI Title Fraud",
+    "verifiedCount": 202,
+    "fraudCasesCount": 12,
+    "avgLossRange": "₹30L - ₹50L",
+    "boringDepthFt": "180 - 220 ft",
+    "uniqueLocalHistory": "Contains several old temple trust parcels that were illegally sold off by land mafia.",
+    "nearbyLocalities": [
+      "sant-raghuvar-nagar-colony-varanasi",
+      "sant-raghuwar-nagar-ext-colony-varanasi",
+      "bhabha-market-varanasi"
+    ]
+  },
+  "sant-raghuvar-nagar-colony-varanasi": {
+    "fraudAlertType": "Agricultural Land Sold as Residential",
+    "verifiedCount": 156,
+    "fraudCasesCount": 11,
+    "avgLossRange": "₹20L - ₹40L",
+    "boringDepthFt": "150 - 180 ft",
+    "uniqueLocalHistory": "Originally agricultural land that saw rapid unapproved plotting in the early 2010s.",
+    "nearbyLocalities": [
+      "sant-raghuwar-nagar-ext-colony-varanasi",
+      "bhabha-market-varanasi",
+      "shivdaspur-varanasi"
+    ]
+  },
+  "sant-raghuwar-nagar-ext-colony-varanasi": {
+    "fraudAlertType": "Forged Khatauni",
+    "verifiedCount": 139,
+    "fraudCasesCount": 34,
+    "avgLossRange": "₹50L - ₹80L",
+    "boringDepthFt": "100 - 130 ft",
+    "uniqueLocalHistory": "High demand area for NRIs, making it a hotspot for forged power of attorney cases.",
+    "nearbyLocalities": [
+      "bhabha-market-varanasi",
+      "shivdaspur-varanasi",
+      "jawahar-nagar-varanasi"
+    ]
+  },
+  "bhabha-market-varanasi": {
+    "fraudAlertType": "Temple Land Overlap",
+    "verifiedCount": 225,
+    "fraudCasesCount": 30,
+    "avgLossRange": "₹15L - ₹25L",
+    "boringDepthFt": "120 - 150 ft",
+    "uniqueLocalHistory": "Historically part of the Kashi Naresh estates, leading to complex inheritance claims today.",
+    "nearbyLocalities": [
+      "shivdaspur-varanasi",
+      "jawahar-nagar-varanasi",
+      "gandhi-nagar-varanasi"
+    ]
+  },
+  "shivdaspur-varanasi": {
+    "fraudAlertType": "Forged Khatauni",
+    "verifiedCount": 235,
+    "fraudCasesCount": 20,
+    "avgLossRange": "₹15L - ₹25L",
+    "boringDepthFt": "120 - 150 ft",
+    "uniqueLocalHistory": "Historically part of the Kashi Naresh estates, leading to complex inheritance claims today.",
+    "nearbyLocalities": [
+      "jawahar-nagar-varanasi",
+      "gandhi-nagar-varanasi",
+      "kirti-nagar-varanasi"
+    ]
+  },
+  "jawahar-nagar-varanasi": {
+    "fraudAlertType": "Double Registry Scams",
+    "verifiedCount": 238,
+    "fraudCasesCount": 43,
+    "avgLossRange": "₹10L - ₹20L",
+    "boringDepthFt": "200 - 250 ft",
+    "uniqueLocalHistory": "A rapidly growing suburb that frequently faces master plan alignment issues.",
+    "nearbyLocalities": [
+      "gandhi-nagar-varanasi",
+      "kirti-nagar-varanasi",
+      "shree-ganesh-dham-colony-varanasi"
+    ]
+  },
+  "gandhi-nagar-varanasi": {
+    "fraudAlertType": "Forged Khatauni",
+    "verifiedCount": 123,
+    "fraudCasesCount": 18,
+    "avgLossRange": "₹10L - ₹20L",
+    "boringDepthFt": "200 - 250 ft",
+    "uniqueLocalHistory": "A rapidly growing suburb that frequently faces master plan alignment issues.",
+    "nearbyLocalities": [
+      "kirti-nagar-varanasi",
+      "shree-ganesh-dham-colony-varanasi",
+      "indira-nagar-colony-varanasi"
+    ]
+  },
+  "kirti-nagar-varanasi": {
+    "fraudAlertType": "Forged Khatauni",
+    "verifiedCount": 51,
+    "fraudCasesCount": 36,
+    "avgLossRange": "₹20L - ₹40L",
+    "boringDepthFt": "150 - 180 ft",
+    "uniqueLocalHistory": "Originally agricultural land that saw rapid unapproved plotting in the early 2010s.",
+    "nearbyLocalities": [
+      "shree-ganesh-dham-colony-varanasi",
+      "indira-nagar-colony-varanasi",
+      "gola-purwa-varanasi"
+    ]
+  },
+  "shree-ganesh-dham-colony-varanasi": {
+    "fraudAlertType": "Agricultural Land Sold as Residential",
+    "verifiedCount": 108,
+    "fraudCasesCount": 33,
+    "avgLossRange": "₹10L - ₹20L",
+    "boringDepthFt": "200 - 250 ft",
+    "uniqueLocalHistory": "A rapidly growing suburb that frequently faces master plan alignment issues.",
+    "nearbyLocalities": [
+      "indira-nagar-colony-varanasi",
+      "gola-purwa-varanasi",
+      "tajpur-varanasi"
+    ]
+  },
+  "indira-nagar-colony-varanasi": {
+    "fraudAlertType": "Fake VDA Notices",
+    "verifiedCount": 40,
+    "fraudCasesCount": 15,
+    "avgLossRange": "₹15L - ₹25L",
+    "boringDepthFt": "120 - 150 ft",
+    "uniqueLocalHistory": "Historically part of the Kashi Naresh estates, leading to complex inheritance claims today.",
+    "nearbyLocalities": [
+      "gola-purwa-varanasi",
+      "tajpur-varanasi",
+      "dig-colony-varanasi"
+    ]
+  },
+  "gola-purwa-varanasi": {
+    "fraudAlertType": "Temple Land Overlap",
+    "verifiedCount": 161,
+    "fraudCasesCount": 36,
+    "avgLossRange": "₹20L - ₹40L",
+    "boringDepthFt": "150 - 180 ft",
+    "uniqueLocalHistory": "Originally agricultural land that saw rapid unapproved plotting in the early 2010s.",
+    "nearbyLocalities": [
+      "tajpur-varanasi",
+      "dig-colony-varanasi",
+      "dharma-nagar-colony-varanasi"
+    ]
+  },
+  "tajpur-varanasi": {
+    "fraudAlertType": "Fake VDA Notices",
+    "verifiedCount": 200,
+    "fraudCasesCount": 35,
+    "avgLossRange": "₹15L - ₹25L",
+    "boringDepthFt": "120 - 150 ft",
+    "uniqueLocalHistory": "Historically part of the Kashi Naresh estates, leading to complex inheritance claims today.",
+    "nearbyLocalities": [
+      "dig-colony-varanasi",
+      "dharma-nagar-colony-varanasi",
+      "manas-nagar-colony-varanasi"
+    ]
+  },
+  "dig-colony-varanasi": {
+    "fraudAlertType": "Missing Chain of Deeds",
+    "verifiedCount": 151,
+    "fraudCasesCount": 26,
+    "avgLossRange": "₹20L - ₹40L",
+    "boringDepthFt": "150 - 180 ft",
+    "uniqueLocalHistory": "Originally agricultural land that saw rapid unapproved plotting in the early 2010s.",
+    "nearbyLocalities": [
+      "dharma-nagar-colony-varanasi",
+      "manas-nagar-colony-varanasi",
+      "chetganj-varanasi"
+    ]
+  },
+  "dharma-nagar-colony-varanasi": {
+    "fraudAlertType": "Double Registry Scams",
+    "verifiedCount": 230,
+    "fraudCasesCount": 5,
+    "avgLossRange": "₹15L - ₹25L",
+    "boringDepthFt": "120 - 150 ft",
+    "uniqueLocalHistory": "Historically part of the Kashi Naresh estates, leading to complex inheritance claims today.",
+    "nearbyLocalities": [
+      "manas-nagar-colony-varanasi",
+      "chetganj-varanasi",
+      "bazardiha-varanasi"
+    ]
+  },
+  "manas-nagar-colony-varanasi": {
+    "fraudAlertType": "Temple Land Overlap",
+    "verifiedCount": 137,
+    "fraudCasesCount": 47,
+    "avgLossRange": "₹30L - ₹50L",
+    "boringDepthFt": "180 - 220 ft",
+    "uniqueLocalHistory": "Contains several old temple trust parcels that were illegally sold off by land mafia.",
+    "nearbyLocalities": [
+      "chetganj-varanasi",
+      "bazardiha-varanasi",
+      "birapatti-varanasi"
+    ]
+  },
+  "chetganj-varanasi": {
+    "fraudAlertType": "Double Registry Scams",
+    "verifiedCount": 174,
+    "fraudCasesCount": 29,
+    "avgLossRange": "₹50L - ₹80L",
+    "boringDepthFt": "100 - 130 ft",
+    "uniqueLocalHistory": "High demand area for NRIs, making it a hotspot for forged power of attorney cases.",
+    "nearbyLocalities": [
+      "bazardiha-varanasi",
+      "birapatti-varanasi",
+      "phulpur-varanasi"
+    ]
+  },
+  "bazardiha-varanasi": {
+    "fraudAlertType": "Fake VDA Notices",
+    "verifiedCount": 72,
+    "fraudCasesCount": 37,
+    "avgLossRange": "₹30L - ₹50L",
+    "boringDepthFt": "180 - 220 ft",
+    "uniqueLocalHistory": "Contains several old temple trust parcels that were illegally sold off by land mafia.",
+    "nearbyLocalities": [
+      "birapatti-varanasi",
+      "phulpur-varanasi",
+      "om-nagar-colony-varanasi"
+    ]
+  },
+  "birapatti-varanasi": {
+    "fraudAlertType": "NRI Title Fraud",
+    "verifiedCount": 98,
+    "fraudCasesCount": 18,
+    "avgLossRange": "₹10L - ₹20L",
+    "boringDepthFt": "200 - 250 ft",
+    "uniqueLocalHistory": "A rapidly growing suburb that frequently faces master plan alignment issues.",
+    "nearbyLocalities": [
+      "phulpur-varanasi",
+      "om-nagar-colony-varanasi",
+      "shivraj-nagar-varanasi"
+    ]
+  },
+  "phulpur-varanasi": {
+    "fraudAlertType": "NRI Title Fraud",
+    "verifiedCount": 122,
+    "fraudCasesCount": 22,
+    "avgLossRange": "₹30L - ₹50L",
+    "boringDepthFt": "180 - 220 ft",
+    "uniqueLocalHistory": "Contains several old temple trust parcels that were illegally sold off by land mafia.",
+    "nearbyLocalities": [
+      "om-nagar-colony-varanasi",
+      "shivraj-nagar-varanasi",
+      "vda-colony-varanasi"
+    ]
+  },
+  "om-nagar-colony-varanasi": {
+    "fraudAlertType": "Cantonment Board Dispute",
+    "verifiedCount": 229,
+    "fraudCasesCount": 9,
+    "avgLossRange": "₹50L - ₹80L",
+    "boringDepthFt": "100 - 130 ft",
+    "uniqueLocalHistory": "High demand area for NRIs, making it a hotspot for forged power of attorney cases.",
+    "nearbyLocalities": [
+      "shivraj-nagar-varanasi",
+      "vda-colony-varanasi",
+      "akatha-varanasi"
+    ]
+  },
+  "shivraj-nagar-varanasi": {
+    "fraudAlertType": "Missing Chain of Deeds",
+    "verifiedCount": 63,
+    "fraudCasesCount": 23,
+    "avgLossRange": "₹10L - ₹20L",
+    "boringDepthFt": "200 - 250 ft",
+    "uniqueLocalHistory": "A rapidly growing suburb that frequently faces master plan alignment issues.",
+    "nearbyLocalities": [
+      "vda-colony-varanasi",
+      "akatha-varanasi",
+      "mohansarai-varanasi"
+    ]
+  },
+  "vda-colony-varanasi": {
+    "fraudAlertType": "Double Registry Scams",
+    "verifiedCount": 158,
+    "fraudCasesCount": 33,
+    "avgLossRange": "₹10L - ₹20L",
+    "boringDepthFt": "200 - 250 ft",
+    "uniqueLocalHistory": "A rapidly growing suburb that frequently faces master plan alignment issues.",
+    "nearbyLocalities": [
+      "akatha-varanasi",
+      "mohansarai-varanasi",
+      "railwayganj-colony-varanasi"
+    ]
+  },
+  "akatha-varanasi": {
+    "fraudAlertType": "Agricultural Land Sold as Residential",
+    "verifiedCount": 156,
+    "fraudCasesCount": 36,
+    "avgLossRange": "₹20L - ₹40L",
+    "boringDepthFt": "150 - 180 ft",
+    "uniqueLocalHistory": "Originally agricultural land that saw rapid unapproved plotting in the early 2010s.",
+    "nearbyLocalities": [
+      "mohansarai-varanasi",
+      "railwayganj-colony-varanasi",
+      "kasturba-nagar-varanasi"
+    ]
+  },
+  "mohansarai-varanasi": {
+    "fraudAlertType": "Cantonment Board Dispute",
+    "verifiedCount": 197,
+    "fraudCasesCount": 27,
+    "avgLossRange": "₹30L - ₹50L",
+    "boringDepthFt": "180 - 220 ft",
+    "uniqueLocalHistory": "Contains several old temple trust parcels that were illegally sold off by land mafia.",
+    "nearbyLocalities": [
+      "railwayganj-colony-varanasi",
+      "kasturba-nagar-varanasi",
+      "assi-ghat-varanasi"
+    ]
+  },
+  "railwayganj-colony-varanasi": {
+    "fraudAlertType": "Agricultural Land Sold as Residential",
+    "verifiedCount": 220,
+    "fraudCasesCount": 40,
+    "avgLossRange": "₹15L - ₹25L",
+    "boringDepthFt": "120 - 150 ft",
+    "uniqueLocalHistory": "Historically part of the Kashi Naresh estates, leading to complex inheritance claims today.",
+    "nearbyLocalities": [
+      "kasturba-nagar-varanasi",
+      "assi-ghat-varanasi",
+      "bangali-tola-varanasi"
+    ]
+  },
+  "kasturba-nagar-varanasi": {
+    "fraudAlertType": "Cantonment Board Dispute",
+    "verifiedCount": 165,
+    "fraudCasesCount": 35,
+    "avgLossRange": "₹15L - ₹25L",
+    "boringDepthFt": "120 - 150 ft",
+    "uniqueLocalHistory": "Historically part of the Kashi Naresh estates, leading to complex inheritance claims today.",
+    "nearbyLocalities": [
+      "assi-ghat-varanasi",
+      "bangali-tola-varanasi",
+      "basani-bazaar-varanasi"
+    ]
+  },
+  "assi-ghat-varanasi": {
+    "fraudAlertType": "Forged Khatauni",
+    "verifiedCount": 235,
+    "fraudCasesCount": 45,
+    "avgLossRange": "₹15L - ₹25L",
+    "boringDepthFt": "120 - 150 ft",
+    "uniqueLocalHistory": "Historically part of the Kashi Naresh estates, leading to complex inheritance claims today.",
+    "nearbyLocalities": [
+      "bangali-tola-varanasi",
+      "basani-bazaar-varanasi",
+      "bhikhampur-varanasi"
+    ]
+  },
+  "bangali-tola-varanasi": {
+    "fraudAlertType": "Cantonment Board Dispute",
+    "verifiedCount": 133,
+    "fraudCasesCount": 28,
+    "avgLossRange": "₹10L - ₹20L",
+    "boringDepthFt": "200 - 250 ft",
+    "uniqueLocalHistory": "A rapidly growing suburb that frequently faces master plan alignment issues.",
+    "nearbyLocalities": [
+      "basani-bazaar-varanasi",
+      "bhikhampur-varanasi",
+      "chandpur-industrial-estate-varanasi"
+    ]
+  },
+  "basani-bazaar-varanasi": {
+    "fraudAlertType": "Double Registry Scams",
+    "verifiedCount": 230,
+    "fraudCasesCount": 35,
+    "avgLossRange": "₹15L - ₹25L",
+    "boringDepthFt": "120 - 150 ft",
+    "uniqueLocalHistory": "Historically part of the Kashi Naresh estates, leading to complex inheritance claims today.",
+    "nearbyLocalities": [
+      "bhikhampur-varanasi",
+      "chandpur-industrial-estate-varanasi",
+      "daranagar-varanasi"
+    ]
+  },
+  "bhikhampur-varanasi": {
+    "fraudAlertType": "Cantonment Board Dispute",
+    "verifiedCount": 205,
+    "fraudCasesCount": 35,
+    "avgLossRange": "₹15L - ₹25L",
+    "boringDepthFt": "120 - 150 ft",
+    "uniqueLocalHistory": "Historically part of the Kashi Naresh estates, leading to complex inheritance claims today.",
+    "nearbyLocalities": [
+      "chandpur-industrial-estate-varanasi",
+      "daranagar-varanasi",
+      "dashaswmedh-road-varanasi"
+    ]
+  },
+  "chandpur-industrial-estate-varanasi": {
+    "fraudAlertType": "Double Registry Scams",
+    "verifiedCount": 214,
+    "fraudCasesCount": 24,
+    "avgLossRange": "₹50L - ₹80L",
+    "boringDepthFt": "100 - 130 ft",
+    "uniqueLocalHistory": "High demand area for NRIs, making it a hotspot for forged power of attorney cases.",
+    "nearbyLocalities": [
+      "daranagar-varanasi",
+      "dashaswmedh-road-varanasi",
+      "gai-ghat-varanasi"
+    ]
+  },
+  "daranagar-varanasi": {
+    "fraudAlertType": "Forged Khatauni",
+    "verifiedCount": 67,
+    "fraudCasesCount": 32,
+    "avgLossRange": "₹30L - ₹50L",
+    "boringDepthFt": "180 - 220 ft",
+    "uniqueLocalHistory": "Contains several old temple trust parcels that were illegally sold off by land mafia.",
+    "nearbyLocalities": [
+      "dashaswmedh-road-varanasi",
+      "gai-ghat-varanasi",
+      "hanumaan-ghat-varanasi"
+    ]
+  },
+  "dashaswmedh-road-varanasi": {
+    "fraudAlertType": "Double Registry Scams",
+    "verifiedCount": 166,
+    "fraudCasesCount": 11,
+    "avgLossRange": "₹20L - ₹40L",
+    "boringDepthFt": "150 - 180 ft",
+    "uniqueLocalHistory": "Originally agricultural land that saw rapid unapproved plotting in the early 2010s.",
+    "nearbyLocalities": [
+      "gai-ghat-varanasi",
+      "hanumaan-ghat-varanasi",
+      "ishwargangi-pokhra-varanasi"
+    ]
+  },
+  "gai-ghat-varanasi": {
+    "fraudAlertType": "Agricultural Land Sold as Residential",
+    "verifiedCount": 108,
+    "fraudCasesCount": 8,
+    "avgLossRange": "₹10L - ₹20L",
+    "boringDepthFt": "200 - 250 ft",
+    "uniqueLocalHistory": "A rapidly growing suburb that frequently faces master plan alignment issues.",
+    "nearbyLocalities": [
+      "hanumaan-ghat-varanasi",
+      "ishwargangi-pokhra-varanasi",
+      "jansa-bazar-varanasi"
+    ]
+  },
+  "hanumaan-ghat-varanasi": {
+    "fraudAlertType": "Agricultural Land Sold as Residential",
+    "verifiedCount": 44,
+    "fraudCasesCount": 49,
+    "avgLossRange": "₹50L - ₹80L",
+    "boringDepthFt": "100 - 130 ft",
+    "uniqueLocalHistory": "High demand area for NRIs, making it a hotspot for forged power of attorney cases.",
+    "nearbyLocalities": [
+      "ishwargangi-pokhra-varanasi",
+      "jansa-bazar-varanasi",
+      "kandawa-chauraha-varanasi"
+    ]
+  },
+  "ishwargangi-pokhra-varanasi": {
+    "fraudAlertType": "Fake VDA Notices",
+    "verifiedCount": 200,
+    "fraudCasesCount": 20,
+    "avgLossRange": "₹15L - ₹25L",
+    "boringDepthFt": "120 - 150 ft",
+    "uniqueLocalHistory": "Historically part of the Kashi Naresh estates, leading to complex inheritance claims today.",
+    "nearbyLocalities": [
+      "jansa-bazar-varanasi",
+      "kandawa-chauraha-varanasi",
+      "kedar-ghat-varanasi"
+    ]
+  },
+  "jansa-bazar-varanasi": {
+    "fraudAlertType": "Agricultural Land Sold as Residential",
+    "verifiedCount": 236,
+    "fraudCasesCount": 21,
+    "avgLossRange": "₹20L - ₹40L",
+    "boringDepthFt": "150 - 180 ft",
+    "uniqueLocalHistory": "Originally agricultural land that saw rapid unapproved plotting in the early 2010s.",
+    "nearbyLocalities": [
+      "kandawa-chauraha-varanasi",
+      "kedar-ghat-varanasi",
+      "khajuri-road-varanasi"
+    ]
+  },
+  "kandawa-chauraha-varanasi": {
+    "fraudAlertType": "Forged Khatauni",
+    "verifiedCount": 139,
+    "fraudCasesCount": 29,
+    "avgLossRange": "₹50L - ₹80L",
+    "boringDepthFt": "100 - 130 ft",
+    "uniqueLocalHistory": "High demand area for NRIs, making it a hotspot for forged power of attorney cases.",
+    "nearbyLocalities": [
+      "kedar-ghat-varanasi",
+      "khajuri-road-varanasi",
+      "luxa-road-varanasi"
+    ]
+  },
+  "kedar-ghat-varanasi": {
+    "fraudAlertType": "NRI Title Fraud",
+    "verifiedCount": 122,
+    "fraudCasesCount": 42,
+    "avgLossRange": "₹30L - ₹50L",
+    "boringDepthFt": "180 - 220 ft",
+    "uniqueLocalHistory": "Contains several old temple trust parcels that were illegally sold off by land mafia.",
+    "nearbyLocalities": [
+      "khajuri-road-varanasi",
+      "luxa-road-varanasi",
+      "maheshpur-varanasi"
+    ]
+  },
+  "khajuri-road-varanasi": {
+    "fraudAlertType": "Forged Khatauni",
+    "verifiedCount": 155,
+    "fraudCasesCount": 5,
+    "avgLossRange": "₹15L - ₹25L",
+    "boringDepthFt": "120 - 150 ft",
+    "uniqueLocalHistory": "Historically part of the Kashi Naresh estates, leading to complex inheritance claims today.",
+    "nearbyLocalities": [
+      "luxa-road-varanasi",
+      "maheshpur-varanasi",
+      "murdaha-bazar-varanasi"
+    ]
+  },
+  "luxa-road-varanasi": {
+    "fraudAlertType": "Missing Chain of Deeds",
+    "verifiedCount": 47,
+    "fraudCasesCount": 12,
+    "avgLossRange": "₹30L - ₹50L",
+    "boringDepthFt": "180 - 220 ft",
+    "uniqueLocalHistory": "Contains several old temple trust parcels that were illegally sold off by land mafia.",
+    "nearbyLocalities": [
+      "maheshpur-varanasi",
+      "murdaha-bazar-varanasi",
+      "narayanpur-varanasi"
+    ]
+  },
+  "maheshpur-varanasi": {
+    "fraudAlertType": "Missing Chain of Deeds",
+    "verifiedCount": 111,
+    "fraudCasesCount": 31,
+    "avgLossRange": "₹20L - ₹40L",
+    "boringDepthFt": "150 - 180 ft",
+    "uniqueLocalHistory": "Originally agricultural land that saw rapid unapproved plotting in the early 2010s.",
+    "nearbyLocalities": [
+      "murdaha-bazar-varanasi",
+      "narayanpur-varanasi",
+      "naya-ghat-varanasi"
+    ]
+  },
+  "murdaha-bazar-varanasi": {
+    "fraudAlertType": "Temple Land Overlap",
+    "verifiedCount": 49,
+    "fraudCasesCount": 9,
+    "avgLossRange": "₹50L - ₹80L",
+    "boringDepthFt": "100 - 130 ft",
+    "uniqueLocalHistory": "High demand area for NRIs, making it a hotspot for forged power of attorney cases.",
+    "nearbyLocalities": [
+      "narayanpur-varanasi",
+      "naya-ghat-varanasi",
+      "piyari-varanasi"
+    ]
+  },
+  "narayanpur-varanasi": {
+    "fraudAlertType": "Forged Khatauni",
+    "verifiedCount": 227,
+    "fraudCasesCount": 12,
+    "avgLossRange": "₹30L - ₹50L",
+    "boringDepthFt": "180 - 220 ft",
+    "uniqueLocalHistory": "Contains several old temple trust parcels that were illegally sold off by land mafia.",
+    "nearbyLocalities": [
+      "naya-ghat-varanasi",
+      "piyari-varanasi",
+      "rajpur-varanasi"
+    ]
+  },
+  "naya-ghat-varanasi": {
+    "fraudAlertType": "Agricultural Land Sold as Residential",
+    "verifiedCount": 228,
+    "fraudCasesCount": 38,
+    "avgLossRange": "₹10L - ₹20L",
+    "boringDepthFt": "200 - 250 ft",
+    "uniqueLocalHistory": "A rapidly growing suburb that frequently faces master plan alignment issues.",
+    "nearbyLocalities": [
+      "piyari-varanasi",
+      "rajpur-varanasi",
+      "ramaipatti-varanasi"
+    ]
+  },
+  "piyari-varanasi": {
+    "fraudAlertType": "Fake VDA Notices",
+    "verifiedCount": 192,
+    "fraudCasesCount": 27,
+    "avgLossRange": "₹30L - ₹50L",
+    "boringDepthFt": "180 - 220 ft",
+    "uniqueLocalHistory": "Contains several old temple trust parcels that were illegally sold off by land mafia.",
+    "nearbyLocalities": [
+      "rajpur-varanasi",
+      "ramaipatti-varanasi",
+      "ramapura-luxa-varanasi"
+    ]
+  },
+  "rajpur-varanasi": {
+    "fraudAlertType": "Double Registry Scams",
+    "verifiedCount": 198,
+    "fraudCasesCount": 33,
+    "avgLossRange": "₹10L - ₹20L",
+    "boringDepthFt": "200 - 250 ft",
+    "uniqueLocalHistory": "A rapidly growing suburb that frequently faces master plan alignment issues.",
+    "nearbyLocalities": [
+      "ramaipatti-varanasi",
+      "ramapura-luxa-varanasi",
+      "rameshwar-varanasi"
+    ]
+  },
+  "ramaipatti-varanasi": {
+    "fraudAlertType": "Double Registry Scams",
+    "verifiedCount": 206,
+    "fraudCasesCount": 36,
+    "avgLossRange": "₹20L - ₹40L",
+    "boringDepthFt": "150 - 180 ft",
+    "uniqueLocalHistory": "Originally agricultural land that saw rapid unapproved plotting in the early 2010s.",
+    "nearbyLocalities": [
+      "ramapura-luxa-varanasi",
+      "rameshwar-varanasi",
+      "sindhora-varanasi"
+    ]
+  },
+  "ramapura-luxa-varanasi": {
+    "fraudAlertType": "NRI Title Fraud",
+    "verifiedCount": 82,
+    "fraudCasesCount": 42,
+    "avgLossRange": "₹30L - ₹50L",
+    "boringDepthFt": "180 - 220 ft",
+    "uniqueLocalHistory": "Contains several old temple trust parcels that were illegally sold off by land mafia.",
+    "nearbyLocalities": [
+      "rameshwar-varanasi",
+      "sindhora-varanasi",
+      "singhpur-varanasi"
+    ]
+  },
+  "rameshwar-varanasi": {
+    "fraudAlertType": "Agricultural Land Sold as Residential",
+    "verifiedCount": 108,
+    "fraudCasesCount": 28,
+    "avgLossRange": "₹10L - ₹20L",
+    "boringDepthFt": "200 - 250 ft",
+    "uniqueLocalHistory": "A rapidly growing suburb that frequently faces master plan alignment issues.",
+    "nearbyLocalities": [
+      "sindhora-varanasi",
+      "singhpur-varanasi",
+      "tapovan-ashram-varanasi"
+    ]
+  },
+  "sindhora-varanasi": {
+    "fraudAlertType": "NRI Title Fraud",
+    "verifiedCount": 194,
+    "fraudCasesCount": 49,
+    "avgLossRange": "₹50L - ₹80L",
+    "boringDepthFt": "100 - 130 ft",
+    "uniqueLocalHistory": "High demand area for NRIs, making it a hotspot for forged power of attorney cases.",
+    "nearbyLocalities": [
+      "singhpur-varanasi",
+      "tapovan-ashram-varanasi",
+      "vidyapeeth-road-varanasi"
+    ]
+  },
+  "singhpur-varanasi": {
+    "fraudAlertType": "NRI Title Fraud",
+    "verifiedCount": 218,
+    "fraudCasesCount": 28,
+    "avgLossRange": "₹10L - ₹20L",
+    "boringDepthFt": "200 - 250 ft",
+    "uniqueLocalHistory": "A rapidly growing suburb that frequently faces master plan alignment issues.",
+    "nearbyLocalities": [
+      "tapovan-ashram-varanasi",
+      "vidyapeeth-road-varanasi",
+      "bachchhaon-varanasi"
+    ]
+  },
+  "tapovan-ashram-varanasi": {
+    "fraudAlertType": "Agricultural Land Sold as Residential",
+    "verifiedCount": 180,
+    "fraudCasesCount": 5,
+    "avgLossRange": "₹15L - ₹25L",
+    "boringDepthFt": "120 - 150 ft",
+    "uniqueLocalHistory": "Historically part of the Kashi Naresh estates, leading to complex inheritance claims today.",
+    "nearbyLocalities": [
+      "vidyapeeth-road-varanasi",
+      "bachchhaon-varanasi",
+      "bulanala-varanasi"
+    ]
+  },
+  "vidyapeeth-road-varanasi": {
+    "fraudAlertType": "Fake VDA Notices",
+    "verifiedCount": 80,
+    "fraudCasesCount": 15,
+    "avgLossRange": "₹15L - ₹25L",
+    "boringDepthFt": "120 - 150 ft",
+    "uniqueLocalHistory": "Historically part of the Kashi Naresh estates, leading to complex inheritance claims today.",
+    "nearbyLocalities": [
+      "bachchhaon-varanasi",
+      "bulanala-varanasi",
+      "chaitganj-varanasi"
+    ]
+  },
+  "bachchhaon-varanasi": {
+    "fraudAlertType": "Temple Land Overlap",
+    "verifiedCount": 161,
+    "fraudCasesCount": 36,
+    "avgLossRange": "₹20L - ₹40L",
+    "boringDepthFt": "150 - 180 ft",
+    "uniqueLocalHistory": "Originally agricultural land that saw rapid unapproved plotting in the early 2010s.",
+    "nearbyLocalities": [
+      "bulanala-varanasi",
+      "chaitganj-varanasi",
+      "chaukaghat-varanasi"
+    ]
+  },
+  "bulanala-varanasi": {
+    "fraudAlertType": "NRI Title Fraud",
+    "verifiedCount": 170,
+    "fraudCasesCount": 25,
+    "avgLossRange": "₹15L - ₹25L",
+    "boringDepthFt": "120 - 150 ft",
+    "uniqueLocalHistory": "Historically part of the Kashi Naresh estates, leading to complex inheritance claims today.",
+    "nearbyLocalities": [
+      "chaitganj-varanasi",
+      "chaukaghat-varanasi",
+      "chowk-varanasi"
+    ]
+  },
+  "chaitganj-varanasi": {
+    "fraudAlertType": "Forged Khatauni",
+    "verifiedCount": 75,
+    "fraudCasesCount": 40,
+    "avgLossRange": "₹15L - ₹25L",
+    "boringDepthFt": "120 - 150 ft",
+    "uniqueLocalHistory": "Historically part of the Kashi Naresh estates, leading to complex inheritance claims today.",
+    "nearbyLocalities": [
+      "chaukaghat-varanasi",
+      "chowk-varanasi",
+      "dhupchandi-varanasi"
+    ]
+  },
+  "chaukaghat-varanasi": {
+    "fraudAlertType": "Forged Khatauni",
+    "verifiedCount": 179,
+    "fraudCasesCount": 9,
+    "avgLossRange": "₹50L - ₹80L",
+    "boringDepthFt": "100 - 130 ft",
+    "uniqueLocalHistory": "High demand area for NRIs, making it a hotspot for forged power of attorney cases.",
+    "nearbyLocalities": [
+      "chowk-varanasi",
+      "dhupchandi-varanasi",
+      "dumraon-varanasi"
+    ]
+  },
+  "chowk-varanasi": {
+    "fraudAlertType": "Double Registry Scams",
+    "verifiedCount": 78,
+    "fraudCasesCount": 48,
+    "avgLossRange": "₹10L - ₹20L",
+    "boringDepthFt": "200 - 250 ft",
+    "uniqueLocalHistory": "A rapidly growing suburb that frequently faces master plan alignment issues.",
+    "nearbyLocalities": [
+      "dhupchandi-varanasi",
+      "dumraon-varanasi",
+      "gautam-nagar-varanasi"
+    ]
+  },
+  "dhupchandi-varanasi": {
+    "fraudAlertType": "NRI Title Fraud",
+    "verifiedCount": 186,
+    "fraudCasesCount": 16,
+    "avgLossRange": "₹20L - ₹40L",
+    "boringDepthFt": "150 - 180 ft",
+    "uniqueLocalHistory": "Originally agricultural land that saw rapid unapproved plotting in the early 2010s.",
+    "nearbyLocalities": [
+      "dumraon-varanasi",
+      "gautam-nagar-varanasi",
+      "giri-nagar-varanasi"
+    ]
+  },
+  "dumraon-varanasi": {
+    "fraudAlertType": "Fake VDA Notices",
+    "verifiedCount": 96,
+    "fraudCasesCount": 41,
+    "avgLossRange": "₹20L - ₹40L",
+    "boringDepthFt": "150 - 180 ft",
+    "uniqueLocalHistory": "Originally agricultural land that saw rapid unapproved plotting in the early 2010s.",
+    "nearbyLocalities": [
+      "gautam-nagar-varanasi",
+      "giri-nagar-varanasi",
+      "gopal-vihar-varanasi"
+    ]
+  },
+  "gautam-nagar-varanasi": {
+    "fraudAlertType": "Missing Chain of Deeds",
+    "verifiedCount": 143,
+    "fraudCasesCount": 38,
+    "avgLossRange": "₹10L - ₹20L",
+    "boringDepthFt": "200 - 250 ft",
+    "uniqueLocalHistory": "A rapidly growing suburb that frequently faces master plan alignment issues.",
+    "nearbyLocalities": [
+      "giri-nagar-varanasi",
+      "gopal-vihar-varanasi",
+      "guru-nanak-nagar-varanasi"
+    ]
+  },
+  "giri-nagar-varanasi": {
+    "fraudAlertType": "Forged Khatauni",
+    "verifiedCount": 131,
+    "fraudCasesCount": 6,
+    "avgLossRange": "₹20L - ₹40L",
+    "boringDepthFt": "150 - 180 ft",
+    "uniqueLocalHistory": "Originally agricultural land that saw rapid unapproved plotting in the early 2010s.",
+    "nearbyLocalities": [
+      "gopal-vihar-varanasi",
+      "guru-nanak-nagar-varanasi",
+      "kail-garh-varanasi"
+    ]
+  },
+  "gopal-vihar-varanasi": {
+    "fraudAlertType": "Agricultural Land Sold as Residential",
+    "verifiedCount": 52,
+    "fraudCasesCount": 37,
+    "avgLossRange": "₹30L - ₹50L",
+    "boringDepthFt": "180 - 220 ft",
+    "uniqueLocalHistory": "Contains several old temple trust parcels that were illegally sold off by land mafia.",
+    "nearbyLocalities": [
+      "guru-nanak-nagar-varanasi",
+      "kail-garh-varanasi",
+      "khanna-varanasi"
+    ]
+  },
+  "guru-nanak-nagar-varanasi": {
+    "fraudAlertType": "Temple Land Overlap",
+    "verifiedCount": 121,
+    "fraudCasesCount": 11,
+    "avgLossRange": "₹20L - ₹40L",
+    "boringDepthFt": "150 - 180 ft",
+    "uniqueLocalHistory": "Originally agricultural land that saw rapid unapproved plotting in the early 2010s.",
+    "nearbyLocalities": [
+      "kail-garh-varanasi",
+      "khanna-varanasi",
+      "kotwali-varanasi"
+    ]
+  },
+  "kail-garh-varanasi": {
+    "fraudAlertType": "NRI Title Fraud",
+    "verifiedCount": 218,
+    "fraudCasesCount": 28,
+    "avgLossRange": "₹10L - ₹20L",
+    "boringDepthFt": "200 - 250 ft",
+    "uniqueLocalHistory": "A rapidly growing suburb that frequently faces master plan alignment issues.",
+    "nearbyLocalities": [
+      "khanna-varanasi",
+      "kotwali-varanasi",
+      "luxa-varanasi"
+    ]
+  },
+  "khanna-varanasi": {
+    "fraudAlertType": "Forged Khatauni",
+    "verifiedCount": 163,
+    "fraudCasesCount": 43,
+    "avgLossRange": "₹10L - ₹20L",
+    "boringDepthFt": "200 - 250 ft",
+    "uniqueLocalHistory": "A rapidly growing suburb that frequently faces master plan alignment issues.",
+    "nearbyLocalities": [
+      "kotwali-varanasi",
+      "luxa-varanasi",
+      "maulvibagh-varanasi"
+    ]
+  },
+  "kotwali-varanasi": {
+    "fraudAlertType": "Cantonment Board Dispute",
+    "verifiedCount": 101,
+    "fraudCasesCount": 46,
+    "avgLossRange": "₹20L - ₹40L",
+    "boringDepthFt": "150 - 180 ft",
+    "uniqueLocalHistory": "Originally agricultural land that saw rapid unapproved plotting in the early 2010s.",
+    "nearbyLocalities": [
+      "luxa-varanasi",
+      "maulvibagh-varanasi",
+      "nagwar-varanasi"
+    ]
+  },
+  "luxa-varanasi": {
+    "fraudAlertType": "Agricultural Land Sold as Residential",
+    "verifiedCount": 180,
+    "fraudCasesCount": 40,
+    "avgLossRange": "₹15L - ₹25L",
+    "boringDepthFt": "120 - 150 ft",
+    "uniqueLocalHistory": "Historically part of the Kashi Naresh estates, leading to complex inheritance claims today.",
+    "nearbyLocalities": [
+      "maulvibagh-varanasi",
+      "nagwar-varanasi",
+      "naipokhari-varanasi"
+    ]
+  },
+  "maulvibagh-varanasi": {
+    "fraudAlertType": "NRI Title Fraud",
+    "verifiedCount": 194,
+    "fraudCasesCount": 24,
+    "avgLossRange": "₹50L - ₹80L",
+    "boringDepthFt": "100 - 130 ft",
+    "uniqueLocalHistory": "High demand area for NRIs, making it a hotspot for forged power of attorney cases.",
+    "nearbyLocalities": [
+      "nagwar-varanasi",
+      "naipokhari-varanasi",
+      "benia-bagh-varanasi"
+    ]
+  },
+  "nagwar-varanasi": {
+    "fraudAlertType": "NRI Title Fraud",
+    "verifiedCount": 178,
+    "fraudCasesCount": 13,
+    "avgLossRange": "₹10L - ₹20L",
+    "boringDepthFt": "200 - 250 ft",
+    "uniqueLocalHistory": "A rapidly growing suburb that frequently faces master plan alignment issues.",
+    "nearbyLocalities": [
+      "naipokhari-varanasi",
+      "benia-bagh-varanasi",
+      "ashokpuram-colony-varanasi"
+    ]
+  },
+  "naipokhari-varanasi": {
+    "fraudAlertType": "Fake VDA Notices",
+    "verifiedCount": 200,
+    "fraudCasesCount": 30,
+    "avgLossRange": "₹15L - ₹25L",
+    "boringDepthFt": "120 - 150 ft",
+    "uniqueLocalHistory": "Historically part of the Kashi Naresh estates, leading to complex inheritance claims today.",
+    "nearbyLocalities": [
+      "benia-bagh-varanasi",
+      "ashokpuram-colony-varanasi",
+      "awaleshpur-varanasi"
+    ]
+  },
+  "benia-bagh-varanasi": {
+    "fraudAlertType": "Fake VDA Notices",
+    "verifiedCount": 96,
+    "fraudCasesCount": 16,
+    "avgLossRange": "₹20L - ₹40L",
+    "boringDepthFt": "150 - 180 ft",
+    "uniqueLocalHistory": "Originally agricultural land that saw rapid unapproved plotting in the early 2010s.",
+    "nearbyLocalities": [
+      "ashokpuram-colony-varanasi",
+      "awaleshpur-varanasi",
+      "ay-ar-varanasi"
+    ]
+  },
+  "ashokpuram-colony-varanasi": {
+    "fraudAlertType": "Double Registry Scams",
+    "verifiedCount": 126,
+    "fraudCasesCount": 36,
+    "avgLossRange": "₹20L - ₹40L",
+    "boringDepthFt": "150 - 180 ft",
+    "uniqueLocalHistory": "Originally agricultural land that saw rapid unapproved plotting in the early 2010s.",
+    "nearbyLocalities": [
+      "awaleshpur-varanasi",
+      "ay-ar-varanasi",
+      "bhel-varanasi"
+    ]
+  },
+  "awaleshpur-varanasi": {
+    "fraudAlertType": "Double Registry Scams",
+    "verifiedCount": 222,
+    "fraudCasesCount": 7,
+    "avgLossRange": "₹30L - ₹50L",
+    "boringDepthFt": "180 - 220 ft",
+    "uniqueLocalHistory": "Contains several old temple trust parcels that were illegally sold off by land mafia.",
+    "nearbyLocalities": [
+      "ay-ar-varanasi",
+      "bhel-varanasi",
+      "central-jail-road-varanasi"
+    ]
+  },
+  "ay-ar-varanasi": {
+    "fraudAlertType": "Agricultural Land Sold as Residential",
+    "verifiedCount": 212,
+    "fraudCasesCount": 27,
+    "avgLossRange": "₹30L - ₹50L",
+    "boringDepthFt": "180 - 220 ft",
+    "uniqueLocalHistory": "Contains several old temple trust parcels that were illegally sold off by land mafia.",
+    "nearbyLocalities": [
+      "bhel-varanasi",
+      "central-jail-road-varanasi",
+      "shivpur-bypass-road-varanasi"
+    ]
+  },
+  "bhel-varanasi": {
+    "fraudAlertType": "Cantonment Board Dispute",
+    "verifiedCount": 149,
+    "fraudCasesCount": 9,
+    "avgLossRange": "₹50L - ₹80L",
+    "boringDepthFt": "100 - 130 ft",
+    "uniqueLocalHistory": "High demand area for NRIs, making it a hotspot for forged power of attorney cases.",
+    "nearbyLocalities": [
+      "central-jail-road-varanasi",
+      "shivpur-bypass-road-varanasi",
+      "airport-road-varanasi"
+    ]
+  },
+  "central-jail-road-varanasi": {
+    "fraudAlertType": "Forged Khatauni",
+    "verifiedCount": 211,
+    "fraudCasesCount": 11,
+    "avgLossRange": "₹20L - ₹40L",
+    "boringDepthFt": "150 - 180 ft",
+    "uniqueLocalHistory": "Originally agricultural land that saw rapid unapproved plotting in the early 2010s.",
+    "nearbyLocalities": [
+      "shivpur-bypass-road-varanasi",
+      "airport-road-varanasi",
+      "salhupur-varanasi"
+    ]
+  },
+  "shivpur-bypass-road-varanasi": {
+    "fraudAlertType": "Cantonment Board Dispute",
+    "verifiedCount": 93,
+    "fraudCasesCount": 23,
+    "avgLossRange": "₹10L - ₹20L",
+    "boringDepthFt": "200 - 250 ft",
+    "uniqueLocalHistory": "A rapidly growing suburb that frequently faces master plan alignment issues.",
+    "nearbyLocalities": [
+      "airport-road-varanasi",
+      "salhupur-varanasi",
+      "benares-hindu-university-varanasi"
+    ]
+  },
+  "airport-road-varanasi": {
+    "fraudAlertType": "Double Registry Scams",
+    "verifiedCount": 174,
+    "fraudCasesCount": 24,
+    "avgLossRange": "₹50L - ₹80L",
+    "boringDepthFt": "100 - 130 ft",
+    "uniqueLocalHistory": "High demand area for NRIs, making it a hotspot for forged power of attorney cases.",
+    "nearbyLocalities": [
+      "salhupur-varanasi",
+      "benares-hindu-university-varanasi",
+      "bhu-campus-varanasi"
+    ]
+  },
+  "salhupur-varanasi": {
+    "fraudAlertType": "Double Registry Scams",
+    "verifiedCount": 222,
+    "fraudCasesCount": 32,
+    "avgLossRange": "₹30L - ₹50L",
+    "boringDepthFt": "180 - 220 ft",
+    "uniqueLocalHistory": "Contains several old temple trust parcels that were illegally sold off by land mafia.",
+    "nearbyLocalities": [
+      "benares-hindu-university-varanasi",
+      "bhu-campus-varanasi",
+      "gautam-nagar-extension-varanasi"
+    ]
+  },
+  "benares-hindu-university-varanasi": {
+    "fraudAlertType": "Double Registry Scams",
+    "verifiedCount": 222,
+    "fraudCasesCount": 12,
+    "avgLossRange": "₹30L - ₹50L",
+    "boringDepthFt": "180 - 220 ft",
+    "uniqueLocalHistory": "Contains several old temple trust parcels that were illegally sold off by land mafia.",
+    "nearbyLocalities": [
+      "bhu-campus-varanasi",
+      "gautam-nagar-extension-varanasi",
+      "gopal-vihar-colony-varanasi"
+    ]
+  },
+  "bhu-campus-varanasi": {
+    "fraudAlertType": "Missing Chain of Deeds",
+    "verifiedCount": 151,
+    "fraudCasesCount": 26,
+    "avgLossRange": "₹20L - ₹40L",
+    "boringDepthFt": "150 - 180 ft",
+    "uniqueLocalHistory": "Originally agricultural land that saw rapid unapproved plotting in the early 2010s.",
+    "nearbyLocalities": [
+      "gautam-nagar-extension-varanasi",
+      "gopal-vihar-colony-varanasi",
+      "guru-nanak-nagar-colony-varanasi"
+    ]
+  },
+  "gautam-nagar-extension-varanasi": {
+    "fraudAlertType": "Temple Land Overlap",
+    "verifiedCount": 177,
+    "fraudCasesCount": 37,
+    "avgLossRange": "₹30L - ₹50L",
+    "boringDepthFt": "180 - 220 ft",
+    "uniqueLocalHistory": "Contains several old temple trust parcels that were illegally sold off by land mafia.",
+    "nearbyLocalities": [
+      "gopal-vihar-colony-varanasi",
+      "guru-nanak-nagar-colony-varanasi",
+      "kail-garh-colony-varanasi"
+    ]
+  },
+  "gopal-vihar-colony-varanasi": {
+    "fraudAlertType": "Cantonment Board Dispute",
+    "verifiedCount": 157,
+    "fraudCasesCount": 22,
+    "avgLossRange": "₹30L - ₹50L",
+    "boringDepthFt": "180 - 220 ft",
+    "uniqueLocalHistory": "Contains several old temple trust parcels that were illegally sold off by land mafia.",
+    "nearbyLocalities": [
+      "guru-nanak-nagar-colony-varanasi",
+      "kail-garh-colony-varanasi",
+      "khanna-colony-varanasi"
+    ]
+  },
+  "guru-nanak-nagar-colony-varanasi": {
+    "fraudAlertType": "NRI Title Fraud",
+    "verifiedCount": 226,
+    "fraudCasesCount": 41,
+    "avgLossRange": "₹20L - ₹40L",
+    "boringDepthFt": "150 - 180 ft",
+    "uniqueLocalHistory": "Originally agricultural land that saw rapid unapproved plotting in the early 2010s.",
+    "nearbyLocalities": [
+      "kail-garh-colony-varanasi",
+      "khanna-colony-varanasi",
+      "maheshpur-colony-varanasi"
+    ]
+  },
+  "kail-garh-colony-varanasi": {
+    "fraudAlertType": "Forged Khatauni",
+    "verifiedCount": 123,
+    "fraudCasesCount": 13,
+    "avgLossRange": "₹10L - ₹20L",
+    "boringDepthFt": "200 - 250 ft",
+    "uniqueLocalHistory": "A rapidly growing suburb that frequently faces master plan alignment issues.",
+    "nearbyLocalities": [
+      "khanna-colony-varanasi",
+      "maheshpur-colony-varanasi",
+      "narayanpur-colony-varanasi"
+    ]
+  },
+  "khanna-colony-varanasi": {
+    "fraudAlertType": "Agricultural Land Sold as Residential",
+    "verifiedCount": 68,
+    "fraudCasesCount": 28,
+    "avgLossRange": "₹10L - ₹20L",
+    "boringDepthFt": "200 - 250 ft",
+    "uniqueLocalHistory": "A rapidly growing suburb that frequently faces master plan alignment issues.",
+    "nearbyLocalities": [
+      "maheshpur-colony-varanasi",
+      "narayanpur-colony-varanasi",
+      "piyari-colony-varanasi"
+    ]
+  },
+  "maheshpur-colony-varanasi": {
+    "fraudAlertType": "Fake VDA Notices",
+    "verifiedCount": 216,
+    "fraudCasesCount": 16,
+    "avgLossRange": "₹20L - ₹40L",
+    "boringDepthFt": "150 - 180 ft",
+    "uniqueLocalHistory": "Originally agricultural land that saw rapid unapproved plotting in the early 2010s.",
+    "nearbyLocalities": [
+      "narayanpur-colony-varanasi",
+      "piyari-colony-varanasi",
+      "rajpur-colony-varanasi"
+    ]
+  },
+  "narayanpur-colony-varanasi": {
+    "fraudAlertType": "Agricultural Land Sold as Residential",
+    "verifiedCount": 132,
+    "fraudCasesCount": 42,
+    "avgLossRange": "₹30L - ₹50L",
+    "boringDepthFt": "180 - 220 ft",
+    "uniqueLocalHistory": "Contains several old temple trust parcels that were illegally sold off by land mafia.",
+    "nearbyLocalities": [
+      "piyari-colony-varanasi",
+      "rajpur-colony-varanasi",
+      "ramaipatti-colony-varanasi"
+    ]
+  },
+  "piyari-colony-varanasi": {
+    "fraudAlertType": "Temple Land Overlap",
+    "verifiedCount": 97,
+    "fraudCasesCount": 12,
+    "avgLossRange": "₹30L - ₹50L",
+    "boringDepthFt": "180 - 220 ft",
+    "uniqueLocalHistory": "Contains several old temple trust parcels that were illegally sold off by land mafia.",
+    "nearbyLocalities": [
+      "rajpur-colony-varanasi",
+      "ramaipatti-colony-varanasi",
+      "rameshwar-colony-varanasi"
+    ]
+  },
+  "rajpur-colony-varanasi": {
+    "fraudAlertType": "Missing Chain of Deeds",
+    "verifiedCount": 103,
+    "fraudCasesCount": 18,
+    "avgLossRange": "₹10L - ₹20L",
+    "boringDepthFt": "200 - 250 ft",
+    "uniqueLocalHistory": "A rapidly growing suburb that frequently faces master plan alignment issues.",
+    "nearbyLocalities": [
+      "ramaipatti-colony-varanasi",
+      "rameshwar-colony-varanasi",
+      "sindhora-colony-varanasi"
+    ]
+  },
+  "ramaipatti-colony-varanasi": {
+    "fraudAlertType": "Missing Chain of Deeds",
+    "verifiedCount": 111,
+    "fraudCasesCount": 21,
+    "avgLossRange": "₹20L - ₹40L",
+    "boringDepthFt": "150 - 180 ft",
+    "uniqueLocalHistory": "Originally agricultural land that saw rapid unapproved plotting in the early 2010s.",
+    "nearbyLocalities": [
+      "rameshwar-colony-varanasi",
+      "sindhora-colony-varanasi",
+      "singhpur-colony-varanasi"
+    ]
+  },
+  "rameshwar-colony-varanasi": {
+    "fraudAlertType": "Cantonment Board Dispute",
+    "verifiedCount": 213,
+    "fraudCasesCount": 13,
+    "avgLossRange": "₹10L - ₹20L",
+    "boringDepthFt": "200 - 250 ft",
+    "uniqueLocalHistory": "A rapidly growing suburb that frequently faces master plan alignment issues.",
+    "nearbyLocalities": [
+      "sindhora-colony-varanasi",
+      "singhpur-colony-varanasi",
+      "tapovan-colony-varanasi"
+    ]
+  },
+  "sindhora-colony-varanasi": {
+    "fraudAlertType": "Forged Khatauni",
+    "verifiedCount": 99,
+    "fraudCasesCount": 34,
+    "avgLossRange": "₹50L - ₹80L",
+    "boringDepthFt": "100 - 130 ft",
+    "uniqueLocalHistory": "High demand area for NRIs, making it a hotspot for forged power of attorney cases.",
+    "nearbyLocalities": [
+      "singhpur-colony-varanasi",
+      "tapovan-colony-varanasi",
+      "vidyapeeth-colony-varanasi"
+    ]
+  },
+  "singhpur-colony-varanasi": {
+    "fraudAlertType": "Forged Khatauni",
+    "verifiedCount": 123,
+    "fraudCasesCount": 13,
+    "avgLossRange": "₹10L - ₹20L",
+    "boringDepthFt": "200 - 250 ft",
+    "uniqueLocalHistory": "A rapidly growing suburb that frequently faces master plan alignment issues.",
+    "nearbyLocalities": [
+      "tapovan-colony-varanasi",
+      "vidyapeeth-colony-varanasi",
+      "bachchhaon-colony-varanasi"
+    ]
+  },
+  "tapovan-colony-varanasi": {
+    "fraudAlertType": "Agricultural Land Sold as Residential",
+    "verifiedCount": 204,
+    "fraudCasesCount": 29,
+    "avgLossRange": "₹50L - ₹80L",
+    "boringDepthFt": "100 - 130 ft",
+    "uniqueLocalHistory": "High demand area for NRIs, making it a hotspot for forged power of attorney cases.",
+    "nearbyLocalities": [
+      "vidyapeeth-colony-varanasi",
+      "bachchhaon-colony-varanasi",
+      "chaukaghat-colony-varanasi"
+    ]
+  },
+  "vidyapeeth-colony-varanasi": {
+    "fraudAlertType": "Double Registry Scams",
+    "verifiedCount": 118,
+    "fraudCasesCount": 28,
+    "avgLossRange": "₹10L - ₹20L",
+    "boringDepthFt": "200 - 250 ft",
+    "uniqueLocalHistory": "A rapidly growing suburb that frequently faces master plan alignment issues.",
+    "nearbyLocalities": [
+      "bachchhaon-colony-varanasi",
+      "chaukaghat-colony-varanasi",
+      "dumraon-colony-varanasi"
+    ]
+  },
+  "bachchhaon-colony-varanasi": {
+    "fraudAlertType": "NRI Title Fraud",
+    "verifiedCount": 66,
+    "fraudCasesCount": 21,
+    "avgLossRange": "₹20L - ₹40L",
+    "boringDepthFt": "150 - 180 ft",
+    "uniqueLocalHistory": "Originally agricultural land that saw rapid unapproved plotting in the early 2010s.",
+    "nearbyLocalities": [
+      "chaukaghat-colony-varanasi",
+      "dumraon-colony-varanasi",
+      "nagwar-colony-varanasi"
+    ]
+  },
+  "chaukaghat-colony-varanasi": {
+    "fraudAlertType": "Agricultural Land Sold as Residential",
+    "verifiedCount": 84,
+    "fraudCasesCount": 39,
+    "avgLossRange": "₹50L - ₹80L",
+    "boringDepthFt": "100 - 130 ft",
+    "uniqueLocalHistory": "High demand area for NRIs, making it a hotspot for forged power of attorney cases.",
+    "nearbyLocalities": [
+      "dumraon-colony-varanasi",
+      "nagwar-colony-varanasi",
+      "naipokhari-colony-varanasi"
+    ]
+  },
+  "dumraon-colony-varanasi": {
+    "fraudAlertType": "Temple Land Overlap",
+    "verifiedCount": 201,
+    "fraudCasesCount": 26,
+    "avgLossRange": "₹20L - ₹40L",
+    "boringDepthFt": "150 - 180 ft",
+    "uniqueLocalHistory": "Originally agricultural land that saw rapid unapproved plotting in the early 2010s.",
+    "nearbyLocalities": [
+      "nagwar-colony-varanasi",
+      "naipokhari-colony-varanasi",
+      "benia-bagh-colony-varanasi"
+    ]
+  },
+  "nagwar-colony-varanasi": {
+    "fraudAlertType": "Forged Khatauni",
+    "verifiedCount": 83,
+    "fraudCasesCount": 43,
+    "avgLossRange": "₹10L - ₹20L",
+    "boringDepthFt": "200 - 250 ft",
+    "uniqueLocalHistory": "A rapidly growing suburb that frequently faces master plan alignment issues.",
+    "nearbyLocalities": [
+      "naipokhari-colony-varanasi",
+      "benia-bagh-colony-varanasi",
+      "ashokpuram-varanasi"
+    ]
+  },
+  "naipokhari-colony-varanasi": {
+    "fraudAlertType": "Temple Land Overlap",
+    "verifiedCount": 105,
+    "fraudCasesCount": 15,
+    "avgLossRange": "₹15L - ₹25L",
+    "boringDepthFt": "120 - 150 ft",
+    "uniqueLocalHistory": "Historically part of the Kashi Naresh estates, leading to complex inheritance claims today.",
+    "nearbyLocalities": [
+      "benia-bagh-colony-varanasi",
+      "ashokpuram-varanasi",
+      "awaleshpur-colony-varanasi"
+    ]
+  },
+  "benia-bagh-colony-varanasi": {
+    "fraudAlertType": "Temple Land Overlap",
+    "verifiedCount": 201,
+    "fraudCasesCount": 46,
+    "avgLossRange": "₹20L - ₹40L",
+    "boringDepthFt": "150 - 180 ft",
+    "uniqueLocalHistory": "Originally agricultural land that saw rapid unapproved plotting in the early 2010s.",
+    "nearbyLocalities": [
+      "ashokpuram-varanasi",
+      "awaleshpur-colony-varanasi",
+      "jansa-bazar-colony-varanasi"
+    ]
+  },
+  "ashokpuram-varanasi": {
+    "fraudAlertType": "Cantonment Board Dispute",
+    "verifiedCount": 221,
+    "fraudCasesCount": 6,
+    "avgLossRange": "₹20L - ₹40L",
+    "boringDepthFt": "150 - 180 ft",
+    "uniqueLocalHistory": "Originally agricultural land that saw rapid unapproved plotting in the early 2010s.",
+    "nearbyLocalities": [
+      "awaleshpur-colony-varanasi",
+      "jansa-bazar-colony-varanasi",
+      "kandawa-chauraha-colony-varanasi"
+    ]
+  },
+  "awaleshpur-colony-varanasi": {
+    "fraudAlertType": "Missing Chain of Deeds",
+    "verifiedCount": 127,
+    "fraudCasesCount": 37,
+    "avgLossRange": "₹30L - ₹50L",
+    "boringDepthFt": "180 - 220 ft",
+    "uniqueLocalHistory": "Contains several old temple trust parcels that were illegally sold off by land mafia.",
+    "nearbyLocalities": [
+      "jansa-bazar-colony-varanasi",
+      "kandawa-chauraha-colony-varanasi",
+      "kedar-ghat-colony-varanasi"
+    ]
+  },
+  "jansa-bazar-colony-varanasi": {
+    "fraudAlertType": "Cantonment Board Dispute",
+    "verifiedCount": 141,
+    "fraudCasesCount": 6,
+    "avgLossRange": "₹20L - ₹40L",
+    "boringDepthFt": "150 - 180 ft",
+    "uniqueLocalHistory": "Originally agricultural land that saw rapid unapproved plotting in the early 2010s.",
+    "nearbyLocalities": [
+      "kandawa-chauraha-colony-varanasi",
+      "kedar-ghat-colony-varanasi",
+      "khajuri-road-colony-varanasi"
+    ]
+  },
+  "kandawa-chauraha-colony-varanasi": {
+    "fraudAlertType": "Agricultural Land Sold as Residential",
+    "verifiedCount": 44,
+    "fraudCasesCount": 14,
+    "avgLossRange": "₹50L - ₹80L",
+    "boringDepthFt": "100 - 130 ft",
+    "uniqueLocalHistory": "High demand area for NRIs, making it a hotspot for forged power of attorney cases.",
+    "nearbyLocalities": [
+      "kedar-ghat-colony-varanasi",
+      "khajuri-road-colony-varanasi",
+      "murdaha-bazar-colony-varanasi"
+    ]
+  },
+  "kedar-ghat-colony-varanasi": {
+    "fraudAlertType": "Forged Khatauni",
+    "verifiedCount": 227,
+    "fraudCasesCount": 27,
+    "avgLossRange": "₹30L - ₹50L",
+    "boringDepthFt": "180 - 220 ft",
+    "uniqueLocalHistory": "Contains several old temple trust parcels that were illegally sold off by land mafia.",
+    "nearbyLocalities": [
+      "khajuri-road-colony-varanasi",
+      "murdaha-bazar-colony-varanasi",
+      "naya-ghat-colony-varanasi"
+    ]
+  },
+  "khajuri-road-colony-varanasi": {
+    "fraudAlertType": "Agricultural Land Sold as Residential",
+    "verifiedCount": 60,
+    "fraudCasesCount": 35,
+    "avgLossRange": "₹15L - ₹25L",
+    "boringDepthFt": "120 - 150 ft",
+    "uniqueLocalHistory": "Historically part of the Kashi Naresh estates, leading to complex inheritance claims today.",
+    "nearbyLocalities": [
+      "murdaha-bazar-colony-varanasi",
+      "naya-ghat-colony-varanasi",
+      "ramapura-luxa-colony-varanasi"
+    ]
+  },
+  "murdaha-bazar-colony-varanasi": {
+    "fraudAlertType": "NRI Title Fraud",
+    "verifiedCount": 154,
+    "fraudCasesCount": 39,
+    "avgLossRange": "₹50L - ₹80L",
+    "boringDepthFt": "100 - 130 ft",
+    "uniqueLocalHistory": "High demand area for NRIs, making it a hotspot for forged power of attorney cases.",
+    "nearbyLocalities": [
+      "naya-ghat-colony-varanasi",
+      "ramapura-luxa-colony-varanasi",
+      "shivraj-nagar-colony-varanasi"
+    ]
+  },
+  "naya-ghat-colony-varanasi": {
+    "fraudAlertType": "Cantonment Board Dispute",
+    "verifiedCount": 133,
+    "fraudCasesCount": 23,
+    "avgLossRange": "₹10L - ₹20L",
+    "boringDepthFt": "200 - 250 ft",
+    "uniqueLocalHistory": "A rapidly growing suburb that frequently faces master plan alignment issues.",
+    "nearbyLocalities": [
+      "ramapura-luxa-colony-varanasi",
+      "shivraj-nagar-colony-varanasi",
+      "sampoornanand-nagar-varanasi"
+    ]
+  },
+  "ramapura-luxa-colony-varanasi": {
+    "fraudAlertType": "Forged Khatauni",
+    "verifiedCount": 187,
+    "fraudCasesCount": 27,
+    "avgLossRange": "₹30L - ₹50L",
+    "boringDepthFt": "180 - 220 ft",
+    "uniqueLocalHistory": "Contains several old temple trust parcels that were illegally sold off by land mafia.",
+    "nearbyLocalities": [
+      "shivraj-nagar-colony-varanasi",
+      "sampoornanand-nagar-varanasi",
+      "sant-raghuvar-nagar-varanasi"
+    ]
+  },
+  "shivraj-nagar-colony-varanasi": {
+    "fraudAlertType": "Fake VDA Notices",
+    "verifiedCount": 168,
+    "fraudCasesCount": 8,
+    "avgLossRange": "₹10L - ₹20L",
+    "boringDepthFt": "200 - 250 ft",
+    "uniqueLocalHistory": "A rapidly growing suburb that frequently faces master plan alignment issues.",
+    "nearbyLocalities": [
+      "sampoornanand-nagar-varanasi",
+      "sant-raghuvar-nagar-varanasi",
+      "parvatipuri-extension-varanasi"
+    ]
+  },
+  "sampoornanand-nagar-varanasi": {
+    "fraudAlertType": "Temple Land Overlap",
+    "verifiedCount": 97,
+    "fraudCasesCount": 27,
+    "avgLossRange": "₹30L - ₹50L",
+    "boringDepthFt": "180 - 220 ft",
+    "uniqueLocalHistory": "Contains several old temple trust parcels that were illegally sold off by land mafia.",
+    "nearbyLocalities": [
+      "sant-raghuvar-nagar-varanasi",
+      "parvatipuri-extension-varanasi",
+      "bhabha-market-colony-varanasi"
+    ]
+  },
+  "sant-raghuvar-nagar-varanasi": {
+    "fraudAlertType": "Forged Khatauni",
+    "verifiedCount": 51,
+    "fraudCasesCount": 26,
+    "avgLossRange": "₹20L - ₹40L",
+    "boringDepthFt": "150 - 180 ft",
+    "uniqueLocalHistory": "Originally agricultural land that saw rapid unapproved plotting in the early 2010s.",
+    "nearbyLocalities": [
+      "parvatipuri-extension-varanasi",
+      "bhabha-market-colony-varanasi",
+      "shree-ganesh-dham-varanasi"
+    ]
+  },
+  "parvatipuri-extension-varanasi": {
+    "fraudAlertType": "Forged Khatauni",
+    "verifiedCount": 179,
+    "fraudCasesCount": 39,
+    "avgLossRange": "₹50L - ₹80L",
+    "boringDepthFt": "100 - 130 ft",
+    "uniqueLocalHistory": "High demand area for NRIs, making it a hotspot for forged power of attorney cases.",
+    "nearbyLocalities": [
+      "bhabha-market-colony-varanasi",
+      "shree-ganesh-dham-varanasi",
+      "new-colony-kakarmatta-varanasi"
+    ]
+  },
+  "bhabha-market-colony-varanasi": {
+    "fraudAlertType": "NRI Title Fraud",
+    "verifiedCount": 130,
+    "fraudCasesCount": 15,
+    "avgLossRange": "₹15L - ₹25L",
+    "boringDepthFt": "120 - 150 ft",
+    "uniqueLocalHistory": "Historically part of the Kashi Naresh estates, leading to complex inheritance claims today.",
+    "nearbyLocalities": [
+      "shree-ganesh-dham-varanasi",
+      "new-colony-kakarmatta-varanasi",
+      "gola-purwa-colony-varanasi"
+    ]
+  },
+  "shree-ganesh-dham-varanasi": {
+    "fraudAlertType": "Forged Khatauni",
+    "verifiedCount": 203,
+    "fraudCasesCount": 48,
+    "avgLossRange": "₹10L - ₹20L",
+    "boringDepthFt": "200 - 250 ft",
+    "uniqueLocalHistory": "A rapidly growing suburb that frequently faces master plan alignment issues.",
+    "nearbyLocalities": [
+      "new-colony-kakarmatta-varanasi",
+      "gola-purwa-colony-varanasi",
+      "tajpur-colony-varanasi"
+    ]
+  },
+  "new-colony-kakarmatta-varanasi": {
+    "fraudAlertType": "Forged Khatauni",
+    "verifiedCount": 75,
+    "fraudCasesCount": 25,
+    "avgLossRange": "₹15L - ₹25L",
+    "boringDepthFt": "120 - 150 ft",
+    "uniqueLocalHistory": "Historically part of the Kashi Naresh estates, leading to complex inheritance claims today.",
+    "nearbyLocalities": [
+      "gola-purwa-colony-varanasi",
+      "tajpur-colony-varanasi",
+      "dharma-nagar-varanasi"
+    ]
+  },
+  "gola-purwa-colony-varanasi": {
+    "fraudAlertType": "NRI Title Fraud",
+    "verifiedCount": 66,
+    "fraudCasesCount": 21,
+    "avgLossRange": "₹20L - ₹40L",
+    "boringDepthFt": "150 - 180 ft",
+    "uniqueLocalHistory": "Originally agricultural land that saw rapid unapproved plotting in the early 2010s.",
+    "nearbyLocalities": [
+      "tajpur-colony-varanasi",
+      "dharma-nagar-varanasi",
+      "manas-nagar-varanasi"
+    ]
+  },
+  "tajpur-colony-varanasi": {
+    "fraudAlertType": "Temple Land Overlap",
+    "verifiedCount": 105,
+    "fraudCasesCount": 20,
+    "avgLossRange": "₹15L - ₹25L",
+    "boringDepthFt": "120 - 150 ft",
+    "uniqueLocalHistory": "Historically part of the Kashi Naresh estates, leading to complex inheritance claims today.",
+    "nearbyLocalities": [
+      "dharma-nagar-varanasi",
+      "manas-nagar-varanasi",
+      "kasturba-nagar-colony-varanasi"
+    ]
+  },
+  "dharma-nagar-varanasi": {
+    "fraudAlertType": "Cantonment Board Dispute",
+    "verifiedCount": 125,
+    "fraudCasesCount": 20,
+    "avgLossRange": "₹15L - ₹25L",
+    "boringDepthFt": "120 - 150 ft",
+    "uniqueLocalHistory": "Historically part of the Kashi Naresh estates, leading to complex inheritance claims today.",
+    "nearbyLocalities": [
+      "manas-nagar-varanasi",
+      "kasturba-nagar-colony-varanasi",
+      "bhikhampur-colony-varanasi"
+    ]
+  },
+  "manas-nagar-varanasi": {
+    "fraudAlertType": "Fake VDA Notices",
+    "verifiedCount": 232,
+    "fraudCasesCount": 17,
+    "avgLossRange": "₹30L - ₹50L",
+    "boringDepthFt": "180 - 220 ft",
+    "uniqueLocalHistory": "Contains several old temple trust parcels that were illegally sold off by land mafia.",
+    "nearbyLocalities": [
+      "kasturba-nagar-colony-varanasi",
+      "bhikhampur-colony-varanasi",
+      "chandpur-industrial-area-varanasi"
+    ]
+  },
+  "kasturba-nagar-colony-varanasi": {
+    "fraudAlertType": "Double Registry Scams",
+    "verifiedCount": 70,
+    "fraudCasesCount": 20,
+    "avgLossRange": "₹15L - ₹25L",
+    "boringDepthFt": "120 - 150 ft",
+    "uniqueLocalHistory": "Historically part of the Kashi Naresh estates, leading to complex inheritance claims today.",
+    "nearbyLocalities": [
+      "bhikhampur-colony-varanasi",
+      "chandpur-industrial-area-varanasi",
+      "daranagar-colony-varanasi"
+    ]
+  },
+  "bhikhampur-colony-varanasi": {
+    "fraudAlertType": "Double Registry Scams",
+    "verifiedCount": 110,
+    "fraudCasesCount": 20,
+    "avgLossRange": "₹15L - ₹25L",
+    "boringDepthFt": "120 - 150 ft",
+    "uniqueLocalHistory": "Historically part of the Kashi Naresh estates, leading to complex inheritance claims today.",
+    "nearbyLocalities": [
+      "chandpur-industrial-area-varanasi",
+      "daranagar-colony-varanasi",
+      "gai-ghat-colony-varanasi"
+    ]
+  },
+  "chandpur-industrial-area-varanasi": {
+    "fraudAlertType": "Temple Land Overlap",
+    "verifiedCount": 177,
+    "fraudCasesCount": 12,
+    "avgLossRange": "₹30L - ₹50L",
+    "boringDepthFt": "180 - 220 ft",
+    "uniqueLocalHistory": "Contains several old temple trust parcels that were illegally sold off by land mafia.",
+    "nearbyLocalities": [
+      "daranagar-colony-varanasi",
+      "gai-ghat-colony-varanasi",
+      "hanumaan-ghat-colony-varanasi"
+    ]
+  },
+  "daranagar-colony-varanasi": {
+    "fraudAlertType": "Agricultural Land Sold as Residential",
+    "verifiedCount": 172,
+    "fraudCasesCount": 17,
+    "avgLossRange": "₹30L - ₹50L",
+    "boringDepthFt": "180 - 220 ft",
+    "uniqueLocalHistory": "Contains several old temple trust parcels that were illegally sold off by land mafia.",
+    "nearbyLocalities": [
+      "gai-ghat-colony-varanasi",
+      "hanumaan-ghat-colony-varanasi",
+      "ishwargangi-pokhra-colony-varanasi"
+    ]
+  },
+  "gai-ghat-colony-varanasi": {
+    "fraudAlertType": "Cantonment Board Dispute",
+    "verifiedCount": 213,
+    "fraudCasesCount": 38,
+    "avgLossRange": "₹10L - ₹20L",
+    "boringDepthFt": "200 - 250 ft",
+    "uniqueLocalHistory": "A rapidly growing suburb that frequently faces master plan alignment issues.",
+    "nearbyLocalities": [
+      "hanumaan-ghat-colony-varanasi",
+      "ishwargangi-pokhra-colony-varanasi",
+      "sigra-varanasi"
+    ]
+  },
+  "hanumaan-ghat-colony-varanasi": {
+    "fraudAlertType": "Cantonment Board Dispute",
+    "verifiedCount": 149,
+    "fraudCasesCount": 34,
+    "avgLossRange": "₹50L - ₹80L",
+    "boringDepthFt": "100 - 130 ft",
+    "uniqueLocalHistory": "High demand area for NRIs, making it a hotspot for forged power of attorney cases.",
+    "nearbyLocalities": [
+      "ishwargangi-pokhra-colony-varanasi",
+      "sigra-varanasi",
+      "lanka-varanasi"
+    ]
+  },
+  "ishwargangi-pokhra-colony-varanasi": {
+    "fraudAlertType": "Temple Land Overlap",
+    "verifiedCount": 105,
+    "fraudCasesCount": 5,
+    "avgLossRange": "₹15L - ₹25L",
+    "boringDepthFt": "120 - 150 ft",
+    "uniqueLocalHistory": "Historically part of the Kashi Naresh estates, leading to complex inheritance claims today.",
+    "nearbyLocalities": [
+      "sigra-varanasi",
+      "lanka-varanasi",
+      "mahmoorganj-varanasi"
+    ]
+  }
+}
