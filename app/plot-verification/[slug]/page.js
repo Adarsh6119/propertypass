@@ -1,5 +1,6 @@
 import { notFound } from 'next/navigation';
 import { localities } from '@/app/data/localities';
+import localityData from '@/app/data/locality-data.json';
 import Header from '@/app/components/Header';
 import Footer from '@/app/components/Footer';
 import LocalityHero from '@/app/components/LocalityHero';
@@ -40,12 +41,55 @@ export default function LocalityPage({ params }) {
     const locality = localities.find(l => l.slug === params.slug);
     if (!locality) notFound();
 
+    const extraData = localityData[params.slug];
+
     return (
         <main className="bg-white min-h-screen font-sans selection:bg-orange-100 selection:text-orange-900">
             <Header />
 
             <div className="pt-20"> {/* Unified spacing for fixed header */}
                 <LocalityHero locality={locality} />
+
+                {extraData && (
+                    <section className="py-12 bg-gray-50 border-b border-gray-200">
+                        <div className="container mx-auto px-6 max-w-5xl">
+                            <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-6 text-center">
+                                {locality.name} Locality Fact Sheet
+                            </h2>
+                            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                                <div className="bg-white p-6 rounded-xl shadow-sm border border-red-100">
+                                    <h3 className="text-red-700 font-bold mb-2 flex items-center">
+                                        <svg className="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"></path></svg>
+                                        Top Fraud Risk
+                                    </h3>
+                                    <p className="text-gray-800 font-medium">{extraData.fraudAlertType}</p>
+                                    <p className="text-sm text-gray-500 mt-1">{extraData.fraudCasesCount} cases reported recently</p>
+                                </div>
+                                <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+                                    <h3 className="text-gray-900 font-bold mb-2 text-sm uppercase tracking-wider text-gray-500">Property Stats</h3>
+                                    <ul className="space-y-3 mt-4">
+                                        <li className="flex justify-between border-b pb-2">
+                                            <span className="text-gray-600">Properties Verified</span>
+                                            <span className="font-bold text-green-600">{extraData.verifiedCount}+</span>
+                                        </li>
+                                        <li className="flex justify-between border-b pb-2">
+                                            <span className="text-gray-600">Avg. Fraud Loss</span>
+                                            <span className="font-bold text-red-600">{extraData.avgLossRange}</span>
+                                        </li>
+                                        <li className="flex justify-between">
+                                            <span className="text-gray-600">Boring Depth</span>
+                                            <span className="font-bold text-blue-600">{extraData.boringDepthFt}</span>
+                                        </li>
+                                    </ul>
+                                </div>
+                                <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-100 lg:col-span-1 md:col-span-2">
+                                    <h3 className="text-gray-900 font-bold mb-2 text-sm uppercase tracking-wider text-gray-500">Local History</h3>
+                                    <p className="text-gray-700 italic mt-4">"{extraData.uniqueLocalHistory}"</p>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                )}
 
                 <RiskSection
                     facts={locality.riskFacts}
