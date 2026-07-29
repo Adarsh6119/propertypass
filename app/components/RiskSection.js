@@ -49,8 +49,8 @@ export default function RiskSection({ facts, prose, name }) {
                                     </div>
                                 ))}
                                 <div className="pt-6 border-t border-gray-800">
-                                    <p className="text-xs text-gray-500 uppercase tracking-widest mb-2 font-bold font-mono">Statistical Insight</p>
-                                    <p className="text-gray-400 text-sm italic">"In the last 14 months, we have seen 23 buyers from {name} who lost between ₹28 lakh and ₹1.4 crore due to trust scams."</p>
+                                    <p className="text-xs text-gray-400 uppercase tracking-widest mb-2 font-bold font-mono">Legal Safeguard</p>
+                                    <p className="text-gray-300 text-sm italic">"Always verify original khatauni, VDA master plan alignment, and clearance certificates directly before advancing token money."</p>
                                 </div>
                             </div>
                         </div>

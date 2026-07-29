@@ -1,7 +1,29 @@
-import { Star, Quote, CheckCircle2 } from 'lucide-react';
+import { Star, Quote, CheckCircle2, MessageSquarePlus } from 'lucide-react';
 
 export default function BuyerTestimonials({ testimonials, localityName }) {
-    if (!testimonials || testimonials.length === 0) return null;
+    const verifiedTestimonials = (testimonials || []).filter(t => t.isVerified);
+
+    if (verifiedTestimonials.length === 0) {
+        return (
+            <section className="py-16 bg-emerald-950 border-t border-emerald-900 text-white">
+                <div className="container mx-auto px-6 max-w-4xl text-center">
+                    <MessageSquarePlus className="h-12 w-12 text-emerald-400 mx-auto mb-4" />
+                    <h2 className="text-2xl md:text-3xl font-extrabold mb-3">
+                        Reviews for {localityName} Verification
+                    </h2>
+                    <p className="text-emerald-200 text-base max-w-2xl mx-auto mb-6 leading-relaxed">
+                        We only publish 100% verified, authentic customer reviews sourced directly from WhatsApp and Google Business feedback. Have you completed a property check in {localityName}? Share your experience with us!
+                    </p>
+                    <a
+                        href={`https://wa.me/918400565666?text=Hi%20PropertyPass,%20I%20would%20like%20to%20leave%20a%20review%20for%20${encodeURIComponent(localityName)}`}
+                        className="inline-flex items-center gap-2 bg-emerald-600 hover:bg-emerald-500 text-white font-bold px-6 py-3 rounded-xl transition-colors text-sm"
+                    >
+                        Contact Us on WhatsApp
+                    </a>
+                </div>
+            </section>
+        );
+    }
 
     return (
         <section className="py-20 bg-emerald-900 border-t border-emerald-800 text-white relative overflow-hidden">
@@ -14,12 +36,12 @@ export default function BuyerTestimonials({ testimonials, localityName }) {
                         What {localityName} Buyers Say
                     </h2>
                     <p className="text-emerald-100 text-lg max-w-2xl mx-auto">
-                        Don't just take our word for it. Hear from real investors who secured their plots safely through PropertyPass.
+                        Verified feedback from actual property buyers in {localityName}.
                     </p>
                 </div>
 
                 <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-                    {testimonials.map((testi, i) => (
+                    {verifiedTestimonials.map((testi, i) => (
                         <div key={i} className="bg-emerald-800/50 backdrop-blur-sm border border-emerald-700 p-8 rounded-[2rem] relative">
                             <Quote className="absolute top-6 right-6 h-12 w-12 text-emerald-700 opacity-50" />
 
@@ -51,3 +73,4 @@ export default function BuyerTestimonials({ testimonials, localityName }) {
         </section>
     );
 }
+
