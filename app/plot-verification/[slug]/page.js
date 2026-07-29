@@ -9,6 +9,8 @@ import NearbyAreas from '@/app/components/NearbyAreas';
 import CircleRateFactSheet from '@/app/components/CircleRateFactSheet';
 import { getZone } from '@/app/utils/zone-mapper';
 import dynamic from 'next/dynamic';
+import NearbyClusters from '@/components/seo/NearbyClusters';
+import ReversePillarLink from '@/components/seo/ReversePillarLink';
 
 const RiskSection = dynamic(() => import('@/app/components/RiskSection'));
 const DocumentChecklist = dynamic(() => import('@/app/components/DocumentChecklist'));
