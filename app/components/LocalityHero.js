@@ -10,57 +10,42 @@ export default function LocalityHero({ locality }) {
             <div className="container mx-auto max-w-5xl relative z-10 text-center">
                 <div className="flex justify-center mb-6">
                     <div className="bg-orange-100 text-orange-700 px-4 py-1.5 rounded-full text-sm font-bold flex items-center gap-2">
-                        <Shield className="h-4 w-4" /> Verification Ready
+                        <Shield className="h-4 w-4" /> Property Legal Check Service
                     </div>
                 </div>
 
                 <h1 className="text-4xl md:text-6xl font-extrabold text-gray-900 mb-6 leading-tight">
-                    Plot Verification in <span className="text-orange-600">{locality.displayName || `${locality.name}, Varanasi`}</span> — 100% Document Check
+                    Plot Verification in <span className="text-orange-600">{locality.displayName || `${locality.name}, Varanasi`}</span>
                 </h1>
 
-                <div className="space-y-4 mb-8">
-                    <h2 className="text-xl md:text-2xl font-bold text-gray-800">
-                        2 BHK in {locality.name} Varanasi Under 60 Lakh – 100% Verified
-                    </h2>
-                    <h2 className="text-lg md:text-xl font-semibold text-gray-700">
-                        Plot in {locality.name} Under 30 Lakh | Zero Risk with PropertyPass
-                    </h2>
-                </div>
-
-                <p className="text-xl md:text-2xl text-gray-700 mb-4 font-medium">
-                    {locality.verifiedPlots || 87} plots & flats already verified in {locality.name} • First verification <span className="text-green-600 font-bold uppercase tracking-wide">FREE</span>
-                </p>
-                <p className="text-sm text-gray-500 mb-2 italic">Verified by our legal team (see VDA & RERA cross-check below)</p>
-                <p className="text-lg text-gray-800 mb-6 font-semibold">
-                    WhatsApp: <a href="https://wa.me/918400565666" className="text-green-600 font-bold underline hover:text-green-700">8400-565-666</a>
+                <p className="text-xl md:text-2xl text-gray-700 mb-4 font-medium max-w-3xl mx-auto">
+                    Verify Sale Deed, Khatauni, VDA Approval & RERA Status before buying property in {locality.name}.
                 </p>
 
-                <div className="bg-orange-50/50 p-6 rounded-2xl mb-10 max-w-4xl mx-auto border border-orange-100">
-                    <p className="text-lg text-gray-700 leading-relaxed font-medium">
-                        <span className="font-bold text-orange-700">{locality.name} mein 2 bhk flat under 60 lakh</span> ki demand sabse zyada hai. Lekin fake papers aur
-                        unapproved layouts se bachne ke liye har smart buyer ab <span className="font-bold">PropertyPass QR verification</span> maang raha hai.
-                        Stop worrying about fake VDA notices and temple land overlaps. Get 100% verified documents + your personal QR code before you pay a single rupee.
+                <p className="text-sm text-gray-500 mb-6 italic">First document screening is 100% FREE for new property buyers</p>
+
+                <div className="bg-orange-50/50 p-6 rounded-2xl mb-10 max-w-3xl mx-auto border border-orange-100 text-left">
+                    <p className="text-base text-gray-700 leading-relaxed font-medium">
+                        Buying a plot or flat in <span className="font-bold text-orange-700">{locality.name}</span>? Avoid unapproved layouts, fraudulent double-registries, and land dispute risks. Get a complete 5-layer legal check and physical site inspection from our Varanasi verification team before paying any advance.
                     </p>
                 </div>
 
                 <div className="flex flex-col md:flex-row items-center justify-center gap-4">
                     <a
-                        href="https://wa.me/918400565666"
+                        href={`https://wa.me/918400565666?text=Hi%20PropertyPass,%20I%20want%20to%20verify%20a%20property%20in%20${encodeURIComponent(locality.name)}`}
                         className="w-full md:w-auto bg-orange-600 text-white px-10 py-5 rounded-2xl text-lg font-bold hover:bg-orange-700 transition-all shadow-xl shadow-orange-600/20 active:scale-95 flex items-center justify-center gap-2"
                     >
-                        Get {locality.name} Plot Verified – FREE First Check
+                        Verify {locality.name} Property — Free First Check
                     </a>
-                    <button className="w-full md:w-auto bg-gray-50 text-gray-900 border-2 border-gray-200 px-10 py-5 rounded-2xl text-lg font-bold hover:bg-gray-100 transition-all flex items-center justify-center gap-2">
-                        <CheckCircle className="h-5 w-5 text-green-600" /> View Sample Report
-                    </button>
                 </div>
 
-                <div className="mt-12 flex flex-wrap justify-center gap-8 items-center opacity-60 grayscale hover:grayscale-0 transition-all">
-                    <div className="flex items-center gap-2 font-bold text-gray-500"><Shield className="h-5 w-5" /> VDA RECORDS</div>
-                    <div className="flex items-center gap-2 font-bold text-gray-500"><Smartphone className="h-5 w-5" /> QR VERIFIED</div>
-                    <div className="flex items-center gap-2 font-bold text-gray-500"><CheckCircle className="h-5 w-5" /> LEGAL SCAN</div>
+                <div className="mt-12 flex flex-wrap justify-center gap-8 items-center opacity-70 transition-all">
+                    <div className="flex items-center gap-2 font-bold text-gray-600 text-xs tracking-wider"><Shield className="h-4 w-4 text-orange-600" /> VDA MASTER PLAN SCAN</div>
+                    <div className="flex items-center gap-2 font-bold text-gray-600 text-xs tracking-wider"><Smartphone className="h-4 w-4 text-green-600" /> IGRS UP REVENUE SCAN</div>
+                    <div className="flex items-center gap-2 font-bold text-gray-600 text-xs tracking-wider"><CheckCircle className="h-4 w-4 text-blue-600" /> RERA REGISTRATION CHECK</div>
                 </div>
             </div>
         </section>
     );
 }
+

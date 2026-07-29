@@ -1,14 +1,31 @@
-import { Quote, Star, Calendar, UserCheck } from 'lucide-react';
+import { Quote, Star, Calendar, UserCheck, ShieldCheck } from 'lucide-react';
 
 export default function BuyerStory({ story, localityName }) {
-    const defaultStory = {
-        title: `Real Buyer Story from ${localityName} – How We Saved ₹32 Lakh`,
-        text: `I was about to pay the token amount for a plot in ${localityName}. The registry looked clean. But PropertyPass found a bank lien that wasn't updated on IGRS. Their catch saved me years of litigation.`,
-        author: "Harshit Tiwari",
-        date: "February 2026"
-    };
+    if (!story || !story.isVerified) {
+        return (
+            <section className="py-16 bg-white">
+                <div className="container mx-auto px-6 max-w-4xl">
+                    <div className="bg-gray-900 rounded-[2.5rem] p-8 md:p-12 text-white text-center border border-gray-800 shadow-xl">
+                        <ShieldCheck className="h-12 w-12 text-green-400 mx-auto mb-4" />
+                        <h3 className="text-2xl font-bold mb-3 text-orange-400">
+                            Be the First Verified Buyer from {localityName}
+                        </h3>
+                        <p className="text-gray-300 max-w-xl mx-auto mb-6 leading-relaxed">
+                            Are you buying property in {localityName}? Get your documents verified with PropertyPass to avoid land disputes, fake VDA notices, and registry fraud.
+                        </p>
+                        <a
+                            href={`https://wa.me/918400565666?text=Hi%20PropertyPass,%20I%20want%20to%20verify%20a%20property%20in%20${encodeURIComponent(localityName)}`}
+                            className="inline-block bg-orange-600 hover:bg-orange-700 text-white font-bold px-8 py-3.5 rounded-xl transition-colors shadow-lg"
+                        >
+                            Get Free First Check on WhatsApp
+                        </a>
+                    </div>
+                </div>
+            </section>
+        );
+    }
 
-    const activeStory = story || defaultStory;
+    const initialLetter = story.author ? story.author.charAt(0).toUpperCase() : 'B';
 
     return (
         <section className="py-20 bg-white">
@@ -22,38 +39,41 @@ export default function BuyerStory({ story, localityName }) {
                         </div>
 
                         <h2 className="text-3xl md:text-4xl font-extrabold mb-8 leading-tight italic text-orange-400">
-                            {activeStory.title}
+                            {story.title}
                         </h2>
 
                         <div className="prose prose-invert prose-lg mb-12">
                             <p className="text-gray-300 leading-relaxed">
-                                {activeStory.text}
+                                {story.text}
                             </p>
                         </div>
 
                         <div className="flex flex-col md:flex-row md:items-center justify-between gap-6 pt-10 border-t border-gray-800">
                             <div className="flex items-center gap-4">
-                                <div className="w-16 h-16 rounded-full overflow-hidden border-2 border-orange-400/30 p-1">
-                                    <img src={`https://i.pravatar.cc/150?u=${activeStory.author}`} alt="Buyer" className="w-full h-full object-cover rounded-full" />
+                                <div className="w-14 h-14 rounded-full bg-orange-500/20 border-2 border-orange-400/40 flex items-center justify-center text-orange-400 font-bold text-xl">
+                                    {initialLetter}
                                 </div>
                                 <div>
                                     <p className="text-xl font-bold flex items-center gap-2">
-                                        {activeStory.author} <UserCheck className="h-4 w-4 text-green-400" />
+                                        {story.author} <UserCheck className="h-4 w-4 text-green-400" />
                                     </p>
-                                    <div className="flex items-center gap-2 text-gray-500 text-sm font-medium">
-                                        <Calendar className="h-3 w-3" /> {activeStory.date} • Verified in {localityName}
+                                    <div className="flex items-center gap-2 text-gray-400 text-sm font-medium">
+                                        <Calendar className="h-3 w-3" /> {story.date} • Verified in {localityName}
                                     </div>
                                 </div>
                             </div>
 
-                            <div className="bg-white/10 backdrop-blur px-6 py-3 rounded-2xl border border-white/10 text-center">
-                                <p className="text-blue-400 font-black text-2xl">SAVED ₹62L</p>
-                                <p className="text-[10px] text-gray-500 uppercase tracking-widest font-bold">Estimated Savings</p>
-                            </div>
+                            {story.savedAmount && (
+                                <div className="bg-white/10 backdrop-blur px-6 py-3 rounded-2xl border border-white/10 text-center">
+                                    <p className="text-blue-400 font-black text-2xl">SAVED {story.savedAmount}</p>
+                                    <p className="text-[10px] text-gray-400 uppercase tracking-widest font-bold">Verified Result</p>
+                                </div>
+                            )}
                         </div>
                     </div>
                 </div>
             </div>
         </section>
-    )
+    );
 }
+

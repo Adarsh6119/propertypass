@@ -119,7 +119,7 @@ export default function BuyerLeadForm({ localityName }) {
                             <span className="text-gray-300">|</span>
                             <span>No Brokerage</span>
                             <span className="text-gray-300">|</span>
-                            <span>1300+ investors verified this month</span>
+                            <span>Legal Title Check Included</span>
                         </div>
                     </div>
                 </div>
@@ -332,7 +332,7 @@ export default function BuyerLeadForm({ localityName }) {
                             <span className="text-gray-300">•</span>
                             <span className="text-sm text-gray-500 font-semibold">No Brokerage</span>
                             <span className="text-gray-300">•</span>
-                            <span className="text-sm text-gray-500 font-semibold">1300+ investors verified this month</span>
+                            <span className="text-sm text-gray-500 font-semibold">Legal Title Check Included</span>
                         </div>
                     </form>
                 </div>
