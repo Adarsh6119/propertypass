@@ -1,7 +1,9 @@
-import { AlertTriangle, Info } from 'lucide-react';
+import { AlertTriangle, Info, PhoneCall, ShieldCheck } from 'lucide-react';
 import { injectContextualLinks } from '@/utils/seo/contextualInjector';
 
 export default function RiskSection({ facts, prose, name, currentUrl = "" }) {
+    const waText = encodeURIComponent(`Hi PropertyPass, mujhe ${name} mein property legal title aur risk verification karwani hai.`);
+
     return (
         <section className="py-20 bg-white">
             <div className="container mx-auto px-6 max-w-5xl">
@@ -30,10 +32,18 @@ export default function RiskSection({ facts, prose, name, currentUrl = "" }) {
 
                         <div className="bg-orange-50 border-l-8 border-orange-500 p-8 rounded-3xl relative overflow-hidden">
                             <p className="text-xl font-bold text-orange-900 mb-2 relative z-10">Professional Advice</p>
-                            <p className="text-orange-800 text-lg relative z-10">
+                            <p className="text-orange-800 text-lg relative z-10 mb-6">
                                 This is exactly why smart buyers in {name} now demand <span className="font-bold">“PropertyPass Verified”</span> before signing anything.
                             </p>
-                            <AlertTriangle className="absolute -right-6 -bottom-6 h-32 w-32 text-orange-200/50 rotate-12" />
+                            <a
+                                href={`https://wa.me/918400565666?text=${waText}`}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="inline-flex items-center gap-2 bg-orange-600 hover:bg-orange-700 text-white font-bold px-6 py-3.5 rounded-xl transition-all shadow-md hover:scale-[1.02] text-sm relative z-10"
+                            >
+                                <ShieldCheck className="h-4 w-4" /> Verify {name} Plot Title on WhatsApp →
+                            </a>
+                            <AlertTriangle className="absolute -right-6 -bottom-6 h-32 w-32 text-orange-200/50 rotate-12 pointer-events-none" />
                         </div>
                     </div>
 
@@ -56,14 +66,24 @@ export default function RiskSection({ facts, prose, name, currentUrl = "" }) {
                             </div>
                         </div>
 
-                        <div className="p-6 bg-blue-50 border border-blue-100 rounded-3xl text-center">
-                            <p className="text-blue-900 font-bold text-sm mb-2 uppercase">24/7 Legal Hotline</p>
-                            <p className="text-2xl font-black text-blue-600 mb-2">+91 8400565666</p>
-                            <p className="text-blue-700 text-xs">Direct support for {name} title queries</p>
+                        <div className="p-6 bg-gradient-to-br from-blue-50 to-indigo-50 border border-blue-200 rounded-3xl text-center shadow-sm">
+                            <p className="text-blue-900 font-bold text-xs mb-1 uppercase tracking-wider">24/7 Legal Hotline</p>
+                            <a href="tel:+918400565666" className="text-2xl font-black text-blue-600 hover:text-blue-700 block mb-2 transition-colors">
+                                +91 8400565666
+                            </a>
+                            <p className="text-blue-700 text-xs mb-4">Direct legal team support for {name}</p>
+                            <a
+                                href={`https://wa.me/918400565666?text=${waText}`}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="inline-flex items-center justify-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white font-bold px-5 py-2.5 rounded-xl transition-all text-xs w-full shadow-sm"
+                            >
+                                <PhoneCall className="h-3.5 w-3.5" /> Instant WhatsApp Consultation
+                            </a>
                         </div>
                     </div>
                 </div>
             </div>
         </section>
-    )
+    );
 }

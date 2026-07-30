@@ -1,4 +1,4 @@
-import { Quote, Star, Calendar, UserCheck, ShieldCheck } from 'lucide-react';
+import { Quote, Star, Calendar, UserCheck, ShieldCheck, ArrowRight } from 'lucide-react';
 
 export default function BuyerStory({ story, localityName }) {
     if (!story || !story.isVerified) {
@@ -15,9 +15,11 @@ export default function BuyerStory({ story, localityName }) {
                         </p>
                         <a
                             href={`https://wa.me/918400565666?text=Hi%20PropertyPass,%20I%20want%20to%20verify%20a%20property%20in%20${encodeURIComponent(localityName)}`}
-                            className="inline-block bg-orange-600 hover:bg-orange-700 text-white font-bold px-8 py-3.5 rounded-xl transition-colors shadow-lg"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="inline-block bg-orange-600 hover:bg-orange-500 text-white font-bold px-8 py-3.5 rounded-xl transition-all shadow-lg hover:scale-105"
                         >
-                            Get Free First Check on WhatsApp
+                            Get Free First Check on WhatsApp →
                         </a>
                     </div>
                 </div>
@@ -70,10 +72,24 @@ export default function BuyerStory({ story, localityName }) {
                                 </div>
                             )}
                         </div>
+
+                        {/* Inline Conversion CTA */}
+                        <div className="mt-10 pt-8 border-t border-gray-800/80 flex flex-col sm:flex-row items-center justify-between gap-4">
+                            <p className="text-sm text-gray-300">
+                                Want similar legal protection for your {localityName} property purchase?
+                            </p>
+                            <a
+                                href={`https://wa.me/918400565666?text=Hi%20PropertyPass,%20mujhe%20${encodeURIComponent(localityName)}%20mein%20plot%20title%20verify%20karwana%20hai`}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="inline-flex items-center gap-2 bg-orange-600 hover:bg-orange-500 text-white font-bold px-6 py-3 rounded-xl transition-all shadow-md text-sm flex-shrink-0"
+                            >
+                                Verify Your Plot Now <ArrowRight className="h-4 w-4" />
+                            </a>
+                        </div>
                     </div>
                 </div>
             </div>
         </section>
     );
 }
-

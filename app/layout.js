@@ -2,6 +2,7 @@ import Script from 'next/script'
 import './globals.css'
 
 export const metadata = {
+  metadataBase: new URL('https://propertypass.in'),
   title: 'PropertyPass Varanasi - Verified Real Estate',
   description: 'Trusted property verification for Varanasi real estate agents and buyers',
   verification: {
