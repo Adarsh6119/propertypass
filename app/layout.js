@@ -3,19 +3,41 @@ import './globals.css'
 
 export const metadata = {
   metadataBase: new URL('https://propertypass.in'),
-  title: 'PropertyPass Varanasi - Verified Real Estate',
-  description: 'Trusted property verification for Varanasi real estate agents and buyers',
+  title: 'Plot Verification in Varanasi | RERA & VDA Approved Property Check — PropertyPass',
+  description: 'Free plot verification in Varanasi ✅ Check VDA approval, RERA status, circle rate & land records online. 500+ plots verified. Protect your investment with PropertyPass — Varanasi\'s #1 property verification service.',
   verification: {
     google: 'n-H6FOfw1_ULlkVcZQb5J5v42Nr3BrNjF6ZeGncsILo',
   },
-  other: {
-    'google-site-verification': 'n-H6FOfw1_ULlkVcZQb5J5v42Nr3BrNjF6ZeGncsILo',
+  openGraph: {
+    title: 'Plot Verification Varanasi | PropertyPass',
+    description: 'Varanasi\'s most trusted property verification service. Check VDA approval, RERA status, circle rate & land records. 500+ plots verified. First check FREE.',
+    url: 'https://propertypass.in',
+    siteName: 'PropertyPass',
+    type: 'website',
+    locale: 'en_IN',
+    images: [
+      {
+        url: '/og-image.jpg',
+        width: 1200,
+        height: 630,
+        alt: 'PropertyPass — Plot Verification in Varanasi',
+      },
+    ],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Plot Verification Varanasi | PropertyPass',
+    description: 'Varanasi\'s most trusted property verification service. 500+ plots verified. First check FREE.',
+    images: ['/og-image.jpg'],
+  },
+  alternates: {
+    canonical: 'https://propertypass.in',
   },
 }
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en">
+    <html lang="en-IN">
       <head>
         <Script
           src="https://www.googletagmanager.com/gtag/js?id=G-B6C01CS0M9"

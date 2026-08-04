@@ -27,6 +27,21 @@ const nextConfig = {
     maxInactiveAge: 10000,
     pagesBufferLength: 2,
   },
+  async redirects() {
+    return [
+      {
+        source: '/:path*',
+        has: [
+          {
+            type: 'host',
+            value: 'www.propertypass.in',
+          },
+        ],
+        destination: 'https://propertypass.in/:path*',
+        permanent: true,
+      },
+    ];
+  },
   async headers() {
     return [
       {

@@ -21,6 +21,7 @@ export default function Header() {
                     <div className="hidden md:flex items-center gap-8">
                         <Link href="/#features" className="text-sm font-semibold text-gray-600 hover:text-green-600 transition-colors uppercase tracking-wider">Features</Link>
                         <Link href="/vda-approved-hub" className="text-sm font-semibold text-gray-600 hover:text-green-600 transition-colors uppercase tracking-wider">VDA Hub</Link>
+                        <Link href="/tools/stamp-duty-calculator" className="text-sm font-semibold text-gray-600 hover:text-green-600 transition-colors uppercase tracking-wider">Stamp Duty Calculator</Link>
                         <Link href="/#how-it-works" className="text-sm font-semibold text-gray-600 hover:text-green-600 transition-colors uppercase tracking-wider">How It Works</Link>
                         <Link href="/blog" className="text-sm font-semibold text-gray-600 hover:text-green-600 transition-colors uppercase tracking-wider">Blog</Link>
                     </div>

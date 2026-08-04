@@ -1,395 +1,170 @@
-'use client'
-
-import { useState, useEffect, useRef } from 'react'
-import { useRouter } from 'next/navigation'
 import Image from 'next/image'
-import dynamic from 'next/dynamic'
-import { Button } from '@/components/ui/button'
-import { Input } from '@/components/ui/input'
-import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card'
 import { Badge } from '@/components/ui/badge'
+import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card'
+import { Button } from '@/components/ui/button'
 import {
   CheckCircle2, Shield, QrCode, FileText, Building2, Users, ArrowRight,
-  Mail, Lock, User, Phone, Star, ChevronRight, Play, Smartphone,
-  FileCheck, BadgeCheck, Clock, TrendingUp, Award, MessageCircle,
-  IndianRupee, Zap, Eye, Printer, MapPin, Loader2, KeyRound, RefreshCw
+  Star, Play, Smartphone, FileCheck, BadgeCheck, Clock, TrendingUp, Award,
+  IndianRupee, Zap, Eye, Printer, MapPin
 } from 'lucide-react'
 import Navbar from '@/components/Navbar'
 import Footer from '@/components/Footer'
+import HomeAuthSection from '@/components/HomeAuthSection'
+import AuthRedirect from '@/components/AuthRedirect'
+import InteractiveFeatures from '@/components/InteractiveFeatures'
+import { ScrollToAuthButton, ScrollToHowItWorksButton } from '@/components/ScrollButtons'
+
+export const metadata = {
+  title: 'Plot Verification in Varanasi | RERA & VDA Approved Property Check — PropertyPass',
+  description: 'Free plot verification in Varanasi ✅ Check VDA approval, RERA status, circle rate & land records online. 500+ plots verified. Protect your investment with PropertyPass — Varanasi\'s #1 property verification service.',
+  openGraph: {
+    title: 'Plot Verification Varanasi | PropertyPass',
+    description: 'Varanasi\'s most trusted property verification service. Check VDA approval, RERA status, circle rate & land records. 500+ plots verified. First check FREE.',
+    url: 'https://propertypass.in',
+    images: [{ url: '/og-image.jpg', width: 1200, height: 630 }],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Plot Verification Varanasi | PropertyPass',
+    description: 'Varanasi\'s most trusted property verification service. 500+ plots verified. First check FREE.',
+  },
+  alternates: {
+    canonical: 'https://propertypass.in',
+  },
+}
+
+const reviews = [
+  {
+    name: 'Rajesh Sharma',
+    role: 'Senior Property Consultant',
+    location: 'Lanka, Varanasi',
+    rating: 5,
+    text: 'PropertyPass has transformed my business! Buyers trust my listings now because they can verify documents instantly. My closures increased by 40% in just 2 months.',
+    properties: 28,
+    image: 'https://images.pexels.com/photos/8469935/pexels-photo-8469935.jpeg'
+  },
+  {
+    name: 'Priya Gupta',
+    role: 'Real Estate Agent',
+    location: 'Sigra, Varanasi',
+    rating: 5,
+    text: 'The QR stickers are a game-changer! I put them on all my property boards. Serious buyers contact me directly after scanning. No more time-wasters!',
+    properties: 15,
+    image: 'https://images.pexels.com/photos/8469936/pexels-photo-8469936.jpeg'
+  },
+  {
+    name: 'Amit Verma',
+    role: 'Property Dealer',
+    location: 'Cantonment, Varanasi',
+    rating: 5,
+    text: 'In Varanasi\'s competitive market, PropertyPass gives me an edge. The green verified badge makes my properties stand out. Best investment for my business!',
+    properties: 42,
+    image: 'https://images.pexels.com/photos/7578863/pexels-photo-7578863.jpeg'
+  }
+]
+
+const howItWorks = [
+  {
+    step: '01',
+    title: 'Sign Up & Add Property',
+    description: 'Create your agent account and add your property listing with basic details like location, price, and description.',
+    icon: Building2
+  },
+  {
+    step: '02',
+    title: 'Upload Documents',
+    description: 'Upload key documents - Sale Deed, Property Tax Receipt, Encumbrance Certificate, Khata, and RERA Registration.',
+    icon: FileText
+  },
+  {
+    step: '03',
+    title: 'Get Verified Badge',
+    description: 'Once 3+ documents are verified, your property gets the green "VERIFIED" badge that builds buyer trust.',
+    icon: BadgeCheck
+  },
+  {
+    step: '04',
+    title: 'Print QR & Convert',
+    description: 'Print A4 QR stickers, paste on property. Buyers scan, verify, and contact you directly via WhatsApp!',
+    icon: QrCode
+  }
+]
+
+const stats = [
+  { value: '500+', label: 'Properties Verified', icon: Building2 },
+  { value: '150+', label: 'Trusted Agents', icon: Users },
+  { value: '₹50Cr+', label: 'Property Value', icon: IndianRupee },
+  { value: '40%', label: 'Faster Closures', icon: TrendingUp }
+]
+
+const localBusinessSchema = {
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "PropertyPass",
+  "description": "Varanasi's trusted property verification service. 100% document checks including Sale Deed, Khata, and UP RERA.",
+  "url": "https://propertypass.in",
+  "telephone": "+918400565666",
+  "image": "https://propertypass.in/og-image.jpg",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Varanasi",
+    "addressRegion": "Uttar Pradesh",
+    "postalCode": "221001",
+    "addressCountry": "IN"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": "25.3176",
+    "longitude": "83.0168"
+  },
+  "areaServed": {
+    "@type": "City",
+    "name": "Varanasi"
+  },
+  "priceRange": "₹₹",
+  "serviceType": "Property Verification",
+  "sameAs": [
+    "https://www.facebook.com/propertypass",
+    "https://www.instagram.com/propertypass",
+    "https://www.youtube.com/@propertypass"
+  ]
+}
+
+const serviceSchema = {
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "name": "Plot Verification Service",
+  "provider": {
+    "@type": "LocalBusiness",
+    "name": "PropertyPass"
+  },
+  "areaServed": {
+    "@type": "City",
+    "name": "Varanasi"
+  },
+  "serviceType": "Property Verification",
+  "description": "Complete property document verification including Sale Deed, Khata, Encumbrance Certificate, RERA registration, and VDA approval status for plots in Varanasi.",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "INR",
+    "description": "First verification free"
+  }
+}
 
 export default function HomePage() {
-  const router = useRouter()
-  const [authMode, setAuthMode] = useState('signin')
-  const [loading, setLoading] = useState(false)
-  const [error, setError] = useState('')
-  const [success, setSuccess] = useState('')
-  const [user, setUser] = useState(null)
-  const [checkingAuth, setCheckingAuth] = useState(true)
-  const [activeFeature, setActiveFeature] = useState(0)
-
-  // OTP States
-  const [otpStep, setOtpStep] = useState('email') // 'email', 'otp', 'details'
-  const [otpSent, setOtpSent] = useState(false)
-  const [otpVerified, setOtpVerified] = useState(false)
-  const [otp, setOtp] = useState('')
-  const [resendTimer, setResendTimer] = useState(0)
-
-  const [formData, setFormData] = useState({
-    email: '',
-    password: '',
-    name: '',
-    phone: '',
-    agency_name: ''
-  })
-
-  useEffect(() => {
-    checkAuth()
-  }, [])
-
-  // Resend timer countdown
-  useEffect(() => {
-    if (resendTimer > 0) {
-      const timer = setTimeout(() => setResendTimer(resendTimer - 1), 1000)
-      return () => clearTimeout(timer)
-    }
-  }, [resendTimer])
-
-  // Helper function for safe JSON parsing
-  const safeParseJson = async (res) => {
-    const text = await res.text()
-    if (!text) return null
-    try {
-      return JSON.parse(text)
-    } catch {
-      return null
-    }
-  }
-
-  const checkAuth = async () => {
-    try {
-      const res = await fetch('/api/auth/user')
-      if (res.ok) {
-        const data = await safeParseJson(res)
-        if (data?.user) {
-          setUser(data.user)
-          router.push('/dashboard')
-        }
-      }
-    } catch (err) {
-      console.error('Auth check failed:', err)
-    } finally {
-      setCheckingAuth(false)
-    }
-  }
-
-  const handleSendOtp = async () => {
-    if (!formData.email) {
-      setError('Please enter your email address')
-      return
-    }
-
-    setLoading(true)
-    setError('')
-    setSuccess('')
-
-    try {
-      const res = await fetch('/api/auth/send-otp', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ email: formData.email })
-      })
-
-      const data = await safeParseJson(res)
-      if (!data) {
-        throw new Error('Server returned an empty response. Please try again.')
-      }
-
-      if (!res.ok) {
-        throw new Error(data.error || 'Failed to send OTP')
-      }
-
-      setOtpSent(true)
-      setOtpStep('otp')
-      setResendTimer(60)
-
-      setSuccess('OTP sent to your email!')
-    } catch (err) {
-      setError(err.message)
-    } finally {
-      setLoading(false)
-    }
-  }
-
-  const handleVerifyOtp = async () => {
-    if (!otp || otp.length !== 6) {
-      setError('Please enter a valid 6-digit OTP')
-      return
-    }
-
-    setLoading(true)
-    setError('')
-    setSuccess('')
-
-    try {
-      const res = await fetch('/api/auth/verify-otp', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ email: formData.email, otp })
-      })
-
-      const data = await safeParseJson(res)
-      if (!data) {
-        throw new Error('Server returned an empty response. Please try again.')
-      }
-
-      if (!res.ok) {
-        throw new Error(data.error || 'OTP verification failed')
-      }
-
-      setOtpVerified(true)
-      setOtpStep('details')
-      setSuccess('Email verified! Complete your registration.')
-    } catch (err) {
-      setError(err.message)
-    } finally {
-      setLoading(false)
-    }
-  }
-
-  const handleResendOtp = async () => {
-    if (resendTimer > 0) return
-
-    setLoading(true)
-    setError('')
-
-    try {
-      const res = await fetch('/api/auth/resend-otp', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ email: formData.email })
-      })
-
-      const data = await safeParseJson(res)
-      if (!data) {
-        throw new Error('Server returned an empty response. Please try again.')
-      }
-
-      if (!res.ok) {
-        throw new Error(data.error || 'Failed to resend OTP')
-      }
-
-      setResendTimer(60)
-      setOtp('')
-
-      setSuccess('New OTP sent!')
-    } catch (err) {
-      setError(err.message)
-    } finally {
-      setLoading(false)
-    }
-  }
-
-  const handleSignup = async (e) => {
-    e.preventDefault()
-
-    if (!formData.name || !formData.agency_name || !formData.phone || !formData.password) {
-      setError('Please fill all fields')
-      return
-    }
-
-    if (formData.password.length < 6) {
-      setError('Password must be at least 6 characters')
-      return
-    }
-
-    setLoading(true)
-    setError('')
-
-    try {
-      const res = await fetch('/api/auth/signup', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(formData)
-      })
-
-      const data = await safeParseJson(res)
-      if (!data) {
-        throw new Error('Server returned an empty response. Please try again.')
-      }
-
-      if (!res.ok) {
-        throw new Error(data.error || 'Signup failed')
-      }
-
-      router.push('/dashboard')
-    } catch (err) {
-      setError(err.message)
-    } finally {
-      setLoading(false)
-    }
-  }
-
-  const handleSignin = async (e) => {
-    e.preventDefault()
-    setLoading(true)
-    setError('')
-
-    try {
-      const res = await fetch('/api/auth/signin', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ email: formData.email, password: formData.password })
-      })
-
-      const data = await safeParseJson(res)
-      if (!data) {
-        throw new Error('Server returned an empty response. Please try again.')
-      }
-
-      if (!res.ok) {
-        throw new Error(data.error || 'Sign in failed')
-      }
-
-      router.push('/dashboard')
-    } catch (err) {
-      setError(err.message)
-    } finally {
-      setLoading(false)
-    }
-  }
-
-  const resetSignup = () => {
-    setOtpStep('email')
-    setOtpSent(false)
-    setOtpVerified(false)
-    setOtp('')
-    setError('')
-    setSuccess('')
-  }
-
-  const features = [
-    {
-      icon: FileCheck,
-      title: 'Document Verification',
-      description: 'Upload 5 key legal documents - Sale Deed, Tax Receipt, EC, Khata & RERA. Our system validates and creates a trust score.',
-      color: 'bg-green-500'
-    },
-    {
-      icon: QrCode,
-      title: 'QR Code Generation',
-      description: 'Get a unique QR code for each property. Print A4 stickers to paste on property boards, gates, or windows.',
-      color: 'bg-blue-500'
-    },
-    {
-      icon: Smartphone,
-      title: 'Instant Buyer Verification',
-      description: 'Buyers scan the QR code and instantly see verified documents, property details, and agent contact.',
-      color: 'bg-purple-500'
-    },
-    {
-      icon: BadgeCheck,
-      title: 'Green Verified Badge',
-      description: 'Properties with 3+ verified documents get the prestigious green "VERIFIED" badge that builds instant trust.',
-      color: 'bg-emerald-500'
-    }
-  ]
-
-  const reviews = [
-    {
-      name: 'Rajesh Sharma',
-      role: 'Senior Property Consultant',
-      location: 'Lanka, Varanasi',
-      rating: 5,
-      text: 'PropertyPass has transformed my business! Buyers trust my listings now because they can verify documents instantly. My closures increased by 40% in just 2 months.',
-      properties: 28,
-      image: 'https://images.pexels.com/photos/8469935/pexels-photo-8469935.jpeg'
-    },
-    {
-      name: 'Priya Gupta',
-      role: 'Real Estate Agent',
-      location: 'Sigra, Varanasi',
-      rating: 5,
-      text: 'The QR stickers are a game-changer! I put them on all my property boards. Serious buyers contact me directly after scanning. No more time-wasters!',
-      properties: 15,
-      image: 'https://images.pexels.com/photos/8469936/pexels-photo-8469936.jpeg'
-    },
-    {
-      name: 'Amit Verma',
-      role: 'Property Dealer',
-      location: 'Cantonment, Varanasi',
-      rating: 5,
-      text: 'In Varanasi\'s competitive market, PropertyPass gives me an edge. The green verified badge makes my properties stand out. Best investment for my business!',
-      properties: 42,
-      image: 'https://images.pexels.com/photos/7578863/pexels-photo-7578863.jpeg'
-    }
-  ]
-
-  const howItWorks = [
-    {
-      step: '01',
-      title: 'Sign Up & Add Property',
-      description: 'Create your agent account and add your property listing with basic details like location, price, and description.',
-      icon: Building2
-    },
-    {
-      step: '02',
-      title: 'Upload Documents',
-      description: 'Upload key documents - Sale Deed, Property Tax Receipt, Encumbrance Certificate, Khata, and RERA Registration.',
-      icon: FileText
-    },
-    {
-      step: '03',
-      title: 'Get Verified Badge',
-      description: 'Once 3+ documents are verified, your property gets the green "VERIFIED" badge that builds buyer trust.',
-      icon: BadgeCheck
-    },
-    {
-      step: '04',
-      title: 'Print QR & Convert',
-      description: 'Print A4 QR stickers, paste on property. Buyers scan, verify, and contact you directly via WhatsApp!',
-      icon: QrCode
-    }
-  ]
-
-  const stats = [
-    { value: '500+', label: 'Properties Verified', icon: Building2 },
-    { value: '150+', label: 'Trusted Agents', icon: Users },
-    { value: '₹50Cr+', label: 'Property Value', icon: IndianRupee },
-    { value: '40%', label: 'Faster Closures', icon: TrendingUp }
-  ]
-
-  if (checkingAuth) {
-    return (
-      <div className="min-h-screen flex items-center justify-center bg-gradient-to-br from-green-50 to-white">
-        <div className="animate-spin rounded-full h-12 w-12 border-b-4 border-green-600"></div>
-      </div>
-    )
-  }
-
-  const localBusinessSchema = {
-    "@context": "https://schema.org",
-    "@type": "LocalBusiness",
-    "name": "PropertyPass",
-    "address": {
-      "@type": "PostalAddress",
-      "addressLocality": "Varanasi",
-      "addressRegion": "UP",
-      "addressCountry": "IN"
-    },
-    "telephone": "+918400565666",
-    "url": "https://propertypass.in",
-    "areaServed": "Varanasi",
-    "priceRange": "₹₹",
-    "description": "Property Verification platform providing 100% document checks including Sale Deed, Khata, and UP RERA.",
-    "serviceType": "Property Verification"
-  };
-
   return (
     <div className="min-h-screen bg-white">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessSchema) }}
       />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceSchema) }}
+      />
+      {/* Auth redirect - invisible client component */}
+      <AuthRedirect />
       <Navbar />
 
       {/* Hero Section */}
@@ -411,23 +186,11 @@ export default function HomePage() {
                 Join 150+ agents already closing deals faster in Varanasi.
               </p>
               <div className="flex flex-wrap gap-4">
-                <Button
-                  size="lg"
-                  className="bg-green-600 hover:bg-green-700 h-14 px-8 text-lg"
-                  onClick={() => document.getElementById('auth-section').scrollIntoView({ behavior: 'smooth' })}
-                >
+                <ScrollToAuthButton className="bg-green-600 hover:bg-green-700 h-14 px-8 text-lg">
                   Start Free Trial
                   <ArrowRight className="ml-2 h-5 w-5" />
-                </Button>
-                <Button
-                  size="lg"
-                  variant="outline"
-                  className="h-14 px-8 text-lg border-gray-300"
-                  onClick={() => document.getElementById('how-it-works').scrollIntoView({ behavior: 'smooth' })}
-                >
-                  <Play className="mr-2 h-5 w-5" />
-                  See How It Works
-                </Button>
+                </ScrollToAuthButton>
+                <ScrollToHowItWorksButton />
               </div>
               <div className="flex items-center gap-6 pt-4">
                 <div className="flex -space-x-3">
@@ -453,7 +216,7 @@ export default function HomePage() {
                 <div className="aspect-[4/3] rounded-2xl overflow-hidden mb-4 relative">
                   <Image
                     src="https://images.pexels.com/photos/8469931/pexels-photo-8469931.jpeg"
-                    alt="Property Verification"
+                    alt="Property Verification in Varanasi — PropertyPass verified listing with green badge"
                     fill
                     priority
                     sizes="(max-width: 768px) 100vw, 50vw"
@@ -561,35 +324,13 @@ export default function HomePage() {
           </div>
 
           <div className="grid lg:grid-cols-2 gap-12 items-center">
-            <div className="space-y-4">
-              {features.map((feature, i) => (
-                <div
-                  key={i}
-                  className={`p-6 rounded-2xl cursor-pointer transition-all ${activeFeature === i
-                    ? 'bg-green-50 border-2 border-green-500 shadow-lg'
-                    : 'bg-gray-50 border-2 border-transparent hover:bg-gray-100'
-                    }`}
-                  onClick={() => setActiveFeature(i)}
-                >
-                  <div className="flex items-start gap-4">
-                    <div className={`w-12 h-12 ${feature.color} rounded-xl flex items-center justify-center flex-shrink-0`}>
-                      <feature.icon className="h-6 w-6 text-white" />
-                    </div>
-                    <div>
-                      <h3 className="font-bold text-gray-900 text-lg mb-1">{feature.title}</h3>
-                      <p className="text-gray-600">{feature.description}</p>
-                    </div>
-                    <ChevronRight className={`h-5 w-5 text-gray-400 flex-shrink-0 transition-transform ${activeFeature === i ? 'rotate-90' : ''}`} />
-                  </div>
-                </div>
-              ))}
-            </div>
+            <InteractiveFeatures />
 
             <div className="relative">
               <div className="bg-gradient-to-br from-green-100 to-emerald-100 rounded-3xl p-8">
                 <Image
                   src="https://images.pexels.com/photos/7103150/pexels-photo-7103150.jpeg"
-                  alt="Property Verification Process"
+                  alt="Property Verification Process — Upload documents and get verified"
                   width={800}
                   height={600}
                   className="rounded-2xl shadow-xl w-full h-auto"
@@ -759,13 +500,10 @@ export default function HomePage() {
                   <p className="text-xs text-gray-500 text-center mb-1">Best For</p>
                   <p className="text-sm text-gray-700 text-center font-medium">New agents • 1–3 plots</p>
                 </div>
-                <Button
-                  className="w-full mt-6 h-12 text-base bg-gray-900 hover:bg-gray-800"
-                  onClick={() => document.getElementById('auth-section').scrollIntoView({ behavior: 'smooth' })}
-                >
+                <ScrollToAuthButton className="w-full mt-6 h-12 text-base bg-gray-900 hover:bg-gray-800">
                   Get Started
                   <ArrowRight className="ml-2 h-4 w-4" />
-                </Button>
+                </ScrollToAuthButton>
               </CardContent>
             </Card>
 
@@ -801,13 +539,10 @@ export default function HomePage() {
                   <p className="text-xs text-gray-500 text-center mb-1">Best For</p>
                   <p className="text-sm text-gray-700 text-center font-medium">Active agents • 4–12 plots</p>
                 </div>
-                <Button
-                  className="w-full mt-6 h-12 text-base bg-green-600 hover:bg-green-700"
-                  onClick={() => document.getElementById('auth-section').scrollIntoView({ behavior: 'smooth' })}
-                >
+                <ScrollToAuthButton className="w-full mt-6 h-12 text-base bg-green-600 hover:bg-green-700">
                   Get Started
                   <ArrowRight className="ml-2 h-4 w-4" />
-                </Button>
+                </ScrollToAuthButton>
               </CardContent>
             </Card>
 
@@ -843,13 +578,10 @@ export default function HomePage() {
                   <p className="text-xs text-gray-500 text-center mb-1">Best For</p>
                   <p className="text-sm text-gray-700 text-center font-medium">Big agents & teams • 15+ plots</p>
                 </div>
-                <Button
-                  className="w-full mt-6 h-12 text-base bg-gradient-to-r from-purple-600 to-indigo-600 hover:from-purple-700 hover:to-indigo-700"
-                  onClick={() => document.getElementById('auth-section').scrollIntoView({ behavior: 'smooth' })}
-                >
+                <ScrollToAuthButton className="w-full mt-6 h-12 text-base bg-gradient-to-r from-purple-600 to-indigo-600 hover:from-purple-700 hover:to-indigo-700">
                   Get Started
                   <ArrowRight className="ml-2 h-4 w-4" />
-                </Button>
+                </ScrollToAuthButton>
               </CardContent>
             </Card>
           </div>
@@ -874,295 +606,8 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Auth Section */}
-      <section id="auth-section" className="py-20 bg-gradient-to-br from-green-600 via-green-700 to-emerald-800">
-        <div className="container mx-auto px-4">
-          <div className="grid lg:grid-cols-2 gap-12 items-center">
-            <div className="text-white">
-              <h2 className="text-3xl md:text-4xl font-bold mb-6">
-                Ready to Build Trust with Your Buyers?
-              </h2>
-              <p className="text-xl text-green-100 mb-8">
-                Join 150+ Varanasi agents who are already closing deals faster with PropertyPass verified listings.
-              </p>
-              <div className="space-y-4">
-                {[
-                  'Verified badge increases buyer trust by 73%',
-                  'Agents report 40% faster deal closures',
-                  'QR codes generate 5x more qualified leads'
-                ].map((item, i) => (
-                  <div key={i} className="flex items-center gap-3">
-                    <div className="w-8 h-8 bg-white/20 rounded-lg flex items-center justify-center">
-                      <CheckCircle2 className="h-5 w-5 text-white" />
-                    </div>
-                    <span className="text-green-50">{item}</span>
-                  </div>
-                ))}
-              </div>
-            </div>
-
-            {/* Auth Card */}
-            <Card className="bg-white shadow-2xl">
-              <CardHeader className="text-center">
-                <CardTitle className="text-2xl">
-                  {authMode === 'signin'
-                    ? 'Welcome Back'
-                    : otpStep === 'email'
-                      ? 'Create Your Account'
-                      : otpStep === 'otp'
-                        ? 'Verify Your Email'
-                        : 'Complete Registration'}
-                </CardTitle>
-                <CardDescription>
-                  {authMode === 'signin'
-                    ? 'Sign in to manage your verified properties'
-                    : otpStep === 'email'
-                      ? 'Enter your email to get started'
-                      : otpStep === 'otp'
-                        ? 'Enter the 6-digit OTP sent to your email'
-                        : 'Just a few more details to complete signup'}
-                </CardDescription>
-              </CardHeader>
-              <CardContent>
-                {/* Sign In Form */}
-                {authMode === 'signin' && (
-                  <form onSubmit={handleSignin} className="space-y-4">
-                    <div className="relative">
-                      <Mail className="absolute left-3 top-3 h-5 w-5 text-gray-400" />
-                      <Input
-                        type="email"
-                        placeholder="Email Address"
-                        className="pl-10 h-12"
-                        value={formData.email}
-                        onChange={(e) => setFormData({ ...formData, email: e.target.value })}
-                        required
-                      />
-                    </div>
-                    <div className="relative">
-                      <Lock className="absolute left-3 top-3 h-5 w-5 text-gray-400" />
-                      <Input
-                        type="password"
-                        placeholder="Password"
-                        className="pl-10 h-12"
-                        value={formData.password}
-                        onChange={(e) => setFormData({ ...formData, password: e.target.value })}
-                        required
-                        minLength={6}
-                      />
-                    </div>
-
-                    {error && (
-                      <div className="bg-red-50 text-red-600 p-3 rounded-lg text-sm">
-                        {error}
-                      </div>
-                    )}
-
-                    <Button
-                      type="submit"
-                      className="w-full bg-green-600 hover:bg-green-700 h-12 text-lg"
-                      disabled={loading}
-                    >
-                      {loading ? <><Loader2 className="h-5 w-5 animate-spin mr-2" />Please wait...</> : 'Sign In'}
-                      {!loading && <ArrowRight className="ml-2 h-5 w-5" />}
-                    </Button>
-                  </form>
-                )}
-
-                {/* Sign Up - Step 1: Email */}
-                {authMode === 'signup' && otpStep === 'email' && (
-                  <div className="space-y-4">
-                    <div className="relative">
-                      <Mail className="absolute left-3 top-3 h-5 w-5 text-gray-400" />
-                      <Input
-                        type="email"
-                        placeholder="Email Address"
-                        className="pl-10 h-12"
-                        value={formData.email}
-                        onChange={(e) => setFormData({ ...formData, email: e.target.value })}
-                      />
-                    </div>
-
-                    {error && (
-                      <div className="bg-red-50 text-red-600 p-3 rounded-lg text-sm">
-                        {error}
-                      </div>
-                    )}
-
-                    <Button
-                      type="button"
-                      className="w-full bg-green-600 hover:bg-green-700 h-12 text-lg"
-                      disabled={loading || !formData.email}
-                      onClick={handleSendOtp}
-                    >
-                      {loading ? <><Loader2 className="h-5 w-5 animate-spin mr-2" />Sending OTP...</> : 'Send OTP'}
-                      {!loading && <ArrowRight className="ml-2 h-5 w-5" />}
-                    </Button>
-
-                    <p className="text-xs text-gray-500 text-center">
-                      We'll send a 6-digit code to verify your email
-                    </p>
-                  </div>
-                )}
-
-                {/* Sign Up - Step 2: OTP Verification */}
-                {authMode === 'signup' && otpStep === 'otp' && (
-                  <div className="space-y-4">
-                    <div className="text-center mb-4">
-                      <div className="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-3">
-                        <KeyRound className="h-8 w-8 text-green-600" />
-                      </div>
-                      <p className="text-gray-600 text-sm">
-                        OTP sent to <strong>{formData.email}</strong>
-                      </p>
-                    </div>
-
-                    <div className="relative">
-                      <KeyRound className="absolute left-3 top-3 h-5 w-5 text-gray-400" />
-                      <Input
-                        type="text"
-                        placeholder="Enter 6-digit OTP"
-                        className="pl-10 h-12 text-center text-xl tracking-widest"
-                        value={otp}
-                        onChange={(e) => setOtp(e.target.value.replace(/\D/g, '').slice(0, 6))}
-                        maxLength={6}
-                      />
-                    </div>
-
-                    {error && (
-                      <div className="bg-red-50 text-red-600 p-3 rounded-lg text-sm">
-                        {error}
-                      </div>
-                    )}
-
-                    {success && (
-                      <div className="bg-green-50 text-green-600 p-3 rounded-lg text-sm">
-                        {success}
-                      </div>
-                    )}
-
-                    <Button
-                      type="button"
-                      className="w-full bg-green-600 hover:bg-green-700 h-12 text-lg"
-                      disabled={loading || otp.length !== 6}
-                      onClick={handleVerifyOtp}
-                    >
-                      {loading ? <><Loader2 className="h-5 w-5 animate-spin mr-2" />Verifying...</> : 'Verify OTP'}
-                      {!loading && <CheckCircle2 className="ml-2 h-5 w-5" />}
-                    </Button>
-
-                    <div className="flex items-center justify-between text-sm">
-                      <button
-                        type="button"
-                        className="text-gray-500 hover:text-gray-700"
-                        onClick={resetSignup}
-                      >
-                        ← Change email
-                      </button>
-                      <button
-                        type="button"
-                        className={`flex items-center gap-1 ${resendTimer > 0 ? 'text-gray-400' : 'text-green-600 hover:text-green-700'}`}
-                        onClick={handleResendOtp}
-                        disabled={resendTimer > 0 || loading}
-                      >
-                        <RefreshCw className="h-4 w-4" />
-                        {resendTimer > 0 ? `Resend in ${resendTimer}s` : 'Resend OTP'}
-                      </button>
-                    </div>
-                  </div>
-                )}
-
-                {/* Sign Up - Step 3: Complete Details */}
-                {authMode === 'signup' && otpStep === 'details' && (
-                  <form onSubmit={handleSignup} className="space-y-4">
-                    <div className="bg-green-50 border border-green-200 p-3 rounded-lg flex items-center gap-2 mb-4">
-                      <CheckCircle2 className="h-5 w-5 text-green-600" />
-                      <div>
-                        <p className="text-sm font-medium text-green-800">Email Verified!</p>
-                        <p className="text-xs text-green-600">{formData.email}</p>
-                      </div>
-                    </div>
-
-                    <div className="relative">
-                      <User className="absolute left-3 top-3 h-5 w-5 text-gray-400" />
-                      <Input
-                        placeholder="Full Name"
-                        className="pl-10 h-12"
-                        value={formData.name}
-                        onChange={(e) => setFormData({ ...formData, name: e.target.value })}
-                        required
-                      />
-                    </div>
-                    <div className="relative">
-                      <Building2 className="absolute left-3 top-3 h-5 w-5 text-gray-400" />
-                      <Input
-                        placeholder="Agency Name"
-                        className="pl-10 h-12"
-                        value={formData.agency_name}
-                        onChange={(e) => setFormData({ ...formData, agency_name: e.target.value })}
-                        required
-                      />
-                    </div>
-                    <div className="relative">
-                      <Phone className="absolute left-3 top-3 h-5 w-5 text-gray-400" />
-                      <Input
-                        placeholder="Phone Number"
-                        className="pl-10 h-12"
-                        value={formData.phone}
-                        onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
-                        required
-                      />
-                    </div>
-                    <div className="relative">
-                      <Lock className="absolute left-3 top-3 h-5 w-5 text-gray-400" />
-                      <Input
-                        type="password"
-                        placeholder="Create Password"
-                        className="pl-10 h-12"
-                        value={formData.password}
-                        onChange={(e) => setFormData({ ...formData, password: e.target.value })}
-                        required
-                        minLength={6}
-                      />
-                    </div>
-
-                    {error && (
-                      <div className="bg-red-50 text-red-600 p-3 rounded-lg text-sm">
-                        {error}
-                      </div>
-                    )}
-
-                    <Button
-                      type="submit"
-                      className="w-full bg-green-600 hover:bg-green-700 h-12 text-lg"
-                      disabled={loading}
-                    >
-                      {loading ? <><Loader2 className="h-5 w-5 animate-spin mr-2" />Creating Account...</> : 'Create Account'}
-                      {!loading && <ArrowRight className="ml-2 h-5 w-5" />}
-                    </Button>
-                  </form>
-                )}
-
-                <div className="mt-6 text-center">
-                  <button
-                    type="button"
-                    className="text-green-600 hover:underline text-sm"
-                    onClick={() => {
-                      setAuthMode(authMode === 'signin' ? 'signup' : 'signin')
-                      setError('')
-                      setSuccess('')
-                      resetSignup()
-                    }}
-                  >
-                    {authMode === 'signin'
-                      ? "Don't have an account? Sign up free"
-                      : 'Already have an account? Sign in'}
-                  </button>
-                </div>
-              </CardContent>
-            </Card>
-          </div>
-        </div>
-      </section>
+      {/* Auth Section — Client Component */}
+      <HomeAuthSection />
 
       {/* CTA Section */}
       <section className="py-16 bg-gray-900">
@@ -1173,14 +618,10 @@ export default function HomePage() {
           <p className="text-gray-400 mb-8">
             Join PropertyPass today. No credit card required for 7-day trial.
           </p>
-          <Button
-            size="lg"
-            className="bg-green-500 hover:bg-green-600 h-14 px-8 text-lg"
-            onClick={() => document.getElementById('auth-section').scrollIntoView({ behavior: 'smooth' })}
-          >
+          <ScrollToAuthButton className="bg-green-500 hover:bg-green-600 h-14 px-8 text-lg">
             Get Started Free
             <ArrowRight className="ml-2 h-5 w-5" />
-          </Button>
+          </ScrollToAuthButton>
         </div>
       </section>
 
