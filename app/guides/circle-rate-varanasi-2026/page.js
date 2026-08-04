@@ -249,15 +249,15 @@ export default function CircleRateGuidePage() {
                     </div>
 
                     {/* High-Converting CTA Box */}
-                    <div className="bg-gradient-to-br from-orange-950 via-gray-900 to-slate-900 text-white rounded-3xl p-8 md:p-10 shadow-2xl relative overflow-hidden mt-12 border border-orange-800/40">
+                    <div className="not-prose bg-gradient-to-br from-orange-950 via-gray-900 to-slate-900 text-white rounded-3xl p-8 md:p-10 shadow-2xl relative overflow-hidden mt-12 border border-orange-800/40">
                         <div className="absolute top-0 right-0 w-64 h-64 bg-orange-500/10 rounded-full blur-3xl pointer-events-none"></div>
 
                         <div className="relative z-10 text-center max-w-2xl mx-auto">
                             <div className="inline-flex items-center gap-2 bg-orange-500/20 text-orange-300 px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-wider mb-4 border border-orange-500/30">
-                                <CheckCircle2 className="h-4 w-4" /> Free Stamp Duty & Land Audit
+                                <CheckCircle2 className="h-4 w-4 text-orange-400" /> Free Stamp Duty & Land Audit
                             </div>
 
-                            <h3 className="text-2xl md:text-4xl font-extrabold mb-4 leading-tight">
+                            <h3 className="text-2xl md:text-4xl font-extrabold mb-4 leading-tight !text-white">
                                 Apna Exact Registry Valuation & Stamp Duty Calculate Karein!
                             </h3>
                             <p className="text-gray-300 mb-8 text-sm md:text-base leading-relaxed">

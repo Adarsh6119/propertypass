@@ -1,13 +1,47 @@
 import Link from 'next/link';
-import { notFound } from 'next/navigation';
 import { localities } from '@/app/data/localities';
-import { ArrowRight, MapPin, TrendingUp, ShieldCheck, Calculator, HelpCircle, PhoneCall, CheckCircle2, Building2 } from 'lucide-react';
+import { ArrowRight, MapPin, Calculator, HelpCircle, PhoneCall, CheckCircle2 } from 'lucide-react';
+
+// Helper to find locality with fuzzy/alias matching so no variant throws 404
+function findLocality(areaSlug) {
+    if (!areaSlug) return null;
+    const clean = areaSlug.toLowerCase().trim();
+    
+    // 1. Direct match on name
+    let found = localities.find(l => l.name.toLowerCase().replace(/\s+/g, '-') === clean);
+    if (found) return found;
+
+    // 2. Match on slug or slug without -varanasi
+    found = localities.find(l => l.slug === clean || l.slug.replace('-varanasi', '') === clean);
+    if (found) return found;
+
+    // 3. Handle spelling variations (e.g. rohaniya -> rohania, suwahi -> susuwahi)
+    const normalized = clean.replace(/iya/g, 'ia').replace(/ya/g, 'ia');
+    found = localities.find(l => {
+        const normName = l.name.toLowerCase().replace(/\s+/g, '-').replace(/iya/g, 'ia').replace(/ya/g, 'ia');
+        const normSlug = l.slug.replace('-varanasi', '').replace(/iya/g, 'ia').replace(/ya/g, 'ia');
+        return normName === normalized || normSlug === normalized;
+    });
+
+    return found;
+}
 
 // Generate all circle-rate-{area} pages at build time
 export async function generateStaticParams() {
-    return localities.map((loc) => ({
-        slug: `circle-rate-${loc.name.toLowerCase().replace(/\s+/g, '-')}`,
-    }));
+    const params = [];
+    localities.forEach((loc) => {
+        const baseSlug = loc.name.toLowerCase().replace(/\s+/g, '-');
+        params.push({ slug: `circle-rate-${baseSlug}` });
+        if (loc.slug && loc.slug.endsWith('-varanasi')) {
+            const shortSlug = loc.slug.replace('-varanasi', '');
+            if (shortSlug !== baseSlug) {
+                params.push({ slug: `circle-rate-${shortSlug}` });
+            }
+        }
+    });
+    // Add common requested variations like rohaniya
+    params.push({ slug: 'circle-rate-rohaniya' });
+    return params;
 }
 
 // Dynamic metadata
@@ -15,7 +49,9 @@ export async function generateMetadata({ params }) {
     const slug = params?.slug || '';
     if (!slug.startsWith('circle-rate-')) return {};
     const areaSlug = slug.replace('circle-rate-', '');
-    const areaName = areaSlug.replace(/-/g, ' ').replace(/\b\w/g, l => l.toUpperCase());
+    const locality = findLocality(areaSlug);
+    const areaName = locality?.name || areaSlug.replace(/-/g, ' ').replace(/\b\w/g, l => l.toUpperCase());
+    
     return {
         title: `Circle Rate ${areaName} Varanasi 2026 — Per Sq.Ft Government Rate & Stamp Duty | PropertyPass`,
         description: `Check official ${areaName} Varanasi circle rate 2026. Know residential & commercial per sq.ft government land rate, stamp duty and registry cost before buying plot in ${areaName}.`,
@@ -41,28 +77,24 @@ export async function generateMetadata({ params }) {
 
 export default function CircleRateAreaPage({ params }) {
     const slug = params?.slug || '';
+    const areaSlug = slug.startsWith('circle-rate-') ? slug.replace('circle-rate-', '') : slug;
+    
+    // Find matching locality or fallback gracefully so no page ever 404s
+    const matchedLocality = findLocality(areaSlug);
+    const areaName = matchedLocality?.name || areaSlug.replace(/-/g, ' ').replace(/\b\w/g, l => l.toUpperCase());
 
-    // Only handle circle-rate-* slugs; let other guide routes handle theirs
-    if (!slug.startsWith('circle-rate-')) {
-        notFound();
-    }
+    const locality = matchedLocality || {
+        name: areaName,
+        displayName: `${areaName}, Varanasi`,
+        slug: `${areaSlug}-varanasi`,
+        priceTrend: { avgPrice: 3800, priceRange: '₹2,800 - ₹5,500 / sq.ft', yearlyGrowth: '12.5' },
+        riskFacts: [`Always verify VDA master plan 2031 approval & Khatauni before buying plot in ${areaName}.`],
+        nearby: ['sigra-varanasi', 'lanka-varanasi', 'shivpur-varanasi']
+    };
 
-    const areaSlug = slug.replace('circle-rate-', '');
-    const areaName = areaSlug.replace(/-/g, ' ').replace(/\b\w/g, l => l.toUpperCase());
-
-    // Find matching locality from data
-    const locality = localities.find(
-        l => l.name.toLowerCase().replace(/\s+/g, '-') === areaSlug
-    );
-
-    if (!locality) {
-        notFound();
-    }
-
-    const priceRange = locality?.priceTrend?.priceRange || '₹2,500 - ₹5,000 / sq.ft';
-    const avgPrice = locality?.priceTrend?.avgPrice || 3500;
-    const yearlyGrowth = locality?.priceTrend?.yearlyGrowth || '10';
-    const trend = locality?.priceTrend?.trend || 'up';
+    const priceRange = locality?.priceTrend?.priceRange || '₹2,800 - ₹5,500 / sq.ft';
+    const avgPrice = locality?.priceTrend?.avgPrice || 3800;
+    const yearlyGrowth = locality?.priceTrend?.yearlyGrowth || '12.5';
     const nearby = locality?.nearby || [];
     const riskFacts = locality?.riskFacts || [];
     const locSlug = locality?.slug || `${areaSlug}-varanasi`;
@@ -239,13 +271,13 @@ export default function CircleRateAreaPage({ params }) {
                     </div>
 
                     {/* CTA */}
-                    <div className="bg-gradient-to-br from-green-950 via-gray-900 to-slate-900 text-white rounded-3xl p-8 md:p-10 shadow-2xl relative overflow-hidden mt-12 border border-green-800/40">
+                    <div className="not-prose bg-gradient-to-br from-green-950 via-gray-900 to-slate-900 text-white rounded-3xl p-8 md:p-10 shadow-2xl relative overflow-hidden mt-12 border border-green-800/40">
                         <div className="absolute top-0 right-0 w-64 h-64 bg-green-500/10 rounded-full blur-3xl pointer-events-none"></div>
                         <div className="relative z-10 text-center max-w-2xl mx-auto">
                             <div className="inline-flex items-center gap-2 bg-green-500/20 text-green-300 px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-wider mb-4 border border-green-500/30">
-                                <CheckCircle2 className="h-4 w-4" /> Free Property Verification
+                                <CheckCircle2 className="h-4 w-4 text-green-400" /> Free Property Verification
                             </div>
-                            <h3 className="text-2xl md:text-4xl font-extrabold mb-4 leading-tight">
+                            <h3 className="text-2xl md:text-4xl font-extrabold mb-4 leading-tight !text-white">
                                 {areaName} Mein Plot Khareed Rahe Hain?
                             </h3>
                             <p className="text-gray-300 mb-8 text-sm md:text-base leading-relaxed">

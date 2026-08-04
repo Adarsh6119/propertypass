@@ -266,11 +266,13 @@ export default function StampDutyCalculatorPage() {
                     <Printer className="w-4 h-4 mr-2" /> Print Summary
                   </Button>
                   <a
-                    href="/plot-verification-varanasi"
+                    href="https://wa.me/918400565666?text=Hi%20PropertyPass,%20mujhe%20apne%20plot%20ki%20FREE%20verification%20karwani%20hai"
+                    target="_blank"
+                    rel="noopener noreferrer"
                     className="flex-1"
                   >
-                    <Button className="w-full bg-green-600 hover:bg-green-700 rounded-xl h-11">
-                      Verify Plot Free <ArrowRight className="w-4 h-4 ml-1.5" />
+                    <Button className="w-full bg-green-600 hover:bg-green-700 text-white font-bold rounded-xl h-11">
+                      Verify Plot Free →
                     </Button>
                   </a>
                 </div>
