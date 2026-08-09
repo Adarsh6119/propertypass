@@ -160,13 +160,13 @@ export default function SaleDeedGuidePage() {
                         Detailed Legal Comparison Table
                     </h2>
 
-                    <div className="overflow-x-auto my-6 rounded-2xl border border-gray-200 shadow-sm">
+                    <div className="not-prose overflow-x-auto my-6 rounded-2xl border border-gray-200 shadow-sm">
                         <table className="min-w-full bg-white text-left border-collapse">
                             <thead className="bg-slate-900 text-white">
                                 <tr>
-                                    <th className="py-4 px-5 font-bold text-sm">Feature / Aspect</th>
-                                    <th className="py-4 px-5 font-bold text-sm">Sale Agreement (Ekrarnama)</th>
-                                    <th className="py-4 px-5 font-bold text-sm">Sale Deed (Bainama)</th>
+                                    <th className="py-4 px-5 font-bold text-sm !text-white">Feature / Aspect</th>
+                                    <th className="py-4 px-5 font-bold text-sm !text-white">Sale Agreement (Ekrarnama)</th>
+                                    <th className="py-4 px-5 font-bold text-sm !text-white">Sale Deed (Bainama)</th>
                                 </tr>
                             </thead>
                             <tbody className="divide-y divide-gray-200 text-sm">

@@ -7,6 +7,7 @@ import LocalityHero from '@/app/components/LocalityHero';
 import Breadcrumbs from '@/app/components/Breadcrumbs';
 import NearbyAreas from '@/app/components/NearbyAreas';
 import CircleRateFactSheet from '@/app/components/CircleRateFactSheet';
+import LocalityLegalGuide from '@/app/components/LocalityLegalGuide';
 import { getZone } from '@/app/utils/zone-mapper';
 import dynamic from 'next/dynamic';
 import NearbyClusters from '@/components/seo/NearbyClusters';
@@ -37,24 +38,26 @@ export async function generateMetadata({ params }) {
 
     const extraData = localityData[params.slug];
     const circleRateText = extraData?.circleRate?.residential
-        ? ` Circle Rate: ${extraData.circleRate.residential}.`
+        ? ` Residential Rate: ${extraData.circleRate.residential}.`
         : '';
+    const tehsilText = extraData?.tehsil ? ` Tehsil: ${extraData.tehsil}.` : '';
 
     return {
-        title: `Plot Verification in ${locality.name}, Varanasi — Free Document Check | PropertyPass`,
-        description: `Get 100% document verification for plots in ${locality.name}, Varanasi.${circleRateText} Sale Deed, Khata, UP RERA check + physical inspection. First check FREE.`,
+        title: `Plot Verification in ${locality.name}, Varanasi — VDA & Title Check | PropertyPass`,
+        description: `Verify plot legal documents in ${locality.name}, Varanasi.${circleRateText}${tehsilText} Check Sale Deed, Khatauni, VDA 2031 approval & RERA status. First check FREE.`,
         keywords: [
             `plot verification in ${locality.name} Varanasi`,
             `property document check ${locality.name}`,
-            `safe property buying ${locality.name}`,
-            `VDA approved plot in ${locality.name}`
+            `VDA approved plot check ${locality.name}`,
+            `circle rate ${locality.name} varanasi 2026`,
+            `land registry check ${locality.name}`
         ],
         alternates: {
             canonical: `https://propertypass.in/plot-verification/${params.slug}`,
         },
         openGraph: {
             title: `Plot Verification in ${locality.name}, Varanasi | PropertyPass`,
-            description: `Verify plot documents & VDA approval status in ${locality.name}, Varanasi before buying.`,
+            description: `100% legal title verification & VDA Master Plan 2031 check for plots in ${locality.name}, Varanasi.`,
             url: `https://propertypass.in/plot-verification/${params.slug}`,
             images: [{ url: `/og/${params.slug}.png` }]
         },
@@ -82,15 +85,45 @@ export default function LocalityPage({ params }) {
                 "@type": "ListItem",
                 "position": 2,
                 "name": "Plot Verification",
-                "item": "https://propertypass.in/plot-verification"
+                "item": "https://propertypass.in/varanasi-property-verification"
             },
             {
                 "@type": "ListItem",
                 "position": 3,
-                "name": locality.name,
+                "name": `${locality.name}, Varanasi`,
                 "item": `https://propertypass.in/plot-verification/${locality.slug}`
             }
         ]
+    };
+
+    const serviceSchema = {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "name": `Plot Verification & Legal Check in ${locality.name}, Varanasi`,
+        "provider": {
+            "@type": "RealEstateAgent",
+            "name": "PropertyPass",
+            "url": "https://propertypass.in",
+            "telephone": "+918400565666",
+            "priceRange": "₹₹",
+            "address": {
+                "@type": "PostalAddress",
+                "addressLocality": "Varanasi",
+                "addressRegion": "Uttar Pradesh",
+                "addressCountry": "IN"
+            }
+        },
+        "areaServed": {
+            "@type": "Place",
+            "name": `${locality.name}, Varanasi`,
+            "geo": {
+                "@type": "GeoCoordinates",
+                "latitude": locality.lat,
+                "longitude": locality.lng
+            }
+        },
+        "serviceType": "Property Legal Title Verification",
+        "description": `Comprehensive legal title search, Khatauni verification, VDA Master Plan 2031 alignment, and physical site inspection for land plots in ${locality.name}, Varanasi.`
     };
 
     return (
@@ -98,6 +131,10 @@ export default function LocalityPage({ params }) {
             <script
                 type="application/ld+json"
                 dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
+            />
+            <script
+                type="application/ld+json"
+                dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceSchema) }}
             />
             <Header />
 
@@ -136,66 +173,78 @@ export default function LocalityPage({ params }) {
                     zone={zone}
                 />
 
-                {/* 4. 5-Document Verification Process */}
+                {/* 4. Deep Legal & Registration Guide (Tehsil, SRO, Zoning, Distances) */}
+                <LocalityLegalGuide
+                    localityName={locality.name}
+                    extraData={extraData}
+                    zone={zone}
+                    lat={locality.lat}
+                    lng={locality.lng}
+                />
+
+                {/* 5. 5-Document Verification Process */}
                 <ProcessSection localityName={locality.name} />
 
-                {/* 5. Document Checklist */}
+                {/* 6. Document Checklist */}
                 <DocumentChecklist localityName={locality.name} />
 
-                {/* 6. Price Trends */}
+                {/* 7. Price Trends */}
                 <PriceTrends2026
                     priceTrend={locality.priceTrend}
                     localityName={locality.name}
                 />
 
-                {/* 7. Risk Section */}
+                {/* 8. Risk Section */}
                 <RiskSection
                     facts={locality.riskFacts}
                     prose={locality.riskProse}
                     name={locality.name}
                 />
 
-                {/* 8. Google Map Embed */}
+                {/* 9. Google Map Embed */}
                 <GoogleMapEmbed
                     lat={locality.lat}
                     lng={locality.lng}
                     localityName={locality.name}
                 />
 
-                {/* 9. Building Benefits */}
+                {/* 10. Building Benefits */}
                 <BuildingBenefits localityName={locality.name} />
 
-                {/* 10. Trust Badges */}
+                {/* 11. Trust Badges */}
                 <TrustBadges />
 
-                {/* 11. Property Grid */}
+                {/* 12. Property Grid */}
                 <PropertyGrid
                     localityName={locality.name}
                     localitySlug={locality.slug}
                 />
 
-                {/* 12. Buyer Lead Form */}
+                {/* 13. Buyer Lead Form */}
                 <BuyerLeadForm localityName={locality.name} />
 
-                {/* 13. Verified Buyer Story (Conditional) */}
+                {/* 14. Verified Buyer Story (Conditional) */}
                 <BuyerStory
                     story={locality.buyerStory}
                     localityName={locality.name}
                 />
 
-                {/* 14. Real Testimonials or Honest Placeholder */}
+                {/* 15. Real Testimonials or Honest Placeholder */}
                 <BuyerTestimonials
                     testimonials={locality.testimonials}
                     localityName={locality.name}
                 />
 
-                {/* 15. Local Insights */}
+                {/* 16. Local Insights */}
                 <LocalInsights
                     insights={locality.localInsights}
                     name={locality.name}
                 />
 
-                {/* 16. FAQ Section with FAQPage Schema */}
+                {/* 17. Reverse Pillar Link mesh */}
+                <ReversePillarLink currentSlug={locality.slug} localityName={locality.name} />
+
+                {/* 18. FAQ Section with FAQPage Schema */}
                 <FAQSchema
                     faqs={locality.faqs || [
                         { q: `How to check circle rate in ${locality.name}, Varanasi?`, a: `Circle rates in ${locality.name} are published by UP Stamp & Registration Dept. You can check rates on IGRS UP portal or view our ${locality.name} fact sheet above.` },
@@ -211,11 +260,13 @@ export default function LocalityPage({ params }) {
                     <p className="text-xs text-gray-400 font-medium">Data updated for 2026 • Verified by PropertyPass Legal Team</p>
                 </div>
 
-                {/* 17. Internal Links to Nearby Areas & Standalone Guides */}
+                {/* 19. Internal Links to Nearby Areas & Standalone Guides */}
                 <NearbyAreas
                     nearbySlugs={extraData?.nearbyLocalities || locality.nearby || []}
                     currentLocalityName={locality.name}
                 />
+
+                <NearbyClusters currentSlug={locality.slug} zone={zone} />
 
                 <FloatingWhatsAppCTA />
             </div>

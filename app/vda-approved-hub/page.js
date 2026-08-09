@@ -176,11 +176,11 @@ export default function VDAApprovedHub() {
               <table className="w-full text-left border-collapse">
                 <thead className="bg-slate-900 text-white">
                   <tr>
-                    <th className="p-6 font-bold text-sm uppercase tracking-wider">Project Name</th>
-                    <th className="p-6 font-bold text-sm uppercase tracking-wider">Location</th>
-                    <th className="p-6 font-bold text-sm uppercase tracking-wider">Approval Date</th>
-                    <th className="p-6 font-bold text-sm uppercase tracking-wider">Official Status</th>
-                    <th className="p-6 font-bold text-sm uppercase tracking-wider">Action</th>
+                    <th className="p-6 font-bold text-sm uppercase tracking-wider !text-white">Project Name</th>
+                    <th className="p-6 font-bold text-sm uppercase tracking-wider !text-white">Location</th>
+                    <th className="p-6 font-bold text-sm uppercase tracking-wider !text-white">Approval Date</th>
+                    <th className="p-6 font-bold text-sm uppercase tracking-wider !text-white">Official Status</th>
+                    <th className="p-6 font-bold text-sm uppercase tracking-wider !text-white">Action</th>
                   </tr>
                 </thead>
                 <tbody className="divide-y divide-slate-100 italic">

@@ -1,5 +1,15 @@
 {
   "sigra-varanasi": {
+    "tehsil": "Sub-Registrar Office Sadar-I (Kachhari Compound, Varanasi)",
+    "tehsilName": "Sadar Tehsil I",
+    "vdaZoning": "High-Density Commercial & Residential Zone (VDA Master Plan 2031)",
+    "distances": [
+      { "landmark": "Varanasi Junction (Cantt Station)", "dist": "1.8 km", "time": "5 mins" },
+      { "landmark": "Kashi Vishwanath Temple / Ghats", "dist": "3.5 km", "time": "12 mins" },
+      { "landmark": "Banaras Hindu University (BHU Gate)", "dist": "5.2 km", "time": "15 mins" },
+      { "landmark": "Lal Bahadur Shastri Airport (Babatpur)", "dist": "22 km", "time": "40 mins" },
+      { "landmark": "Shivpur Ring Road Exit", "dist": "8.5 km", "time": "18 mins" }
+    ],
     "fraudAlertType": "Fake VDA Notices",
     "verifiedCount": null,
     "fraudCasesCount": null,
@@ -35,6 +45,16 @@
     "dataCompleteness": "partial"
   },
   "lanka-varanasi": {
+    "tehsil": "Sub-Registrar Office Sadar-II (Varanasi)",
+    "tehsilName": "Sadar Tehsil II",
+    "vdaZoning": "Institutional & Residential Corridor (VDA Master Plan 2031)",
+    "distances": [
+      { "landmark": "Banaras Hindu University (BHU Gate)", "dist": "0.5 km", "time": "2 mins" },
+      { "landmark": "Assi Ghat", "dist": "1.8 km", "time": "6 mins" },
+      { "landmark": "Varanasi Junction (Cantt Station)", "dist": "6.8 km", "time": "20 mins" },
+      { "landmark": "Kashi Vishwanath Temple", "dist": "5.2 km", "time": "18 mins" },
+      { "landmark": "Tarna Ring Road Interchange", "dist": "14.5 km", "time": "30 mins" }
+    ],
     "fraudAlertType": "Temple Land Overlap",
     "verifiedCount": null,
     "fraudCasesCount": null,
