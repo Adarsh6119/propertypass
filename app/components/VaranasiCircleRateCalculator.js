@@ -2,6 +2,7 @@
 
 import React, { useState } from 'react';
 import { Calculator, RefreshCw, CheckCircle2, ShieldAlert, Sparkles, ArrowRight, Info, Copy, Check } from 'lucide-react';
+import { trackAndOpenWhatsApp } from '@/app/components/WhatsAppTracker';
 
 const LOCALITY_PRESETS = [
     { name: 'Sigra / Bhelupur (Central)', rate: 45000, type: 'residential' },
@@ -436,14 +437,20 @@ export default function VaranasiCircleRateCalculator() {
                                 {copied ? 'Summary Copied to Clipboard!' : 'Copy Calculation Breakdown'}
                             </button>
 
-                            <a
-                                href={`https://wa.me/918400565666?text=Hi%20PropertyPass,%20mujhe%20apne%20plot%20ka%20circle%20rate%20audit%20karwana%20hai.%20Valuation:%20Rs.${totalValuation},%20Area:${areaValue}%20${areaUnit}`}
-                                target="_blank"
-                                rel="noopener noreferrer"
+                            <button
+                                onClick={() => {
+                                    const msg = `Hi PropertyPass, mujhe apne plot ka circle rate audit karwana hai. Valuation: Rs.${totalValuation.toLocaleString('en-IN')}, Area:${areaValue} ${areaUnit.toUpperCase()} in ${selectedPreset.name}`
+                                    trackAndOpenWhatsApp({
+                                        sourcePage: 'Varanasi Circle Rate Calculator',
+                                        message: msg,
+                                        locality: selectedPreset.name,
+                                        metadata: { totalValuation, areaValue, areaUnit, buyerGender }
+                                    })
+                                }}
                                 className="w-full py-3.5 bg-emerald-600 hover:bg-emerald-500 text-white rounded-xl text-xs font-black transition-all shadow-lg flex items-center justify-center gap-2"
                             >
                                 Get Free Legal & Khasra Audit on WhatsApp <ArrowRight className="h-4 w-4" />
-                            </a>
+                            </button>
                         </div>
                     </div>
                 </div>

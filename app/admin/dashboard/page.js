@@ -12,7 +12,9 @@ import {
   LogOut, TrendingUp, IndianRupee, AlertCircle, Eye, Check, X,
   Search, Filter, MoreVertical, Mail, Phone, Calendar, MapPin,
   Flag, AlertTriangle, FileWarning, Download, ExternalLink, Loader2,
-  Plus, Trash2, Edit, FilePlus2, Megaphone, CreditCard, Code, Type
+  Plus, Trash2, Edit, FilePlus2, Megaphone, CreditCard, Code, Type,
+  MessageCircle, Scale, MessageSquareText, ArrowUpDown, Hash,
+  ChevronRight, LayoutDashboard, Layers, Settings, Menu
 } from 'lucide-react'
 import {
   Table,
@@ -50,7 +52,7 @@ import { PieChart, Pie, Cell, Tooltip, Legend, ResponsiveContainer } from 'recha
 // Import Jodit Editor dynamically to avoid SSR issues
 const JoditEditor = dynamic(() => import('jodit-react'), {
   ssr: false,
-  loading: () => <div className="h-[300px] bg-gray-700 animate-pulse rounded-lg" />
+  loading: () => <div className="h-[300px] bg-slate-800 animate-pulse rounded-lg" />
 })
 
 export default function AdminDashboardPage() {
@@ -63,6 +65,7 @@ export default function AdminDashboardPage() {
   const [searchTerm, setSearchTerm] = useState('')
   const [selectedProperty, setSelectedProperty] = useState(null)
   const [activeTab, setActiveTab] = useState('overview')
+  const [sidebarOpen, setSidebarOpen] = useState(false)
   const [documentViewer, setDocumentViewer] = useState(null)
   const [loadingDoc, setLoadingDoc] = useState(false)
   const [flagDialog, setFlagDialog] = useState(null)
@@ -89,10 +92,76 @@ export default function AdminDashboardPage() {
 
   // Buyer leads state
   const [buyerLeads, setBuyerLeads] = useState([])
+  const [buyerSearchTerm, setBuyerSearchTerm] = useState('')
+  const [buyerStatusFilter, setBuyerStatusFilter] = useState('all')
+  const [buyerLocalityFilter, setBuyerLocalityFilter] = useState('all')
+
+  const loadBuyerLeads = async () => {
+    try {
+      const res = await fetch('/api/admin/buyer-leads')
+      if (res.ok) {
+        const data = await res.json()
+        setBuyerLeads(data.leads || [])
+      }
+    } catch (err) {
+      console.error('Failed to load buyer leads:', err)
+    }
+  }
+
+  const handleUpdateBuyerLeadStatus = async (leadId, newStatus, notes, priority, followUpDate) => {
+    try {
+      const res = await fetch(`/api/admin/buyer-leads/${leadId}`, {
+        method: 'PUT',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          status: newStatus,
+          admin_notes: notes,
+          priority: priority,
+          follow_up_date: followUpDate
+        })
+      })
+      if (res.ok) {
+        loadBuyerLeads()
+      }
+    } catch (err) {
+      console.error('Failed to update buyer lead status:', err)
+    }
+  }
 
   // Global Delete/Confirm Dialog State
   const [confirmDialog, setConfirmDialog] = useState(null)
+
+  // Admin Property Create/Edit States
+  const [propertyModalOpen, setPropertyModalOpen] = useState(false)
+  const [editingProperty, setEditingProperty] = useState(null)
+  const [propertyLoading, setPropertyLoading] = useState(false)
+  const [propertyTypeFilter, setPropertyTypeFilter] = useState('all')
+  const [localityFilter, setLocalityFilter] = useState('all')
+  const [statusFilter, setStatusFilter] = useState('all')
+  const [propertyFormData, setPropertyFormData] = useState({
+    title: '',
+    property_type: 'plot',
+    price: '',
+    size: '',
+    location: '',
+    locality: 'pindra',
+    description: '',
+    bedrooms: '',
+    bathrooms: '',
+    vda_approval_number: '',
+    verification_status: 'verified',
+    is_published: true,
+    photos: '',
+    owner_contact: ''
+  })
   
+  // WhatsApp Leads State
+  const [whatsappLeads, setWhatsappLeads] = useState([])
+  const [waSourceFilter, setWaSourceFilter] = useState('all')
+  const [waStatusFilter, setWaStatusFilter] = useState('all')
+  const [waSearchTerm, setWaSearchTerm] = useState('')
+  const [circleRateSearch, setCircleRateSearch] = useState('')
+
   // Custom COLORS for Pie Chart
   const COLORS = ['#10b981', '#3b82f6', '#ef4444', '#f59e0b', '#8b5cf6']
 
@@ -110,6 +179,33 @@ export default function AdminDashboardPage() {
       loadDashboardData()
     } catch (err) {
       router.push('/admin/login')
+    }
+  }
+
+  const loadWhatsAppLeads = async () => {
+    try {
+      const res = await fetch('/api/admin/whatsapp-leads')
+      if (res.ok) {
+        const data = await res.json()
+        setWhatsappLeads(data.leads || [])
+      }
+    } catch (err) {
+      console.error('Failed to load WhatsApp leads:', err)
+    }
+  }
+
+  const handleUpdateWaLeadStatus = async (leadId, newStatus, notes) => {
+    try {
+      const res = await fetch(`/api/admin/whatsapp-leads/${leadId}`, {
+        method: 'PUT',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ status: newStatus, admin_notes: notes })
+      })
+      if (res.ok) {
+        loadWhatsAppLeads()
+      }
+    } catch (err) {
+      console.error('Failed to update lead status:', err)
     }
   }
 
@@ -139,8 +235,9 @@ export default function AdminDashboardPage() {
         setFlaggedProperties(flaggedData.properties || [])
       }
 
-      // Load blog posts
+      // Load blog posts & WhatsApp leads
       loadBlogPosts()
+      loadWhatsAppLeads()
 
       // Load buyer leads
       try {
@@ -469,316 +566,749 @@ export default function AdminDashboardPage() {
     }
   }
 
+  const handleOpenPropertyModal = (prop = null) => {
+    if (prop) {
+      setEditingProperty(prop)
+      setPropertyFormData({
+        title: prop.title || '',
+        property_type: prop.property_type || 'plot',
+        price: prop.price || '',
+        size: prop.size || '',
+        location: prop.location || '',
+        locality: prop.locality || 'pindra',
+        description: prop.description || '',
+        bedrooms: prop.bedrooms || '',
+        bathrooms: prop.bathrooms || '',
+        vda_approval_number: prop.vda_approval_number || '',
+        verification_status: prop.verification_status || 'verified',
+        is_published: prop.is_published !== false,
+        photos: Array.isArray(prop.photos) ? prop.photos.join(', ') : (prop.photos || ''),
+        owner_contact: prop.owner_contact || ''
+      })
+    } else {
+      setEditingProperty(null)
+      setPropertyFormData({
+        title: '',
+        property_type: 'plot',
+        price: '',
+        size: '',
+        location: '',
+        locality: 'pindra',
+        description: '',
+        bedrooms: '',
+        bathrooms: '',
+        vda_approval_number: '',
+        verification_status: 'verified',
+        is_published: true,
+        photos: '',
+        owner_contact: ''
+      })
+    }
+    setPropertyModalOpen(true)
+  }
+
+  const handleSaveProperty = async (e) => {
+    e.preventDefault()
+    setPropertyLoading(true)
+    try {
+      const url = editingProperty
+        ? `/api/admin/properties/${editingProperty.id}`
+        : '/api/admin/properties'
+      const method = editingProperty ? 'PUT' : 'POST'
+
+      const photosArray = propertyFormData.photos
+        ? propertyFormData.photos.split(',').map(s => s.trim()).filter(Boolean)
+        : []
+
+      const payload = {
+        ...propertyFormData,
+        price: parseInt(propertyFormData.price) || 0,
+        photos: photosArray
+      }
+
+      const res = await fetch(url, {
+        method,
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(payload)
+      })
+
+      if (res.ok) {
+        setPropertyModalOpen(false)
+        loadDashboardData()
+      } else {
+        const errData = await res.json()
+        alert(errData.error || 'Failed to save property')
+      }
+    } catch (err) {
+      console.error('Failed to save property:', err)
+      alert('Error saving property')
+    } finally {
+      setPropertyLoading(false)
+    }
+  }
+
   const filteredAgents = agents.filter(agent =>
     agent.name?.toLowerCase().includes(searchTerm.toLowerCase()) ||
     agent.email?.toLowerCase().includes(searchTerm.toLowerCase())
   )
 
-  const filteredProperties = properties.filter(prop =>
-    prop.title?.toLowerCase().includes(searchTerm.toLowerCase()) ||
-    prop.location?.toLowerCase().includes(searchTerm.toLowerCase())
-  )
+  const filteredProperties = properties.filter(prop => {
+    const matchesSearch =
+      prop.title?.toLowerCase().includes(searchTerm.toLowerCase()) ||
+      prop.location?.toLowerCase().includes(searchTerm.toLowerCase()) ||
+      prop.locality?.toLowerCase().includes(searchTerm.toLowerCase()) ||
+      prop.vda_approval_number?.toLowerCase().includes(searchTerm.toLowerCase())
+
+    const matchesType = propertyTypeFilter === 'all' || (prop.property_type || 'plot').toLowerCase() === propertyTypeFilter.toLowerCase()
+    const matchesLocality = localityFilter === 'all' || (prop.locality || '').toLowerCase().includes(localityFilter.toLowerCase())
+    const matchesStatus = statusFilter === 'all' || (prop.verification_status || 'pending').toLowerCase() === statusFilter.toLowerCase()
+
+    return matchesSearch && matchesType && matchesLocality && matchesStatus
+  })
 
   const pendingProperties = properties.filter(p => p.verification_status === 'pending')
 
+  // Helper: switch tab & close mobile sidebar
+  const navigateTo = (tab) => {
+    setActiveTab(tab)
+    setSidebarOpen(false)
+  }
+
   if (loading) {
     return (
-      <div className="min-h-screen bg-gray-900 flex items-center justify-center">
+      <div className="min-h-screen bg-slate-950 flex items-center justify-center">
         <div className="animate-spin rounded-full h-12 w-12 border-b-4 border-green-500"></div>
       </div>
     )
   }
 
   return (
-    <div className="min-h-screen bg-gray-900">
-      {/* Header */}
-      <header className="bg-gray-800 border-b border-gray-700 sticky top-0 z-50">
-        <div className="container mx-auto px-4 py-4">
-          <div className="flex justify-between items-center">
-            <div className="flex items-center gap-3">
-              <div className="w-10 h-10 bg-green-500 rounded-xl flex items-center justify-center">
-                <Shield className="h-6 w-6 text-white" />
-              </div>
-              <div>
-                <h1 className="text-xl font-bold text-white">PropertyPass Admin</h1>
-                <p className="text-xs text-gray-400">Document Verification Portal</p>
-              </div>
+    <div className="flex min-h-screen bg-slate-950 text-slate-100 font-sans">
+      {/* Mobile sidebar overlay */}
+      {sidebarOpen && (
+        <div className="fixed inset-0 bg-black/60 backdrop-blur-sm z-50 md:hidden" onClick={() => setSidebarOpen(false)} />
+      )}
+      {/* ═══════════════════════════════════════════════════════════ */}
+      {/* LEFT SIDEBAR NAVIGATION (Dark Navy Style) */}
+      {/* ═══════════════════════════════════════════════════════════ */}
+      <aside className={`w-64 bg-slate-900 border-r border-slate-800 flex flex-col justify-between h-screen shrink-0 z-50 transition-transform duration-300 fixed md:sticky top-0 ${sidebarOpen ? 'translate-x-0' : '-translate-x-full md:translate-x-0'}`}>
+        <div className="p-5 space-y-6 overflow-y-auto">
+          {/* Brand Logo & Header */}
+          <div className="flex items-center gap-3 pb-4 border-b border-slate-800">
+            <div className="w-10 h-10 bg-red-600 rounded-xl flex items-center justify-center shadow-lg shadow-red-600/30">
+              <Shield className="h-6 w-6 text-white" />
             </div>
-            <div className="flex items-center gap-4">
-              {flaggedProperties.length > 0 && (
-                <Badge className="bg-orange-500 text-white animate-pulse">
-                  <AlertTriangle className="h-3 w-3 mr-1" />
-                  {flaggedProperties.length} Flagged
-                </Badge>
-              )}
-              <Button variant="outline" className="border-gray-600 text-gray-300 hover:bg-gray-700" onClick={handleLogout}>
-                <LogOut className="h-4 w-4 mr-2" />
-                Logout
-              </Button>
+            <div>
+              <h1 className="text-lg font-black tracking-tight text-white leading-none">PropertyPass</h1>
+              <span className="text-[10px] uppercase font-bold tracking-widest text-red-400">Admin Control</span>
             </div>
           </div>
-        </div>
-      </header>
 
-      <main className="container mx-auto px-4 py-8">
-        {/* Stats Cards */}
-        <div className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-8 gap-4 mb-8">
-          <Card className="bg-gray-800 border-gray-700 col-span-2 md:col-span-1 lg:col-span-1">
-            <CardContent className="pt-6">
-              <div className="flex flex-col gap-2">
-                <Users className="h-6 w-6 text-blue-500" />
-                <p className="text-2xl font-bold text-white">{stats?.totalAgents || 0}</p>
-                <p className="text-xs text-gray-400">Total Agents</p>
-              </div>
-            </CardContent>
-          </Card>
-          <Card className="bg-gray-800 border-gray-700 col-span-2 md:col-span-1 lg:col-span-1">
-            <CardContent className="pt-6">
-              <div className="flex flex-col gap-2">
-                <Building2 className="h-6 w-6 text-purple-500" />
-                <p className="text-2xl font-bold text-white">{stats?.totalProperties || 0}</p>
-                <p className="text-xs text-gray-400">Total Properties</p>
-              </div>
-            </CardContent>
-          </Card>
-          <Card className="bg-gray-800 border-gray-700 col-span-2 md:col-span-1 lg:col-span-1">
-            <CardContent className="pt-6">
-              <div className="flex flex-col gap-2">
-                <CheckCircle2 className="h-6 w-6 text-green-500" />
-                <p className="text-2xl font-bold text-green-500">{stats?.verifiedProperties || 0}</p>
-                <p className="text-xs text-gray-400">Verified</p>
-              </div>
-            </CardContent>
-          </Card>
-          <Card className="bg-gray-800 border-gray-700 col-span-2 md:col-span-1 lg:col-span-1">
-            <CardContent className="pt-6">
-              <div className="flex flex-col gap-2">
-                <Clock className="h-6 w-6 text-yellow-500" />
-                <p className="text-2xl font-bold text-yellow-500">{stats?.pendingProperties || 0}</p>
-                <p className="text-xs text-gray-400">Pending</p>
-              </div>
-            </CardContent>
-          </Card>
-          <Card className="bg-gray-800 border-orange-500/50 col-span-2 md:col-span-1 lg:col-span-1">
-            <CardContent className="pt-6">
-              <div className="flex flex-col gap-2">
-                <AlertTriangle className="h-6 w-6 text-orange-500" />
-                <p className="text-2xl font-bold text-orange-500">{flaggedProperties.length}</p>
-                <p className="text-xs text-orange-400">Flagged</p>
-              </div>
-            </CardContent>
-          </Card>
-          <Card className="bg-gray-800 border-red-500/30 col-span-2 md:col-span-1 lg:col-span-1">
-            <CardContent className="pt-6">
-              <div className="flex flex-col gap-2">
-                <XCircle className="h-6 w-6 text-red-500" />
-                <p className="text-2xl font-bold text-red-400">{stats?.rejectedProperties || 0}</p>
-                <p className="text-xs text-red-400/80">Rejected</p>
-              </div>
-            </CardContent>
-          </Card>
-          <Card className="bg-gray-800 border-green-500/50 col-span-2 md:col-span-2 lg:col-span-2">
-            <CardContent className="pt-6">
-              <div className="flex items-center justify-between">
-                <div className="flex flex-col gap-2">
-                  <CreditCard className="h-6 w-6 text-green-400" />
-                  <p className="text-2xl font-bold text-green-400">{stats?.activeSubscriptions || 0}</p>
-                  <p className="text-xs text-green-400/80">Active Paid Subs</p>
+          {/* Navigation Links */}
+          <nav className="space-y-6">
+            {/* Main Overview */}
+            <div>
+              <button
+                onClick={() => navigateTo('overview')}
+                className={`w-full flex items-center gap-3 px-3 py-2.5 rounded-xl font-bold text-sm transition-all ${
+                  activeTab === 'overview'
+                    ? 'bg-slate-800 text-white shadow-inner border border-slate-700'
+                    : 'text-slate-400 hover:text-white hover:bg-slate-800/50'
+                }`}
+              >
+                <LayoutDashboard className="h-4 w-4 text-red-500" />
+                <span>Dashboard</span>
+              </button>
+            </div>
+
+            {/* Core Operations Group */}
+            <div className="space-y-1">
+              <p className="px-3 text-[10px] uppercase font-black text-slate-500 tracking-widest">Core Operations</p>
+              <button
+                onClick={() => navigateTo('properties')}
+                className={`w-full flex items-center justify-between px-3 py-2 rounded-xl text-xs font-bold transition-all ${
+                  activeTab === 'properties'
+                    ? 'bg-slate-800 text-white border border-slate-700'
+                    : 'text-slate-400 hover:text-white hover:bg-slate-800/50'
+                }`}
+              >
+                <div className="flex items-center gap-2.5">
+                  <Building2 className="h-4 w-4 text-purple-400" />
+                  <span>All Properties</span>
                 </div>
-                <div className="flex flex-col justify-end text-right">
-                  <p className="text-sm font-bold text-white mt-8">₹{((stats?.activeSubscriptions || 0) * 899).toLocaleString()}</p>
-                  <p className="text-xs text-gray-500">Est. Monthly</p>
+                <Badge className="bg-slate-800 text-slate-400 border border-slate-700 text-[10px] px-1.5 py-0">
+                  {properties.length}
+                </Badge>
+              </button>
+
+              <button
+                onClick={() => navigateTo('agents')}
+                className={`w-full flex items-center justify-between px-3 py-2 rounded-xl text-xs font-bold transition-all ${
+                  activeTab === 'agents'
+                    ? 'bg-slate-800 text-white border border-slate-700'
+                    : 'text-slate-400 hover:text-white hover:bg-slate-800/50'
+                }`}
+              >
+                <div className="flex items-center gap-2.5">
+                  <Users className="h-4 w-4 text-blue-400" />
+                  <span>Agents & Sellers</span>
                 </div>
-              </div>
-            </CardContent>
-          </Card>
+                <span className="text-[10px] text-slate-500 font-mono">{agents.length}</span>
+              </button>
+            </div>
+
+            {/* Leads & CRM Group */}
+            <div className="space-y-1">
+              <p className="px-3 text-[10px] uppercase font-black text-slate-500 tracking-widest">Leads & CRM</p>
+              <button
+                onClick={() => navigateTo('buyer-leads')}
+                className={`w-full flex items-center justify-between px-3 py-2 rounded-xl text-xs font-bold transition-all ${
+                  activeTab === 'buyer-leads'
+                    ? 'bg-slate-800 text-white border border-slate-700'
+                    : 'text-slate-400 hover:text-white hover:bg-slate-800/50'
+                }`}
+              >
+                <div className="flex items-center gap-2.5">
+                  <Phone className="h-4 w-4 text-cyan-400" />
+                  <span>Buyer Leads</span>
+                </div>
+                {buyerLeads.length > 0 && (
+                  <Badge className="bg-cyan-500/20 text-cyan-300 border-none text-[10px] px-2 py-0.5">
+                    {buyerLeads.length}
+                  </Badge>
+                )}
+              </button>
+
+              <button
+                onClick={() => navigateTo('whatsapp-leads')}
+                className={`w-full flex items-center justify-between px-3 py-2 rounded-xl text-xs font-bold transition-all ${
+                  activeTab === 'whatsapp-leads'
+                    ? 'bg-slate-800 text-white border border-slate-700'
+                    : 'text-slate-400 hover:text-white hover:bg-slate-800/50'
+                }`}
+              >
+                <div className="flex items-center gap-2.5">
+                  <MessageCircle className="h-4 w-4 text-green-400" />
+                  <span>WhatsApp CRM</span>
+                </div>
+                {whatsappLeads.length > 0 && (
+                  <Badge className="bg-green-500/20 text-green-300 border-none text-[10px] px-2 py-0.5">
+                    {whatsappLeads.length}
+                  </Badge>
+                )}
+              </button>
+            </div>
+
+            {/* Verifications & Audit Group */}
+            <div className="space-y-1">
+              <p className="px-3 text-[10px] uppercase font-black text-slate-500 tracking-widest">Verifications</p>
+              <button
+                onClick={() => navigateTo('verification')}
+                className={`w-full flex items-center justify-between px-3 py-2 rounded-xl text-xs font-bold transition-all ${
+                  activeTab === 'verification'
+                    ? 'bg-slate-800 text-white border border-slate-700'
+                    : 'text-slate-400 hover:text-white hover:bg-slate-800/50'
+                }`}
+              >
+                <div className="flex items-center gap-2.5">
+                  <CheckCircle2 className="h-4 w-4 text-yellow-400" />
+                  <span>Verification Queue</span>
+                </div>
+                {pendingProperties.length > 0 && (
+                  <span className="w-5 h-5 bg-yellow-500 text-slate-950 font-black text-[10px] rounded-full flex items-center justify-center">
+                    {pendingProperties.length}
+                  </span>
+                )}
+              </button>
+
+              <button
+                onClick={() => navigateTo('flagged')}
+                className={`w-full flex items-center justify-between px-3 py-2 rounded-xl text-xs font-bold transition-all ${
+                  activeTab === 'flagged'
+                    ? 'bg-slate-800 text-white border border-slate-700'
+                    : 'text-slate-400 hover:text-white hover:bg-slate-800/50'
+                }`}
+              >
+                <div className="flex items-center gap-2.5">
+                  <AlertTriangle className="h-4 w-4 text-orange-400" />
+                  <span>Flagged Listings</span>
+                </div>
+                {flaggedProperties.length > 0 && (
+                  <span className="w-5 h-5 bg-orange-500 text-white font-black text-[10px] rounded-full flex items-center justify-center">
+                    {flaggedProperties.length}
+                  </span>
+                )}
+              </button>
+
+              <button
+                onClick={() => navigateTo('circle-rates')}
+                className={`w-full flex items-center justify-between px-3 py-2 rounded-xl text-xs font-bold transition-all ${
+                  activeTab === 'circle-rates'
+                    ? 'bg-slate-800 text-white border border-slate-700'
+                    : 'text-slate-400 hover:text-white hover:bg-slate-800/50'
+                }`}
+              >
+                <div className="flex items-center gap-2.5">
+                  <Scale className="h-4 w-4 text-amber-400" />
+                  <span>Circle Rate Master</span>
+                </div>
+              </button>
+            </div>
+
+            {/* Setup & Content */}
+            <div className="space-y-1">
+              <p className="px-3 text-[10px] uppercase font-black text-slate-500 tracking-widest">Setup & Tools</p>
+              <button
+                onClick={() => navigateTo('blog')}
+                className={`w-full flex items-center justify-between px-3 py-2 rounded-xl text-xs font-bold transition-all ${
+                  activeTab === 'blog'
+                    ? 'bg-slate-800 text-white border border-slate-700'
+                    : 'text-slate-400 hover:text-white hover:bg-slate-800/50'
+                }`}
+              >
+                <div className="flex items-center gap-2.5">
+                  <FileText className="h-4 w-4 text-indigo-400" />
+                  <span>Blog Articles</span>
+                </div>
+              </button>
+            </div>
+          </nav>
         </div>
 
-        {/* Tabs */}
-        <Tabs value={activeTab} onValueChange={setActiveTab} className="space-y-6">
-          <TabsList className="bg-gray-800 border border-gray-700">
-            <TabsTrigger value="overview" className="data-[state=active]:bg-green-600">Overview</TabsTrigger>
-            <TabsTrigger value="verification" className="data-[state=active]:bg-green-600">
-              Verification Queue
-              {pendingProperties.length > 0 && (
-                <span className="ml-2 bg-yellow-500 text-white text-xs px-2 py-0.5 rounded-full">
-                  {pendingProperties.length}
-                </span>
-              )}
-            </TabsTrigger>
-            <TabsTrigger value="flagged" className="data-[state=active]:bg-orange-600">
-              Flagged
-              {flaggedProperties.length > 0 && (
-                <span className="ml-2 bg-orange-500 text-white text-xs px-2 py-0.5 rounded-full">
-                  {flaggedProperties.length}
-                </span>
-              )}
-            </TabsTrigger>
-            <TabsTrigger value="agents" className="data-[state=active]:bg-green-600">Agents</TabsTrigger>
-            <TabsTrigger value="properties" className="data-[state=active]:bg-green-600">All Properties</TabsTrigger>
-            <TabsTrigger value="buyer-leads" className="data-[state=active]:bg-green-600">
-              Buyer Leads
-              {buyerLeads.length > 0 && (
-                <span className="ml-2 bg-green-500 text-white text-xs px-2 py-0.5 rounded-full">
-                  {buyerLeads.length}
-                </span>
-              )}
-            </TabsTrigger>
-            <TabsTrigger value="blog" className="data-[state=active]:bg-green-600">Blog</TabsTrigger>
-          </TabsList>
+        {/* Sidebar Footer User Info */}
+        <div className="p-4 border-t border-slate-800 bg-slate-900/80">
+          <div className="flex items-center justify-between">
+            <div>
+              <p className="text-xs font-bold text-white">System Administrator</p>
+              <p className="text-[10px] text-slate-400">Admin Account</p>
+            </div>
+            <Button variant="ghost" size="icon" className="text-slate-400 hover:text-red-400 h-8 w-8" onClick={handleLogout} title="Log Out">
+              <LogOut className="h-4 w-4" />
+            </Button>
+          </div>
+        </div>
+      </aside>
 
-          {/* Overview Tab */}
+      {/* ═══════════════════════════════════════════════════════════ */}
+      {/* MAIN CONTENT WRAPPER */}
+      {/* ═══════════════════════════════════════════════════════════ */}
+      <div className="flex-1 flex flex-col min-w-0">
+        {/* Top Header Navbar */}
+        <header className="bg-slate-900 border-b border-slate-800 px-4 md:px-6 py-4 sticky top-0 z-30 flex items-center justify-between">
+          <div className="flex items-center gap-3">
+            <Button
+              variant="ghost"
+              size="icon"
+              className="md:hidden text-slate-300 hover:text-white h-9 w-9"
+              onClick={() => setSidebarOpen(true)}
+            >
+              <Menu className="h-5 w-5" />
+            </Button>
+            <h1 className="text-lg md:text-xl font-bold text-white tracking-tight">
+              {activeTab === 'overview' && 'Overview & Analytics'}
+              {activeTab === 'properties' && 'Property Management (Plots & Flats)'}
+              {activeTab === 'agents' && 'Agent & Seller Management'}
+              {activeTab === 'buyer-leads' && 'Buyer Leads CRM'}
+              {activeTab === 'whatsapp-leads' && 'WhatsApp & Telemetry CRM'}
+              {activeTab === 'verification' && 'Verification Queue'}
+              {activeTab === 'flagged' && 'Flagged Properties'}
+              {activeTab === 'circle-rates' && 'Circle Rate & Price Master'}
+              {activeTab === 'blog' && 'Blog Content Manager'}
+            </h1>
+          </div>
+
+          <div className="flex items-center gap-3">
+            <Button
+              className="bg-red-600 hover:bg-red-700 text-white font-bold text-xs h-9 px-4 rounded-xl gap-2 shadow-lg shadow-red-600/20"
+              onClick={() => {
+                setActiveTab('properties')
+                handleOpenPropertyModal(null)
+              }}
+            >
+              <Plus className="h-4 w-4" /> Upload Plot / Flat
+            </Button>
+            <Button
+              variant="outline"
+              className="border-slate-700 text-slate-300 hover:bg-slate-800 hover:text-white text-xs h-9 px-4 rounded-xl gap-2"
+              onClick={handleLogout}
+            >
+              <LogOut className="h-3.5 w-3.5 text-red-400" /> Log Out
+            </Button>
+          </div>
+        </header>
+
+        {/* Main Body */}
+        <main className="p-6 md:p-8 flex-1">
+          <Tabs value={activeTab} onValueChange={setActiveTab} className="space-y-6">
+            <TabsList className="hidden">
+              <TabsTrigger value="overview">Overview</TabsTrigger>
+              <TabsTrigger value="properties">Properties</TabsTrigger>
+              <TabsTrigger value="agents">Agents</TabsTrigger>
+              <TabsTrigger value="buyer-leads">Buyer Leads</TabsTrigger>
+              <TabsTrigger value="whatsapp-leads">WhatsApp Leads</TabsTrigger>
+              <TabsTrigger value="verification">Verification</TabsTrigger>
+              <TabsTrigger value="flagged">Flagged</TabsTrigger>
+              <TabsTrigger value="circle-rates">Circle Rates</TabsTrigger>
+              <TabsTrigger value="blog">Blog</TabsTrigger>
+            </TabsList>
+
+          {/* ═══════════════════════════════════════════════════════════ */}
+          {/* Overview Tab — Executive Command Center (Ref UI Style) */}
+          {/* ═══════════════════════════════════════════════════════════ */}
           <TabsContent value="overview" className="space-y-6">
-            <div className="grid lg:grid-cols-3 gap-6">
-              {/* Analytics Charts */}
-              <Card className="bg-gray-800 border-gray-700 lg:col-span-2">
-                <CardHeader>
-                  <CardTitle className="text-white flex items-center gap-2">
-                    <TrendingUp className="h-5 w-5 text-blue-500" />
-                    Agent Subscription Breakdown
-                  </CardTitle>
-                </CardHeader>
-                <CardContent className="h-[300px]">
-                  {agents.length > 0 ? (
-                    <ResponsiveContainer width="100%" height="100%">
-                      <PieChart>
-                        <Pie
-                          data={[
-                            { name: 'Active (Paid)', value: agents.filter(a => a.subscription_status === 'active').length },
-                            { name: 'Trialing', value: agents.filter(a => a.subscription_status === 'trial').length },
-                            { name: 'Expired', value: agents.filter(a => a.subscription_status === 'expired').length }
-                          ]}
-                          cx="50%"
-                          cy="50%"
-                          innerRadius={60}
-                          outerRadius={100}
-                          paddingAngle={5}
-                          dataKey="value"
-                        >
-                          <Cell fill="#10b981" /> {/* Active */}
-                          <Cell fill="#3b82f6" /> {/* Trial */}
-                          <Cell fill="#ef4444" /> {/* Expired */}
-                        </Pie>
-                        <Tooltip
-                          contentStyle={{ backgroundColor: '#1f2937', border: 'none', borderRadius: '8px', color: '#fff' }}
-                        />
-                        <Legend verticalAlign="bottom" height={36} />
-                      </PieChart>
-                    </ResponsiveContainer>
-                  ) : (
-                    <div className="flex h-full items-center justify-center text-gray-500">No agent data available</div>
-                  )}
-                </CardContent>
+            {/* Top 4 Stat Cards Row */}
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+              <Card className="bg-slate-900 border-slate-800 p-5 rounded-2xl shadow-sm hover:border-slate-700 transition-all">
+                <div className="flex items-center justify-between">
+                  <div>
+                    <p className="text-xs font-medium text-slate-400">Total Agents</p>
+                    <h3 className="text-3xl font-extrabold text-white mt-2">{stats?.totalAgents || 0}</h3>
+                  </div>
+                  <div className="w-12 h-12 rounded-2xl bg-blue-500/10 text-blue-400 flex items-center justify-center border border-blue-500/20">
+                    <Users className="h-6 w-6" />
+                  </div>
+                </div>
               </Card>
 
-              {/* Pending Verifications */}
-              <Card className="bg-gray-800 border-gray-700 lg:col-span-1">
-                <CardHeader>
-                  <CardTitle className="text-white flex items-center gap-2">
-                    <Clock className="h-5 w-5 text-yellow-500" />
-                    Pending Verifications
-                  </CardTitle>
-                </CardHeader>
-                <CardContent>
-                  <div className="space-y-4">
-                    {pendingProperties.slice(0, 5).map(prop => (
-                      <div key={prop.id} className="flex items-center justify-between p-3 bg-gray-700/50 rounded-lg">
-                        <div>
-                          <p className="font-medium text-white truncate max-w-[150px]">{prop.title}</p>
-                          <p className="text-xs text-gray-400 flex items-center gap-1 truncate max-w-[150px]">
-                            <MapPin className="h-3 w-3 flex-shrink-0" />{prop.location}
-                          </p>
-                        </div>
-                        <Button
-                          size="sm"
-                          className="bg-green-600 hover:bg-green-700"
-                          onClick={() => {
-                            setSelectedProperty(prop)
-                            setActiveTab('verification')
-                          }}
-                        >
-                          <Eye className="h-4 w-4 mr-1" />
-                          Review
-                        </Button>
-                      </div>
-                    ))}
-                    {pendingProperties.length === 0 && (
-                      <p className="text-gray-500 text-center py-4">No pending verifications</p>
-                    )}
+              <Card className="bg-slate-900 border-slate-800 p-5 rounded-2xl shadow-sm hover:border-slate-700 transition-all">
+                <div className="flex items-center justify-between">
+                  <div>
+                    <p className="text-xs font-medium text-slate-400">Total Properties</p>
+                    <h3 className="text-3xl font-extrabold text-white mt-2">{stats?.totalProperties || 0}</h3>
                   </div>
-                </CardContent>
+                  <div className="w-12 h-12 rounded-2xl bg-emerald-500/10 text-emerald-400 flex items-center justify-center border border-emerald-500/20">
+                    <Building2 className="h-6 w-6" />
+                  </div>
+                </div>
+              </Card>
+
+              <Card className="bg-slate-900 border-slate-800 p-5 rounded-2xl shadow-sm hover:border-slate-700 transition-all">
+                <div className="flex items-center justify-between">
+                  <div>
+                    <p className="text-xs font-medium text-slate-400">Active Leads</p>
+                    <h3 className="text-3xl font-extrabold text-white mt-2">{buyerLeads.length + whatsappLeads.length}</h3>
+                  </div>
+                  <div className="w-12 h-12 rounded-2xl bg-cyan-500/10 text-cyan-400 flex items-center justify-center border border-cyan-500/20">
+                    <Phone className="h-6 w-6" />
+                  </div>
+                </div>
+              </Card>
+
+              <Card className="bg-slate-900 border-slate-800 p-5 rounded-2xl shadow-sm hover:border-slate-700 transition-all">
+                <div className="flex items-center justify-between">
+                  <div>
+                    <p className="text-xs font-medium text-slate-400">Platform Revenue</p>
+                    <h3 className="text-3xl font-extrabold text-emerald-400 mt-2">₹{((stats?.activeSubscriptions || 0) * 899).toLocaleString()}</h3>
+                  </div>
+                  <div className="w-12 h-12 rounded-2xl bg-emerald-500/10 text-emerald-400 flex items-center justify-center border border-emerald-500/20 font-bold text-lg">
+                    ₹
+                  </div>
+                </div>
               </Card>
             </div>
 
-            {/* Flagged Alert */}
-            {flaggedProperties.length > 0 && (
-              <Card className="bg-orange-500/10 border-orange-500">
-                <CardHeader>
-                  <CardTitle className="text-orange-400 flex items-center gap-2">
-                    <AlertTriangle className="h-5 w-5" />
-                    Flagged Properties Require Attention
-                  </CardTitle>
-                </CardHeader>
-                <CardContent>
-                  <div className="space-y-3">
-                    {flaggedProperties.slice(0, 3).map(prop => (
-                      <div key={prop.id} className="flex items-center justify-between p-3 bg-gray-800 rounded-lg">
-                        <div>
-                          <p className="font-medium text-white">{prop.title}</p>
-                          <div className="flex items-center gap-2 mt-1">
-                            {prop.docs?.filter(d => d.flagged).map(d => (
-                              <Badge key={d.type} variant="outline" className="text-orange-400 border-orange-400 text-xs">
-                                {d.name}: {d.flagReason}
-                              </Badge>
-                            ))}
-                          </div>
-                        </div>
-                        <Button
-                          size="sm"
-                          variant="outline"
-                          className="border-orange-500 text-orange-400 hover:bg-orange-500/20"
-                          onClick={() => {
-                            setSelectedProperty(prop)
-                            setActiveTab('flagged')
-                          }}
-                        >
-                          Review
-                        </Button>
-                      </div>
-                    ))}
+            {/* Middle 3 Soft Accent Pending Cards Row (Matches Reference UI) */}
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+              {/* Pending Verifications */}
+              <Card className="bg-amber-500/10 border border-amber-500/30 p-5 rounded-2xl relative overflow-hidden">
+                <div className="flex items-center justify-between">
+                  <div>
+                    <p className="text-xs font-bold text-amber-300 uppercase tracking-wider">Pending Property Verifications</p>
+                    <h4 className="text-4xl font-black text-amber-400 mt-2">{pendingProperties.length}</h4>
                   </div>
-                </CardContent>
+                  <div className="w-12 h-12 rounded-2xl bg-amber-500/20 text-amber-300 flex items-center justify-center border border-amber-500/40">
+                    <AlertCircle className="h-6 w-6" />
+                  </div>
+                </div>
               </Card>
-            )}
+
+              {/* Pending Vehicle / Flagged Docs */}
+              <Card className="bg-cyan-500/10 border border-cyan-500/30 p-5 rounded-2xl relative overflow-hidden">
+                <div className="flex items-center justify-between">
+                  <div>
+                    <p className="text-xs font-bold text-cyan-300 uppercase tracking-wider">Flagged Listings Require Review</p>
+                    <h4 className="text-4xl font-black text-cyan-400 mt-2">{flaggedProperties.length}</h4>
+                  </div>
+                  <div className="w-12 h-12 rounded-2xl bg-cyan-500/20 text-cyan-300 flex items-center justify-center border border-cyan-500/40">
+                    <AlertTriangle className="h-6 w-6" />
+                  </div>
+                </div>
+              </Card>
+
+              {/* Pending Future / WhatsApp Leads */}
+              <Card className="bg-purple-500/10 border border-purple-500/30 p-5 rounded-2xl relative overflow-hidden">
+                <div className="flex items-center justify-between">
+                  <div>
+                    <p className="text-xs font-bold text-purple-300 uppercase tracking-wider">New WhatsApp Enquiries</p>
+                    <h4 className="text-4xl font-black text-purple-400 mt-2">{whatsappLeads.filter(l => l.status === 'new' || !l.status).length}</h4>
+                  </div>
+                  <div className="w-12 h-12 rounded-2xl bg-purple-500/20 text-purple-300 flex items-center justify-center border border-purple-500/40">
+                    <MessageCircle className="h-6 w-6" />
+                  </div>
+                </div>
+              </Card>
+            </div>
+
+            {/* Split Content Area (2/3 Main Tables + 1/3 Quick Actions Side Panel) */}
+            <div className="grid lg:grid-cols-3 gap-6">
+              {/* Left Column (2/3 Width) — Tables */}
+              <div className="lg:col-span-2 space-y-6">
+                {/* Recent Buyer Leads Card */}
+                <Card className="bg-slate-900 border-slate-800 rounded-2xl overflow-hidden">
+                  <CardHeader className="p-5 pb-3 border-b border-slate-800 flex flex-row items-center justify-between">
+                    <CardTitle className="text-base font-bold text-white flex items-center gap-2">
+                      <Phone className="h-4 w-4 text-cyan-400" /> Recent Buyer Leads
+                    </CardTitle>
+                    <Button
+                      variant="outline"
+                      size="sm"
+                      className="border-slate-700 text-slate-300 hover:text-white hover:bg-slate-800 text-xs h-8 px-3 rounded-xl"
+                      onClick={() => setActiveTab('buyer-leads')}
+                    >
+                      View All <ChevronRight className="h-3.5 w-3.5 ml-1" />
+                    </Button>
+                  </CardHeader>
+                  <CardContent className="p-0">
+                    <Table>
+                      <TableHeader>
+                        <TableRow className="border-slate-800 hover:bg-slate-900">
+                          <TableHead className="text-[10px] font-black uppercase text-slate-400 tracking-wider">Ref #</TableHead>
+                          <TableHead className="text-[10px] font-black uppercase text-slate-400 tracking-wider">Customer</TableHead>
+                          <TableHead className="text-[10px] font-black uppercase text-slate-400 tracking-wider">Locality</TableHead>
+                          <TableHead className="text-[10px] font-black uppercase text-slate-400 tracking-wider">Budget / Req</TableHead>
+                          <TableHead className="text-[10px] font-black uppercase text-slate-400 tracking-wider">Status</TableHead>
+                        </TableRow>
+                      </TableHeader>
+                      <TableBody>
+                        {buyerLeads.length === 0 ? (
+                          <TableRow className="border-slate-800">
+                            <TableCell colSpan={5} className="text-center text-slate-500 py-8 text-xs">
+                              No buyer leads submitted yet.
+                            </TableCell>
+                          </TableRow>
+                        ) : (
+                          buyerLeads.slice(0, 5).map((lead, i) => (
+                            <TableRow key={lead.id || i} className="border-slate-800 hover:bg-slate-800/40">
+                              <TableCell className="font-mono text-xs text-blue-400 font-bold">
+                                BL-{(lead.id || '101').substring(0, 6).toUpperCase()}
+                              </TableCell>
+                              <TableCell className="text-xs font-bold text-white">
+                                {lead.fullName}
+                                <span className="block text-[10px] text-slate-500 font-mono">+91 {lead.mobile}</span>
+                              </TableCell>
+                              <TableCell className="text-xs text-slate-300">
+                                <Badge className="bg-slate-800 text-slate-300 border border-slate-700 text-[10px]">
+                                  {lead.locality}
+                                </Badge>
+                              </TableCell>
+                              <TableCell className="text-xs text-slate-300 max-w-[140px] truncate">
+                                {lead.sizeBudget}
+                              </TableCell>
+                              <TableCell>
+                                <Badge className={
+                                  lead.status === 'converted' ? 'bg-emerald-500/20 text-emerald-400 border-none' :
+                                  lead.status === 'contacted' ? 'bg-blue-500/20 text-blue-400 border-none' :
+                                  'bg-amber-500/20 text-amber-300 border-none'
+                                }>
+                                  {lead.status ? lead.status.toUpperCase() : 'NEW'}
+                                </Badge>
+                              </TableCell>
+                            </TableRow>
+                          ))
+                        )}
+                      </TableBody>
+                    </Table>
+                  </CardContent>
+                </Card>
+
+                {/* Recent Property Approvals */}
+                <Card className="bg-slate-900 border-slate-800 rounded-2xl overflow-hidden">
+                  <CardHeader className="p-5 pb-3 border-b border-slate-800 flex flex-row items-center justify-between">
+                    <CardTitle className="text-base font-bold text-white flex items-center gap-2">
+                      <Building2 className="h-4 w-4 text-emerald-400" /> Property Listings Overview
+                    </CardTitle>
+                    <Button
+                      variant="outline"
+                      size="sm"
+                      className="border-slate-700 text-slate-300 hover:text-white hover:bg-slate-800 text-xs h-8 px-3 rounded-xl"
+                      onClick={() => setActiveTab('properties')}
+                    >
+                      View All <ChevronRight className="h-3.5 w-3.5 ml-1" />
+                    </Button>
+                  </CardHeader>
+                  <CardContent className="p-0">
+                    <Table>
+                      <TableHeader>
+                        <TableRow className="border-slate-800 hover:bg-slate-900">
+                          <TableHead className="text-[10px] font-black uppercase text-slate-400 tracking-wider">Property</TableHead>
+                          <TableHead className="text-[10px] font-black uppercase text-slate-400 tracking-wider">Type</TableHead>
+                          <TableHead className="text-[10px] font-black uppercase text-slate-400 tracking-wider">Price</TableHead>
+                          <TableHead className="text-[10px] font-black uppercase text-slate-400 tracking-wider">Status</TableHead>
+                        </TableRow>
+                      </TableHeader>
+                      <TableBody>
+                        {properties.slice(0, 5).map(prop => (
+                          <TableRow key={prop.id} className="border-slate-800 hover:bg-slate-800/40">
+                            <TableCell className="text-xs font-bold text-white max-w-[200px] truncate">
+                              {prop.title}
+                              <span className="block text-[10px] text-slate-500 truncate">{prop.location}</span>
+                            </TableCell>
+                            <TableCell>
+                              <Badge className="bg-slate-800 text-slate-300 border border-slate-700 text-[10px] uppercase">
+                                {prop.property_type || 'plot'}
+                              </Badge>
+                            </TableCell>
+                            <TableCell className="text-xs font-bold text-emerald-400">
+                              {formatPrice(prop.price)}
+                            </TableCell>
+                            <TableCell>
+                              {getStatusBadge(prop.verification_status)}
+                            </TableCell>
+                          </TableRow>
+                        ))}
+                      </TableBody>
+                    </Table>
+                  </CardContent>
+                </Card>
+              </div>
+
+              {/* Right Column (1/3 Width) — Quick Actions Panel & Chart */}
+              <div className="space-y-6">
+                {/* ⚡ Quick Actions Panel (Matches Reference Screenshot Pill Buttons) */}
+                <Card className="bg-slate-900 border-slate-800 rounded-2xl p-5 space-y-4">
+                  <div className="flex items-center gap-2">
+                    <div className="w-2 h-2 rounded-full bg-amber-400 animate-ping" />
+                    <h3 className="text-sm font-bold text-white flex items-center gap-1.5">
+                      ⚡ Quick Actions
+                    </h3>
+                  </div>
+
+                  <div className="space-y-2.5">
+                    <button
+                      onClick={() => {
+                        setActiveTab('properties')
+                        handleOpenPropertyModal(null)
+                      }}
+                      className="w-full flex items-center justify-between p-3 rounded-xl bg-slate-800/60 hover:bg-slate-800 border border-slate-700/60 transition-all group"
+                    >
+                      <div className="flex items-center gap-3">
+                        <div className="w-7 h-7 rounded-lg bg-red-500/20 text-red-400 flex items-center justify-center font-bold">
+                          +
+                        </div>
+                        <span className="text-xs font-bold text-slate-200 group-hover:text-white">Upload New Plot / Flat</span>
+                      </div>
+                      <ChevronRight className="h-4 w-4 text-slate-500 group-hover:text-white transition-colors" />
+                    </button>
+
+                    <button
+                      onClick={() => setActiveTab('whatsapp-leads')}
+                      className="w-full flex items-center justify-between p-3 rounded-xl bg-slate-800/60 hover:bg-slate-800 border border-slate-700/60 transition-all group"
+                    >
+                      <div className="flex items-center gap-3">
+                        <div className="w-7 h-7 rounded-lg bg-green-500/20 text-green-400 flex items-center justify-center">
+                          <MessageCircle className="h-3.5 w-3.5" />
+                        </div>
+                        <span className="text-xs font-bold text-slate-200 group-hover:text-white">Open WhatsApp CRM</span>
+                      </div>
+                      <ChevronRight className="h-4 w-4 text-slate-500 group-hover:text-white transition-colors" />
+                    </button>
+
+                    <button
+                      onClick={() => setActiveTab('circle-rates')}
+                      className="w-full flex items-center justify-between p-3 rounded-xl bg-slate-800/60 hover:bg-slate-800 border border-slate-700/60 transition-all group"
+                    >
+                      <div className="flex items-center gap-3">
+                        <div className="w-7 h-7 rounded-lg bg-amber-500/20 text-amber-400 flex items-center justify-center">
+                          <Scale className="h-3.5 w-3.5" />
+                        </div>
+                        <span className="text-xs font-bold text-slate-200 group-hover:text-white">Check Circle Rate Master</span>
+                      </div>
+                      <ChevronRight className="h-4 w-4 text-slate-500 group-hover:text-white transition-colors" />
+                    </button>
+
+                    <button
+                      onClick={() => setActiveTab('verification')}
+                      className="w-full flex items-center justify-between p-3 rounded-xl bg-slate-800/60 hover:bg-slate-800 border border-slate-700/60 transition-all group"
+                    >
+                      <div className="flex items-center gap-3">
+                        <div className="w-7 h-7 rounded-lg bg-blue-500/20 text-blue-400 flex items-center justify-center">
+                          <CheckCircle2 className="h-3.5 w-3.5" />
+                        </div>
+                        <span className="text-xs font-bold text-slate-200 group-hover:text-white">Review Pending Approvals</span>
+                      </div>
+                      <ChevronRight className="h-4 w-4 text-slate-500 group-hover:text-white transition-colors" />
+                    </button>
+                  </div>
+                </Card>
+
+                {/* Agent Subscriptions Breakdown */}
+                <Card className="bg-slate-900 border-slate-800 rounded-2xl p-5">
+                  <h3 className="text-sm font-bold text-white mb-4 flex items-center gap-2">
+                    <Users className="h-4 w-4 text-blue-400" /> Agent Subscriptions
+                  </h3>
+                  <div className="h-[200px]">
+                    {agents.length > 0 ? (
+                      <ResponsiveContainer width="100%" height="100%">
+                        <PieChart>
+                          <Pie
+                            data={[
+                              { name: 'Active Paid', value: agents.filter(a => a.subscription_status === 'active').length },
+                              { name: 'Trialing', value: agents.filter(a => a.subscription_status === 'trial').length },
+                              { name: 'Expired', value: agents.filter(a => a.subscription_status === 'expired').length }
+                            ]}
+                            cx="50%"
+                            cy="50%"
+                            innerRadius={45}
+                            outerRadius={75}
+                            paddingAngle={5}
+                            dataKey="value"
+                          >
+                            <Cell fill="#10b981" />
+                            <Cell fill="#3b82f6" />
+                            <Cell fill="#ef4444" />
+                          </Pie>
+                          <Tooltip
+                            contentStyle={{ backgroundColor: '#0f172a', border: '1px solid #334155', borderRadius: '12px', color: '#fff' }}
+                          />
+                          <Legend verticalAlign="bottom" height={30} />
+                        </PieChart>
+                      </ResponsiveContainer>
+                    ) : (
+                      <div className="flex h-full items-center justify-center text-slate-500 text-xs">No agent data available</div>
+                    )}
+                  </div>
+                </Card>
+              </div>
+            </div>
           </TabsContent>
 
           {/* Verification Queue Tab */}
           <TabsContent value="verification">
-            <Card className="bg-gray-800 border-gray-700">
+            <Card className="bg-slate-900 border-slate-800">
               <CardHeader>
                 <CardTitle className="text-white flex items-center gap-2">
                   <FileText className="h-5 w-5 text-yellow-500" />
                   Document Verification Queue
                 </CardTitle>
-                <CardDescription className="text-gray-400">
+                <CardDescription className="text-slate-400">
                   Review and verify property documents. Click on a document to view it.
                 </CardDescription>
               </CardHeader>
               <CardContent>
                 <div className="space-y-6">
                   {pendingProperties.map(prop => (
-                    <div key={prop.id} className="bg-gray-700/50 rounded-xl p-6">
+                    <div key={prop.id} className="bg-slate-800/50 rounded-xl p-6">
                       <div className="flex items-start justify-between mb-4">
                         <div>
                           <h3 className="text-lg font-bold text-white">{prop.title}</h3>
-                          <p className="text-gray-400 flex items-center gap-1">
+                          <p className="text-slate-400 flex items-center gap-1">
                             <MapPin className="h-4 w-4" />{prop.location}
                           </p>
                           <p className="text-green-500 font-medium mt-1">{formatPrice(prop.price)}</p>
                         </div>
                         <div className="text-right">
-                          <p className="text-gray-400 text-sm">Agent: {prop.agent_name || 'Unknown'}</p>
-                          <p className="text-gray-500 text-xs">{formatDate(prop.created_at)}</p>
+                          <p className="text-slate-400 text-sm">Agent: {prop.agent_name || 'Unknown'}</p>
+                          <p className="text-slate-500 text-xs">{formatDate(prop.created_at)}</p>
                         </div>
                       </div>
 
@@ -793,12 +1323,12 @@ export default function AdminDashboardPage() {
                                 ? 'bg-green-500/20 border-green-500'
                                 : doc.uploaded
                                   ? 'bg-yellow-500/20 border-yellow-500 cursor-pointer hover:border-yellow-300'
-                                  : 'bg-gray-600/50 border-gray-600'
+                                  : 'bg-slate-700/50 border-slate-700'
                               }`}
                             onClick={() => doc.uploaded && viewDocument(prop.id, doc.type)}
                           >
                             <div className="flex items-center justify-between mb-2">
-                              <span className="text-xs text-gray-300 font-medium">{doc.name}</span>
+                              <span className="text-xs text-slate-300 font-medium">{doc.name}</span>
                               {doc.flagged ? (
                                 <AlertTriangle className="h-4 w-4 text-orange-500" />
                               ) : doc.verified ? (
@@ -806,12 +1336,12 @@ export default function AdminDashboardPage() {
                               ) : doc.uploaded ? (
                                 <Clock className="h-4 w-4 text-yellow-500" />
                               ) : (
-                                <XCircle className="h-4 w-4 text-gray-500" />
+                                <XCircle className="h-4 w-4 text-slate-500" />
                               )}
                             </div>
 
                             {doc.uploaded && (
-                              <p className="text-xs text-gray-400 mb-2 truncate">
+                              <p className="text-xs text-slate-400 mb-2 truncate">
                                 {doc.fileName || 'Uploaded'}
                               </p>
                             )}
@@ -850,7 +1380,7 @@ export default function AdminDashboardPage() {
                               <Button
                                 size="sm"
                                 variant="ghost"
-                                className="w-full h-7 text-xs text-gray-400 hover:text-white mt-1"
+                                className="w-full h-7 text-xs text-slate-400 hover:text-white mt-1"
                                 onClick={(e) => {
                                   e.stopPropagation()
                                   viewDocument(prop.id, doc.type)
@@ -863,7 +1393,7 @@ export default function AdminDashboardPage() {
                         ))}
                       </div>
 
-                      <div className="flex gap-3 pt-4 border-t border-gray-600">
+                      <div className="flex gap-3 pt-4 border-t border-slate-700">
                         <Button
                           className="bg-green-600 hover:bg-green-700"
                           onClick={() => handlePropertyVerification(prop.id, 'verified')}
@@ -881,7 +1411,7 @@ export default function AdminDashboardPage() {
                         </Button>
                         <Button
                           variant="outline"
-                          className="border-gray-600 text-gray-300 hover:bg-gray-700"
+                          className="border-slate-700 text-slate-300 hover:bg-slate-800"
                           onClick={() => setSelectedProperty(prop)}
                         >
                           <Eye className="h-4 w-4 mr-2" />
@@ -894,7 +1424,7 @@ export default function AdminDashboardPage() {
                     <div className="text-center py-12">
                       <CheckCircle2 className="h-16 w-16 text-green-500 mx-auto mb-4" />
                       <h3 className="text-xl font-bold text-white mb-2">All Caught Up!</h3>
-                      <p className="text-gray-400">No properties pending verification</p>
+                      <p className="text-slate-400">No properties pending verification</p>
                     </div>
                   )}
                 </div>
@@ -904,13 +1434,13 @@ export default function AdminDashboardPage() {
 
           {/* Flagged Tab */}
           <TabsContent value="flagged">
-            <Card className="bg-gray-800 border-orange-500/50">
+            <Card className="bg-slate-900 border-orange-500/50">
               <CardHeader>
                 <CardTitle className="text-orange-400 flex items-center gap-2">
                   <AlertTriangle className="h-5 w-5" />
                   Flagged Properties
                 </CardTitle>
-                <CardDescription className="text-gray-400">
+                <CardDescription className="text-slate-400">
                   Properties with suspicious or problematic documents requiring attention
                 </CardDescription>
               </CardHeader>
@@ -924,19 +1454,19 @@ export default function AdminDashboardPage() {
                             <h3 className="text-lg font-bold text-white">{prop.title}</h3>
                             <Badge className="bg-orange-500 text-white">FLAGGED</Badge>
                           </div>
-                          <p className="text-gray-400 flex items-center gap-1">
+                          <p className="text-slate-400 flex items-center gap-1">
                             <MapPin className="h-4 w-4" />{prop.location}
                           </p>
                         </div>
                         <div className="text-right">
-                          <p className="text-gray-400 text-sm">Agent: {prop.agent_name}</p>
+                          <p className="text-slate-400 text-sm">Agent: {prop.agent_name}</p>
                         </div>
                       </div>
 
                       {/* Flagged Documents */}
                       <div className="space-y-3 mb-4">
                         {prop.docs?.filter(d => d.flagged).map((doc, i) => (
-                          <div key={i} className="bg-gray-800 p-4 rounded-lg border border-orange-500/50">
+                          <div key={i} className="bg-slate-900 p-4 rounded-lg border border-orange-500/50">
                             <div className="flex items-center justify-between">
                               <div>
                                 <div className="flex items-center gap-2">
@@ -947,7 +1477,7 @@ export default function AdminDashboardPage() {
                                 <p className="text-orange-400 text-sm mt-1">
                                   Reason: {doc.flagReason || 'Not specified'}
                                 </p>
-                                <p className="text-gray-500 text-xs mt-1">
+                                <p className="text-slate-500 text-xs mt-1">
                                   Flagged: {formatDate(doc.flaggedAt)}
                                 </p>
                               </div>
@@ -955,7 +1485,7 @@ export default function AdminDashboardPage() {
                                 <Button
                                   size="sm"
                                   variant="outline"
-                                  className="border-gray-600 text-gray-300"
+                                  className="border-slate-700 text-slate-300"
                                   onClick={() => viewDocument(prop.id, doc.type)}
                                 >
                                   <Eye className="h-4 w-4 mr-1" /> View
@@ -983,7 +1513,7 @@ export default function AdminDashboardPage() {
                         </Button>
                         <Button
                           variant="outline"
-                          className="border-gray-600 text-gray-300"
+                          className="border-slate-700 text-slate-300"
                           onClick={() => setSelectedProperty(prop)}
                         >
                           View All Docs
@@ -995,7 +1525,7 @@ export default function AdminDashboardPage() {
                     <div className="text-center py-12">
                       <CheckCircle2 className="h-16 w-16 text-green-500 mx-auto mb-4" />
                       <h3 className="text-xl font-bold text-white mb-2">No Flagged Properties</h3>
-                      <p className="text-gray-400">All clear - no suspicious documents found</p>
+                      <p className="text-slate-400">All clear - no suspicious documents found</p>
                     </div>
                   )}
                 </div>
@@ -1005,15 +1535,15 @@ export default function AdminDashboardPage() {
 
           {/* Agents Tab */}
           <TabsContent value="agents">
-            <Card className="bg-gray-800 border-gray-700">
+            <Card className="bg-slate-900 border-slate-800">
               <CardHeader>
                 <div className="flex items-center justify-between">
                   <CardTitle className="text-white">Agent Management</CardTitle>
                   <div className="relative w-64">
-                    <Search className="absolute left-3 top-3 h-4 w-4 text-gray-500" />
+                    <Search className="absolute left-3 top-3 h-4 w-4 text-slate-500" />
                     <Input
                       placeholder="Search agents..."
-                      className="pl-9 bg-gray-700 border-gray-600 text-white"
+                      className="pl-9 bg-slate-800 border-slate-700 text-white"
                       value={searchTerm}
                       onChange={(e) => setSearchTerm(e.target.value)}
                     />
@@ -1023,18 +1553,18 @@ export default function AdminDashboardPage() {
               <CardContent>
                 <Table>
                   <TableHeader>
-                    <TableRow className="border-gray-700">
-                      <TableHead className="text-gray-400">Agent</TableHead>
-                      <TableHead className="text-gray-400">Contact</TableHead>
-                      <TableHead className="text-gray-400">Properties</TableHead>
-                      <TableHead className="text-gray-400">Subscription</TableHead>
-                      <TableHead className="text-gray-400">Joined</TableHead>
-                      <TableHead className="text-gray-400">Actions</TableHead>
+                    <TableRow className="border-slate-700">
+                      <TableHead className="text-slate-400">Agent</TableHead>
+                      <TableHead className="text-slate-400">Contact</TableHead>
+                      <TableHead className="text-slate-400">Properties</TableHead>
+                      <TableHead className="text-slate-400">Subscription</TableHead>
+                      <TableHead className="text-slate-400">Joined</TableHead>
+                      <TableHead className="text-slate-400">Actions</TableHead>
                     </TableRow>
                   </TableHeader>
                   <TableBody>
                     {filteredAgents.map(agent => (
-                      <TableRow key={agent.id} className="border-gray-700">
+                      <TableRow key={agent.id} className="border-slate-700">
                         <TableCell>
                           <div className="flex items-center gap-3">
                             <div className="w-10 h-10 bg-green-500 rounded-full flex items-center justify-center text-white font-bold">
@@ -1042,12 +1572,12 @@ export default function AdminDashboardPage() {
                             </div>
                             <div>
                               <p className="font-medium text-white">{agent.name || 'Unknown'}</p>
-                              <p className="text-xs text-gray-400">{agent.email}</p>
+                              <p className="text-xs text-slate-400">{agent.email}</p>
                             </div>
                           </div>
                         </TableCell>
                         <TableCell>
-                          <p className="text-gray-300 flex items-center gap-1">
+                          <p className="text-slate-300 flex items-center gap-1">
                             <Phone className="h-3 w-3" />{agent.phone || 'N/A'}
                           </p>
                         </TableCell>
@@ -1058,40 +1588,40 @@ export default function AdminDashboardPage() {
                           {getSubscriptionBadge(agent.subscription_status)}
                         </TableCell>
                         <TableCell>
-                          <span className="text-gray-400 text-sm">{formatDate(agent.created_at)}</span>
+                          <span className="text-slate-400 text-sm">{formatDate(agent.created_at)}</span>
                         </TableCell>
                         <TableCell>
                           <DropdownMenu>
                             <DropdownMenuTrigger asChild>
-                              <Button variant="ghost" size="icon" className="text-gray-400 hover:text-white">
+                              <Button variant="ghost" size="icon" className="text-slate-400 hover:text-white">
                                 <MoreVertical className="h-4 w-4" />
                               </Button>
                             </DropdownMenuTrigger>
-                            <DropdownMenuContent className="bg-gray-800 border-gray-700">
-                              <div className="px-2 py-1.5 text-xs font-semibold text-gray-400 uppercase tracking-wider">Subscription</div>
+                            <DropdownMenuContent className="bg-slate-900 border-slate-800">
+                              <div className="px-2 py-1.5 text-xs font-semibold text-slate-400 uppercase tracking-wider">Subscription</div>
                               <DropdownMenuItem
-                                className="text-gray-300 focus:bg-gray-700"
+                                className="text-slate-300 focus:bg-slate-800"
                                 onClick={() => handleAgentSubscription(agent.id, 'trial')}
                               >
                                 <Clock className="h-4 w-4 mr-2 text-blue-500" />
                                 Set Trial
                               </DropdownMenuItem>
                               <DropdownMenuItem
-                                className="text-gray-300 focus:bg-gray-700"
+                                className="text-slate-300 focus:bg-slate-800"
                                 onClick={() => handleAgentSubscription(agent.id, 'active')}
                               >
                                 <CheckCircle2 className="h-4 w-4 mr-2 text-green-500" />
                                 Set Paid
                               </DropdownMenuItem>
                               <DropdownMenuItem
-                                className="text-gray-300 focus:bg-gray-700"
+                                className="text-slate-300 focus:bg-slate-800"
                                 onClick={() => handleAgentSubscription(agent.id, 'expired')}
                               >
                                 <XCircle className="h-4 w-4 mr-2 text-orange-500" />
                                 Set Expired
                               </DropdownMenuItem>
-                              <div className="h-px bg-gray-700 my-1" />
-                              <div className="px-2 py-1.5 text-xs font-semibold text-gray-400 uppercase tracking-wider">Danger Zone</div>
+                              <div className="h-px bg-slate-800 my-1" />
+                              <div className="px-2 py-1.5 text-xs font-semibold text-slate-400 uppercase tracking-wider">Danger Zone</div>
                               <DropdownMenuItem
                                 className="text-red-400 focus:bg-red-500/10 focus:text-red-300"
                                 onClick={() => setConfirmDialog({
@@ -1118,182 +1648,192 @@ export default function AdminDashboardPage() {
 
           {/* All Properties Tab */}
           <TabsContent value="properties">
-            <Card className="bg-gray-800 border-gray-700">
+            <Card className="bg-slate-900 border-slate-800">
               <CardHeader>
-                <div className="flex items-center justify-between">
-                  <CardTitle className="text-white">All Properties</CardTitle>
-                  <div className="relative w-64">
-                    <Search className="absolute left-3 top-3 h-4 w-4 text-gray-500" />
+                <div className="flex flex-col md:flex-row md:items-center justify-between gap-4">
+                  <div>
+                    <CardTitle className="text-white flex items-center gap-2">
+                      <Building2 className="h-5 w-5 text-green-500" />
+                      Property Management (Plots & Flats)
+                    </CardTitle>
+                    <CardDescription className="text-slate-400">
+                      Add, edit, or manage property listings. Uploaded properties appear live on public pages.
+                    </CardDescription>
+                  </div>
+                  <Button
+                    className="bg-green-600 hover:bg-green-700 text-white font-bold"
+                    onClick={() => handleOpenPropertyModal(null)}
+                  >
+                    <Plus className="h-4 w-4 mr-2" />
+                    Upload New Plot / Flat
+                  </Button>
+                </div>
+
+                {/* Filter Controls */}
+                <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-3 pt-4 border-t border-slate-700 mt-4">
+                  <div className="relative">
+                    <Search className="absolute left-3 top-3 h-4 w-4 text-slate-500" />
                     <Input
-                      placeholder="Search properties..."
-                      className="pl-9 bg-gray-700 border-gray-600 text-white"
+                      placeholder="Search title, location, VDA no..."
+                      className="pl-9 bg-slate-800 border-slate-700 text-white"
                       value={searchTerm}
                       onChange={(e) => setSearchTerm(e.target.value)}
                     />
                   </div>
+
+                  <Select value={propertyTypeFilter} onValueChange={setPropertyTypeFilter}>
+                    <SelectTrigger className="bg-slate-800 border-slate-700 text-white">
+                      <SelectValue placeholder="Property Type" />
+                    </SelectTrigger>
+                    <SelectContent className="bg-slate-900 border-slate-800 text-white">
+                      <SelectItem value="all">All Types</SelectItem>
+                      <SelectItem value="plot">Plot / Land</SelectItem>
+                      <SelectItem value="flat">Flat / Apartment</SelectItem>
+                      <SelectItem value="house">House / Villa</SelectItem>
+                    </SelectContent>
+                  </Select>
+
+                  <Select value={localityFilter} onValueChange={setLocalityFilter}>
+                    <SelectTrigger className="bg-slate-800 border-slate-700 text-white">
+                      <SelectValue placeholder="Locality" />
+                    </SelectTrigger>
+                    <SelectContent className="bg-slate-900 border-slate-800 text-white">
+                      <SelectItem value="all">All Localities</SelectItem>
+                      <SelectItem value="pindra">Pindra</SelectItem>
+                      <SelectItem value="shivpur">Shivpur</SelectItem>
+                      <SelectItem value="babatpur">Babatpur</SelectItem>
+                      <SelectItem value="sarnath">Sarnath</SelectItem>
+                      <SelectItem value="ring-road">Ring Road</SelectItem>
+                      <SelectItem value="mughalsarai">Mughalsarai</SelectItem>
+                      <SelectItem value="sigra">Sigra</SelectItem>
+                      <SelectItem value="lanka">Lanka</SelectItem>
+                      <SelectItem value="mahmoorganj">Mahmoorganj</SelectItem>
+                      <SelectItem value="sunderpur">Sunderpur</SelectItem>
+                      <SelectItem value="paharia">Paharia</SelectItem>
+                      <SelectItem value="rohania">Rohania</SelectItem>
+                    </SelectContent>
+                  </Select>
+
+                  <Select value={statusFilter} onValueChange={setStatusFilter}>
+                    <SelectTrigger className="bg-slate-800 border-slate-700 text-white">
+                      <SelectValue placeholder="Status" />
+                    </SelectTrigger>
+                    <SelectContent className="bg-slate-900 border-slate-800 text-white">
+                      <SelectItem value="all">All Statuses</SelectItem>
+                      <SelectItem value="verified">Verified</SelectItem>
+                      <SelectItem value="pending">Pending</SelectItem>
+                      <SelectItem value="flagged">Flagged</SelectItem>
+                      <SelectItem value="rejected">Rejected</SelectItem>
+                    </SelectContent>
+                  </Select>
                 </div>
               </CardHeader>
-              <CardContent>
-                <Table>
-                  <TableHeader>
-                    <TableRow className="border-gray-700">
-                      <TableHead className="text-gray-400">Property</TableHead>
-                      <TableHead className="text-gray-400">Agent</TableHead>
-                      <TableHead className="text-gray-400">Price</TableHead>
-                      <TableHead className="text-gray-400">Documents</TableHead>
-                      <TableHead className="text-gray-400">Status</TableHead>
-                      <TableHead className="text-gray-400">Actions</TableHead>
-                    </TableRow>
-                  </TableHeader>
-                  <TableBody>
-                    {filteredProperties.map(prop => (
-                      <TableRow key={prop.id} className="border-gray-700">
-                        <TableCell>
-                          <div>
-                            <p className="font-medium text-white">{prop.title}</p>
-                            <p className="text-xs text-gray-400 flex items-center gap-1">
-                              <MapPin className="h-3 w-3" />{prop.location}
-                            </p>
-                          </div>
-                        </TableCell>
-                        <TableCell>
-                          <span className="text-gray-300">{prop.agent_name || 'Unknown'}</span>
-                        </TableCell>
-                        <TableCell>
-                          <span className="text-green-500 font-medium">{formatPrice(prop.price)}</span>
-                        </TableCell>
-                        <TableCell>
-                          <div className="flex items-center gap-1">
-                            <span className="text-gray-300">
-                              {prop.docs?.filter(d => d.verified).length || 0}
-                            </span>
-                            <span className="text-gray-500">/</span>
-                            <span className="text-gray-300">
-                              {prop.docs?.filter(d => d.uploaded).length || 0}
-                            </span>
-                            <span className="text-gray-500">/</span>
-                            <span className="text-gray-400">
-                              {prop.docs?.length || 5}
-                            </span>
-                            {prop.docs?.some(d => d.flagged) && (
-                              <AlertTriangle className="h-4 w-4 text-orange-500 ml-1" />
-                            )}
-                          </div>
-                        </TableCell>
-                        <TableCell>
-                          {getStatusBadge(prop.verification_status)}
-                        </TableCell>
-                        <TableCell>
-                          <div className="flex gap-2">
-                            <Button
-                              size="sm"
-                              variant="outline"
-                              className="border-gray-600 text-gray-300 hover:bg-gray-700"
-                              onClick={() => setSelectedProperty(prop)}
-                            >
-                              <Eye className="h-4 w-4 mr-1" />
-                              View
-                            </Button>
-                            <Button
-                              size="sm"
-                              variant="outline"
-                              className="border-red-500/50 text-red-400 hover:bg-red-500/10 hover:text-red-300"
-                              onClick={() => setConfirmDialog({
-                                type: 'property',
-                                id: prop.id,
-                                title: 'Delete Property',
-                                description: `Are you sure you want to delete "${prop.title}"? This will permanently remove the property and all its uploaded documents.`,
-                                endpoint: `/api/admin/properties/${prop.id}`
-                              })}
-                            >
-                              <Trash2 className="h-4 w-4" />
-                            </Button>
-                          </div>
-                        </TableCell>
-                      </TableRow>
-                    ))}
-                  </TableBody>
-                </Table>
-              </CardContent>
-            </Card>
-          </TabsContent>
 
-          {/* Buyer Leads Tab */}
-          <TabsContent value="buyer-leads">
-            <Card className="bg-gray-800 border-gray-700">
-              <CardHeader>
-                <CardTitle className="text-white flex items-center gap-2">
-                  <Phone className="h-5 w-5 text-green-500" />
-                  Buyer Leads from Locality Pages
-                </CardTitle>
-                <CardDescription className="text-gray-400">
-                  All leads submitted via the Buyer Lead Form on locality pages.
-                </CardDescription>
-              </CardHeader>
               <CardContent>
                 <Table>
                   <TableHeader>
-                    <TableRow className="border-gray-700">
-                      <TableHead className="text-gray-400">Name</TableHead>
-                      <TableHead className="text-gray-400">Mobile</TableHead>
-                      <TableHead className="text-gray-400">WhatsApp</TableHead>
-                      <TableHead className="text-gray-400">Locality</TableHead>
-                      <TableHead className="text-gray-400">Size & Budget</TableHead>
-                      <TableHead className="text-gray-400">Requirement</TableHead>
-                      <TableHead className="text-gray-400">Site Visit</TableHead>
-                      <TableHead className="text-gray-400">Date</TableHead>
-                      <TableHead className="text-gray-400 text-right">Actions</TableHead>
+                    <TableRow className="border-slate-700">
+                      <TableHead className="text-slate-400">Property & Location</TableHead>
+                      <TableHead className="text-slate-400">Type & Locality</TableHead>
+                      <TableHead className="text-slate-400">Price & Size</TableHead>
+                      <TableHead className="text-slate-400">VDA / Docs</TableHead>
+                      <TableHead className="text-slate-400">Status</TableHead>
+                      <TableHead className="text-slate-400 text-right">Actions</TableHead>
                     </TableRow>
                   </TableHeader>
                   <TableBody>
-                    {buyerLeads.length === 0 ? (
-                      <TableRow className="border-gray-700">
-                        <TableCell colSpan={8} className="text-center text-gray-500 py-12">
-                          No buyer leads yet. Leads will appear here once buyers fill the form on locality pages.
+                    {filteredProperties.length === 0 ? (
+                      <TableRow className="border-slate-700">
+                        <TableCell colSpan={6} className="text-center text-slate-500 py-8">
+                          No properties found matching your filters. Click "Upload New Plot / Flat" to add one!
                         </TableCell>
                       </TableRow>
                     ) : (
-                      buyerLeads.map(lead => (
-                        <TableRow key={lead.id} className="border-gray-700">
-                          <TableCell className="font-medium text-white">{lead.fullName}</TableCell>
-                          <TableCell className="text-gray-300">
-                            <a href={`tel:+91${lead.mobile}`} className="hover:text-green-400 transition-colors">
-                              +91 {lead.mobile}
-                            </a>
-                          </TableCell>
-                          <TableCell className="text-gray-300">
-                            <a href={`https://wa.me/91${lead.whatsapp}`} target="_blank" rel="noopener noreferrer" className="hover:text-green-400 transition-colors">
-                              +91 {lead.whatsapp}
-                            </a>
+                      filteredProperties.map(prop => (
+                        <TableRow key={prop.id} className="border-slate-700">
+                          <TableCell>
+                            <div>
+                              <p className="font-bold text-white flex items-center gap-2">
+                                {prop.title}
+                                {prop.is_published !== false && (
+                                  <span className="text-[10px] bg-green-500/20 text-green-400 border border-green-500/30 px-1.5 py-0.5 rounded">
+                                    Live
+                                  </span>
+                                )}
+                              </p>
+                              <p className="text-xs text-slate-400 flex items-center gap-1 mt-0.5">
+                                <MapPin className="h-3 w-3 text-red-400 flex-shrink-0" />{prop.location}
+                              </p>
+                            </div>
                           </TableCell>
                           <TableCell>
-                            <Badge className="bg-green-500/20 text-green-400 border-none">{lead.locality}</Badge>
+                            <div className="flex flex-col gap-1">
+                              <Badge className={prop.property_type === 'flat' ? 'bg-blue-600 text-white w-fit' : 'bg-emerald-600 text-white w-fit'}>
+                                {prop.property_type ? prop.property_type.toUpperCase() : 'PLOT'}
+                              </Badge>
+                              <span className="text-xs text-slate-400 capitalize">{prop.locality || 'General'}</span>
+                            </div>
                           </TableCell>
-                          <TableCell className="text-gray-300 text-xs max-w-[160px] truncate">{lead.sizeBudget}</TableCell>
-                          <TableCell className="text-gray-400 text-xs max-w-[180px] truncate">{lead.requirement || '—'}</TableCell>
                           <TableCell>
-                            {lead.wantsSiteVisit ? (
-                              <Badge className="bg-green-500 text-white">Yes</Badge>
-                            ) : (
-                              <Badge variant="secondary">No</Badge>
-                            )}
+                            <div>
+                              <p className="text-green-400 font-bold">{formatPrice(prop.price)}</p>
+                              <p className="text-xs text-slate-400">{prop.size || 'N/A'}</p>
+                            </div>
                           </TableCell>
-                          <TableCell className="text-gray-400 text-xs">{formatDate(lead.created_at)}</TableCell>
+                          <TableCell>
+                            <div className="space-y-1">
+                              {prop.vda_approval_number ? (
+                                <p className="text-xs font-mono text-green-400 bg-green-950/50 px-1.5 py-0.5 rounded border border-green-800/40 w-fit">
+                                  VDA: {prop.vda_approval_number}
+                                </p>
+                              ) : (
+                                <p className="text-xs text-slate-500">No VDA No.</p>
+                              )}
+                              <div className="text-xs text-slate-400">
+                                Docs: {prop.docs?.filter(d => d.verified).length || 0}/{prop.docs?.length || 0}
+                              </div>
+                            </div>
+                          </TableCell>
+                          <TableCell>
+                            {getStatusBadge(prop.verification_status)}
+                          </TableCell>
                           <TableCell className="text-right">
-                            <Button
-                              size="sm"
-                              variant="ghost"
-                              className="text-red-400 hover:text-red-300 hover:bg-red-500/10"
-                              onClick={() => setConfirmDialog({
-                                type: 'lead',
-                                id: lead.id,
-                                title: 'Delete Buyer Lead',
-                                description: `Are you sure you want to delete lead for ${lead.fullName}?`,
-                                endpoint: `/api/admin/buyer-leads/${lead.id}`
-                              })}
-                            >
-                              <Trash2 className="h-4 w-4" />
-                            </Button>
+                            <div className="flex items-center justify-end gap-2">
+                              <Button
+                                size="sm"
+                                variant="outline"
+                                className="border-blue-500/50 text-blue-400 hover:bg-blue-500/10"
+                                onClick={() => handleOpenPropertyModal(prop)}
+                                title="Edit Property"
+                              >
+                                <Edit className="h-4 w-4 mr-1" />
+                                Edit
+                              </Button>
+                              <Button
+                                size="sm"
+                                variant="outline"
+                                className="border-slate-700 text-slate-300 hover:bg-slate-800"
+                                onClick={() => setSelectedProperty(prop)}
+                                title="View Details"
+                              >
+                                <Eye className="h-4 w-4" />
+                              </Button>
+                              <Button
+                                size="sm"
+                                variant="outline"
+                                className="border-red-500/50 text-red-400 hover:bg-red-500/10 hover:text-red-300"
+                                onClick={() => setConfirmDialog({
+                                  type: 'property',
+                                  id: prop.id,
+                                  title: 'Delete Property',
+                                  description: `Are you sure you want to delete "${prop.title}"? This will permanently remove the property from the database and public pages.`,
+                                  endpoint: `/api/admin/properties/${prop.id}`
+                                })}
+                                title="Delete Property"
+                              >
+                                <Trash2 className="h-4 w-4" />
+                              </Button>
+                            </div>
                           </TableCell>
                         </TableRow>
                       ))
@@ -1304,9 +1844,278 @@ export default function AdminDashboardPage() {
             </Card>
           </TabsContent>
 
+          {/* Buyer Leads Tab — Full Locality Form CRM */}
+          <TabsContent value="buyer-leads" className="space-y-6">
+            {/* Stat Cards Row */}
+            {(() => {
+              const total = buyerLeads.length
+              const newLeads = buyerLeads.filter(l => !l.status || l.status === 'new').length
+              const contacted = buyerLeads.filter(l => l.status === 'contacted').length
+              const siteVisits = buyerLeads.filter(l => l.wantsSiteVisit || l.status === 'site_visit').length
+              const converted = buyerLeads.filter(l => l.status === 'converted').length
+
+              return (
+                <div className="grid grid-cols-2 md:grid-cols-5 gap-3">
+                  <Card className="bg-slate-900 border-slate-800">
+                    <CardContent className="p-3.5 text-center">
+                      <Phone className="h-5 w-5 mx-auto text-cyan-400 mb-1" />
+                      <p className="text-xl font-black text-white">{total}</p>
+                      <p className="text-[9px] font-bold uppercase tracking-wider text-slate-400">Total Buyer Leads</p>
+                    </CardContent>
+                  </Card>
+                  <Card className="bg-slate-900 border-yellow-500/40">
+                    <CardContent className="p-3.5 text-center">
+                      <Clock className="h-5 w-5 mx-auto text-yellow-400 mb-1" />
+                      <p className="text-xl font-black text-yellow-300">{newLeads}</p>
+                      <p className="text-[9px] font-bold uppercase tracking-wider text-yellow-400/80">New / Uncontacted</p>
+                    </CardContent>
+                  </Card>
+                  <Card className="bg-slate-900 border-blue-500/40">
+                    <CardContent className="p-3.5 text-center">
+                      <Users className="h-5 w-5 mx-auto text-blue-400 mb-1" />
+                      <p className="text-xl font-black text-blue-300">{contacted}</p>
+                      <p className="text-[9px] font-bold uppercase tracking-wider text-blue-400/80">Contacted / In Progress</p>
+                    </CardContent>
+                  </Card>
+                  <Card className="bg-slate-900 border-purple-500/40">
+                    <CardContent className="p-3.5 text-center">
+                      <MapPin className="h-5 w-5 mx-auto text-purple-400 mb-1" />
+                      <p className="text-xl font-black text-purple-300">{siteVisits}</p>
+                      <p className="text-[9px] font-bold uppercase tracking-wider text-purple-400/80">Site Visit Requested</p>
+                    </CardContent>
+                  </Card>
+                  <Card className="bg-slate-900 border-emerald-500/40">
+                    <CardContent className="p-3.5 text-center">
+                      <CheckCircle2 className="h-5 w-5 mx-auto text-emerald-400 mb-1" />
+                      <p className="text-xl font-black text-emerald-300">{converted}</p>
+                      <p className="text-[9px] font-bold uppercase tracking-wider text-emerald-400/80">Converted Deals</p>
+                    </CardContent>
+                  </Card>
+                </div>
+              )
+            })()}
+
+            {/* Search, Filters & Export */}
+            <Card className="bg-slate-900 border-slate-800">
+              <CardContent className="p-4">
+                <div className="flex flex-col md:flex-row gap-3 items-center">
+                  <div className="relative flex-1 w-full">
+                    <Search className="absolute left-3 top-1/2 -translate-y-1/2 h-4 w-4 text-slate-400" />
+                    <Input
+                      placeholder="Search by buyer name, phone, locality, requirement..."
+                      className="pl-10 bg-slate-950 border-slate-700 text-white placeholder:text-slate-500"
+                      value={buyerSearchTerm}
+                      onChange={(e) => setBuyerSearchTerm(e.target.value)}
+                    />
+                  </div>
+                  <Select value={buyerStatusFilter} onValueChange={setBuyerStatusFilter}>
+                    <SelectTrigger className="w-full md:w-[180px] bg-slate-950 border-slate-700 text-white">
+                      <SelectValue placeholder="Filter Status" />
+                    </SelectTrigger>
+                    <SelectContent className="bg-slate-900 border-slate-800 text-white">
+                      <SelectItem value="all">All Statuses</SelectItem>
+                      <SelectItem value="new">🟡 New</SelectItem>
+                      <SelectItem value="contacted">🔵 Contacted</SelectItem>
+                      <SelectItem value="site_visit">🟣 Site Visit Done</SelectItem>
+                      <SelectItem value="converted">🟢 Converted</SelectItem>
+                      <SelectItem value="lost">🔴 Lost</SelectItem>
+                    </SelectContent>
+                  </Select>
+                  <Button
+                    variant="outline"
+                    className="border-green-600 text-green-400 hover:bg-green-600/20 whitespace-nowrap gap-2"
+                    onClick={() => {
+                      window.open('/api/admin/buyer-leads?format=csv', '_blank')
+                    }}
+                  >
+                    <Download className="h-4 w-4" /> Export CSV
+                  </Button>
+                  <Button
+                    variant="ghost"
+                    className="text-slate-400 hover:text-white"
+                    onClick={loadBuyerLeads}
+                  >
+                    <Loader2 className="h-4 w-4 mr-1" /> Refresh
+                  </Button>
+                </div>
+              </CardContent>
+            </Card>
+
+            {/* Buyer Leads Table */}
+            <Card className="bg-slate-900 border-slate-800">
+              <CardContent className="p-0">
+                <div className="overflow-x-auto">
+                  <Table>
+                    <TableHeader>
+                      <TableRow className="border-slate-700 hover:bg-slate-900">
+                        <TableHead className="text-slate-400 font-black text-[10px] uppercase tracking-widest">Buyer Info</TableHead>
+                        <TableHead className="text-slate-400 font-black text-[10px] uppercase tracking-widest">Contact</TableHead>
+                        <TableHead className="text-slate-400 font-black text-[10px] uppercase tracking-widest">Locality & Budget</TableHead>
+                        <TableHead className="text-slate-400 font-black text-[10px] uppercase tracking-widest">Requirement</TableHead>
+                        <TableHead className="text-slate-400 font-black text-[10px] uppercase tracking-widest">Site Visit</TableHead>
+                        <TableHead className="text-slate-400 font-black text-[10px] uppercase tracking-widest">Status</TableHead>
+                        <TableHead className="text-slate-400 font-black text-[10px] uppercase tracking-widest">Admin Notes</TableHead>
+                        <TableHead className="text-slate-400 font-black text-[10px] uppercase tracking-widest text-right">Actions</TableHead>
+                      </TableRow>
+                    </TableHeader>
+                    <TableBody>
+                      {buyerLeads
+                        .filter(lead => {
+                          const search = buyerSearchTerm.toLowerCase()
+                          const matchSearch = !search ||
+                            (lead.fullName || '').toLowerCase().includes(search) ||
+                            (lead.mobile || '').toLowerCase().includes(search) ||
+                            (lead.locality || '').toLowerCase().includes(search) ||
+                            (lead.requirement || '').toLowerCase().includes(search)
+
+                          let matchStatus = true
+                          if (buyerStatusFilter !== 'all') {
+                            matchStatus = (lead.status || 'new') === buyerStatusFilter
+                          }
+                          return matchSearch && matchStatus
+                        })
+                        .map(lead => {
+                          const statusColor = {
+                            'new': 'bg-yellow-500/20 text-yellow-300',
+                            'contacted': 'bg-blue-500/20 text-blue-300',
+                            'site_visit': 'bg-purple-500/20 text-purple-300',
+                            'converted': 'bg-green-500/20 text-green-300',
+                            'lost': 'bg-red-500/20 text-red-400'
+                          }
+
+                          return (
+                            <TableRow key={lead.id} className="border-slate-700 hover:bg-slate-800/50">
+                              <TableCell>
+                                <div className="space-y-0.5">
+                                  <p className="font-bold text-sm text-white flex items-center gap-1.5">
+                                    {lead.fullName}
+                                    {lead.wantsSiteVisit && (
+                                      <span className="text-[9px] bg-purple-500/30 text-purple-300 border border-purple-500/40 px-1 rounded font-black">
+                                        VISIT REQ
+                                      </span>
+                                    )}
+                                  </p>
+                                  <p className="text-[10px] text-slate-500">Submitted: {formatDate(lead.created_at)}</p>
+                                </div>
+                              </TableCell>
+                              <TableCell>
+                                <div className="space-y-1 text-xs">
+                                  <a href={`tel:+91${lead.mobile}`} className="text-slate-300 hover:text-green-400 flex items-center gap-1 font-mono">
+                                    <Phone className="h-3 w-3 text-slate-500" /> +91 {lead.mobile}
+                                  </a>
+                                  {lead.whatsapp && (
+                                    <a href={`https://wa.me/91${lead.whatsapp}`} target="_blank" rel="noopener noreferrer" className="text-green-400 hover:underline flex items-center gap-1 font-mono text-[11px]">
+                                      <MessageCircle className="h-3 w-3" /> +91 {lead.whatsapp}
+                                    </a>
+                                  )}
+                                </div>
+                              </TableCell>
+                              <TableCell>
+                                <div className="space-y-1">
+                                  <Badge className="bg-cyan-500/20 text-cyan-300 border-cyan-500/30 text-[10px] uppercase font-bold">
+                                    {lead.locality}
+                                  </Badge>
+                                  <p className="text-xs text-slate-300 font-bold">{lead.sizeBudget}</p>
+                                </div>
+                              </TableCell>
+                              <TableCell className="max-w-[200px]">
+                                <p className="text-xs text-slate-300 line-clamp-2">{lead.requirement || '—'}</p>
+                              </TableCell>
+                              <TableCell>
+                                {lead.wantsSiteVisit ? (
+                                  <Badge className="bg-purple-600 text-white font-bold text-[10px]">
+                                    Yes (Requested)
+                                  </Badge>
+                                ) : (
+                                  <span className="text-xs text-slate-500">No</span>
+                                )}
+                              </TableCell>
+                              <TableCell>
+                                <Select
+                                  value={lead.status || 'new'}
+                                  onValueChange={(val) => handleUpdateBuyerLeadStatus(lead.id, val, lead.admin_notes)}
+                                >
+                                  <SelectTrigger className={`w-[130px] h-7 text-[10px] font-bold uppercase border-none ${statusColor[lead.status || 'new'] || statusColor['new']}`}>
+                                    <SelectValue />
+                                  </SelectTrigger>
+                                  <SelectContent className="bg-slate-900 border-slate-800 text-white">
+                                    <SelectItem value="new">🟡 New</SelectItem>
+                                    <SelectItem value="contacted">🔵 Contacted</SelectItem>
+                                    <SelectItem value="site_visit">🟣 Site Visit Done</SelectItem>
+                                    <SelectItem value="converted">🟢 Converted</SelectItem>
+                                    <SelectItem value="lost">🔴 Lost</SelectItem>
+                                  </SelectContent>
+                                </Select>
+                              </TableCell>
+                              <TableCell className="max-w-[180px]">
+                                <Input
+                                  className="bg-slate-950 border-slate-700 text-xs text-slate-300 h-7 placeholder:text-slate-600"
+                                  placeholder="Add notes..."
+                                  defaultValue={lead.admin_notes || ''}
+                                  onBlur={(e) => {
+                                    if (e.target.value !== (lead.admin_notes || '')) {
+                                      handleUpdateBuyerLeadStatus(lead.id, lead.status || 'new', e.target.value)
+                                    }
+                                  }}
+                                  onKeyDown={(e) => {
+                                    if (e.key === 'Enter') {
+                                      handleUpdateBuyerLeadStatus(lead.id, lead.status || 'new', e.target.value)
+                                      e.target.blur()
+                                    }
+                                  }}
+                                />
+                              </TableCell>
+                              <TableCell className="text-right">
+                                <div className="flex items-center justify-end gap-1.5">
+                                  <Button
+                                    size="sm"
+                                    className="bg-green-600 hover:bg-green-700 h-7 text-[10px] gap-1 font-bold"
+                                    onClick={() => {
+                                      const phone = lead.whatsapp || lead.mobile || '918400565666'
+                                      const clean = phone.replace(/\D/g, '')
+                                      window.open(`https://wa.me/${clean.startsWith('91') ? clean : '91' + clean}`, '_blank')
+                                    }}
+                                  >
+                                    <MessageCircle className="h-3 w-3" /> Chat
+                                  </Button>
+                                  <Button
+                                    size="sm"
+                                    variant="ghost"
+                                    className="text-red-400 hover:text-red-300 hover:bg-red-500/10 h-7 w-7 p-0"
+                                    onClick={() => setConfirmDialog({
+                                      type: 'lead',
+                                      id: lead.id,
+                                      title: 'Delete Buyer Lead',
+                                      description: `Are you sure you want to delete lead for ${lead.fullName}?`,
+                                      endpoint: `/api/admin/buyer-leads/${lead.id}`
+                                    })}
+                                  >
+                                    <Trash2 className="h-3.5 w-3.5" />
+                                  </Button>
+                                </div>
+                              </TableCell>
+                            </TableRow>
+                          )
+                        })}
+                      {buyerLeads.length === 0 && (
+                        <TableRow>
+                          <TableCell colSpan={8} className="text-center py-16">
+                            <Phone className="h-12 w-12 mx-auto text-slate-600 mb-3" />
+                            <p className="text-slate-400 font-bold">No buyer leads yet</p>
+                            <p className="text-slate-500 text-xs mt-1">Leads will appear here when buyers fill out the locality enquiry form</p>
+                          </TableCell>
+                        </TableRow>
+                      )}
+                    </TableBody>
+                  </Table>
+                </div>
+              </CardContent>
+            </Card>
+          </TabsContent>
+
           {/* Blog Tab */}
           <TabsContent value="blog">
-            <Card className="bg-gray-800 border-gray-700">
+            <Card className="bg-slate-900 border-slate-800">
               <CardHeader>
                 <div className="flex items-center justify-between">
                   <div>
@@ -1314,7 +2123,7 @@ export default function AdminDashboardPage() {
                       <Megaphone className="h-5 w-5 text-emerald-500" />
                       Blog Management
                     </CardTitle>
-                    <CardDescription className="text-gray-400">
+                    <CardDescription className="text-slate-400">
                       Create and manage professional blog posts for PropertyPass.
                     </CardDescription>
                   </div>
@@ -1331,17 +2140,17 @@ export default function AdminDashboardPage() {
                 <div className="space-y-4">
                   <Table>
                     <TableHeader>
-                      <TableRow className="border-gray-700">
-                        <TableHead className="text-gray-400">Post Title</TableHead>
-                        <TableHead className="text-gray-400">Category</TableHead>
-                        <TableHead className="text-gray-400">Status</TableHead>
-                        <TableHead className="text-gray-400">Date</TableHead>
-                        <TableHead className="text-gray-400 text-right">Actions</TableHead>
+                      <TableRow className="border-slate-700">
+                        <TableHead className="text-slate-400">Post Title</TableHead>
+                        <TableHead className="text-slate-400">Category</TableHead>
+                        <TableHead className="text-slate-400">Status</TableHead>
+                        <TableHead className="text-slate-400">Date</TableHead>
+                        <TableHead className="text-slate-400 text-right">Actions</TableHead>
                       </TableRow>
                     </TableHeader>
                     <TableBody>
                       {blogPosts.map(post => (
-                        <TableRow key={post.id} className="border-gray-700">
+                        <TableRow key={post.id} className="border-slate-700">
                           <TableCell className="font-medium text-white max-w-[300px] truncate">
                             {post.title}
                           </TableCell>
@@ -1354,10 +2163,10 @@ export default function AdminDashboardPage() {
                             {post.status === 'published' ? (
                               <Badge className="bg-green-500 text-white">Published</Badge>
                             ) : (
-                              <Badge className="bg-gray-600 text-white">Draft</Badge>
+                              <Badge className="bg-slate-700 text-white">Draft</Badge>
                             )}
                           </TableCell>
-                          <TableCell className="text-gray-400 text-sm">
+                          <TableCell className="text-slate-400 text-sm">
                             {formatDate(post.created_at)}
                           </TableCell>
                           <TableCell className="text-right">
@@ -1365,7 +2174,7 @@ export default function AdminDashboardPage() {
                               <Button
                                 size="sm"
                                 variant="outline"
-                                className="border-gray-600 text-gray-300 h-8"
+                                className="border-slate-700 text-slate-300 h-8"
                                 onClick={() => handleOpenBlogEditor(post)}
                               >
                                 <Edit className="h-3.5 w-3.5 mr-1" /> Edit
@@ -1384,7 +2193,7 @@ export default function AdminDashboardPage() {
                       ))}
                       {blogPosts.length === 0 && (
                         <TableRow>
-                          <TableCell colSpan={5} className="text-center py-12 text-gray-500">
+                          <TableCell colSpan={5} className="text-center py-12 text-slate-500">
                             No blog posts found. Create your first post!
                           </TableCell>
                         </TableRow>
@@ -1395,18 +2204,446 @@ export default function AdminDashboardPage() {
               </CardContent>
             </Card>
           </TabsContent>
+
+          {/* ═══════════════════════════════════════════════════════════ */}
+          {/* WhatsApp & Circle Rate Leads CRM Tab */}
+          {/* ═══════════════════════════════════════════════════════════ */}
+          <TabsContent value="whatsapp-leads" className="space-y-6">
+            {/* Lead Stats Cards */}
+            {(() => {
+              const totalLeads = whatsappLeads.length
+              const circleRateLeads = whatsappLeads.filter(l => (l.source_page || '').toLowerCase().includes('circle')).length
+              const calculatorLeads = whatsappLeads.filter(l => (l.source_page || '').toLowerCase().includes('calculator')).length
+              const newLeads = whatsappLeads.filter(l => l.status === 'new' || !l.status).length
+              const convertedLeads = whatsappLeads.filter(l => l.status === 'converted').length
+              const todayLeads = whatsappLeads.filter(l => {
+                const d = new Date(l.created_at)
+                const t = new Date()
+                return d.toDateString() === t.toDateString()
+              }).length
+
+              return (
+                <>
+                  <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4">
+                    <Card className="bg-gradient-to-br from-green-900/60 to-slate-950 border-green-700/50">
+                      <CardContent className="p-4 text-center">
+                        <MessageCircle className="h-7 w-7 mx-auto text-green-400 mb-2" />
+                        <p className="text-2xl font-black text-white">{totalLeads}</p>
+                        <p className="text-[10px] font-bold uppercase tracking-widest text-green-400/70 mt-1">Total WhatsApp Leads</p>
+                      </CardContent>
+                    </Card>
+                    <Card className="bg-gradient-to-br from-blue-900/60 to-slate-950 border-blue-700/50">
+                      <CardContent className="p-4 text-center">
+                        <Scale className="h-7 w-7 mx-auto text-blue-400 mb-2" />
+                        <p className="text-2xl font-black text-white">{circleRateLeads}</p>
+                        <p className="text-[10px] font-bold uppercase tracking-widest text-blue-400/70 mt-1">Circle Rate Guide</p>
+                      </CardContent>
+                    </Card>
+                    <Card className="bg-gradient-to-br from-purple-900/60 to-slate-950 border-purple-700/50">
+                      <CardContent className="p-4 text-center">
+                        <IndianRupee className="h-7 w-7 mx-auto text-purple-400 mb-2" />
+                        <p className="text-2xl font-black text-white">{calculatorLeads}</p>
+                        <p className="text-[10px] font-bold uppercase tracking-widest text-purple-400/70 mt-1">Calculator Leads</p>
+                      </CardContent>
+                    </Card>
+                    <Card className="bg-gradient-to-br from-yellow-900/60 to-slate-950 border-yellow-700/50">
+                      <CardContent className="p-4 text-center">
+                        <AlertCircle className="h-7 w-7 mx-auto text-yellow-400 mb-2" />
+                        <p className="text-2xl font-black text-white">{newLeads}</p>
+                        <p className="text-[10px] font-bold uppercase tracking-widest text-yellow-400/70 mt-1">New / Uncontacted</p>
+                      </CardContent>
+                    </Card>
+                    <Card className="bg-gradient-to-br from-emerald-900/60 to-slate-950 border-emerald-700/50">
+                      <CardContent className="p-4 text-center">
+                        <CheckCircle2 className="h-7 w-7 mx-auto text-emerald-400 mb-2" />
+                        <p className="text-2xl font-black text-white">{convertedLeads}</p>
+                        <p className="text-[10px] font-bold uppercase tracking-widest text-emerald-400/70 mt-1">Converted</p>
+                      </CardContent>
+                    </Card>
+                    <Card className="bg-gradient-to-br from-cyan-900/60 to-slate-950 border-cyan-700/50">
+                      <CardContent className="p-4 text-center">
+                        <TrendingUp className="h-7 w-7 mx-auto text-cyan-400 mb-2" />
+                        <p className="text-2xl font-black text-white">{todayLeads}</p>
+                        <p className="text-[10px] font-bold uppercase tracking-widest text-cyan-400/70 mt-1">Today&apos;s Leads</p>
+                      </CardContent>
+                    </Card>
+                  </div>
+                </>
+              )
+            })()}
+
+            {/* Search, Filter & Export Bar */}
+            <Card className="bg-slate-900 border-slate-800">
+              <CardContent className="p-4">
+                <div className="flex flex-col md:flex-row gap-3 items-center">
+                  <div className="relative flex-1 w-full">
+                    <Search className="absolute left-3 top-1/2 -translate-y-1/2 h-4 w-4 text-slate-400" />
+                    <Input
+                      placeholder="Search by phone, locality, intent message..."
+                      className="pl-10 bg-slate-950 border-slate-700 text-white placeholder:text-slate-500"
+                      value={waSearchTerm}
+                      onChange={(e) => setWaSearchTerm(e.target.value)}
+                    />
+                  </div>
+                  <Select value={waSourceFilter} onValueChange={setWaSourceFilter}>
+                    <SelectTrigger className="w-full md:w-[200px] bg-slate-950 border-slate-700 text-white">
+                      <SelectValue placeholder="Filter by Source" />
+                    </SelectTrigger>
+                    <SelectContent className="bg-slate-900 border-slate-800 text-white">
+                      <SelectItem value="all">All Sources</SelectItem>
+                      <SelectItem value="circle-rate-guide">Circle Rate Guide</SelectItem>
+                      <SelectItem value="calculator">Circle Rate Calculator</SelectItem>
+                      <SelectItem value="locality">Locality Listing</SelectItem>
+                      <SelectItem value="floating-cta">Floating CTA</SelectItem>
+                    </SelectContent>
+                  </Select>
+                  <Select value={waStatusFilter} onValueChange={setWaStatusFilter}>
+                    <SelectTrigger className="w-full md:w-[180px] bg-slate-950 border-slate-700 text-white">
+                      <SelectValue placeholder="Filter by Status" />
+                    </SelectTrigger>
+                    <SelectContent className="bg-slate-900 border-slate-800 text-white">
+                      <SelectItem value="all">All Statuses</SelectItem>
+                      <SelectItem value="new">🟡 New</SelectItem>
+                      <SelectItem value="in_progress">🔵 In Progress</SelectItem>
+                      <SelectItem value="converted">🟢 Converted</SelectItem>
+                      <SelectItem value="archived">⚫ Archived</SelectItem>
+                    </SelectContent>
+                  </Select>
+                  <Button
+                    variant="outline"
+                    className="border-green-600 text-green-400 hover:bg-green-600/20 whitespace-nowrap gap-2"
+                    onClick={() => {
+                      window.open('/api/admin/whatsapp-leads?format=csv', '_blank')
+                    }}
+                  >
+                    <Download className="h-4 w-4" /> Export CSV
+                  </Button>
+                  <Button
+                    variant="ghost"
+                    className="text-slate-400 hover:text-white"
+                    onClick={loadWhatsAppLeads}
+                  >
+                    <Loader2 className="h-4 w-4 mr-1" /> Refresh
+                  </Button>
+                </div>
+              </CardContent>
+            </Card>
+
+            {/* Leads Table */}
+            <Card className="bg-slate-900 border-slate-800">
+              <CardContent className="p-0">
+                <div className="overflow-x-auto">
+                  <Table>
+                    <TableHeader>
+                      <TableRow className="border-slate-700 hover:bg-slate-900">
+                        <TableHead className="text-slate-400 font-black text-[10px] uppercase tracking-widest">Date & Time</TableHead>
+                        <TableHead className="text-slate-400 font-black text-[10px] uppercase tracking-widest">Source Page</TableHead>
+                        <TableHead className="text-slate-400 font-black text-[10px] uppercase tracking-widest">Locality</TableHead>
+                        <TableHead className="text-slate-400 font-black text-[10px] uppercase tracking-widest">Intent / Message</TableHead>
+                        <TableHead className="text-slate-400 font-black text-[10px] uppercase tracking-widest">Phone</TableHead>
+                        <TableHead className="text-slate-400 font-black text-[10px] uppercase tracking-widest">Status</TableHead>
+                        <TableHead className="text-slate-400 font-black text-[10px] uppercase tracking-widest">Admin Notes</TableHead>
+                        <TableHead className="text-slate-400 font-black text-[10px] uppercase tracking-widest text-right">Actions</TableHead>
+                      </TableRow>
+                    </TableHeader>
+                    <TableBody>
+                      {whatsappLeads
+                        .filter(lead => {
+                          const search = waSearchTerm.toLowerCase()
+                          const matchSearch = !search || 
+                            (lead.phone || '').toLowerCase().includes(search) ||
+                            (lead.locality || '').toLowerCase().includes(search) ||
+                            (lead.message || '').toLowerCase().includes(search) ||
+                            (lead.source_page || '').toLowerCase().includes(search)
+                          
+                          let matchSource = true
+                          if (waSourceFilter === 'circle-rate-guide') matchSource = (lead.source_page || '').toLowerCase().includes('circle rate guide')
+                          else if (waSourceFilter === 'calculator') matchSource = (lead.source_page || '').toLowerCase().includes('calculator')
+                          else if (waSourceFilter === 'locality') matchSource = (lead.source_page || '').toLowerCase().includes('locality')
+                          else if (waSourceFilter === 'floating-cta') matchSource = (lead.source_page || '').toLowerCase().includes('floating')
+
+                          let matchStatus = true
+                          if (waStatusFilter !== 'all') matchStatus = (lead.status || 'new') === waStatusFilter
+
+                          return matchSearch && matchSource && matchStatus
+                        })
+                        .map((lead, idx) => {
+                          const sourceBadgeColor = (lead.source_page || '').toLowerCase().includes('circle rate guide')
+                            ? 'bg-blue-500/20 text-blue-300 border-blue-500/30'
+                            : (lead.source_page || '').toLowerCase().includes('calculator')
+                            ? 'bg-purple-500/20 text-purple-300 border-purple-500/30'
+                            : (lead.source_page || '').toLowerCase().includes('locality')
+                            ? 'bg-amber-500/20 text-amber-300 border-amber-500/30'
+                            : 'bg-green-500/20 text-green-300 border-green-500/30'
+                          
+                          const statusColor = {
+                            'new': 'bg-yellow-500/20 text-yellow-300',
+                            'in_progress': 'bg-blue-500/20 text-blue-300',
+                            'converted': 'bg-green-500/20 text-green-300',
+                            'archived': 'bg-slate-500/20 text-slate-400'
+                          }
+
+                          return (
+                            <TableRow key={lead.id || idx} className="border-slate-700 hover:bg-slate-800/50">
+                              <TableCell className="text-xs text-slate-300 whitespace-nowrap">
+                                <div className="flex items-center gap-1.5">
+                                  <Calendar className="h-3 w-3 text-slate-500" />
+                                  {new Date(lead.created_at).toLocaleDateString('en-IN', { day: '2-digit', month: 'short', year: '2-digit' })}
+                                </div>
+                                <span className="text-[10px] text-slate-500 ml-4.5">
+                                  {new Date(lead.created_at).toLocaleTimeString('en-IN', { hour: '2-digit', minute: '2-digit' })}
+                                </span>
+                              </TableCell>
+                              <TableCell>
+                                <Badge variant="outline" className={`text-[10px] font-bold uppercase tracking-wider ${sourceBadgeColor}`}>
+                                  {lead.source_page || 'Unknown'}
+                                </Badge>
+                              </TableCell>
+                              <TableCell>
+                                <div className="flex items-center gap-1 text-xs text-slate-300">
+                                  <MapPin className="h-3 w-3 text-green-500 flex-shrink-0" />
+                                  <span className="truncate max-w-[120px]">{lead.locality || '—'}</span>
+                                </div>
+                              </TableCell>
+                              <TableCell className="max-w-[200px]">
+                                <p className="text-xs text-slate-300 line-clamp-2">{lead.message || '—'}</p>
+                              </TableCell>
+                              <TableCell>
+                                <span className="text-xs font-mono text-green-400">{lead.phone || '—'}</span>
+                              </TableCell>
+                              <TableCell>
+                                <Select 
+                                  value={lead.status || 'new'} 
+                                  onValueChange={(val) => handleUpdateWaLeadStatus(lead.id, val, lead.admin_notes)}
+                                >
+                                  <SelectTrigger className={`w-[130px] h-7 text-[10px] font-bold uppercase border-none ${statusColor[lead.status || 'new'] || statusColor['new']}`}>
+                                    <SelectValue />
+                                  </SelectTrigger>
+                                  <SelectContent className="bg-slate-900 border-slate-800 text-white">
+                                    <SelectItem value="new">🟡 New</SelectItem>
+                                    <SelectItem value="in_progress">🔵 In Progress</SelectItem>
+                                    <SelectItem value="converted">🟢 Converted</SelectItem>
+                                    <SelectItem value="archived">⚫ Archived</SelectItem>
+                                  </SelectContent>
+                                </Select>
+                              </TableCell>
+                              <TableCell className="max-w-[180px]">
+                                <Input
+                                  className="bg-slate-950 border-slate-700 text-xs text-slate-300 h-7 placeholder:text-slate-600"
+                                  placeholder="Add notes..."
+                                  defaultValue={lead.admin_notes || ''}
+                                  onBlur={(e) => {
+                                    if (e.target.value !== (lead.admin_notes || '')) {
+                                      handleUpdateWaLeadStatus(lead.id, lead.status || 'new', e.target.value)
+                                    }
+                                  }}
+                                  onKeyDown={(e) => {
+                                    if (e.key === 'Enter') {
+                                      handleUpdateWaLeadStatus(lead.id, lead.status || 'new', e.target.value)
+                                      e.target.blur()
+                                    }
+                                  }}
+                                />
+                              </TableCell>
+                              <TableCell className="text-right">
+                                <Button
+                                  size="sm"
+                                  className="bg-green-600 hover:bg-green-700 h-7 text-[10px] gap-1 font-bold"
+                                  onClick={() => {
+                                    const phone = lead.phone || '918400565666'
+                                    const cleanPhone = phone.replace(/\D/g, '')
+                                    window.open(`https://wa.me/${cleanPhone}`, '_blank')
+                                  }}
+                                >
+                                  <MessageCircle className="h-3 w-3" /> Chat
+                                </Button>
+                              </TableCell>
+                            </TableRow>
+                          )
+                        })}
+                      {whatsappLeads.length === 0 && (
+                        <TableRow>
+                          <TableCell colSpan={8} className="text-center py-16">
+                            <MessageSquareText className="h-12 w-12 mx-auto text-slate-600 mb-3" />
+                            <p className="text-slate-400 font-bold">No WhatsApp leads yet</p>
+                            <p className="text-slate-500 text-xs mt-1">Leads will appear here when users click any WhatsApp CTA on the site</p>
+                          </TableCell>
+                        </TableRow>
+                      )}
+                    </TableBody>
+                  </Table>
+                </div>
+              </CardContent>
+            </Card>
+          </TabsContent>
+
+          {/* ═══════════════════════════════════════════════════════════ */}
+          {/* Circle Rates & Price Guide Tab */}
+          {/* ═══════════════════════════════════════════════════════════ */}
+          <TabsContent value="circle-rates" className="space-y-6">
+            <Card className="bg-slate-900 border-slate-800">
+              <CardHeader className="pb-3">
+                <div className="flex items-center justify-between">
+                  <div>
+                    <CardTitle className="text-white flex items-center gap-2">
+                      <Scale className="h-5 w-5 text-green-400" />
+                      Varanasi Circle Rate Master Reference (2025-26)
+                    </CardTitle>
+                    <CardDescription className="text-slate-400 mt-1">
+                      Official circle rates per sq. metre for all Varanasi localities — used in stamp duty calculations
+                    </CardDescription>
+                  </div>
+                  <div className="relative w-72">
+                    <Search className="absolute left-3 top-1/2 -translate-y-1/2 h-4 w-4 text-slate-400" />
+                    <Input
+                      placeholder="Search locality name..."
+                      className="pl-10 bg-slate-950 border-slate-700 text-white placeholder:text-slate-500"
+                      value={circleRateSearch}
+                      onChange={(e) => setCircleRateSearch(e.target.value)}
+                    />
+                  </div>
+                </div>
+              </CardHeader>
+              <CardContent className="p-0">
+                <div className="overflow-x-auto max-h-[600px] overflow-y-auto">
+                  <Table>
+                    <TableHeader className="sticky top-0 bg-slate-900 z-10">
+                      <TableRow className="border-slate-700">
+                        <TableHead className="text-slate-400 font-black text-[10px] uppercase tracking-widest">#</TableHead>
+                        <TableHead className="text-slate-400 font-black text-[10px] uppercase tracking-widest">Locality / Area</TableHead>
+                        <TableHead className="text-slate-400 font-black text-[10px] uppercase tracking-widest text-right">Residential (₹/sq.m)</TableHead>
+                        <TableHead className="text-slate-400 font-black text-[10px] uppercase tracking-widest text-right">Commercial (₹/sq.m)</TableHead>
+                        <TableHead className="text-slate-400 font-black text-[10px] uppercase tracking-widest text-right">Residential (₹/sq.ft)</TableHead>
+                        <TableHead className="text-slate-400 font-black text-[10px] uppercase tracking-widest text-center">Zone</TableHead>
+                      </TableRow>
+                    </TableHeader>
+                    <TableBody>
+                      {[
+                        { area: 'Sigra', resM: 42000, comM: 56000, zone: 'A' },
+                        { area: 'Lanka', resM: 38000, comM: 50000, zone: 'A' },
+                        { area: 'Bhelupur', resM: 36000, comM: 48000, zone: 'A' },
+                        { area: 'Mahmoorganj', resM: 35000, comM: 46000, zone: 'A' },
+                        { area: 'Nadesar', resM: 34000, comM: 45000, zone: 'A' },
+                        { area: 'Cantonment (Cantt)', resM: 40000, comM: 55000, zone: 'A' },
+                        { area: 'Godowlia', resM: 45000, comM: 60000, zone: 'A+' },
+                        { area: 'Dashashwamedh', resM: 44000, comM: 58000, zone: 'A+' },
+                        { area: 'Kabir Chaura', resM: 30000, comM: 42000, zone: 'B' },
+                        { area: 'Sarnath', resM: 22000, comM: 30000, zone: 'B' },
+                        { area: 'Pandeypur', resM: 28000, comM: 38000, zone: 'B' },
+                        { area: 'Parao', resM: 18000, comM: 25000, zone: 'C' },
+                        { area: 'Manduadih', resM: 26000, comM: 36000, zone: 'B' },
+                        { area: 'Shivpur', resM: 20000, comM: 28000, zone: 'B' },
+                        { area: 'Ramnagar', resM: 14000, comM: 20000, zone: 'C' },
+                        { area: 'Pindra', resM: 8000, comM: 12000, zone: 'D' },
+                        { area: 'Cholapur', resM: 9000, comM: 13000, zone: 'D' },
+                        { area: 'Arajiline', resM: 10000, comM: 15000, zone: 'C' },
+                        { area: 'Rohania', resM: 16000, comM: 22000, zone: 'C' },
+                        { area: 'Sunderpur', resM: 18000, comM: 24000, zone: 'B' },
+                        { area: 'Lohta', resM: 12000, comM: 18000, zone: 'C' },
+                        { area: 'Chaukaghat', resM: 32000, comM: 44000, zone: 'A' },
+                        { area: 'Maldahiya', resM: 33000, comM: 44000, zone: 'A' },
+                        { area: 'Lahartara', resM: 15000, comM: 22000, zone: 'C' },
+                        { area: 'Durgakund', resM: 36000, comM: 48000, zone: 'A' },
+                        { area: 'Assi Ghat', resM: 38000, comM: 50000, zone: 'A' },
+                        { area: 'Tulsi Ghat', resM: 35000, comM: 46000, zone: 'A' },
+                        { area: 'Chetganj', resM: 28000, comM: 38000, zone: 'B' },
+                        { area: 'Badi Bazaar', resM: 30000, comM: 40000, zone: 'B' },
+                        { area: 'Jaitpura', resM: 12000, comM: 18000, zone: 'C' },
+                        { area: 'Susuwahi', resM: 20000, comM: 28000, zone: 'B' },
+                        { area: 'Harahua', resM: 7000, comM: 10000, zone: 'D' },
+                        { area: 'Kashi Vidyapeeth', resM: 25000, comM: 34000, zone: 'B' },
+                        { area: 'BHU Campus Area', resM: 36000, comM: 48000, zone: 'A' },
+                        { area: 'Orderly Bazaar', resM: 32000, comM: 42000, zone: 'A' },
+                        { area: 'Naria', resM: 11000, comM: 16000, zone: 'C' },
+                        { area: 'Chandpur', resM: 10000, comM: 15000, zone: 'C' },
+                        { area: 'Babatpur', resM: 14000, comM: 20000, zone: 'C' },
+                        { area: 'Sewapuri', resM: 7500, comM: 11000, zone: 'D' },
+                        { area: 'Badagaon', resM: 8500, comM: 12500, zone: 'D' },
+                      ]
+                        .filter(r => !circleRateSearch || r.area.toLowerCase().includes(circleRateSearch.toLowerCase()))
+                        .map((row, i) => {
+                          const zoneColor = {
+                            'A+': 'bg-red-500/20 text-red-300',
+                            'A': 'bg-amber-500/20 text-amber-300',
+                            'B': 'bg-blue-500/20 text-blue-300',
+                            'C': 'bg-green-500/20 text-green-300',
+                            'D': 'bg-slate-500/20 text-slate-300'
+                          }
+                          return (
+                            <TableRow key={row.area} className="border-slate-700 hover:bg-slate-800/50">
+                              <TableCell className="text-xs text-slate-500 font-mono">{i + 1}</TableCell>
+                              <TableCell className="text-sm font-bold text-white">{row.area}</TableCell>
+                              <TableCell className="text-right text-sm font-bold text-green-400">₹{row.resM.toLocaleString('en-IN')}</TableCell>
+                              <TableCell className="text-right text-sm font-bold text-blue-400">₹{row.comM.toLocaleString('en-IN')}</TableCell>
+                              <TableCell className="text-right text-xs text-slate-400">₹{Math.round(row.resM / 10.764).toLocaleString('en-IN')}</TableCell>
+                              <TableCell className="text-center">
+                                <Badge className={`text-[10px] font-black uppercase tracking-wider border-none ${zoneColor[row.zone] || zoneColor['C']}`}>
+                                  Zone {row.zone}
+                                </Badge>
+                              </TableCell>
+                            </TableRow>
+                          )
+                        })}
+                    </TableBody>
+                  </Table>
+                </div>
+              </CardContent>
+            </Card>
+
+            {/* Stamp Duty Reference Card */}
+            <Card className="bg-slate-900 border-slate-800">
+              <CardHeader>
+                <CardTitle className="text-white flex items-center gap-2">
+                  <IndianRupee className="h-5 w-5 text-green-400" />
+                  Stamp Duty & Registration Fee Structure — Varanasi (UP)
+                </CardTitle>
+              </CardHeader>
+              <CardContent className="p-0">
+                <Table>
+                  <TableHeader>
+                    <TableRow className="border-slate-700">
+                      <TableHead className="text-slate-400 font-black text-[10px] uppercase tracking-widest">Category</TableHead>
+                      <TableHead className="text-slate-400 font-black text-[10px] uppercase tracking-widest text-right">Stamp Duty</TableHead>
+                      <TableHead className="text-slate-400 font-black text-[10px] uppercase tracking-widest text-right">Registration Fee</TableHead>
+                      <TableHead className="text-slate-400 font-black text-[10px] uppercase tracking-widest text-right">Total Charges</TableHead>
+                    </TableRow>
+                  </TableHeader>
+                  <TableBody>
+                    {[
+                      { category: 'Male Buyer', stamp: '7%', reg: '1%', total: '8%' },
+                      { category: 'Female Buyer', stamp: '6%', reg: '1%', total: '7%' },
+                      { category: 'Joint (Male + Female)', stamp: '6.5%', reg: '1%', total: '7.5%' },
+                      { category: 'SC/ST Buyer', stamp: '5%', reg: '1%', total: '6%' },
+                      { category: 'Agricultural Land', stamp: '7%', reg: '1%', total: '8%' },
+                      { category: 'Gift Deed (Family)', stamp: '₹5,000 flat', reg: '1%', total: '₹5,000 + 1%' },
+                      { category: 'Power of Attorney (GPA)', stamp: '₹100-500', reg: '₹100', total: '₹200-600' },
+                    ].map((row) => (
+                      <TableRow key={row.category} className="border-slate-700 hover:bg-slate-800/50">
+                        <TableCell className="text-sm font-bold text-white">{row.category}</TableCell>
+                        <TableCell className="text-right text-sm font-bold text-green-400">{row.stamp}</TableCell>
+                        <TableCell className="text-right text-sm text-blue-400">{row.reg}</TableCell>
+                        <TableCell className="text-right text-sm font-black text-amber-400">{row.total}</TableCell>
+                      </TableRow>
+                    ))}
+                  </TableBody>
+                </Table>
+              </CardContent>
+            </Card>
+          </TabsContent>
+
         </Tabs>
       </main>
+    </div>
 
       {/* Property Detail Dialog */}
       <Dialog open={!!selectedProperty} onOpenChange={() => setSelectedProperty(null)}>
-        <DialogContent className="bg-gray-800 border-gray-700 text-white max-w-3xl max-h-[90vh] overflow-y-auto">
+        <DialogContent className="bg-slate-900 border-slate-800 text-white max-w-3xl max-h-[90vh] overflow-y-auto">
           <DialogHeader>
             <DialogTitle className="flex items-center gap-2">
               {selectedProperty?.title}
               {getStatusBadge(selectedProperty?.verification_status)}
             </DialogTitle>
-            <DialogDescription className="text-gray-400">
+            <DialogDescription className="text-slate-400">
               {selectedProperty?.location} • {formatPrice(selectedProperty?.price)}
             </DialogDescription>
           </DialogHeader>
@@ -1414,26 +2651,26 @@ export default function AdminDashboardPage() {
           <div className="space-y-6">
             {/* Property Info */}
             <div className="grid grid-cols-2 gap-4">
-              <div className="p-4 bg-gray-700/50 rounded-lg">
-                <p className="text-sm text-gray-400">Agent</p>
+              <div className="p-4 bg-slate-800/50 rounded-lg">
+                <p className="text-sm text-slate-400">Agent</p>
                 <p className="font-medium">{selectedProperty?.agent_name || 'Unknown'}</p>
               </div>
-              <div className="p-4 bg-gray-700/50 rounded-lg">
-                <p className="text-sm text-gray-400">Created</p>
+              <div className="p-4 bg-slate-800/50 rounded-lg">
+                <p className="text-sm text-slate-400">Created</p>
                 <p className="font-medium">{formatDate(selectedProperty?.created_at)}</p>
               </div>
             </div>
 
             {selectedProperty?.description && (
               <div>
-                <p className="text-sm text-gray-400 mb-2">Description</p>
-                <p className="text-gray-300">{selectedProperty.description}</p>
+                <p className="text-sm text-slate-400 mb-2">Description</p>
+                <p className="text-slate-300">{selectedProperty.description}</p>
               </div>
             )}
 
             {/* Documents */}
             <div>
-              <p className="text-sm text-gray-400 mb-3">Documents</p>
+              <p className="text-sm text-slate-400 mb-3">Documents</p>
               <div className="space-y-3">
                 {selectedProperty?.docs?.map((doc, i) => (
                   <div
@@ -1444,7 +2681,7 @@ export default function AdminDashboardPage() {
                         ? 'bg-green-500/20 border-green-500'
                         : doc.uploaded
                           ? 'bg-yellow-500/20 border-yellow-500'
-                          : 'bg-gray-700/50 border-gray-600'
+                          : 'bg-slate-800/50 border-slate-700'
                       }`}
                   >
                     <div className="flex items-center gap-3">
@@ -1455,11 +2692,11 @@ export default function AdminDashboardPage() {
                       ) : doc.uploaded ? (
                         <Clock className="h-5 w-5 text-yellow-500" />
                       ) : (
-                        <XCircle className="h-5 w-5 text-gray-500" />
+                        <XCircle className="h-5 w-5 text-slate-500" />
                       )}
                       <div>
                         <p className="font-medium">{doc.name}</p>
-                        <p className="text-xs text-gray-400">
+                        <p className="text-xs text-slate-400">
                           {doc.flagged
                             ? `Flagged: ${doc.flagReason}`
                             : doc.verified
@@ -1469,7 +2706,7 @@ export default function AdminDashboardPage() {
                                 : 'Not Uploaded'}
                         </p>
                         {doc.uploadedAt && (
-                          <p className="text-xs text-gray-500">{formatDate(doc.uploadedAt)}</p>
+                          <p className="text-xs text-slate-500">{formatDate(doc.uploadedAt)}</p>
                         )}
                       </div>
                     </div>
@@ -1478,7 +2715,7 @@ export default function AdminDashboardPage() {
                         <Button
                           size="sm"
                           variant="outline"
-                          className="border-gray-600 text-gray-300"
+                          className="border-slate-700 text-slate-300"
                           onClick={() => viewDocument(selectedProperty.id, doc.type)}
                         >
                           <Eye className="h-4 w-4 mr-1" /> View
@@ -1516,7 +2753,7 @@ export default function AdminDashboardPage() {
             </div>
 
             {/* Actions */}
-            <div className="flex gap-3 pt-4 border-t border-gray-700 justify-between items-center">
+            <div className="flex gap-3 pt-4 border-t border-slate-700 justify-between items-center">
               <Button
                 variant="outline"
                 className="border-red-500/50 text-red-500 hover:bg-red-500/10 hover:border-red-500"
@@ -1557,13 +2794,13 @@ export default function AdminDashboardPage() {
 
       {/* Document Viewer Dialog */}
       <Dialog open={!!documentViewer} onOpenChange={() => setDocumentViewer(null)}>
-        <DialogContent className="bg-gray-800 border-gray-700 text-white max-w-4xl max-h-[90vh]">
+        <DialogContent className="bg-slate-900 border-slate-800 text-white max-w-4xl max-h-[90vh]">
           <DialogHeader>
             <DialogTitle className="flex items-center gap-2">
               <FileText className="h-5 w-5" />
               {documentViewer?.name} - {documentViewer?.fileName}
             </DialogTitle>
-            <DialogDescription className="text-gray-400">
+            <DialogDescription className="text-slate-400">
               Uploaded: {formatDate(documentViewer?.uploadedAt)} •
               Size: {documentViewer?.fileSize ? `${(documentViewer.fileSize / 1024).toFixed(1)} KB` : 'Unknown'}
             </DialogDescription>
@@ -1582,9 +2819,9 @@ export default function AdminDashboardPage() {
             </div>
 
             {/* Document Preview */}
-            <div className="bg-gray-900 rounded-lg p-4 min-h-[400px] flex items-center justify-center">
+            <div className="bg-slate-950 rounded-lg p-4 min-h-[400px] flex items-center justify-center">
               {loadingDoc ? (
-                <Loader2 className="h-8 w-8 animate-spin text-gray-500" />
+                <Loader2 className="h-8 w-8 animate-spin text-slate-500" />
               ) : documentViewer?.fileData ? (
                 documentViewer.mimeType?.startsWith('image/') ? (
                   <img
@@ -1600,9 +2837,9 @@ export default function AdminDashboardPage() {
                   />
                 ) : (
                   <div className="text-center">
-                    <FileText className="h-16 w-16 text-gray-500 mx-auto mb-4" />
-                    <p className="text-gray-400">Preview not available for this file type</p>
-                    <p className="text-gray-500 text-sm">{documentViewer.mimeType}</p>
+                    <FileText className="h-16 w-16 text-slate-500 mx-auto mb-4" />
+                    <p className="text-slate-400">Preview not available for this file type</p>
+                    <p className="text-slate-500 text-sm">{documentViewer.mimeType}</p>
                     <Button
                       className="mt-4"
                       onClick={() => {
@@ -1618,19 +2855,19 @@ export default function AdminDashboardPage() {
                 )
               ) : (
                 <div className="text-center">
-                  <FileWarning className="h-16 w-16 text-gray-500 mx-auto mb-4" />
-                  <p className="text-gray-400">No file data available</p>
-                  <p className="text-gray-500 text-sm">Document metadata exists but file was not uploaded</p>
+                  <FileWarning className="h-16 w-16 text-slate-500 mx-auto mb-4" />
+                  <p className="text-slate-400">No file data available</p>
+                  <p className="text-slate-500 text-sm">Document metadata exists but file was not uploaded</p>
                 </div>
               )}
             </div>
 
             {/* Admin Notes */}
             <div>
-              <p className="text-sm text-gray-400 mb-2">Admin Notes</p>
+              <p className="text-sm text-slate-400 mb-2">Admin Notes</p>
               <Textarea
                 placeholder="Add notes about this document..."
-                className="bg-gray-700 border-gray-600 text-white"
+                className="bg-slate-800 border-slate-700 text-white"
                 value={adminNotes}
                 onChange={(e) => setAdminNotes(e.target.value)}
               />
@@ -1638,13 +2875,13 @@ export default function AdminDashboardPage() {
           </div>
 
           <DialogFooter className="gap-2">
-            <Button variant="outline" className="border-gray-600" onClick={() => setDocumentViewer(null)}>
+            <Button variant="outline" className="border-slate-700" onClick={() => setDocumentViewer(null)}>
               Close
             </Button>
             {documentViewer?.fileData && (
               <Button
                 variant="outline"
-                className="border-gray-600"
+                className="border-slate-700"
                 onClick={() => {
                   const link = document.createElement('a')
                   link.href = documentViewer.fileData
@@ -1661,25 +2898,25 @@ export default function AdminDashboardPage() {
 
       {/* Flag Document Dialog */}
       <Dialog open={!!flagDialog} onOpenChange={() => setFlagDialog(null)}>
-        <DialogContent className="bg-gray-800 border-gray-700 text-white">
+        <DialogContent className="bg-slate-900 border-slate-800 text-white">
           <DialogHeader>
             <DialogTitle className="flex items-center gap-2 text-orange-400">
               <Flag className="h-5 w-5" />
               Flag Document: {flagDialog?.docName}
             </DialogTitle>
-            <DialogDescription className="text-gray-400">
+            <DialogDescription className="text-slate-400">
               Flag this document as suspicious or problematic
             </DialogDescription>
           </DialogHeader>
 
           <div className="space-y-4">
             <div>
-              <p className="text-sm text-gray-400 mb-2">Severity</p>
+              <p className="text-sm text-slate-400 mb-2">Severity</p>
               <Select value={flagSeverity} onValueChange={setFlagSeverity}>
-                <SelectTrigger className="bg-gray-700 border-gray-600 text-white">
+                <SelectTrigger className="bg-slate-800 border-slate-700 text-white">
                   <SelectValue />
                 </SelectTrigger>
-                <SelectContent className="bg-gray-800 border-gray-700">
+                <SelectContent className="bg-slate-900 border-slate-800">
                   <SelectItem value="low">Low - Minor Issue</SelectItem>
                   <SelectItem value="medium">Medium - Needs Review</SelectItem>
                   <SelectItem value="high">High - Suspicious</SelectItem>
@@ -1689,10 +2926,10 @@ export default function AdminDashboardPage() {
             </div>
 
             <div>
-              <p className="text-sm text-gray-400 mb-2">Reason for Flagging *</p>
+              <p className="text-sm text-slate-400 mb-2">Reason for Flagging *</p>
               <Textarea
                 placeholder="Describe why this document is being flagged..."
-                className="bg-gray-700 border-gray-600 text-white"
+                className="bg-slate-800 border-slate-700 text-white"
                 value={flagReason}
                 onChange={(e) => setFlagReason(e.target.value)}
                 rows={4}
@@ -1701,7 +2938,7 @@ export default function AdminDashboardPage() {
           </div>
 
           <DialogFooter className="gap-2">
-            <Button variant="outline" className="border-gray-600" onClick={() => setFlagDialog(null)}>
+            <Button variant="outline" className="border-slate-700" onClick={() => setFlagDialog(null)}>
               Cancel
             </Button>
             <Button
@@ -1718,13 +2955,13 @@ export default function AdminDashboardPage() {
 
       {/* Blog Editor Dialog */}
       <Dialog open={blogEditorOpen} onOpenChange={setBlogEditorOpen}>
-        <DialogContent className="bg-gray-800 border-gray-700 text-white max-w-4xl max-h-[90vh] overflow-y-auto">
+        <DialogContent className="bg-slate-900 border-slate-800 text-white max-w-4xl max-h-[90vh] overflow-y-auto">
           <DialogHeader>
             <DialogTitle className="flex items-center gap-2">
               <Megaphone className="h-5 w-5 text-emerald-500" />
               {editingPost ? 'Edit Blog Post' : 'Create New Blog Post'}
             </DialogTitle>
-            <DialogDescription className="text-gray-400">
+            <DialogDescription className="text-slate-400">
               {editingPost ? 'Update your existing blog post details.' : 'Fill in the details to publish a new professional blog post.'}
             </DialogDescription>
           </DialogHeader>
@@ -1733,34 +2970,34 @@ export default function AdminDashboardPage() {
             <div className="grid md:grid-cols-2 gap-6">
               <div className="space-y-4">
                 <div>
-                  <label className="text-sm text-gray-400 block mb-2">Post Title *</label>
+                  <label className="text-sm text-slate-400 block mb-2">Post Title *</label>
                   <Input
                     required
                     placeholder="Enter a catchy title..."
-                    className="bg-gray-700 border-gray-600 text-white"
+                    className="bg-slate-800 border-slate-700 text-white"
                     value={blogFormData.title}
                     onChange={(e) => setBlogFormData({ ...blogFormData, title: e.target.value })}
                   />
                 </div>
                 <div>
-                  <label className="text-sm text-gray-400 block mb-2">URL / Slug</label>
+                  <label className="text-sm text-slate-400 block mb-2">URL / Slug</label>
                   <Input
                     placeholder="e.g. varanasi-property-guide (optional)"
-                    className="bg-gray-700 border-gray-600 text-white"
+                    className="bg-slate-800 border-slate-700 text-white"
                     value={blogFormData.slug}
                     onChange={(e) => setBlogFormData({ ...blogFormData, slug: e.target.value })}
                   />
                 </div>
                 <div>
-                  <label className="text-sm text-gray-400 block mb-2">Category *</label>
+                  <label className="text-sm text-slate-400 block mb-2">Category *</label>
                   <Select
                     value={blogFormData.category}
                     onValueChange={(val) => setBlogFormData({ ...blogFormData, category: val })}
                   >
-                    <SelectTrigger className="bg-gray-700 border-gray-600 text-white">
+                    <SelectTrigger className="bg-slate-800 border-slate-700 text-white">
                       <SelectValue />
                     </SelectTrigger>
-                    <SelectContent className="bg-gray-800 border-gray-700 text-white">
+                    <SelectContent className="bg-slate-900 border-slate-800 text-white">
                       <SelectItem value="Property Tips">Property Tips</SelectItem>
                       <SelectItem value="Market Updates">Market Updates</SelectItem>
                       <SelectItem value="Legal Guide">Legal Guide</SelectItem>
@@ -1770,25 +3007,25 @@ export default function AdminDashboardPage() {
                   </Select>
                 </div>
                 <div>
-                  <label className="text-sm text-gray-400 block mb-2">Status</label>
+                  <label className="text-sm text-slate-400 block mb-2">Status</label>
                   <Select
                     value={blogFormData.status}
                     onValueChange={(val) => setBlogFormData({ ...blogFormData, status: val })}
                   >
-                    <SelectTrigger className="bg-gray-700 border-gray-600 text-white">
+                    <SelectTrigger className="bg-slate-800 border-slate-700 text-white">
                       <SelectValue />
                     </SelectTrigger>
-                    <SelectContent className="bg-gray-800 border-gray-700 text-white">
+                    <SelectContent className="bg-slate-900 border-slate-800 text-white">
                       <SelectItem value="draft">Draft</SelectItem>
                       <SelectItem value="published">Published</SelectItem>
                     </SelectContent>
                   </Select>
                 </div>
                 <div>
-                  <label className="text-sm text-gray-400 block mb-2">Tags (comma separated)</label>
+                  <label className="text-sm text-slate-400 block mb-2">Tags (comma separated)</label>
                   <Input
                     placeholder="e.g. varanasi, real estate, plots"
-                    className="bg-gray-700 border-gray-600 text-white"
+                    className="bg-slate-800 border-slate-700 text-white"
                     value={blogFormData.tags}
                     onChange={(e) => setBlogFormData({ ...blogFormData, tags: e.target.value })}
                   />
@@ -1797,11 +3034,11 @@ export default function AdminDashboardPage() {
 
               <div className="space-y-4">
                 <div>
-                  <label className="text-sm text-gray-400 block mb-2">Cover Image URL / Upload</label>
+                  <label className="text-sm text-slate-400 block mb-2">Cover Image URL / Upload</label>
                   <div className="flex gap-2">
                     <Input
                       placeholder="https://images.pexels.com/..."
-                      className="bg-gray-700 border-gray-600 text-white"
+                      className="bg-slate-800 border-slate-700 text-white"
                       value={blogFormData.coverImage}
                       onChange={(e) => setBlogFormData({ ...blogFormData, coverImage: e.target.value })}
                     />
@@ -1816,7 +3053,7 @@ export default function AdminDashboardPage() {
                       <Button
                         type="button"
                         variant="outline"
-                        className="border-gray-600"
+                        className="border-slate-700"
                         onClick={() => document.getElementById('cover-upload').click()}
                       >
                         <FilePlus2 className="h-4 w-4" />
@@ -1825,7 +3062,7 @@ export default function AdminDashboardPage() {
                   </div>
                   {blogFormData.coverImage && (
                     <div className="mt-2 relative group">
-                      <img src={blogFormData.coverImage} className="h-20 w-full object-cover rounded border border-gray-600" />
+                      <img src={blogFormData.coverImage} className="h-20 w-full object-cover rounded border border-slate-700" />
                       <button
                         type="button"
                         className="absolute top-1 right-1 bg-red-500 rounded-full p-1 opacity-0 group-hover:opacity-100 transition-opacity"
@@ -1837,10 +3074,10 @@ export default function AdminDashboardPage() {
                   )}
                 </div>
                 <div>
-                  <label className="text-sm text-gray-400 block mb-2">Short Excerpt (Search Results/Cards)</label>
+                  <label className="text-sm text-slate-400 block mb-2">Short Excerpt (Search Results/Cards)</label>
                   <Textarea
                     placeholder="Briefly describe what this post is about..."
-                    className="bg-gray-700 border-gray-600 text-white h-[80px]"
+                    className="bg-slate-800 border-slate-700 text-white h-[80px]"
                     value={blogFormData.excerpt}
                     onChange={(e) => setBlogFormData({ ...blogFormData, excerpt: e.target.value })}
                   />
@@ -1850,7 +3087,7 @@ export default function AdminDashboardPage() {
 
             <div className="space-y-4">
               <div className="flex items-center justify-between mb-2">
-                <label className="text-sm text-gray-400 block">Full Content {isHtmlMode ? '(HTML Editor)' : '(Visual Editor)'} *</label>
+                <label className="text-sm text-slate-400 block">Full Content {isHtmlMode ? '(HTML Editor)' : '(Visual Editor)'} *</label>
                 <div className="flex gap-2">
                   <Button
                     type="button"
@@ -1880,10 +3117,10 @@ export default function AdminDashboardPage() {
                   </Button>
                 </div>
               </div>
-              <div className={`rounded-lg overflow-hidden min-h-[400px] ${isHtmlMode ? 'bg-gray-900 border border-gray-700' : 'bg-white text-gray-900'}`}>
+              <div className={`rounded-lg overflow-hidden min-h-[400px] ${isHtmlMode ? 'bg-slate-950 border border-slate-700' : 'bg-white text-gray-900'}`}>
                 {isHtmlMode ? (
                   <Textarea
-                    className="w-full h-[390px] p-4 bg-transparent text-gray-300 font-mono text-sm border-none focus-visible:ring-0 focus-visible:ring-offset-0 resize-none min-h-[400px]"
+                    className="w-full h-[390px] p-4 bg-transparent text-slate-300 font-mono text-sm border-none focus-visible:ring-0 focus-visible:ring-offset-0 resize-none min-h-[400px]"
                     value={blogFormData.content}
                     onChange={(e) => setBlogFormData({ ...blogFormData, content: e.target.value })}
                     placeholder="<p>Write your raw HTML here...</p>"
@@ -1909,11 +3146,11 @@ export default function AdminDashboardPage() {
               </div>
             </div>
 
-            <DialogFooter className="gap-2 pt-4 border-t border-gray-700">
+            <DialogFooter className="gap-2 pt-4 border-t border-slate-700">
               <Button
                 type="button"
                 variant="outline"
-                className="border-gray-600"
+                className="border-slate-700"
                 onClick={() => setBlogEditorOpen(false)}
               >
                 Cancel
@@ -1935,15 +3172,249 @@ export default function AdminDashboardPage() {
         </DialogContent>
       </Dialog>
 
+      {/* Property Create/Edit Modal */}
+      <Dialog open={propertyModalOpen} onOpenChange={setPropertyModalOpen}>
+        <DialogContent className="bg-slate-900 border-slate-800 text-white max-w-3xl max-h-[90vh] overflow-y-auto">
+          <DialogHeader>
+            <DialogTitle className="flex items-center gap-2">
+              <Building2 className="h-5 w-5 text-green-500" />
+              {editingProperty ? 'Edit Property' : 'Upload New Plot / Flat'}
+            </DialogTitle>
+            <DialogDescription className="text-slate-400">
+              {editingProperty
+                ? 'Update property details below. Changes will reflect on public pages immediately.'
+                : 'Fill in the details to upload a new property. It will appear on public locality pages once saved.'}
+            </DialogDescription>
+          </DialogHeader>
+
+          <form onSubmit={handleSaveProperty} className="space-y-5 pt-2">
+            {/* Row 1: Title & Type */}
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+              <div className="md:col-span-2 space-y-2">
+                <label className="text-sm font-medium text-slate-300">Property Title *</label>
+                <Input
+                  required
+                  placeholder="e.g. Kashi Greens Ph-3 (VDA Approved Plot)"
+                  className="bg-slate-800 border-slate-700 text-white"
+                  value={propertyFormData.title}
+                  onChange={(e) => setPropertyFormData(prev => ({ ...prev, title: e.target.value }))}
+                />
+              </div>
+              <div className="space-y-2">
+                <label className="text-sm font-medium text-slate-300">Property Type *</label>
+                <Select
+                  value={propertyFormData.property_type}
+                  onValueChange={(val) => setPropertyFormData(prev => ({ ...prev, property_type: val }))}
+                >
+                  <SelectTrigger className="bg-slate-800 border-slate-700 text-white">
+                    <SelectValue />
+                  </SelectTrigger>
+                  <SelectContent className="bg-slate-900 border-slate-800 text-white">
+                    <SelectItem value="plot">Plot / Land</SelectItem>
+                    <SelectItem value="flat">Flat / Apartment</SelectItem>
+                    <SelectItem value="house">House / Villa</SelectItem>
+                  </SelectContent>
+                </Select>
+              </div>
+            </div>
+
+            {/* Row 2: Price, Size, VDA */}
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+              <div className="space-y-2">
+                <label className="text-sm font-medium text-slate-300">Price (₹) *</label>
+                <Input
+                  required
+                  type="number"
+                  placeholder="e.g. 2500000"
+                  className="bg-slate-800 border-slate-700 text-white"
+                  value={propertyFormData.price}
+                  onChange={(e) => setPropertyFormData(prev => ({ ...prev, price: e.target.value }))}
+                />
+              </div>
+              <div className="space-y-2">
+                <label className="text-sm font-medium text-slate-300">Size</label>
+                <Input
+                  placeholder="e.g. 1200 sq.ft or 1200 - 3500 sq.ft"
+                  className="bg-slate-800 border-slate-700 text-white"
+                  value={propertyFormData.size}
+                  onChange={(e) => setPropertyFormData(prev => ({ ...prev, size: e.target.value }))}
+                />
+              </div>
+              <div className="space-y-2">
+                <label className="text-sm font-medium text-slate-300">VDA Approval No.</label>
+                <Input
+                  placeholder="e.g. VDA/2026/1234"
+                  className="bg-slate-800 border-slate-700 text-white"
+                  value={propertyFormData.vda_approval_number}
+                  onChange={(e) => setPropertyFormData(prev => ({ ...prev, vda_approval_number: e.target.value }))}
+                />
+              </div>
+            </div>
+
+            {/* Row 3: Location & Locality */}
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+              <div className="space-y-2">
+                <label className="text-sm font-medium text-slate-300">Full Location / Address *</label>
+                <Input
+                  required
+                  placeholder="e.g. Near NH-31 Highway, Pindra, Varanasi"
+                  className="bg-slate-800 border-slate-700 text-white"
+                  value={propertyFormData.location}
+                  onChange={(e) => setPropertyFormData(prev => ({ ...prev, location: e.target.value }))}
+                />
+              </div>
+              <div className="space-y-2">
+                <label className="text-sm font-medium text-slate-300">Locality (for page display) *</label>
+                <Select
+                  value={propertyFormData.locality}
+                  onValueChange={(val) => setPropertyFormData(prev => ({ ...prev, locality: val }))}
+                >
+                  <SelectTrigger className="bg-slate-800 border-slate-700 text-white">
+                    <SelectValue />
+                  </SelectTrigger>
+                  <SelectContent className="bg-slate-900 border-slate-800 text-white">
+                    <SelectItem value="pindra">Pindra</SelectItem>
+                    <SelectItem value="shivpur">Shivpur</SelectItem>
+                    <SelectItem value="babatpur">Babatpur</SelectItem>
+                    <SelectItem value="sarnath">Sarnath</SelectItem>
+                    <SelectItem value="ring-road">Ring Road</SelectItem>
+                    <SelectItem value="mughalsarai">Mughalsarai</SelectItem>
+                    <SelectItem value="sigra">Sigra</SelectItem>
+                    <SelectItem value="lanka">Lanka</SelectItem>
+                    <SelectItem value="mahmoorganj">Mahmoorganj</SelectItem>
+                    <SelectItem value="sunderpur">Sunderpur</SelectItem>
+                    <SelectItem value="paharia">Paharia</SelectItem>
+                    <SelectItem value="rohania">Rohania</SelectItem>
+                    <SelectItem value="ramnagar">Ramnagar</SelectItem>
+                    <SelectItem value="dlw-colony">DLW Colony</SelectItem>
+                    <SelectItem value="kabir-nagar">Kabir Nagar</SelectItem>
+                    <SelectItem value="manduadih">Manduadih</SelectItem>
+                  </SelectContent>
+                </Select>
+              </div>
+            </div>
+
+            {/* Row 4: Bedrooms, Bathrooms (for flats) & Owner Contact */}
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+              <div className="space-y-2">
+                <label className="text-sm font-medium text-slate-300">Bedrooms</label>
+                <Input
+                  placeholder="e.g. 2"
+                  className="bg-slate-800 border-slate-700 text-white"
+                  value={propertyFormData.bedrooms}
+                  onChange={(e) => setPropertyFormData(prev => ({ ...prev, bedrooms: e.target.value }))}
+                />
+              </div>
+              <div className="space-y-2">
+                <label className="text-sm font-medium text-slate-300">Bathrooms</label>
+                <Input
+                  placeholder="e.g. 2"
+                  className="bg-slate-800 border-slate-700 text-white"
+                  value={propertyFormData.bathrooms}
+                  onChange={(e) => setPropertyFormData(prev => ({ ...prev, bathrooms: e.target.value }))}
+                />
+              </div>
+              <div className="space-y-2">
+                <label className="text-sm font-medium text-slate-300">Owner / Builder Contact</label>
+                <Input
+                  placeholder="e.g. +91 98XXX XXXXX"
+                  className="bg-slate-800 border-slate-700 text-white"
+                  value={propertyFormData.owner_contact}
+                  onChange={(e) => setPropertyFormData(prev => ({ ...prev, owner_contact: e.target.value }))}
+                />
+              </div>
+            </div>
+
+            {/* Row 5: Description */}
+            <div className="space-y-2">
+              <label className="text-sm font-medium text-slate-300">Description</label>
+              <Textarea
+                placeholder="Describe the property features, amenities, nearby landmarks..."
+                className="bg-slate-800 border-slate-700 text-white min-h-[100px]"
+                value={propertyFormData.description}
+                onChange={(e) => setPropertyFormData(prev => ({ ...prev, description: e.target.value }))}
+              />
+            </div>
+
+            {/* Row 6: Photos */}
+            <div className="space-y-2">
+              <label className="text-sm font-medium text-slate-300">Photo URLs (comma-separated)</label>
+              <Input
+                placeholder="https://images.pexels.com/..., https://..."
+                className="bg-slate-800 border-slate-700 text-white"
+                value={propertyFormData.photos}
+                onChange={(e) => setPropertyFormData(prev => ({ ...prev, photos: e.target.value }))}
+              />
+              <p className="text-xs text-slate-500">Paste image URLs separated by commas. These will be shown on the public listing.</p>
+            </div>
+
+            {/* Row 7: Status & Published Toggle */}
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-4 p-4 bg-slate-800/50 rounded-xl border border-slate-700">
+              <div className="space-y-2">
+                <label className="text-sm font-medium text-slate-300">Verification Status</label>
+                <Select
+                  value={propertyFormData.verification_status}
+                  onValueChange={(val) => setPropertyFormData(prev => ({ ...prev, verification_status: val }))}
+                >
+                  <SelectTrigger className="bg-slate-800 border-slate-700 text-white">
+                    <SelectValue />
+                  </SelectTrigger>
+                  <SelectContent className="bg-slate-900 border-slate-800 text-white">
+                    <SelectItem value="verified">✅ Verified</SelectItem>
+                    <SelectItem value="pending">⏳ Pending</SelectItem>
+                    <SelectItem value="flagged">🚩 Flagged</SelectItem>
+                    <SelectItem value="rejected">❌ Rejected</SelectItem>
+                  </SelectContent>
+                </Select>
+              </div>
+              <div className="space-y-2">
+                <label className="text-sm font-medium text-slate-300">Published (Live on Website)?</label>
+                <div className="flex items-center gap-3 pt-2">
+                  <button
+                    type="button"
+                    className={`relative inline-flex h-6 w-11 items-center rounded-full transition-colors ${propertyFormData.is_published ? 'bg-green-600' : 'bg-slate-700'}`}
+                    onClick={() => setPropertyFormData(prev => ({ ...prev, is_published: !prev.is_published }))}
+                  >
+                    <span className={`inline-block h-4 w-4 transform rounded-full bg-white transition-transform ${propertyFormData.is_published ? 'translate-x-6' : 'translate-x-1'}`} />
+                  </button>
+                  <span className={`text-sm font-medium ${propertyFormData.is_published ? 'text-green-400' : 'text-slate-400'}`}>
+                    {propertyFormData.is_published ? 'Yes — visible on public pages' : 'No — hidden from public'}
+                  </span>
+                </div>
+              </div>
+            </div>
+
+            <DialogFooter className="gap-2 pt-4 border-t border-slate-700">
+              <Button
+                type="button"
+                variant="outline"
+                className="border-slate-700 text-slate-300 hover:bg-slate-800"
+                onClick={() => setPropertyModalOpen(false)}
+              >
+                Cancel
+              </Button>
+              <Button
+                type="submit"
+                disabled={propertyLoading}
+                className="bg-green-600 hover:bg-green-700 text-white font-bold"
+              >
+                {propertyLoading && <Loader2 className="h-4 w-4 mr-2 animate-spin" />}
+                {editingProperty ? 'Update Property' : 'Upload Property'}
+              </Button>
+            </DialogFooter>
+          </form>
+        </DialogContent>
+      </Dialog>
+
       {/* Global Confirmation Dialog */}
       <Dialog open={!!confirmDialog} onOpenChange={(open) => !open && setConfirmDialog(null)}>
-        <DialogContent className="bg-gray-800 border-gray-700 text-white max-w-md">
+        <DialogContent className="bg-slate-900 border-slate-800 text-white max-w-md">
           <DialogHeader>
             <DialogTitle className="flex items-center gap-2 text-red-500">
               <AlertTriangle className="h-5 w-5" />
               {confirmDialog?.title || 'Confirm Action'}
             </DialogTitle>
-            <DialogDescription className="text-gray-400">
+            <DialogDescription className="text-slate-400">
               {confirmDialog?.description || 'Are you sure you want to proceed with this action?'}
             </DialogDescription>
           </DialogHeader>
@@ -1951,7 +3422,7 @@ export default function AdminDashboardPage() {
           <DialogFooter className="gap-2 mt-4 flex sm:justify-between">
             <Button
               variant="outline"
-              className="border-gray-600 text-gray-300 hover:bg-gray-700 hover:text-white"
+              className="border-slate-700 text-slate-300 hover:bg-slate-800 hover:text-white"
               onClick={() => setConfirmDialog(null)}
             >
               Cancel
@@ -1969,3 +3440,9 @@ export default function AdminDashboardPage() {
     </div>
   )
 }
+
+
+
+
+
+

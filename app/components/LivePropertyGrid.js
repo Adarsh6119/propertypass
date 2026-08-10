@@ -1,0 +1,210 @@
+'use client'
+
+import React, { useState, useEffect } from 'react'
+import {
+    Shield,
+    CheckCircle2,
+    MapPin,
+    MessageCircle,
+    Navigation,
+    Phone,
+    Building2,
+    Home,
+    Loader2
+} from 'lucide-react'
+import { Button } from '@/components/ui/button'
+import { Badge } from '@/components/ui/badge'
+import { Card, CardContent } from '@/components/ui/card'
+import { trackAndOpenWhatsApp } from '@/app/components/WhatsAppTracker'
+
+export default function LivePropertyGrid({ locality, localityName, maxPrice, showHeading = true }) {
+    const [properties, setProperties] = useState([])
+    const [loading, setLoading] = useState(true)
+
+    useEffect(() => {
+        fetchProperties()
+    }, [locality])
+
+    const fetchProperties = async () => {
+        setLoading(true)
+        try {
+            let url = `/api/properties/public?locality=${encodeURIComponent(locality || '')}`
+            if (maxPrice) url += `&maxPrice=${maxPrice}`
+
+            const res = await fetch(url)
+            if (res.ok) {
+                const data = await res.json()
+                setProperties(data.properties || [])
+            }
+        } catch (err) {
+            console.error('Failed to fetch live properties:', err)
+        } finally {
+            setLoading(false)
+        }
+    }
+
+    const formatPrice = (price) => {
+        if (!price) return 'Price on Request'
+        if (price >= 10000000) return `₹${(price / 10000000).toFixed(2)} Cr`
+        if (price >= 100000) return `₹${(price / 100000).toFixed(2)} L`
+        return `₹${price?.toLocaleString('en-IN')}`
+    }
+
+    if (loading) {
+        return (
+            <section className="py-12 bg-white">
+                <div className="container mx-auto px-4 flex justify-center">
+                    <div className="flex items-center gap-3 text-gray-400">
+                        <Loader2 className="h-5 w-5 animate-spin text-green-600" />
+                        <span className="text-sm font-medium">Loading verified properties...</span>
+                    </div>
+                </div>
+            </section>
+        )
+    }
+
+    if (properties.length === 0) {
+        return null // Don't render anything if no live properties
+    }
+
+    return (
+        <section className="py-16 bg-gradient-to-b from-green-50/50 to-white border-t border-green-100">
+            <div className="container mx-auto px-4">
+                {showHeading && (
+                    <div className="text-center mb-12 space-y-3">
+                        <Badge className="bg-green-100 text-green-700 border-none px-4 py-1.5 font-bold tracking-widest text-[10px] uppercase rounded-full">
+                            ✅ Admin Verified Listings
+                        </Badge>
+                        <h2 className="text-3xl md:text-4xl font-bold text-gray-900 tracking-tight">
+                            Verified Properties in <span className="text-green-600">{localityName || 'Varanasi'}</span>
+                        </h2>
+                        <p className="text-gray-500 max-w-2xl mx-auto">
+                            These properties have been personally verified by our team. Updated live from PropertyPass database.
+                        </p>
+                    </div>
+                )}
+
+                <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    {properties.map((prop) => (
+                        <Card key={prop.id} className="group overflow-hidden border border-gray-100 hover:border-green-500 hover:shadow-2xl transition-all duration-500 flex flex-col rounded-3xl bg-white shadow-sm">
+                            {/* Image */}
+                            <div className="relative h-56 overflow-hidden bg-gray-100">
+                                {prop.photos && prop.photos.length > 0 ? (
+                                    <img
+                                        src={prop.photos[0]}
+                                        alt={prop.title}
+                                        className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+                                    />
+                                ) : (
+                                    <div className="w-full h-full flex items-center justify-center bg-gradient-to-br from-green-50 to-emerald-100">
+                                        {prop.property_type === 'flat' ? (
+                                            <Building2 className="h-16 w-16 text-green-300" />
+                                        ) : (
+                                            <Home className="h-16 w-16 text-green-300" />
+                                        )}
+                                    </div>
+                                )}
+                                <div className="absolute top-4 left-4 flex flex-wrap gap-2">
+                                    <Badge className="bg-gray-900/80 backdrop-blur-md text-white border-none px-3 py-1 font-bold tracking-widest text-[10px] uppercase rounded-full">
+                                        {prop.property_type === 'flat' ? 'FLAT' : prop.property_type === 'house' ? 'HOUSE' : 'PLOT'}
+                                    </Badge>
+                                    {prop.verification_status === 'verified' && (
+                                        <Badge className="bg-green-600/90 backdrop-blur-md text-white border-none px-3 py-1 font-bold tracking-widest text-[10px] uppercase rounded-full">
+                                            VERIFIED
+                                        </Badge>
+                                    )}
+                                </div>
+                                <div className="absolute top-4 right-4">
+                                    <div className="bg-white/90 backdrop-blur-md p-2.5 rounded-2xl shadow-xl border border-white/20">
+                                        <Shield className="h-5 w-5 text-green-600" />
+                                    </div>
+                                </div>
+                            </div>
+
+                            {/* Content */}
+                            <CardContent className="p-6 flex-1 flex flex-col space-y-4">
+                                <div className="space-y-1.5">
+                                    <h3 className="text-xl font-bold text-gray-900 group-hover:text-green-600 transition-colors tracking-tight leading-tight line-clamp-2">
+                                        {prop.title}
+                                    </h3>
+                                    <div className="flex items-center gap-2 text-slate-400 font-bold text-xs">
+                                        <MapPin className="h-3.5 w-3.5 text-green-600 flex-shrink-0" />
+                                        <span className="uppercase tracking-widest truncate">{prop.location}</span>
+                                    </div>
+                                </div>
+
+                                <div className="grid grid-cols-2 gap-3 py-4 border-y border-slate-100">
+                                    <div className="space-y-0.5">
+                                        <p className="text-[10px] uppercase font-black text-slate-400 tracking-widest">Price</p>
+                                        <p className="text-lg font-black text-gray-900">{formatPrice(prop.price)}</p>
+                                    </div>
+                                    <div className="space-y-0.5 border-l pl-3">
+                                        <p className="text-[10px] uppercase font-black text-slate-400 tracking-widest">Size</p>
+                                        <p className="text-lg font-black text-gray-900">{prop.size || 'N/A'}</p>
+                                    </div>
+                                </div>
+
+                                {/* VDA & Extra Info */}
+                                <div className="space-y-2">
+                                    {prop.vda_approval_number && (
+                                        <div className="flex items-center justify-between">
+                                            <span className="text-[10px] text-slate-400 font-black uppercase tracking-widest">VDA Approval:</span>
+                                            <Badge variant="outline" className="text-green-600 border-green-200 bg-green-50 font-black px-3 text-xs">
+                                                {prop.vda_approval_number}
+                                            </Badge>
+                                        </div>
+                                    )}
+                                    {prop.bedrooms && (
+                                        <div className="flex items-center justify-between">
+                                            <span className="text-[10px] text-slate-400 font-black uppercase tracking-widest">Config:</span>
+                                            <span className="text-gray-900 font-bold text-xs">
+                                                {prop.bedrooms} BHK{prop.bathrooms ? ` / ${prop.bathrooms} Bath` : ''}
+                                            </span>
+                                        </div>
+                                    )}
+                                    <div className="flex items-center justify-between">
+                                        <span className="text-[10px] text-slate-400 font-black uppercase tracking-widest">Verified ID:</span>
+                                        <span className="text-gray-900 font-black text-xs">PP-{prop.id?.substring(0, 8).toUpperCase()}</span>
+                                    </div>
+                                </div>
+
+                                {/* CTA Buttons */}
+                                <div className="pt-3 flex flex-col gap-3 mt-auto">
+                                    <Button
+                                        className="w-full bg-green-600 hover:bg-green-700 h-12 text-sm font-bold rounded-xl gap-2 shadow-lg shadow-green-500/20"
+                                        onClick={() => {
+                                            const msg = `Hi, I'm interested in: ${prop.title} (${formatPrice(prop.price)}) — ID: ${prop.id?.substring(0, 8)}`
+                                            trackAndOpenWhatsApp({
+                                                sourcePage: `Locality Listing (${prop.locality || localityName || 'Public'})`,
+                                                message: msg,
+                                                locality: prop.locality || localityName || 'General',
+                                                metadata: { propertyId: prop.id, title: prop.title, price: prop.price }
+                                            })
+                                        }}
+                                    >
+                                        <MessageCircle className="h-5 w-5" /> WhatsApp Enquiry
+                                    </Button>
+                                    {prop.owner_contact && (
+                                        <Button
+                                            variant="outline"
+                                            className="w-full border-slate-200 hover:bg-slate-50 text-xs font-bold h-10 uppercase tracking-widest rounded-xl"
+                                            onClick={() => window.open(`tel:${prop.owner_contact}`, '_self')}
+                                        >
+                                            <Phone className="h-4 w-4 mr-2" /> Call Builder
+                                        </Button>
+                                    )}
+                                </div>
+                            </CardContent>
+
+                            {/* Verified Footer */}
+                            <div className="px-6 py-3 bg-slate-50 border-t border-slate-100 flex items-center justify-center gap-2">
+                                <CheckCircle2 className="h-3 w-3 text-green-600" />
+                                <span className="text-[9px] font-black text-slate-400 uppercase tracking-widest">PropertyPass Admin Verified</span>
+                            </div>
+                        </Card>
+                    ))}
+                </div>
+            </div>
+        </section>
+    )
+}

@@ -2,6 +2,7 @@
 
 import { useState, useEffect } from 'react'
 import { MessageCircle, X } from 'lucide-react'
+import { trackAndOpenWhatsApp } from '@/app/components/WhatsAppTracker'
 
 export default function FloatingWhatsAppCTA() {
     const [visible, setVisible] = useState(false)
@@ -15,13 +16,6 @@ export default function FloatingWhatsAppCTA() {
         window.addEventListener('scroll', handleScroll)
         return () => window.removeEventListener('scroll', handleScroll)
     }, [])
-
-    const scrollToForm = () => {
-        const formEl = document.getElementById('buyer-lead-form')
-        if (formEl) {
-            formEl.scrollIntoView({ behavior: 'smooth', block: 'center' })
-        }
-    }
 
     if (dismissed || !visible) return null
 
@@ -38,7 +32,13 @@ export default function FloatingWhatsAppCTA() {
 
             {/* Main CTA */}
             <button
-                onClick={scrollToForm}
+                onClick={() => {
+                    trackAndOpenWhatsApp({
+                        sourcePage: 'Global Floating CTA',
+                        message: 'Hi PropertyPass, I am looking for verified plots/flats in Varanasi.',
+                        locality: 'Varanasi'
+                    })
+                }}
                 className="flex items-center gap-3 bg-green-600 hover:bg-green-700 text-white px-6 py-4 rounded-2xl shadow-2xl shadow-green-300/40 hover:shadow-green-400/50 transition-all duration-300 animate-bounce-gentle group"
                 id="floating-whatsapp-cta"
             >
@@ -49,14 +49,14 @@ export default function FloatingWhatsAppCTA() {
             </button>
 
             <style jsx>{`
-        @keyframes bounce-gentle {
-          0%, 100% { transform: translateY(0); }
-          50% { transform: translateY(-6px); }
-        }
-        .animate-bounce-gentle {
-          animation: bounce-gentle 2s ease-in-out infinite;
-        }
-      `}</style>
+                @keyframes bounce-gentle {
+                    0%, 100% { transform: translateY(0); }
+                    50% { transform: translateY(-6px); }
+                }
+                .animate-bounce-gentle {
+                    animation: bounce-gentle 2s ease-in-out infinite;
+                }
+            `}</style>
         </div>
     )
 }

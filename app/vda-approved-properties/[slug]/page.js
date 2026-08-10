@@ -39,6 +39,7 @@ import Footer from '@/components/Footer'
 import BuyerLeadForm from '@/app/components/BuyerLeadForm'
 import FloatingWhatsAppCTA from '@/app/components/FloatingWhatsAppCTA'
 import PriceSection from '@/app/components/PriceSection'
+import LivePropertyGrid from '@/app/components/LivePropertyGrid'
 import FAQSchema from '@/app/components/FAQSchema'
 import Link from 'next/link'
 
@@ -303,6 +304,9 @@ export default function DynamicLocalityPage({ params }) {
                     </div>
                 </div>
             </section>
+
+            {/* Live Properties from Admin Dashboard */}
+            <LivePropertyGrid locality={slug} localityName={data.name} />
 
             {/* Illegal Colony Warning Section */}
             <section className="py-12 bg-red-50 border-y border-red-100">

@@ -22,6 +22,7 @@ import { Badge } from '@/components/ui/badge'
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/components/ui/card'
 import Navbar from '@/components/Navbar'
 import Footer from '@/components/Footer'
+import LivePropertyGrid from '@/app/components/LivePropertyGrid'
 
 // Color system based on requirements
 const colors = {
@@ -220,6 +221,9 @@ export default function VDAApprovedHub() {
           </div>
         </div>
       </section>
+
+      {/* Live Admin Verified Properties Grid */}
+      <LivePropertyGrid locality="" localityName="Varanasi (All Localities)" />
 
       {/* Why Choose VDA Section */}
       <section className="py-24 bg-white">

@@ -5,6 +5,7 @@ import FAQSchema from '@/app/components/FAQSchema';
 import PriceSection from '@/app/components/PriceSection';
 import { localities } from '@/app/data/localities';
 import { vdaLocalities } from '@/app/data/vda-localities';
+import LivePropertyGrid from '@/app/components/LivePropertyGrid';
 import Link from 'next/link';
 import { Shield, CheckCircle, Smartphone, MapPin } from 'lucide-react';
 import BuyerLeadForm from '@/app/components/BuyerLeadForm';
@@ -67,6 +68,9 @@ export default function Under50LakhPropertiesPage() {
 
                 {/* Price Section directly integrated */}
                 <PriceSection localityName="Varanasi" />
+
+                {/* Live Admin Verified Properties Grid (Under 50 Lakh) */}
+                <LivePropertyGrid maxPrice={5000000} localityName="Varanasi (Under 50 Lakh)" />
 
                 {/* Locality Grid */}
                 <section className="py-20 bg-gray-50 border-t border-slate-100">
