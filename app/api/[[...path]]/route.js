@@ -824,6 +824,7 @@ async function handleRoute(request, { params }) {
       const locality = searchParams.get('locality')
       const propertyType = searchParams.get('type') || searchParams.get('property_type')
       const maxPrice = searchParams.get('maxPrice')
+      const featuredOnly = searchParams.get('featured') === 'true'
 
       let query = {
         $or: [
@@ -833,18 +834,21 @@ async function handleRoute(request, { params }) {
         ]
       }
 
+      if (featuredOnly) {
+        query.is_featured = true
+      }
+
       if (locality && locality !== 'all' && locality.trim() !== '') {
         const cleanLocality = locality.toLowerCase().replace('-varanasi', '').replace(/-/g, ' ').trim()
         if (cleanLocality && cleanLocality !== 'all' && cleanLocality !== 'general') {
-          query.$and = [
-            {
-              $or: [
-                { locality: { $regex: new RegExp(cleanLocality, 'i') } },
-                { location: { $regex: new RegExp(cleanLocality, 'i') } },
-                { title: { $regex: new RegExp(cleanLocality, 'i') } }
-              ]
-            }
-          ]
+          if (!query.$and) query.$and = []
+          query.$and.push({
+            $or: [
+              { locality: { $regex: new RegExp(cleanLocality, 'i') } },
+              { location: { $regex: new RegExp(cleanLocality, 'i') } },
+              { title: { $regex: new RegExp(cleanLocality, 'i') } }
+            ]
+          })
         }
       }
 
@@ -860,7 +864,7 @@ async function handleRoute(request, { params }) {
 
       const properties = await db.collection('properties')
         .find(query)
-        .sort({ created_at: -1 })
+        .sort({ is_featured: -1, created_at: -1 })
         .toArray()
 
       const cleaned = properties.map(({ _id, ...rest }) => rest)
@@ -1271,6 +1275,7 @@ async function handleRoute(request, { params }) {
         vda_approval_number = '',
         verification_status = 'verified',
         is_published = true,
+        is_featured = false,
         photos = [],
         docs = [],
         owner_contact = '',
@@ -1302,6 +1307,7 @@ async function handleRoute(request, { params }) {
         vda_approval_number,
         verification_status,
         is_published: Boolean(is_published),
+        is_featured: Boolean(is_featured),
         photos: Array.isArray(photos) ? photos : (photos ? [photos] : []),
         docs: Array.isArray(docs) ? docs : [],
         owner_contact,
@@ -1351,6 +1357,7 @@ async function handleRoute(request, { params }) {
       if (body.vda_approval_number !== undefined) updateData.vda_approval_number = body.vda_approval_number
       if (body.verification_status !== undefined) updateData.verification_status = body.verification_status
       if (body.is_published !== undefined) updateData.is_published = Boolean(body.is_published)
+      if (body.is_featured !== undefined) updateData.is_featured = Boolean(body.is_featured)
       if (body.photos !== undefined) updateData.photos = Array.isArray(body.photos) ? body.photos : [body.photos]
       if (body.docs !== undefined) updateData.docs = body.docs
       if (body.owner_contact !== undefined) updateData.owner_contact = body.owner_contact

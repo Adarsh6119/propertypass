@@ -19,26 +19,28 @@ import { Badge } from '@/components/ui/badge'
 import { Card, CardContent } from '@/components/ui/card'
 import { trackAndOpenWhatsApp } from '@/app/components/WhatsAppTracker'
 
-export default function LivePropertyGrid({ locality, localityName, maxPrice, showHeading = true }) {
+export default function LivePropertyGrid({ locality, localityName, maxPrice, showHeading = true, featuredOnly = false }) {
     const [properties, setProperties] = useState([])
     const [loading, setLoading] = useState(true)
 
     useEffect(() => {
         fetchProperties()
-    }, [locality])
+    }, [locality, featuredOnly])
 
     const fetchProperties = async () => {
         setLoading(true)
         try {
-            let url = `/api/properties/public?locality=${encodeURIComponent(locality || '')}`
-            if (maxPrice) url += `&maxPrice=${maxPrice}`
+            let url = featuredOnly
+                ? `/api/properties/public?featured=true`
+                : `/api/properties/public?locality=${encodeURIComponent(locality || '')}`
+            if (maxPrice && !featuredOnly) url += `&maxPrice=${maxPrice}`
 
             const res = await fetch(url)
             if (res.ok) {
                 const data = await res.json()
                 let list = data.properties || []
                 // Fallback: If no properties found for specific locality filter, load all published properties
-                if (list.length === 0 && locality && locality !== 'all') {
+                if (list.length === 0 && locality && locality !== 'all' && !featuredOnly) {
                     let fallbackUrl = `/api/properties/public`
                     if (maxPrice) fallbackUrl += `?maxPrice=${maxPrice}`
                     const fallbackRes = await fetch(fallbackUrl)

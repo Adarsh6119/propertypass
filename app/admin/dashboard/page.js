@@ -49,6 +49,18 @@ import {
 } from "@/components/ui/select"
 import { PieChart, Pie, Cell, Tooltip, Legend, ResponsiveContainer } from 'recharts'
 
+import { localities as allLocalitiesData } from '@/app/data/localities'
+
+// Clean and deduplicate locality list for admin dropdown (240+ localities)
+const ALL_LOCALITIES_LIST = Array.from(
+  new Map(
+    (allLocalitiesData || []).map(loc => {
+      const cleanSlug = (loc.slug || '').replace('-varanasi', '').trim()
+      return [cleanSlug, { slug: cleanSlug, name: loc.name || cleanSlug }]
+    })
+  ).values()
+).filter(item => item.slug).sort((a, b) => a.name.localeCompare(b.name))
+
 // Import Jodit Editor dynamically to avoid SSR issues
 const JoditEditor = dynamic(() => import('jodit-react'), {
   ssr: false,
@@ -151,6 +163,7 @@ export default function AdminDashboardPage() {
     vda_approval_number: '',
     verification_status: 'verified',
     is_published: true,
+    is_featured: false,
     photos: '',
     owner_contact: ''
   })
@@ -616,6 +629,7 @@ export default function AdminDashboardPage() {
         vda_approval_number: prop.vda_approval_number || '',
         verification_status: prop.verification_status || 'verified',
         is_published: prop.is_published !== false,
+        is_featured: prop.is_featured === true,
         photos: Array.isArray(prop.photos)
           ? prop.photos
           : (prop.photos ? prop.photos.split(',').map(s => s.trim()).filter(Boolean) : []),
@@ -636,6 +650,7 @@ export default function AdminDashboardPage() {
         vda_approval_number: '',
         verification_status: 'verified',
         is_published: true,
+        is_featured: false,
         photos: [],
         owner_contact: ''
       })
@@ -3300,31 +3315,23 @@ export default function AdminDashboardPage() {
                 />
               </div>
               <div className="space-y-2">
-                <label className="text-sm font-medium text-slate-300">Locality (for page display) *</label>
+                <div className="flex items-center justify-between">
+                  <label className="text-sm font-medium text-slate-300">Locality (for page display) *</label>
+                  <span className="text-[11px] text-green-400 font-mono">({ALL_LOCALITIES_LIST.length} Places Available)</span>
+                </div>
                 <Select
                   value={propertyFormData.locality}
                   onValueChange={(val) => setPropertyFormData(prev => ({ ...prev, locality: val }))}
                 >
                   <SelectTrigger className="bg-slate-800 border-slate-700 text-white">
-                    <SelectValue />
+                    <SelectValue placeholder="Select Locality" />
                   </SelectTrigger>
-                  <SelectContent className="bg-slate-900 border-slate-800 text-white">
-                    <SelectItem value="pindra">Pindra</SelectItem>
-                    <SelectItem value="shivpur">Shivpur</SelectItem>
-                    <SelectItem value="babatpur">Babatpur</SelectItem>
-                    <SelectItem value="sarnath">Sarnath</SelectItem>
-                    <SelectItem value="ring-road">Ring Road</SelectItem>
-                    <SelectItem value="mughalsarai">Mughalsarai</SelectItem>
-                    <SelectItem value="sigra">Sigra</SelectItem>
-                    <SelectItem value="lanka">Lanka</SelectItem>
-                    <SelectItem value="mahmoorganj">Mahmoorganj</SelectItem>
-                    <SelectItem value="sunderpur">Sunderpur</SelectItem>
-                    <SelectItem value="paharia">Paharia</SelectItem>
-                    <SelectItem value="rohania">Rohania</SelectItem>
-                    <SelectItem value="ramnagar">Ramnagar</SelectItem>
-                    <SelectItem value="dlw-colony">DLW Colony</SelectItem>
-                    <SelectItem value="kabir-nagar">Kabir Nagar</SelectItem>
-                    <SelectItem value="manduadih">Manduadih</SelectItem>
+                  <SelectContent className="bg-slate-900 border-slate-800 text-white max-h-[300px]">
+                    {ALL_LOCALITIES_LIST.map((loc) => (
+                      <SelectItem key={loc.slug} value={loc.slug}>
+                        {loc.name} ({loc.slug})
+                      </SelectItem>
+                    ))}
                   </SelectContent>
                 </Select>
               </div>
@@ -3437,8 +3444,8 @@ export default function AdminDashboardPage() {
               )}
             </div>
 
-            {/* Row 7: Status & Published Toggle */}
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-4 p-4 bg-slate-800/50 rounded-xl border border-slate-700">
+            {/* Row 7: Status, Published & Homepage Featured Toggle */}
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-4 p-4 bg-slate-800/50 rounded-xl border border-slate-700">
               <div className="space-y-2">
                 <label className="text-sm font-medium text-slate-300">Verification Status</label>
                 <Select
@@ -3456,8 +3463,9 @@ export default function AdminDashboardPage() {
                   </SelectContent>
                 </Select>
               </div>
+
               <div className="space-y-2">
-                <label className="text-sm font-medium text-slate-300">Published (Live on Website)?</label>
+                <label className="text-sm font-medium text-slate-300">Published (Live on Site)?</label>
                 <div className="flex items-center gap-3 pt-2">
                   <button
                     type="button"
@@ -3466,8 +3474,26 @@ export default function AdminDashboardPage() {
                   >
                     <span className={`inline-block h-4 w-4 transform rounded-full bg-white transition-transform ${propertyFormData.is_published ? 'translate-x-6' : 'translate-x-1'}`} />
                   </button>
-                  <span className={`text-sm font-medium ${propertyFormData.is_published ? 'text-green-400' : 'text-slate-400'}`}>
-                    {propertyFormData.is_published ? 'Yes — visible on public pages' : 'No — hidden from public'}
+                  <span className={`text-xs font-medium ${propertyFormData.is_published ? 'text-green-400' : 'text-slate-400'}`}>
+                    {propertyFormData.is_published ? 'Live on public pages' : 'Hidden'}
+                  </span>
+                </div>
+              </div>
+
+              <div className="space-y-2">
+                <label className="text-sm font-medium text-amber-300 flex items-center gap-1">
+                  ⭐ Show on Homepage?
+                </label>
+                <div className="flex items-center gap-3 pt-2">
+                  <button
+                    type="button"
+                    className={`relative inline-flex h-6 w-11 items-center rounded-full transition-colors ${propertyFormData.is_featured ? 'bg-amber-500' : 'bg-slate-700'}`}
+                    onClick={() => setPropertyFormData(prev => ({ ...prev, is_featured: !prev.is_featured }))}
+                  >
+                    <span className={`inline-block h-4 w-4 transform rounded-full bg-white transition-transform ${propertyFormData.is_featured ? 'translate-x-6' : 'translate-x-1'}`} />
+                  </button>
+                  <span className={`text-xs font-medium ${propertyFormData.is_featured ? 'text-amber-400 font-bold' : 'text-slate-400'}`}>
+                    {propertyFormData.is_featured ? 'Featured on Homepage' : 'Normal listing'}
                   </span>
                 </div>
               </div>
