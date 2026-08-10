@@ -1,6 +1,7 @@
 'use client'
 
 import { useState, useEffect } from 'react';
+import Link from 'next/link';
 import { MapPin, IndianRupee, Ruler, Eye, Loader2, MessageCircle } from 'lucide-react';
 import { getDefaultPropertyImage } from '@/lib/utils';
 import { trackAndOpenWhatsApp } from '@/app/components/WhatsAppTracker';
@@ -105,25 +106,23 @@ export default function PropertyGrid({ localityName, localitySlug }) {
                     ) : (
                         properties.map((prop) => (
                             <div key={prop.id} className="bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all border border-gray-100 group flex flex-col justify-between">
-                                <div>
-                                    <div className="relative h-48 overflow-hidden">
+                                <Link href={`/property/${prop.id}`}>
+                                    <div className="relative aspect-video overflow-hidden bg-gray-100 cursor-pointer">
                                         <img
-                                            src={prop.photos?.[0] || getDefaultPropertyImage(prop.locality || localitySlug)}
+                                            src={(prop.photos && prop.photos.length > 0) ? prop.photos[0] : getDefaultPropertyImage(prop.property_type)}
                                             alt={prop.title}
                                             className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                                         />
-                                        {prop.verification_status === 'verified' && (
-                                            <div className="absolute top-4 left-4 bg-green-500 text-white text-xs font-bold px-2 py-1 rounded shadow-lg">
-                                                VERIFIED
-                                            </div>
-                                        )}
+                                        <div className="absolute top-4 left-4 bg-green-500 text-white text-xs font-bold px-2.5 py-1 rounded-md shadow-md">
+                                            VERIFIED
+                                        </div>
                                         <div className="absolute top-4 right-4 bg-white/90 backdrop-blur px-2 py-1 rounded text-xs font-bold text-gray-900">
                                             {prop.property_type ? prop.property_type.toUpperCase() : 'PLOT'}
                                         </div>
                                     </div>
 
                                     <div className="p-5">
-                                        <h3 className="font-bold text-gray-900 mb-3 truncate">{prop.title}</h3>
+                                        <h3 className="font-bold text-gray-900 mb-3 truncate group-hover:text-green-600 transition-colors">{prop.title}</h3>
                                         <div className="flex items-center gap-4 text-gray-500 text-sm mb-4">
                                             <div className="flex items-center gap-1 font-extrabold text-gray-900">
                                                 <IndianRupee className="h-4 w-4 text-green-600" /> {formatPrice(prop.price)}
@@ -136,9 +135,14 @@ export default function PropertyGrid({ localityName, localitySlug }) {
                                             <MapPin className="h-3.5 w-3.5 text-red-500 flex-shrink-0" /> {prop.location || 'Varanasi'}
                                         </div>
                                     </div>
-                                </div>
+                                </Link>
 
-                                <div className="p-5 pt-0">
+                                <div className="p-5 pt-0 flex gap-2">
+                                    <Link href={`/property/${prop.id}`} className="flex-1">
+                                        <button className="w-full bg-slate-900 hover:bg-slate-800 text-white py-3 rounded-xl font-bold flex items-center justify-center gap-2 transition-all shadow-md active:scale-95 cursor-pointer text-xs">
+                                            <Eye className="h-4 w-4 text-green-400" /> View Details
+                                        </button>
+                                    </Link>
                                     <button
                                         onClick={() => {
                                             const msg = `Hi PropertyPass, I want details & site visit for: ${prop.title} (Rs.${formatPrice(prop.price)}) in ${localityName || prop.location || 'Varanasi'}`
@@ -149,9 +153,10 @@ export default function PropertyGrid({ localityName, localitySlug }) {
                                                 metadata: { propertyId: prop.id, title: prop.title, price: prop.price }
                                             })
                                         }}
-                                        className="w-full bg-slate-900 hover:bg-slate-800 text-white py-3 rounded-xl font-bold flex items-center justify-center gap-2 transition-all shadow-md active:scale-95 cursor-pointer"
+                                        className="bg-green-50 hover:bg-green-100 text-green-700 p-3 rounded-xl font-bold flex items-center justify-center transition-all cursor-pointer"
+                                        title="Quick WhatsApp"
                                     >
-                                        <MessageCircle className="h-4 w-4 text-green-400" /> View Details & Enquire
+                                        <MessageCircle className="h-4 w-4" />
                                     </button>
                                 </div>
                             </div>

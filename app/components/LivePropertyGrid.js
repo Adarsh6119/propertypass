@@ -1,6 +1,7 @@
 'use client'
 
 import React, { useState, useEffect } from 'react'
+import Link from 'next/link'
 import {
     Shield,
     CheckCircle2,
@@ -10,7 +11,8 @@ import {
     Phone,
     Building2,
     Home,
-    Loader2
+    Loader2,
+    Eye
 } from 'lucide-react'
 import { Button } from '@/components/ui/button'
 import { Badge } from '@/components/ui/badge'
@@ -180,11 +182,19 @@ export default function LivePropertyGrid({ locality, localityName, maxPrice, sho
                                 </div>
 
                                 {/* CTA Buttons */}
-                                <div className="pt-3 flex flex-col gap-3 mt-auto">
+                                <div className="pt-3 flex flex-col gap-2 mt-auto">
+                                    <Link href={`/property/${prop.id}`}>
+                                        <Button
+                                            className="w-full bg-slate-900 hover:bg-slate-800 text-white h-12 text-sm font-bold rounded-xl gap-2 shadow-sm"
+                                        >
+                                            <Eye className="h-4 w-4 text-green-400" /> View Details & Enquire
+                                        </Button>
+                                    </Link>
                                     <Button
-                                        className="w-full bg-green-600 hover:bg-green-700 h-12 text-sm font-bold rounded-xl gap-2 shadow-lg shadow-green-500/20"
+                                        variant="outline"
+                                        className="w-full border-green-200 text-green-700 hover:bg-green-50 h-10 text-xs font-bold rounded-xl gap-2"
                                         onClick={() => {
-                                            const msg = `Hi, I'm interested in: ${prop.title} (${formatPrice(prop.price)}) — ID: ${prop.id?.substring(0, 8)}`
+                                            const msg = `Hi, I'm interested in: ${prop.title} (${formatPrice(prop.price)}) — ID: PP-${prop.id?.substring(0, 8).toUpperCase()}`
                                             trackAndOpenWhatsApp({
                                                 sourcePage: `Locality Listing (${prop.locality || localityName || 'Public'})`,
                                                 message: msg,
@@ -193,17 +203,8 @@ export default function LivePropertyGrid({ locality, localityName, maxPrice, sho
                                             })
                                         }}
                                     >
-                                        <MessageCircle className="h-5 w-5" /> WhatsApp Enquiry
+                                        <MessageCircle className="h-4 w-4" /> Quick WhatsApp
                                     </Button>
-                                    {prop.owner_contact && (
-                                        <Button
-                                            variant="outline"
-                                            className="w-full border-slate-200 hover:bg-slate-50 text-xs font-bold h-10 uppercase tracking-widest rounded-xl"
-                                            onClick={() => window.open(`tel:${prop.owner_contact}`, '_self')}
-                                        >
-                                            <Phone className="h-4 w-4 mr-2" /> Call Builder
-                                        </Button>
-                                    )}
                                 </div>
                             </CardContent>
 

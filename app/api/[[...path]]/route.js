@@ -867,6 +867,24 @@ async function handleRoute(request, { params }) {
       return handleCORS(NextResponse.json({ properties: cleaned }))
     }
 
+    // GET /api/properties/[id] — Public single property detail
+    if (route.match(/^\/properties\/[^/]+$/) && route !== '/properties/public' && method === 'GET') {
+      const propertyId = path[1]
+      const property = await db.collection('properties').findOne({ id: propertyId })
+
+      if (!property || property.verification_status === 'rejected') {
+        return handleCORS(NextResponse.json({ error: 'Property not found' }, { status: 404 }))
+      }
+
+      const { _id, ...cleanProp } = property
+      // Remove sensitive internal fields
+      delete cleanProp.docs
+      const agent = await db.collection('users').findOne({ id: cleanProp.agent_id })
+      cleanProp.agent_name = agent?.name || 'PropertyPass Team'
+
+      return handleCORS(NextResponse.json({ property: cleanProp }))
+    }
+
     // POST /api/properties
     if (route === '/properties' && method === 'POST') {
       const user = await resolveUser(cookieStore, db)
