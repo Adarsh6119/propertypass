@@ -23,6 +23,8 @@ import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/com
 import Navbar from '@/components/Navbar'
 import Footer from '@/components/Footer'
 import LivePropertyGrid from '@/app/components/LivePropertyGrid'
+import BuyerLeadForm from '@/app/components/BuyerLeadForm'
+import StickyLeadBar from '@/app/components/StickyLeadBar'
 
 // Color system based on requirements
 const colors = {
@@ -114,46 +116,32 @@ export default function VDAApprovedHub() {
       </div>
 
       {/* Hero Section */}
-      <section className="relative pt-20 pb-24 bg-gradient-to-br from-green-50 via-white to-emerald-50 overflow-hidden">
-        <div className="container mx-auto px-4 relative z-10">
-          <div className="max-w-4xl mx-auto text-center space-y-8">
-            <Badge className="bg-green-100 text-green-700 px-4 py-2 border-none font-bold text-sm uppercase tracking-wider animate-pulse">
-              🏆 474 New VDA Approvals (2025-2026)
-            </Badge>
+      <section className="relative pt-16 pb-16 bg-gradient-to-br from-green-50 via-white to-emerald-50 overflow-hidden">
+        <div className="container mx-auto px-4 relative z-10 max-w-6xl">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+            <div className="lg:col-span-7 space-y-6 text-left">
+              <Badge className="bg-green-100 text-green-700 px-4 py-2 border-none font-bold text-xs uppercase tracking-wider animate-pulse">
+                🏆 474 New VDA Approvals (2025-2026)
+              </Badge>
 
-            <h1 className="text-4xl md:text-6xl font-bold text-gray-900 leading-tight">
-              Varanasi ka No.1 <span className="text-green-600">VDA Approved</span> Properties Portal
-            </h1>
+              <h1 className="text-4xl md:text-5xl font-bold text-gray-900 leading-tight">
+                Varanasi ka No.1 <span className="text-green-600">VDA Approved</span> Properties Portal
+              </h1>
 
-            <p className="text-xl text-gray-600 max-w-2xl mx-auto">
-              Only 100% Official VDA Approved & Verified Properties | Zero Risk | Direct from <span className="text-green-600 font-semibold">vdavns.com</span> records.
-            </p>
+              <p className="text-lg text-gray-600 font-medium">
+                Only 100% Official VDA Approved & Verified Properties | Zero Risk | Direct from <span className="text-green-600 font-semibold">vdavns.com</span> records.
+              </p>
 
-            <div className="flex flex-col sm:flex-row items-center justify-center gap-4 pt-4">
-              <Button size="lg" className="bg-green-600 hover:bg-green-700 h-14 px-8 text-lg font-bold rounded-xl shadow-lg w-full sm:w-auto">
-                Explore 2026 Layouts
-                <ArrowRight className="ml-2 h-5 w-5" />
-              </Button>
-              <div className="flex items-center gap-3 px-6 py-4 bg-white border border-gray-200 rounded-xl shadow-sm">
-                <div className="w-12 h-12 bg-green-100 rounded-full flex items-center justify-center">
-                  <FileCheck className="h-6 w-6 text-green-600" />
-                </div>
-                <div className="text-left">
-                  <p className="text-xs text-gray-500 uppercase font-bold tracking-wider">VDA Verified</p>
-                  <p className="text-lg font-bold text-gray-900">Official Data</p>
+              <div className="flex flex-wrap items-center gap-4 pt-2">
+                <div className="flex items-center gap-3 px-5 py-3 bg-white border border-gray-200 rounded-xl shadow-sm">
+                  <FileCheck className="h-5 w-5 text-green-600" />
+                  <span className="text-xs font-bold text-gray-900">Official vdavns.com Records Verified</span>
                 </div>
               </div>
             </div>
 
-            {/* VDA Seal Stamp Look - Kept but refined */}
-            <div className="pt-10 flex justify-center">
-              <div className="border-4 border-double border-green-700 p-2 rounded-lg rotate-[-3deg] bg-white opacity-90 shadow-sm max-w-[280px]">
-                <div className="border-2 border-green-700 p-3 rounded-md flex flex-col items-center gap-1">
-                  <Shield className="h-8 w-8 text-green-700" />
-                  <span className="text-xs font-black text-green-800 tracking-tighter text-center uppercase">VDA APPROVED PORTAL OFFICIAL</span>
-                  <span className="text-[10px] text-green-600 font-bold">VERIFIED FROM VDAVNS.COM</span>
-                </div>
-              </div>
+            <div className="lg:col-span-5">
+              <BuyerLeadForm localityName="Varanasi VDA Hub" variant="compact" />
             </div>
           </div>
         </div>
@@ -361,6 +349,7 @@ export default function VDAApprovedHub() {
         </div>
       </section>
 
+      <StickyLeadBar localityName="Varanasi" />
       <Footer />
     </div>
   )

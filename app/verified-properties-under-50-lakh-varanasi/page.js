@@ -9,6 +9,7 @@ import LivePropertyGrid from '@/app/components/LivePropertyGrid';
 import Link from 'next/link';
 import { Shield, CheckCircle, Smartphone, MapPin } from 'lucide-react';
 import BuyerLeadForm from '@/app/components/BuyerLeadForm';
+import StickyLeadBar from '@/app/components/StickyLeadBar';
 import FloatingWhatsAppCTA from '@/app/components/FloatingWhatsAppCTA';
 
 export const revalidate = 3600; // ISR 1 hour
@@ -36,32 +37,41 @@ export default function Under50LakhPropertiesPage() {
     return (
         <main className="bg-white min-h-screen font-sans selection:bg-orange-100 selection:text-orange-900">
             <Header />
+            <StickyLeadBar />
 
             <div className="pt-20">
                 {/* Hero Section */}
-                <section className="relative bg-white pt-20 pb-16 px-6 overflow-hidden">
-                    <div className="container mx-auto max-w-5xl relative z-10 text-center">
-                        <div className="flex justify-center mb-6">
-                            <div className="bg-green-100 text-green-700 px-4 py-1.5 rounded-full text-sm font-bold flex items-center gap-2">
-                                <Shield className="h-4 w-4" /> Verification Ready
+                <section className="relative bg-gradient-to-b from-green-50/50 via-white to-gray-50/20 pt-16 pb-14 px-4 sm:px-6 overflow-hidden">
+                    <div className="container mx-auto max-w-6xl relative z-10">
+                        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                            <div className="lg:col-span-7 space-y-6 text-left">
+                                <div className="inline-flex items-center gap-2 bg-green-100 text-green-700 px-4 py-1.5 rounded-full text-xs font-bold">
+                                    <Shield className="h-4 w-4" /> 100% Verified Deals
+                                </div>
+
+                                <h1 className="text-3xl sm:text-5xl font-black text-gray-900 leading-tight">
+                                    Verified 2 BHK & Plots Under 50 Lakh in <span className="text-green-600">Varanasi</span>
+                                </h1>
+
+                                <p className="text-base sm:text-lg text-gray-700 font-medium leading-relaxed">
+                                    PropertyPass – 100% Legal Check | VDA & Khatauni Cleared | 0% Brokerage
+                                </p>
+
+                                <div className="grid grid-cols-2 gap-3 pt-2">
+                                    <div className="p-3 bg-green-50 rounded-xl border border-green-100">
+                                        <p className="text-xs font-bold text-green-800">Plots Under ₹30 Lakh</p>
+                                        <p className="text-[10px] text-green-600">Babatpur, Shivpur, Ring Road</p>
+                                    </div>
+                                    <div className="p-3 bg-emerald-50 rounded-xl border border-emerald-100">
+                                        <p className="text-xs font-bold text-emerald-800">2 BHK Under ₹45 Lakh</p>
+                                        <p className="text-[10px] text-emerald-600">Paharia, Sarnath, Pindra</p>
+                                    </div>
+                                </div>
                             </div>
-                        </div>
 
-                        <h1 className="text-4xl md:text-6xl font-extrabold text-gray-900 mb-6 leading-tight">
-                            Verified 2 BHK & Plots Under 50 Lakh in <span className="text-green-600">Varanasi</span>
-                        </h1>
-
-                        <p className="text-xl md:text-2xl text-gray-700 mb-8 font-medium">
-                            PropertyPass – 100% Safe | QR Verified | No Fake Papers
-                        </p>
-
-                        <div className="flex flex-col md:flex-row items-center justify-center gap-4">
-                            <a
-                                href="https://wa.me/918400565666"
-                                className="w-full md:w-auto bg-green-600 text-white px-10 py-5 rounded-2xl text-lg font-bold hover:bg-green-700 transition-all shadow-xl shadow-green-600/20 active:scale-95 flex items-center justify-center gap-2"
-                            >
-                                Check Your Plot in 10 Minutes – Free First Check
-                            </a>
+                            <div className="lg:col-span-5">
+                                <BuyerLeadForm localityName="Varanasi (Under 50 Lakh)" variant="compact" />
+                            </div>
                         </div>
                     </div>
                 </section>

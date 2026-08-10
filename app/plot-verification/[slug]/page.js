@@ -27,6 +27,7 @@ const PriceTrends2026 = dynamic(() => import('@/app/components/PriceTrends2026')
 const GoogleMapEmbed = dynamic(() => import('@/app/components/GoogleMapEmbed'));
 const BuyerTestimonials = dynamic(() => import('@/app/components/BuyerTestimonials'));
 const LocalInsights = dynamic(() => import('@/app/components/LocalInsights'));
+const StickyLeadBar = dynamic(() => import('@/app/components/StickyLeadBar'));
 
 export async function generateStaticParams() {
     return localities.map((loc) => ({ slug: loc.slug }));
@@ -269,6 +270,7 @@ export default function LocalityPage({ params }) {
                 <NearbyClusters currentSlug={locality.slug} zone={zone} />
 
                 <FloatingWhatsAppCTA />
+                <StickyLeadBar localityName={locality.name} />
             </div>
 
             <Footer />

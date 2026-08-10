@@ -1,25 +1,25 @@
 'use client'
 
 import { useState } from 'react'
-import { CheckCircle2, Phone, Mail, User, ChevronDown, MessageCircle, Shield, Loader2, Sparkles } from 'lucide-react'
+import { CheckCircle2, Phone, Mail, User, ChevronDown, MessageCircle, Shield, Loader2, Sparkles, X } from 'lucide-react'
 
-const WHATSAPP_NUMBER = '919876543210' // Replace with actual PropertyPass WhatsApp number
+const WHATSAPP_NUMBER = '918400565666' // PropertyPass WhatsApp number
 
 const SIZE_BUDGET_OPTIONS = [
-    '800-1500 sq.ft | Under ₹50 Lakh',
-    '1500-3000 sq.ft | ₹50 Lakh – ₹1 Cr',
-    '3000-5000 sq.ft | ₹1 Cr – ₹2 Cr',
-    'Above 5000 sq.ft | Above ₹2 Cr',
-    'Any size – Investment purpose',
+    'Under ₹30 Lakh | Small Plot / Budget',
+    '₹30 Lakh – ₹50 Lakh | VDA Approved Plot',
+    '₹50 Lakh – ₹1 Cr | Residential Plot / House',
+    'Above ₹1 Cr | Premium / Commercial',
+    'Any size – Need Investment Advice',
 ]
 
-export default function BuyerLeadForm({ localityName }) {
+export default function BuyerLeadForm({ localityName = 'Varanasi', variant = 'full', onClose }) {
     const [formData, setFormData] = useState({
         fullName: '',
         mobile: '',
         whatsapp: '',
         email: '',
-        sizeBudget: '',
+        sizeBudget: SIZE_BUDGET_OPTIONS[1],
         requirement: '',
         wantsSiteVisit: true,
     })
@@ -51,7 +51,6 @@ export default function BuyerLeadForm({ localityName }) {
 
         if (!formData.fullName.trim()) { setError('Please enter your full name'); return }
         if (!formData.mobile.trim() || formData.mobile.length < 10) { setError('Please enter a valid mobile number'); return }
-        if (!formData.sizeBudget) { setError('Please select your plot size & budget'); return }
 
         setLoading(true)
 
@@ -72,13 +71,12 @@ export default function BuyerLeadForm({ localityName }) {
             setSubmitted(true)
 
             // Open WhatsApp with pre-filled message
-            const waNumber = WHATSAPP_NUMBER
             const message = encodeURIComponent(
-                `Hi PropertyPass, I filled the form for ${localityName} plots. My requirement: ${formData.sizeBudget}. Name: ${formData.fullName}`
+                `Hi PropertyPass, I'm looking for verified plots in ${localityName}. My Budget: ${formData.sizeBudget}. Name: ${formData.fullName}`
             )
             setTimeout(() => {
-                window.open(`https://wa.me/${waNumber}?text=${message}`, '_blank')
-            }, 1500)
+                window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${message}`, '_blank')
+            }, 1200)
         } catch (err) {
             setError(err.message)
         } finally {
@@ -86,47 +84,219 @@ export default function BuyerLeadForm({ localityName }) {
         }
     }
 
+    // Success State
     if (submitted) {
         return (
-            <section id="buyer-lead-form" className="py-16 bg-gradient-to-br from-green-50 via-white to-emerald-50">
-                <div className="container mx-auto px-4">
-                    <div className="max-w-xl mx-auto text-center space-y-6 py-12">
-                        {/* Success Animation */}
-                        <div className="relative inline-block">
-                            <div className="w-24 h-24 bg-green-100 rounded-full flex items-center justify-center mx-auto animate-bounce">
-                                <CheckCircle2 className="h-14 w-14 text-green-600" />
-                            </div>
-                            <div className="absolute -top-1 -right-1 w-6 h-6 bg-green-500 rounded-full animate-ping" />
-                        </div>
-
-                        <h3 className="text-2xl md:text-3xl font-bold text-gray-900">
-                            Thank you {formData.fullName}! 🎉
-                        </h3>
-                        <p className="text-lg text-gray-600">
-                            Our Varanasi expert will call you in next <span className="font-bold text-green-600">10-15 minutes</span> on WhatsApp.
-                        </p>
-
-                        <div className="bg-green-50 border border-green-200 rounded-2xl p-6 inline-block">
-                            <div className="flex items-center justify-center gap-2 text-green-700 font-semibold">
-                                <MessageCircle className="h-5 w-5" />
-                                Opening WhatsApp...
-                            </div>
-                        </div>
-
-                        {/* Trust badges */}
-                        <div className="flex flex-wrap items-center justify-center gap-4 pt-4 text-sm text-gray-500">
-                            <span className="flex items-center gap-1"><Shield className="h-4 w-4 text-green-500" /> 100% Free</span>
-                            <span className="text-gray-300">|</span>
-                            <span>No Brokerage</span>
-                            <span className="text-gray-300">|</span>
-                            <span>Legal Title Check Included</span>
-                        </div>
-                    </div>
+            <div className={`text-center space-y-4 py-8 px-6 bg-white rounded-3xl border border-green-200 shadow-xl ${variant === 'modal' ? 'p-6' : ''}`}>
+                <div className="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto animate-bounce">
+                    <CheckCircle2 className="h-10 w-10 text-green-600" />
                 </div>
-            </section>
+                <h3 className="text-xl font-bold text-gray-900">
+                    Thank You, {formData.fullName}! 🎉
+                </h3>
+                <p className="text-sm text-gray-600">
+                    Our Varanasi property expert will contact you on WhatsApp in <span className="font-bold text-green-600">10-15 minutes</span> with verified plot details.
+                </p>
+                <div className="bg-green-50 border border-green-200 rounded-2xl p-4 text-xs font-semibold text-green-700 flex items-center justify-center gap-2">
+                    <MessageCircle className="h-4 w-4" /> Opening WhatsApp...
+                </div>
+                {onClose && (
+                    <button onClick={onClose} className="mt-4 text-xs text-gray-400 underline font-medium">
+                        Close Window
+                    </button>
+                )}
+            </div>
         )
     }
 
+    // COMPACT / HERO VARIANT (HIGH CONVERSION)
+    if (variant === 'compact' || variant === 'hero') {
+        return (
+            <div className="bg-white rounded-3xl p-6 sm:p-7 shadow-2xl shadow-green-900/10 border-2 border-green-500/20 relative overflow-hidden">
+                <div className="absolute top-0 right-0 bg-gradient-to-l from-green-600 to-emerald-600 text-white text-[10px] uppercase font-black px-4 py-1.5 rounded-bl-2xl tracking-widest flex items-center gap-1 shadow-md">
+                    <Sparkles className="h-3 w-3" /> 100% Free Help
+                </div>
+
+                <div className="space-y-1 mb-5 pr-20">
+                    <h3 className="text-lg font-black text-gray-900 tracking-tight leading-snug">
+                        Get VDA Approved Plots in <span className="text-green-600">{localityName}</span>
+                    </h3>
+                    <p className="text-xs text-gray-500 font-medium">
+                        Direct builder listings & free title verification support
+                    </p>
+                </div>
+
+                <form onSubmit={handleSubmit} className="space-y-4">
+                    {/* Full Name */}
+                    <div>
+                        <label className="block text-xs font-bold text-gray-700 mb-1">Your Full Name *</label>
+                        <div className="relative">
+                            <User className="absolute left-3.5 top-1/2 -translate-y-1/2 h-4 w-4 text-gray-400" />
+                            <input
+                                type="text"
+                                placeholder="Enter full name"
+                                className="w-full pl-10 pr-3 py-2.5 text-sm border border-gray-200 rounded-xl focus:border-green-500 focus:ring-2 focus:ring-green-100 outline-none text-gray-900 font-medium"
+                                value={formData.fullName}
+                                onChange={(e) => handleChange('fullName', e.target.value)}
+                                required
+                            />
+                        </div>
+                    </div>
+
+                    {/* Mobile Number */}
+                    <div>
+                        <label className="block text-xs font-bold text-gray-700 mb-1">Mobile Number (WhatsApp) *</label>
+                        <div className="relative">
+                            <span className="absolute left-3.5 top-1/2 -translate-y-1/2 text-xs font-bold text-gray-500">🇮🇳 +91</span>
+                            <input
+                                type="tel"
+                                placeholder="9876543210"
+                                maxLength={10}
+                                className="w-full pl-16 pr-3 py-2.5 text-sm border border-gray-200 rounded-xl focus:border-green-500 focus:ring-2 focus:ring-green-100 outline-none text-gray-900 font-medium"
+                                value={formData.mobile}
+                                onChange={(e) => handleChange('mobile', e.target.value.replace(/\D/g, ''))}
+                                required
+                            />
+                        </div>
+                    </div>
+
+                    {/* Size & Budget */}
+                    <div>
+                        <label className="block text-xs font-bold text-gray-700 mb-1">Budget / Requirement</label>
+                        <div className="relative">
+                            <select
+                                className="w-full px-3 py-2.5 text-xs border border-gray-200 rounded-xl focus:border-green-500 outline-none text-gray-900 font-bold bg-white appearance-none cursor-pointer"
+                                value={formData.sizeBudget}
+                                onChange={(e) => handleChange('sizeBudget', e.target.value)}
+                            >
+                                {SIZE_BUDGET_OPTIONS.map((opt) => (
+                                    <option key={opt} value={opt}>{opt}</option>
+                                ))}
+                            </select>
+                            <ChevronDown className="absolute right-3 top-1/2 -translate-y-1/2 h-4 w-4 text-gray-400 pointer-events-none" />
+                        </div>
+                    </div>
+
+                    {/* Site Visit Checkbox */}
+                    <label className="flex items-center gap-2 cursor-pointer select-none py-1">
+                        <input
+                            type="checkbox"
+                            checked={formData.wantsSiteVisit}
+                            onChange={(e) => handleChange('wantsSiteVisit', e.target.checked)}
+                            className="w-4 h-4 rounded border-gray-300 text-green-600 focus:ring-green-500"
+                        />
+                        <span className="text-xs text-gray-600 font-semibold">Include FREE Site Visit & Legal Check</span>
+                    </label>
+
+                    {error && <p className="text-xs text-red-500 font-bold">{error}</p>}
+
+                    {/* Submit Button */}
+                    <button
+                        type="submit"
+                        disabled={loading}
+                        className="w-full bg-green-600 hover:bg-green-700 active:bg-green-800 text-white font-black py-3 px-4 rounded-xl text-sm shadow-lg shadow-green-500/20 transition-all flex items-center justify-center gap-2 disabled:opacity-60 cursor-pointer"
+                    >
+                        {loading ? (
+                            <>
+                                <Loader2 className="h-4 w-4 animate-spin" /> Submitting...
+                            </>
+                        ) : (
+                            <>
+                                <MessageCircle className="h-4 w-4 fill-current" /> Get Free Plot List & Call →
+                            </>
+                        )}
+                    </button>
+
+                    <div className="flex items-center justify-center gap-3 text-[10px] text-gray-400 font-semibold pt-1">
+                        <span className="flex items-center gap-1"><Shield className="h-3 w-3 text-green-500" /> 100% Free</span>
+                        <span>•</span>
+                        <span>0% Brokerage</span>
+                        <span>•</span>
+                        <span>Instant Call</span>
+                    </div>
+                </form>
+            </div>
+        )
+    }
+
+    // MODAL OVERLAY VARIANT
+    if (variant === 'modal') {
+        return (
+            <div className="bg-white rounded-3xl p-6 sm:p-8 shadow-2xl border border-gray-100 max-w-lg w-full relative">
+                {onClose && (
+                    <button
+                        onClick={onClose}
+                        className="absolute top-4 right-4 p-2 rounded-full hover:bg-gray-100 text-gray-400 hover:text-gray-700 transition-colors"
+                    >
+                        <X className="h-5 w-5" />
+                    </button>
+                )}
+
+                <div className="text-center space-y-2 mb-6">
+                    <div className="inline-flex items-center gap-1.5 bg-green-100 text-green-700 px-3 py-1 rounded-full text-xs font-bold">
+                        <Sparkles className="h-3.5 w-3.5" /> 100% Free Lead Assistance
+                    </div>
+                    <h3 className="text-xl sm:text-2xl font-black text-gray-900">
+                        Get Plot Options in <span className="text-green-600">{localityName}</span>
+                    </h3>
+                    <p className="text-xs text-gray-500">Enter details to receive verified VDA plot list & free expert callback</p>
+                </div>
+
+                <form onSubmit={handleSubmit} className="space-y-4">
+                    <div>
+                        <label className="block text-xs font-bold text-gray-700 mb-1">Full Name *</label>
+                        <input
+                            type="text"
+                            placeholder="Enter your name"
+                            className="w-full px-4 py-3 border border-gray-200 rounded-xl focus:border-green-500 outline-none text-sm font-medium"
+                            value={formData.fullName}
+                            onChange={(e) => handleChange('fullName', e.target.value)}
+                            required
+                        />
+                    </div>
+
+                    <div>
+                        <label className="block text-xs font-bold text-gray-700 mb-1">Mobile Number (WhatsApp) *</label>
+                        <input
+                            type="tel"
+                            placeholder="9876543210"
+                            maxLength={10}
+                            className="w-full px-4 py-3 border border-gray-200 rounded-xl focus:border-green-500 outline-none text-sm font-medium"
+                            value={formData.mobile}
+                            onChange={(e) => handleChange('mobile', e.target.value.replace(/\D/g, ''))}
+                            required
+                        />
+                    </div>
+
+                    <div>
+                        <label className="block text-xs font-bold text-gray-700 mb-1">Budget / Plot Requirement</label>
+                        <select
+                            className="w-full px-4 py-3 border border-gray-200 rounded-xl focus:border-green-500 outline-none text-xs font-bold bg-white"
+                            value={formData.sizeBudget}
+                            onChange={(e) => handleChange('sizeBudget', e.target.value)}
+                        >
+                            {SIZE_BUDGET_OPTIONS.map((opt) => (
+                                <option key={opt} value={opt}>{opt}</option>
+                            ))}
+                        </select>
+                    </div>
+
+                    {error && <p className="text-xs text-red-500 font-bold">{error}</p>}
+
+                    <button
+                        type="submit"
+                        disabled={loading}
+                        className="w-full bg-green-600 hover:bg-green-700 text-white font-black py-3.5 px-4 rounded-xl text-sm shadow-lg shadow-green-500/20 transition-all flex items-center justify-center gap-2 cursor-pointer"
+                    >
+                        {loading ? <Loader2 className="h-4 w-4 animate-spin" /> : <MessageCircle className="h-4 w-4" />}
+                        Connect with Varanasi Legal Expert →
+                    </button>
+                </form>
+            </div>
+        )
+    }
+
+    // FULL SECTION VARIANT (DEFAULT)
     return (
         <section id="buyer-lead-form" className="py-16 bg-gradient-to-br from-green-50 via-white to-emerald-50">
             <div className="container mx-auto px-4">
@@ -163,6 +333,7 @@ export default function BuyerLeadForm({ localityName }) {
                                     value={formData.fullName}
                                     onChange={(e) => handleChange('fullName', e.target.value)}
                                     id="buyer-full-name"
+                                    required
                                 />
                             </div>
                         </div>
@@ -184,6 +355,7 @@ export default function BuyerLeadForm({ localityName }) {
                                     value={formData.mobile}
                                     onChange={(e) => handleChange('mobile', e.target.value.replace(/\D/g, ''))}
                                     id="buyer-mobile"
+                                    required
                                 />
                             </div>
                         </div>
@@ -253,7 +425,6 @@ export default function BuyerLeadForm({ localityName }) {
                                     onChange={(e) => handleChange('sizeBudget', e.target.value)}
                                     id="buyer-size-budget"
                                 >
-                                    <option value="">Select your requirement</option>
                                     {SIZE_BUDGET_OPTIONS.map((opt) => (
                                         <option key={opt} value={opt}>{opt}</option>
                                     ))}
@@ -305,7 +476,7 @@ export default function BuyerLeadForm({ localityName }) {
                         <button
                             type="submit"
                             disabled={loading}
-                            className="w-full bg-green-600 hover:bg-green-700 active:bg-green-800 text-white font-bold py-4 px-6 rounded-2xl text-lg shadow-xl shadow-green-200 hover:shadow-green-300 transition-all duration-200 flex items-center justify-center gap-3 disabled:opacity-60 disabled:cursor-not-allowed group"
+                            className="w-full bg-green-600 hover:bg-green-700 active:bg-green-800 text-white font-bold py-4 px-6 rounded-2xl text-lg shadow-xl shadow-green-200 hover:shadow-green-300 transition-all duration-200 flex items-center justify-center gap-3 disabled:opacity-60 cursor-pointer group"
                             id="buyer-submit-btn"
                         >
                             {loading ? (
@@ -315,9 +486,7 @@ export default function BuyerLeadForm({ localityName }) {
                                 </>
                             ) : (
                                 <>
-                                    <svg viewBox="0 0 24 24" className="h-6 w-6 fill-current" xmlns="http://www.w3.org/2000/svg">
-                                        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
-                                    </svg>
+                                    <MessageCircle className="h-6 w-6 fill-current" />
                                     Send My Requirements on WhatsApp →
                                 </>
                             )}

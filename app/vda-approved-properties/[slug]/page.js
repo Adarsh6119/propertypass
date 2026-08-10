@@ -37,6 +37,7 @@ import { notFound } from 'next/navigation'
 import Navbar from '@/components/Navbar'
 import Footer from '@/components/Footer'
 import BuyerLeadForm from '@/app/components/BuyerLeadForm'
+import StickyLeadBar from '@/app/components/StickyLeadBar'
 import FloatingWhatsAppCTA from '@/app/components/FloatingWhatsAppCTA'
 import PriceSection from '@/app/components/PriceSection'
 import LivePropertyGrid from '@/app/components/LivePropertyGrid'
@@ -140,42 +141,9 @@ export default function DynamicLocalityPage({ params }) {
                             </div>
                         </div>
 
-                        {/* Investment Demand Card */}
-                        <div className="w-full lg:w-96 bg-white rounded-[2rem] p-8 shadow-2xl border border-gray-100 space-y-8">
-                            <div className="text-center space-y-2">
-                                <p className="text-green-600 font-bold uppercase text-[10px] tracking-[0.2em]">Investment Intelligence</p>
-                                <h3 className="text-2xl font-bold text-gray-900 border-b border-gray-100 pb-4">{data.name} ROI Meter</h3>
-                            </div>
-
-                            <div className="space-y-6">
-                                <div className="space-y-2">
-                                    <div className="flex justify-between text-[10px] font-bold uppercase text-gray-400">
-                                        <span>Demand Projection</span>
-                                        <span className="text-green-600 font-bold">{data.demandMeter.demand} / 10</span>
-                                    </div>
-                                    <div className="h-2 bg-gray-100 rounded-full overflow-hidden">
-                                        <div className="h-full bg-green-500 rounded-full shadow-[0_0_10px_rgba(34,197,94,0.3)]" style={{ width: `${data.demandMeter.demand * 10}%` }}></div>
-                                    </div>
-                                </div>
-                                <div className="space-y-2">
-                                    <div className="flex justify-between text-[10px] font-bold uppercase text-gray-400">
-                                        <span>Infrastructure Development</span>
-                                        <span className="text-blue-600 font-bold">Fast-Track</span>
-                                    </div>
-                                    <div className="h-2 bg-gray-100 rounded-full overflow-hidden">
-                                        <div className="h-full bg-blue-500 rounded-full shadow-[0_0_10px_rgba(59,130,246,0.3)]" style={{ width: `${data.demandMeter.infra}%` }}></div>
-                                    </div>
-                                </div>
-                                <div className="space-y-2 border-t border-gray-100 pt-6 text-center">
-                                    <p className="text-3xl font-bold text-gray-900 tracking-tighter">{data.demandMeter.signal}</p>
-                                    <p className="text-[10px] text-gray-400 font-bold uppercase tracking-widest">{data.demandMeter.confidence}</p>
-                                </div>
-                            </div>
-
-                            <div className="p-4 bg-green-50 border border-green-100 rounded-2xl flex items-center gap-3">
-                                <Users className="h-5 w-5 text-green-600" />
-                                <p className="text-xs font-bold text-green-800 leading-tight">{data.demandMeter.verifiedCount} investors verified documents this month.</p>
-                            </div>
+                        {/* High-Converting Hero Lead Form */}
+                        <div className="w-full lg:w-96">
+                            <BuyerLeadForm localityName={data.name} variant="compact" />
                         </div>
                     </div>
                 </div>
@@ -482,6 +450,7 @@ export default function DynamicLocalityPage({ params }) {
 
             {/* Floating WhatsApp CTA */}
             <FloatingWhatsAppCTA />
+            <StickyLeadBar localityName={data.name} />
 
             {/* Quick Links / Navigation to Hub */}
             <section className="py-20 bg-gray-900 text-white">

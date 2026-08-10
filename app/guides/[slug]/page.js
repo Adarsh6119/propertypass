@@ -1,6 +1,8 @@
 import Link from 'next/link';
 import { localities } from '@/app/data/localities';
 import { ArrowRight, MapPin, Calculator, HelpCircle, PhoneCall, CheckCircle2 } from 'lucide-react';
+import BuyerLeadForm from '@/app/components/BuyerLeadForm';
+import StickyLeadBar from '@/app/components/StickyLeadBar';
 
 // Helper to find locality with fuzzy/alias matching so no variant throws 404
 function findLocality(areaSlug) {
@@ -203,6 +205,11 @@ export default function CircleRateAreaPage({ params }) {
                         </div>
                     </div>
 
+                    {/* High-Converting Lead Capture Card */}
+                    <div className="my-8 not-prose">
+                        <BuyerLeadForm localityName={areaName} variant="compact" />
+                    </div>
+
                     {/* Stamp Duty */}
                     <h2 className="text-2xl font-bold text-gray-900 mt-10 mb-4">Stamp Duty for {areaName}, Varanasi</h2>
                     <div className="grid sm:grid-cols-3 gap-4 my-6">
@@ -295,6 +302,7 @@ export default function CircleRateAreaPage({ params }) {
                     </div>
                 </div>
             </article>
+            <StickyLeadBar localityName={areaName} />
         </main>
     );
 }
