@@ -34,7 +34,18 @@ export default function LivePropertyGrid({ locality, localityName, maxPrice, sho
             const res = await fetch(url)
             if (res.ok) {
                 const data = await res.json()
-                setProperties(data.properties || [])
+                let list = data.properties || []
+                // Fallback: If no properties found for specific locality filter, load all published properties
+                if (list.length === 0 && locality && locality !== 'all') {
+                    let fallbackUrl = `/api/properties/public`
+                    if (maxPrice) fallbackUrl += `?maxPrice=${maxPrice}`
+                    const fallbackRes = await fetch(fallbackUrl)
+                    if (fallbackRes.ok) {
+                        const fallbackData = await fallbackRes.json()
+                        list = fallbackData.properties || []
+                    }
+                }
+                setProperties(list)
             }
         } catch (err) {
             console.error('Failed to fetch live properties:', err)

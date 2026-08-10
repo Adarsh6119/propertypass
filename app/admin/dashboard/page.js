@@ -566,6 +566,40 @@ export default function AdminDashboardPage() {
     }
   }
 
+  const handlePhotoFileUpload = (e) => {
+    const files = Array.from(e.target.files || [])
+    if (!files.length) return
+
+    files.forEach(file => {
+      const reader = new FileReader()
+      reader.onloadend = () => {
+        const base64 = reader.result
+        setPropertyFormData(prev => {
+          const currentPhotos = Array.isArray(prev.photos)
+            ? prev.photos
+            : (prev.photos ? prev.photos.split(',').map(s => s.trim()).filter(Boolean) : [])
+          return {
+            ...prev,
+            photos: [...currentPhotos, base64]
+          }
+        })
+      }
+      reader.readAsDataURL(file)
+    })
+  }
+
+  const handleRemovePhoto = (indexToRemove) => {
+    setPropertyFormData(prev => {
+      const currentPhotos = Array.isArray(prev.photos)
+        ? prev.photos
+        : (prev.photos ? prev.photos.split(',').map(s => s.trim()).filter(Boolean) : [])
+      return {
+        ...prev,
+        photos: currentPhotos.filter((_, idx) => idx !== indexToRemove)
+      }
+    })
+  }
+
   const handleOpenPropertyModal = (prop = null) => {
     if (prop) {
       setEditingProperty(prop)
@@ -582,7 +616,9 @@ export default function AdminDashboardPage() {
         vda_approval_number: prop.vda_approval_number || '',
         verification_status: prop.verification_status || 'verified',
         is_published: prop.is_published !== false,
-        photos: Array.isArray(prop.photos) ? prop.photos.join(', ') : (prop.photos || ''),
+        photos: Array.isArray(prop.photos)
+          ? prop.photos
+          : (prop.photos ? prop.photos.split(',').map(s => s.trim()).filter(Boolean) : []),
         owner_contact: prop.owner_contact || ''
       })
     } else {
@@ -600,7 +636,7 @@ export default function AdminDashboardPage() {
         vda_approval_number: '',
         verification_status: 'verified',
         is_published: true,
-        photos: '',
+        photos: [],
         owner_contact: ''
       })
     }
@@ -616,9 +652,9 @@ export default function AdminDashboardPage() {
         : '/api/admin/properties'
       const method = editingProperty ? 'PUT' : 'POST'
 
-      const photosArray = propertyFormData.photos
-        ? propertyFormData.photos.split(',').map(s => s.trim()).filter(Boolean)
-        : []
+      const photosArray = Array.isArray(propertyFormData.photos)
+        ? propertyFormData.photos
+        : (propertyFormData.photos ? propertyFormData.photos.split(',').map(s => s.trim()).filter(Boolean) : [])
 
       const payload = {
         ...propertyFormData,
@@ -3336,16 +3372,69 @@ export default function AdminDashboardPage() {
               />
             </div>
 
-            {/* Row 6: Photos */}
-            <div className="space-y-2">
-              <label className="text-sm font-medium text-slate-300">Photo URLs (comma-separated)</label>
+            {/* Row 6: Photos & Image File Upload */}
+            <div className="space-y-3 p-4 bg-slate-800/50 rounded-xl border border-slate-700">
+              <div className="flex items-center justify-between">
+                <label className="text-sm font-bold text-white flex items-center gap-2">
+                  <span>📷 Property Images / Photos</span>
+                </label>
+                <span className="text-xs text-slate-400 font-mono">
+                  {Array.isArray(propertyFormData.photos) ? propertyFormData.photos.length : 0} photo(s) selected
+                </span>
+              </div>
+              
+              {/* File Upload Button */}
+              <div className="flex flex-col sm:flex-row gap-3 items-center">
+                <label className="w-full sm:w-auto flex items-center justify-center gap-2 bg-green-600 hover:bg-green-700 text-white font-bold text-xs px-4 py-2.5 rounded-xl cursor-pointer transition-all shadow-md shadow-green-600/20">
+                  <Plus className="h-4 w-4" /> Upload Image Files from Device
+                  <input
+                    type="file"
+                    accept="image/*"
+                    multiple
+                    className="hidden"
+                    onChange={handlePhotoFileUpload}
+                  />
+                </label>
+                <span className="text-xs text-slate-400">or paste image URL below</span>
+              </div>
+
+              {/* URL Input */}
               <Input
-                placeholder="https://images.pexels.com/..., https://..."
-                className="bg-slate-800 border-slate-700 text-white"
-                value={propertyFormData.photos}
-                onChange={(e) => setPropertyFormData(prev => ({ ...prev, photos: e.target.value }))}
+                placeholder="Or paste image URL (e.g. https://images.pexels.com/...) and press Enter"
+                className="bg-slate-800 border-slate-700 text-white text-xs"
+                onKeyDown={(e) => {
+                  if (e.key === 'Enter') {
+                    e.preventDefault()
+                    const val = e.target.value.trim()
+                    if (val) {
+                      setPropertyFormData(prev => ({
+                        ...prev,
+                        photos: [...(Array.isArray(prev.photos) ? prev.photos : []), val]
+                      }))
+                      e.target.value = ''
+                    }
+                  }
+                }}
               />
-              <p className="text-xs text-slate-500">Paste image URLs separated by commas. These will be shown on the public listing.</p>
+
+              {/* Photo Thumbnails Grid */}
+              {Array.isArray(propertyFormData.photos) && propertyFormData.photos.length > 0 && (
+                <div className="grid grid-cols-3 sm:grid-cols-4 md:grid-cols-6 gap-3 pt-2">
+                  {propertyFormData.photos.map((photoUrl, idx) => (
+                    <div key={idx} className="relative group rounded-xl overflow-hidden border border-slate-600 h-20 bg-slate-900 shadow-inner">
+                      <img src={photoUrl} alt={`Property ${idx + 1}`} className="w-full h-full object-cover" />
+                      <button
+                        type="button"
+                        className="absolute top-1 right-1 w-5 h-5 bg-red-600 hover:bg-red-700 text-white rounded-full flex items-center justify-center text-[10px] font-black shadow-lg transition-transform hover:scale-110"
+                        onClick={() => handleRemovePhoto(idx)}
+                        title="Remove Image"
+                      >
+                        ✕
+                      </button>
+                    </div>
+                  ))}
+                </div>
+              )}
             </div>
 
             {/* Row 7: Status & Published Toggle */}

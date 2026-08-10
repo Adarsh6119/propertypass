@@ -86,6 +86,37 @@ const inMemoryStore = {
   ]
 }
 
+function matchQueryItem(item, query) {
+  if (!query || Object.keys(query).length === 0) return true
+  for (let k in query) {
+    if (k === '$or') {
+      const orMatched = query.$or.some(subQ => matchQueryItem(item, subQ))
+      if (!orMatched) return false
+    } else if (k === '$and') {
+      const andMatched = query.$and.every(subQ => matchQueryItem(item, subQ))
+      if (!andMatched) return false
+    } else {
+      const val = query[k]
+      const itemVal = item[k]
+      if (val && typeof val === 'object' && !Array.isArray(val)) {
+        if (val.$regex) {
+          const reg = val.$regex instanceof RegExp ? val.$regex : new RegExp(val.$regex, 'i')
+          if (!reg.test(itemVal || '')) return false
+        }
+        if (val.$lte !== undefined) {
+          if ((itemVal || 0) > val.$lte) return false
+        }
+        if (val.$ne !== undefined) {
+          if (itemVal === val.$ne) return false
+        }
+      } else {
+        if (itemVal !== val) return false
+      }
+    }
+  }
+  return true
+}
+
 function createInMemoryDb() {
   return {
     collection: (name) => {
@@ -94,27 +125,9 @@ function createInMemoryDb() {
       return {
         find: (query = {}) => ({
           sort: () => ({
-            toArray: async () => {
-              return list.filter(item => {
-                for (let k in query) {
-                  if (k === 'is_published' && item.is_published !== query.is_published) return false
-                  if (k === 'locality' && query.locality?.$regex) {
-                    const reg = new RegExp(query.locality.$regex, 'i')
-                    if (!reg.test(item.locality)) return false
-                  }
-                  if (k === 'property_type' && query.property_type?.$regex) {
-                    const reg = new RegExp(query.property_type.$regex, 'i')
-                    if (!reg.test(item.property_type)) return false
-                  }
-                  if (k === 'price' && query.price?.$lte) {
-                    if (item.price > query.price.$lte) return false
-                  }
-                }
-                return true
-              })
-            }
+            toArray: async () => list.filter(item => matchQueryItem(item, query))
           }),
-          toArray: async () => list
+          toArray: async () => list.filter(item => matchQueryItem(item, query))
         }),
         findOne: async (query) => {
           return list.find(item => {
@@ -820,20 +833,22 @@ async function handleRoute(request, { params }) {
         ]
       }
 
-      if (locality) {
-        // Strip common suffixes for flexible matching like "pindra-varanasi" vs "pindra"
-        const cleanLocality = locality.toLowerCase().replace('-varanasi', '').replace('-', ' ')
-        query.$and = [
-          {
-            $or: [
-              { locality: { $regex: new RegExp(cleanLocality, 'i') } },
-              { location: { $regex: new RegExp(cleanLocality, 'i') } }
-            ]
-          }
-        ]
+      if (locality && locality !== 'all' && locality.trim() !== '') {
+        const cleanLocality = locality.toLowerCase().replace('-varanasi', '').replace(/-/g, ' ').trim()
+        if (cleanLocality && cleanLocality !== 'all' && cleanLocality !== 'general') {
+          query.$and = [
+            {
+              $or: [
+                { locality: { $regex: new RegExp(cleanLocality, 'i') } },
+                { location: { $regex: new RegExp(cleanLocality, 'i') } },
+                { title: { $regex: new RegExp(cleanLocality, 'i') } }
+              ]
+            }
+          ]
+        }
       }
 
-      if (propertyType) {
+      if (propertyType && propertyType !== 'all') {
         if (!query.$and) query.$and = []
         query.$and.push({ property_type: propertyType.toLowerCase() })
       }
