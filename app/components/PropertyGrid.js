@@ -1,5 +1,6 @@
 'use client'
 
+import { useState, useEffect } from 'react';
 import { MapPin, IndianRupee, Ruler, Eye, Loader2, MessageCircle } from 'lucide-react';
 import { getDefaultPropertyImage } from '@/lib/utils';
 import { trackAndOpenWhatsApp } from '@/app/components/WhatsAppTracker';
