@@ -1,8 +1,8 @@
 'use client'
 
-import { useState, useEffect } from 'react';
-import { MapPin, IndianRupee, Ruler, Eye, Loader2 } from 'lucide-react';
+import { MapPin, IndianRupee, Ruler, Eye, Loader2, MessageCircle } from 'lucide-react';
 import { getDefaultPropertyImage } from '@/lib/utils';
+import { trackAndOpenWhatsApp } from '@/app/components/WhatsAppTracker';
 
 export default function PropertyGrid({ localityName, localitySlug }) {
     const [properties, setProperties] = useState([]);
@@ -103,38 +103,54 @@ export default function PropertyGrid({ localityName, localitySlug }) {
                         </div>
                     ) : (
                         properties.map((prop) => (
-                            <div key={prop.id} className="bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all border border-gray-100 group">
-                                <div className="relative h-48 overflow-hidden">
-                                    <img
-                                        src={prop.photos?.[0] || getDefaultPropertyImage(prop.locality || localitySlug)}
-                                        alt={prop.title}
-                                        className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                                    />
-                                    {prop.verification_status === 'verified' && (
-                                        <div className="absolute top-4 left-4 bg-green-500 text-white text-xs font-bold px-2 py-1 rounded shadow-lg">
-                                            VERIFIED
+                            <div key={prop.id} className="bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all border border-gray-100 group flex flex-col justify-between">
+                                <div>
+                                    <div className="relative h-48 overflow-hidden">
+                                        <img
+                                            src={prop.photos?.[0] || getDefaultPropertyImage(prop.locality || localitySlug)}
+                                            alt={prop.title}
+                                            className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                                        />
+                                        {prop.verification_status === 'verified' && (
+                                            <div className="absolute top-4 left-4 bg-green-500 text-white text-xs font-bold px-2 py-1 rounded shadow-lg">
+                                                VERIFIED
+                                            </div>
+                                        )}
+                                        <div className="absolute top-4 right-4 bg-white/90 backdrop-blur px-2 py-1 rounded text-xs font-bold text-gray-900">
+                                            {prop.property_type ? prop.property_type.toUpperCase() : 'PLOT'}
                                         </div>
-                                    )}
-                                    <div className="absolute top-4 right-4 bg-white/90 backdrop-blur px-2 py-1 rounded text-xs font-bold text-gray-900">
-                                        Plot
+                                    </div>
+
+                                    <div className="p-5">
+                                        <h3 className="font-bold text-gray-900 mb-3 truncate">{prop.title}</h3>
+                                        <div className="flex items-center gap-4 text-gray-500 text-sm mb-4">
+                                            <div className="flex items-center gap-1 font-extrabold text-gray-900">
+                                                <IndianRupee className="h-4 w-4 text-green-600" /> {formatPrice(prop.price)}
+                                            </div>
+                                            <div className="flex items-center gap-1 font-bold">
+                                                <Ruler className="h-4 w-4 text-slate-400" /> {prop.size} {prop.size && !prop.size.toLowerCase().includes('sq') ? 'sq.ft' : ''}
+                                            </div>
+                                        </div>
+                                        <div className="flex items-center gap-1 text-gray-400 text-xs mb-5">
+                                            <MapPin className="h-3.5 w-3.5 text-red-500 flex-shrink-0" /> {prop.location || 'Varanasi'}
+                                        </div>
                                     </div>
                                 </div>
 
-                                <div className="p-5">
-                                    <h3 className="font-bold text-gray-900 mb-3 truncate">{prop.title}</h3>
-                                    <div className="flex items-center gap-4 text-gray-500 text-sm mb-4">
-                                        <div className="flex items-center gap-1">
-                                            <IndianRupee className="h-4 w-4" /> {formatPrice(prop.price)}
-                                        </div>
-                                        <div className="flex items-center gap-1">
-                                            <Ruler className="h-4 w-4" /> {prop.size} {prop.size && 'sq.ft'}
-                                        </div>
-                                    </div>
-                                    <div className="flex items-center gap-1 text-gray-400 text-xs mb-5">
-                                        <MapPin className="h-3 w-3" /> {prop.location || 'Varanasi'}
-                                    </div>
-                                    <button className="w-full bg-gray-900 text-white py-2 rounded-xl font-semibold hover:bg-gray-800 transition-colors">
-                                        View Details
+                                <div className="p-5 pt-0">
+                                    <button
+                                        onClick={() => {
+                                            const msg = `Hi PropertyPass, I want details & site visit for: ${prop.title} (Rs.${formatPrice(prop.price)}) in ${localityName || prop.location || 'Varanasi'}`
+                                            trackAndOpenWhatsApp({
+                                                sourcePage: `Locality Grid (${localityName || 'Public'})`,
+                                                message: msg,
+                                                locality: prop.locality || localitySlug || 'General',
+                                                metadata: { propertyId: prop.id, title: prop.title, price: prop.price }
+                                            })
+                                        }}
+                                        className="w-full bg-slate-900 hover:bg-slate-800 text-white py-3 rounded-xl font-bold flex items-center justify-center gap-2 transition-all shadow-md active:scale-95 cursor-pointer"
+                                    >
+                                        <MessageCircle className="h-4 w-4 text-green-400" /> View Details & Enquire
                                     </button>
                                 </div>
                             </div>
