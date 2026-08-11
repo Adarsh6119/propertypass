@@ -88,11 +88,14 @@ export default function sitemap() {
     }));
 
     return [
-        { url: 'https://propertypass.in', lastModified: new Date(), priority: 1 },
-        { url: 'https://propertypass.in/plot-verification-varanasi', lastModified: new Date(), priority: 1 },
-        { url: 'https://propertypass.in/verified-properties-under-50-lakh-varanasi', lastModified: new Date(), priority: 0.9 },
-        { url: 'https://propertypass.in/vda-approved-hub', lastModified: new Date(), priority: 0.9 },
-        { url: 'https://propertypass.in/blog', lastModified: new Date(), priority: 0.8 },
+        { url: 'https://propertypass.in', lastModified: new Date(), changeFrequency: 'daily', priority: 1 },
+        { url: 'https://propertypass.in/varanasi-property-verification', lastModified: new Date(), changeFrequency: 'weekly', priority: 1 },
+        { url: 'https://propertypass.in/verified-properties-under-50-lakh-varanasi', lastModified: new Date(), changeFrequency: 'weekly', priority: 0.9 },
+        { url: 'https://propertypass.in/vda-approved-hub', lastModified: new Date(), changeFrequency: 'weekly', priority: 0.9 },
+        { url: 'https://propertypass.in/add-property', lastModified: new Date(), changeFrequency: 'monthly', priority: 0.7 },
+        { url: 'https://propertypass.in/blog', lastModified: new Date(), changeFrequency: 'weekly', priority: 0.8 },
+        { url: 'https://propertypass.in/privacy', lastModified: new Date(), changeFrequency: 'yearly', priority: 0.3 },
+        { url: 'https://propertypass.in/terms', lastModified: new Date(), changeFrequency: 'yearly', priority: 0.3 },
         ...commercialPlotRoutes,
         ...budgetRoutes,
         ...toolRoutes,
