@@ -100,30 +100,61 @@ function getLocalityData(rawSlug) {
 export async function generateStaticParams() {
     const paramsMap = new Map()
 
-    // 1. Commercial Plots for Sale (240+ localities)
+    // 1. Commercial Plots for Sale (240+ localities) - Plural & Singular
     localities.forEach(loc => {
         const cleanSlug = loc.slug.replace('-varanasi', '').trim()
         if (cleanSlug) {
             paramsMap.set(`plots-for-sale-in-${cleanSlug}-varanasi`, { slug: `plots-for-sale-in-${cleanSlug}-varanasi` })
             paramsMap.set(`plots-for-sale-in-${cleanSlug}`, { slug: `plots-for-sale-in-${cleanSlug}` })
+            paramsMap.set(`plot-for-sale-in-${cleanSlug}-varanasi`, { slug: `plot-for-sale-in-${cleanSlug}-varanasi` })
+            paramsMap.set(`plot-for-sale-in-${cleanSlug}`, { slug: `plot-for-sale-in-${cleanSlug}` })
         }
     })
 
-    // 2. Budget Filter Landing Pages
+    // 2. Budget Filter Landing Pages - Plural, Singular & Lakhs variations
     Object.keys(budgetConfig).forEach(bKey => {
         paramsMap.set(`plots-under-${bKey}-varanasi`, { slug: `plots-under-${bKey}-varanasi` })
         paramsMap.set(`plots-under-${bKey}`, { slug: `plots-under-${bKey}` })
+        paramsMap.set(`plot-under-${bKey}-varanasi`, { slug: `plot-under-${bKey}-varanasi` })
+        paramsMap.set(`plot-under-${bKey}`, { slug: `plot-under-${bKey}` })
+
+        // Add 's' suffix variation (e.g. 10-lakhs)
+        if (bKey.endsWith('-lakh')) {
+            const lakhsKey = `${bKey}s`
+            paramsMap.set(`plots-under-${lakhsKey}-varanasi`, { slug: `plots-under-${lakhsKey}-varanasi` })
+            paramsMap.set(`plots-under-${lakhsKey}`, { slug: `plots-under-${lakhsKey}` })
+            paramsMap.set(`plot-under-${lakhsKey}-varanasi`, { slug: `plot-under-${lakhsKey}-varanasi` })
+            paramsMap.set(`plot-under-${lakhsKey}`, { slug: `plot-under-${lakhsKey}` })
+        }
     })
 
     return Array.from(paramsMap.values())
 }
 
+function parseBudgetSlug(slug) {
+    if (!slug) return null
+    let clean = slug.toLowerCase()
+    if (!clean.startsWith('plots-under-') && !clean.startsWith('plot-under-')) return null
+
+    clean = clean
+        .replace(/^plots-under-/, '')
+        .replace(/^plot-under-/, '')
+        .replace('-varanasi', '')
+        .trim()
+
+    // Handle trailing 's' in 'lakhs'
+    if (clean.endsWith('-lakhs')) {
+        clean = clean.slice(0, -1) // converts '10-lakhs' to '10-lakh'
+    }
+
+    return budgetConfig[clean] || null
+}
+
 export async function generateMetadata({ params }) {
     const slug = params?.slug || ''
 
-    if (slug.startsWith('plots-under-')) {
-        const bKey = slug.replace('plots-under-', '').replace('-varanasi', '')
-        const data = budgetConfig[bKey]
+    if (slug.startsWith('plots-under-') || slug.startsWith('plot-under-')) {
+        const data = parseBudgetSlug(slug)
         if (!data) return {}
 
         return {
@@ -141,7 +172,7 @@ export async function generateMetadata({ params }) {
         }
     }
 
-    if (slug.startsWith('plots-for-sale-in-')) {
+    if (slug.startsWith('plots-for-sale-in-') || slug.startsWith('plot-for-sale-in-')) {
         const data = getLocalityData(slug)
         if (!data) return {}
 
@@ -176,10 +207,9 @@ export async function generateMetadata({ params }) {
 export default function RootDynamicPage({ params }) {
     const slug = params?.slug || ''
 
-    // --- CASE 1: BUDGET LANDING PAGES (/plots-under-[budget]-varanasi) ---
-    if (slug.startsWith('plots-under-')) {
-        const bKey = slug.replace('plots-under-', '').replace('-varanasi', '')
-        const data = budgetConfig[bKey]
+    // --- CASE 1: BUDGET LANDING PAGES (/plots-under-[budget]-varanasi or /plot-under-[budget]-varanasi) ---
+    if (slug.startsWith('plots-under-') || slug.startsWith('plot-under-')) {
+        const data = parseBudgetSlug(slug)
         if (!data) notFound()
 
         const faqs = [
@@ -294,13 +324,13 @@ export default function RootDynamicPage({ params }) {
         )
     }
 
-    // --- CASE 2: COMMERCIAL LOCALITY BUYER PAGES (/plots-for-sale-in-[locality]-varanasi) ---
-    if (slug.startsWith('plots-for-sale-in-')) {
+    // --- CASE 2: COMMERCIAL LOCALITY BUYER PAGES (/plots-for-sale-in-[locality]-varanasi or /plot-for-sale-in-[locality]-varanasi) ---
+    if (slug.startsWith('plots-for-sale-in-') || slug.startsWith('plot-for-sale-in-')) {
         const data = getLocalityData(slug)
         if (!data) notFound()
 
         const localityName = data.name
-        const cleanSlug = slug.replace(/^plots-for-sale-in-/, '').replace('-varanasi', '').trim()
+        const cleanSlug = slug.replace(/^plots-for-sale-in-/, '').replace(/^plot-for-sale-in-/, '').replace('-varanasi', '').trim()
 
         const faqs = [
             {
