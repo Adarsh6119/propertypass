@@ -2,6 +2,16 @@ import { localities } from './data/localities';
 import { vdaLocalities } from './data/vda-localities';
 
 export default function sitemap() {
+    const commercialPlotRoutes = localities.map((loc) => {
+        const cleanSlug = loc.slug.replace('-varanasi', '').trim();
+        return {
+            url: `https://propertypass.in/plots-for-sale-in-${cleanSlug}-varanasi`,
+            lastModified: new Date(),
+            changeFrequency: 'daily',
+            priority: 1.0,
+        };
+    });
+
     const localityRoutes = localities.map((loc) => ({
         url: `https://propertypass.in/plot-verification/${loc.slug}`,
         lastModified: new Date(),
@@ -9,11 +19,27 @@ export default function sitemap() {
         priority: 0.9,
     }));
 
-    const vdaRoutes = Object.keys(vdaLocalities).map((slug) => ({
-        url: `https://propertypass.in/vda-approved-properties/${slug}`,
+    const vdaRoutes = localities.map((loc) => {
+        const cleanSlug = loc.slug.replace('-varanasi', '').trim();
+        return {
+            url: `https://propertypass.in/vda-approved-properties/${cleanSlug}`,
+            lastModified: new Date(),
+            changeFrequency: 'weekly',
+            priority: 0.9,
+        };
+    });
+
+    const budgetRoutes = [
+        '10-lakh',
+        '20-lakh',
+        '30-lakh',
+        '50-lakh',
+        '1-crore'
+    ].map((b) => ({
+        url: `https://propertypass.in/plots-under-${b}-varanasi`,
         lastModified: new Date(),
-        changeFrequency: 'monthly',
-        priority: 0.8,
+        changeFrequency: 'daily',
+        priority: 0.9,
     }));
 
     const guideRoutes = [
@@ -67,6 +93,8 @@ export default function sitemap() {
         { url: 'https://propertypass.in/verified-properties-under-50-lakh-varanasi', lastModified: new Date(), priority: 0.9 },
         { url: 'https://propertypass.in/vda-approved-hub', lastModified: new Date(), priority: 0.9 },
         { url: 'https://propertypass.in/blog', lastModified: new Date(), priority: 0.8 },
+        ...commercialPlotRoutes,
+        ...budgetRoutes,
         ...toolRoutes,
         ...blogRoutes,
         ...guideRoutes,
