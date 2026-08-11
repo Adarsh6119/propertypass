@@ -1,4 +1,4 @@
-export default function FAQSchema({ faqs, localityName }) {
+export default function FAQSchema({ faqs, localityName, title, renderUI = true }) {
     if (!faqs || faqs.length === 0) return null;
 
     const schema = {
@@ -14,6 +14,17 @@ export default function FAQSchema({ faqs, localityName }) {
         }))
     };
 
+    if (!renderUI) {
+        return (
+            <script
+                type="application/ld+json"
+                dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
+            />
+        );
+    }
+
+    const headingText = title || (localityName ? `Plot Verification in ${localityName}` : 'Frequently Asked Questions');
+
     return (
         <>
             <script
@@ -24,7 +35,7 @@ export default function FAQSchema({ faqs, localityName }) {
             <section className="py-20 bg-gray-50">
                 <div className="container mx-auto px-6 max-w-4xl">
                     <h2 className="text-3xl md:text-5xl font-extrabold text-gray-900 mb-12 text-center">
-                        Frequently Asked Questions – <span className="text-orange-600">Plot Verification in {localityName}</span>
+                        Frequently Asked Questions – <span className="text-orange-600">{headingText}</span>
                     </h2>
 
                     <div className="space-y-6">
@@ -42,7 +53,7 @@ export default function FAQSchema({ faqs, localityName }) {
                         ))}
 
                         <div className="bg-orange-600 text-white p-10 rounded-[3rem] text-center mt-12 shadow-2xl shadow-orange-600/20">
-                            <h3 className="text-3xl font-bold mb-4">Have another question about {localityName}?</h3>
+                            <h3 className="text-3xl font-bold mb-4">Have another question{localityName ? ` about ${localityName}` : ''}?</h3>
                             <p className="text-xl text-orange-100 mb-8">Our team is happy to help. First verification is completely free.</p>
                             <a href="https://wa.me/918400565666" className="inline-block bg-white text-orange-600 px-12 py-5 rounded-2xl text-xl font-bold hover:bg-gray-100 transition-transform active:scale-95 shadow-lg">
                                 Need help? Reach out to us

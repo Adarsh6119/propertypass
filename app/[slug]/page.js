@@ -222,7 +222,7 @@ export default function RootDynamicPage({ params }) {
         return (
             <div className="min-h-screen bg-white text-gray-900 selection:bg-green-100 selection:text-green-900">
                 <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(budgetSchema) }} />
-                <FAQSchema faqs={faqs} />
+                <FAQSchema faqs={faqs} renderUI={false} />
                 <Navbar />
 
                 {/* Premium Hero Section */}
@@ -493,7 +493,7 @@ export default function RootDynamicPage({ params }) {
         return (
             <div className="min-h-screen bg-white text-gray-900 selection:bg-green-100 selection:text-green-900">
                 <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(realEstateSchema) }} />
-                <FAQSchema faqs={faqs} />
+                <FAQSchema faqs={faqs} renderUI={false} />
                 <Navbar />
 
                 {/* Premium Hero */}
