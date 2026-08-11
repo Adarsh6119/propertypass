@@ -210,6 +210,25 @@ export default function CircleRateAreaPage({ params }) {
                         <BuyerLeadForm localityName={areaName} variant="compact" />
                     </div>
 
+                    {/* Commercial Buyer Interlinking Callout */}
+                    <div className="my-8 p-6 bg-gradient-to-r from-emerald-950 via-slate-900 to-slate-950 rounded-3xl border border-emerald-500/40 text-white shadow-xl not-prose">
+                        <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+                            <div className="space-y-1">
+                                <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-500/20 text-emerald-400 text-xs font-extrabold uppercase">
+                                    🏡 Looking to Buy Land in {areaName}?
+                                </span>
+                                <h3 className="text-xl font-bold text-white">View Available Verified Plots in {areaName}</h3>
+                                <p className="text-slate-300 text-xs sm:text-sm">VDA approved & document checked listings starting from ₹15 Lakhs.</p>
+                            </div>
+                            <Link 
+                                href={`/plots-for-sale-in-${areaSlug.replace('-varanasi','')}-varanasi`}
+                                className="shrink-0 bg-gradient-to-r from-emerald-500 to-green-600 hover:from-emerald-600 hover:to-green-700 text-white font-extrabold text-xs sm:text-sm px-5 py-3 rounded-xl shadow-lg transition-all flex items-center gap-1.5"
+                            >
+                                View {areaName} Plots →
+                            </Link>
+                        </div>
+                    </div>
+
                     {/* Stamp Duty */}
                     <h2 className="text-2xl font-bold text-gray-900 mt-10 mb-4">Stamp Duty for {areaName}, Varanasi</h2>
                     <div className="grid sm:grid-cols-3 gap-4 my-6">

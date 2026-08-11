@@ -1,4 +1,5 @@
 import { notFound } from 'next/navigation';
+import Link from 'next/link';
 import { localities } from '@/app/data/localities';
 import localityData from '@/app/data/locality-data.json';
 import Header from '@/app/components/Header';
@@ -214,6 +215,27 @@ export default function LocalityPage({ params }) {
 
                 {/* 11. Trust Badges */}
                 <TrustBadges />
+
+                {/* Commercial Buyer Callout */}
+                <div className="container mx-auto px-6 max-w-5xl my-8">
+                    <div className="p-6 bg-slate-900 text-white rounded-3xl border border-slate-800 shadow-xl flex flex-col md:flex-row items-center justify-between gap-4">
+                        <div>
+                            <span className="text-xs font-bold text-green-400 uppercase tracking-widest bg-green-500/10 px-3 py-1 rounded-full border border-green-500/20">
+                                🏠 Verified Land for Sale
+                            </span>
+                            <h3 className="text-xl font-bold text-white mt-2">Looking for Plots for Sale in {locality.name}?</h3>
+                            <p className="text-sm text-slate-300">Explore 100% VDA approved plots listed by direct owners with zero legal risk.</p>
+                        </div>
+                        <div className="flex flex-wrap gap-3">
+                            <Link 
+                                href={`/plots-for-sale-in-${locality.slug.replace('-varanasi','')}-varanasi`}
+                                className="bg-green-600 hover:bg-green-700 text-white font-bold text-sm px-5 py-3 rounded-xl shadow-lg transition-all"
+                            >
+                                View {locality.name} Plots for Sale →
+                            </Link>
+                        </div>
+                    </div>
+                </div>
 
                 {/* 12. Property Grid */}
                 <PropertyGrid

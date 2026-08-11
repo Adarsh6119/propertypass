@@ -30,18 +30,15 @@ export default function Footer() {
                     </div>
 
                     <div>
-                        <h4 className="text-lg font-bold mb-6 text-green-500">Premium Hubs</h4>
-                        <ul className="space-y-4 text-gray-400 text-sm">
-                            <li>
-                                <Link href="/vda-approved-hub" className="hover:text-white flex items-center gap-2 group">
-                                    <span className="w-1.5 h-1.5 bg-green-600 rounded-full group-hover:scale-150 transition-transform"></span>
-                                    VDA Approved Plots
-                                </Link>
-                            </li>
-                            <li><Link href="/verified-properties-under-50-lakh-varanasi" className="hover:text-white">Properties Under 50 Lakh</Link></li>
-                            <li><Link href="/vda-approved-properties/pindra" className="hover:text-white">Pindra Properties</Link></li>
-                            <li><Link href="/vda-approved-properties/shivpur" className="hover:text-white">Shivpur VDA Layouts</Link></li>
-                            <li><Link href="/vda-approved-properties/sarnath" className="hover:text-white">Sarnath Real Estate</Link></li>
+                        <h4 className="text-lg font-bold mb-4 text-green-500">Buy Verified Plots</h4>
+                        <ul className="space-y-2.5 text-gray-400 text-sm">
+                            <li><Link href="/vda-approved-hub" className="hover:text-white font-semibold text-green-400">🛡️ VDA Approved Hub</Link></li>
+                            <li><Link href="/plots-for-sale-in-sigra-varanasi" className="hover:text-white">Plots for Sale in Sigra</Link></li>
+                            <li><Link href="/plots-for-sale-in-lanka-varanasi" className="hover:text-white">Plots for Sale in Lanka</Link></li>
+                            <li><Link href="/plots-for-sale-in-pindra-varanasi" className="hover:text-white">Plots for Sale in Pindra</Link></li>
+                            <li><Link href="/plots-for-sale-in-shivpur-varanasi" className="hover:text-white">Plots for Sale in Shivpur</Link></li>
+                            <li><Link href="/plots-under-20-lakh-varanasi" className="hover:text-white text-amber-400 font-bold">Plots Under 20 Lakhs</Link></li>
+                            <li><Link href="/plots-under-30-lakh-varanasi" className="hover:text-white text-amber-400 font-bold">Plots Under 30 Lakhs</Link></li>
                         </ul>
                     </div>
 

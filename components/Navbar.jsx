@@ -44,6 +44,7 @@ export default function Navbar() {
     }
 
     const navLinks = [
+        { href: '/plots-for-sale-in-sigra-varanasi', label: 'Buy Plots 🏡' },
         { href: '/vda-approved-hub', label: 'VDA Hub' },
         { href: '/guides/circle-rate-varanasi-2026', label: 'Circle Rate 2026' },
         { href: '/tools/stamp-duty-calculator', label: 'Calculator' },

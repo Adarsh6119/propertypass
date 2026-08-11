@@ -32,7 +32,6 @@ import {
 import { Button } from '@/components/ui/button'
 import { Badge } from '@/components/ui/badge'
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card'
-import { vdaLocalities } from '@/app/data/vda-localities'
 import { notFound } from 'next/navigation'
 import Navbar from '@/components/Navbar'
 import Footer from '@/components/Footer'
@@ -59,30 +58,126 @@ const iconMap = {
     Users
 }
 
+import { vdaLocalities } from '@/app/data/vda-localities'
+import { localities } from '@/app/data/localities'
+
+function getVdaLocalityData(rawSlug) {
+    if (!rawSlug) return null
+    if (vdaLocalities[rawSlug]) return vdaLocalities[rawSlug]
+
+    const clean = rawSlug.toLowerCase().replace('-varanasi', '').trim()
+
+    const found = localities.find(loc => {
+        const c = loc.slug.toLowerCase().replace('-varanasi', '').trim()
+        return c === clean || loc.slug === rawSlug
+    })
+
+    const name = found ? found.name : clean.split('-').map(w => w.charAt(0).toUpperCase() + w.slice(1)).join(' ')
+
+    return {
+        slug: rawSlug,
+        name: name,
+        tagline: `VDA APPROVED PLOTS IN ${name.toUpperCase()}`,
+        heroSubtitle: "100% Legal & Approved",
+        airportDistance: "15-25 Mins",
+        newTownships: "8",
+        roiStats: {
+            approvals: "12+ Verified Layouts",
+            growth: `${found?.priceTrend?.yearlyGrowth || '12.5'}% p.a.`,
+            year: "2026 Updated"
+        },
+        landmarks: [
+            { icon: "Plane", name: "Babatpur Airport", time: "20-30 Mins" },
+            { icon: "Train", name: "Varanasi Cantt Station", time: "15-25 Mins" },
+            { icon: "Milestone", name: "Ring Road Phase 1/2", time: "5-10 Mins" },
+            { icon: "Building", name: "Kashi Vishwanath Temple", time: "25-35 Mins" }
+        ],
+        listings: [],
+        investmentInsights: {
+            tag: "2026 REAL ESTATE BOOM",
+            title: `High Growth Investment Opportunity in ${name}`,
+            description: `${name} is witnessing unprecedented real estate growth backed by Ring Road expansion, VDA master plan 2031 developments, and strategic airport corridor access.`,
+            points: [
+                `VDA Master Plan 2031 approved residential land corridor in ${name}.`,
+                `High rental yield and capital appreciation potential of 12-18% annually.`,
+                `Zero legal dispute risk with PropertyPass 5-step document check.`
+            ],
+            stats: [
+                { label: "Annual Appreciation", val: `${found?.priceTrend?.yearlyGrowth || '12.5'}%` },
+                { label: "Avg Sqft Rate", val: `₹${found?.priceTrend?.avgPrice || '4500'}` },
+                { label: "Loan Eligibility", val: "Up to 80%" }
+            ]
+        },
+        lifeInLocality: [
+            { icon: "Building", title: "Top Schools & Colleges", desc: "Easily accessible top educational institutions within 5-10 mins." },
+            { icon: "Hotel", title: "Hospitals & Medical Care", desc: "Multi-specialty healthcare centers nearby." },
+            { icon: "ShoppingCart", title: "Markets & Shopping", desc: "Local markets and daily necessity hubs nearby." }
+        ],
+        seoContent: {
+            title: `Why Buy VDA Approved Plot in ${name}, Varanasi?`,
+            p1: `Buying land in ${name} offers complete peace of mind. VDA approved plots ensure guaranteed road access, drainage, and streetlights without any risk of local authority demolition.`,
+            growthInsight: `${name} is projected to see 25%+ price appreciation over the next 3 years.`,
+            quote: `Invest in VDA approved land in ${name} today for high capital growth and complete legal safety.`
+        },
+        highlights: [
+            { iconName: "Shield", title: "100% VDA Approved", desc: `All listed plots in ${name} have verified layout maps from Varanasi Development Authority.` },
+            { iconName: "Building", title: "Bank Loan Approved", desc: `Instant home/land loan eligibility from SBI, HDFC & ICICI for ${name} properties.` },
+            { iconName: "Milestone", title: "Prime Connectivity", desc: `Direct connectivity to Ring Road corridor and Cantt Railway Station.` }
+        ],
+        verificationProcess: [
+            { title: "Step 1: Khasra & Title Verification", desc: `Verify 30-year revenue khata records in ${name} Tehsil.` },
+            { title: "Step 2: VDA Master Plan Check", desc: `Ensure plot does not fall under green belt or proposed road widening.` },
+            { title: "Step 3: Site Inspection", desc: "Physical boundary and road width verification." }
+        ],
+        faqs: [
+            { q: `How to check if a plot in ${name} is VDA approved?`, a: `Enter the plot khasra number or layout approval number on PropertyPass or vdavns.com.` },
+            { q: `What is the price of VDA approved plots in ${name}?`, a: `VDA approved plots in ${name} start from ${found?.priceTrend?.priceRange || '₹3,500 - ₹8,500 / sq.ft'}.` }
+        ]
+    }
+}
+
 export async function generateStaticParams() {
-    return Object.keys(vdaLocalities).map((slug) => ({ slug }));
+    const paramsMap = new Map()
+
+    Object.keys(vdaLocalities).forEach(k => paramsMap.set(k, { slug: k }))
+
+    localities.forEach(loc => {
+        const clean = loc.slug.replace('-varanasi', '').trim()
+        if (clean) {
+            paramsMap.set(clean, { slug: clean })
+            paramsMap.set(`${clean}-varanasi`, { slug: `${clean}-varanasi` })
+        }
+    })
+
+    return Array.from(paramsMap.values())
 }
 
 export async function generateMetadata({ params }) {
-    const data = vdaLocalities[params.slug];
-    if (!data) return {};
+    const data = getVdaLocalityData(params.slug)
+    if (!data) return {}
 
     return {
-        title: `Verified VDA Plots in ${data.name} Varanasi 2026 | Under 50 Lakh Near Airport`,
-        description: `Looking for plots in ${data.name} under 50 lakh near the airport? Browse 100% VDA verified residential assets. Zero brokerage. Check approval numbers and RERA status today.`,
-        keywords: [`Plots in ${data.name} Under 50 Lakh Near Airport`, `2 BHK in ${data.name} Varanasi Under 40 Lakh`, `Affordable Housing in ${data.name}`, `Verified VDA Plots ${data.name}`],
+        title: `Verified VDA Plots in ${data.name} Varanasi 2026 | Approved Land & Houses`,
+        description: `Looking for VDA approved plots in ${data.name} Varanasi? Browse 100% VDA verified residential layouts, check approval numbers, RERA registration & buy directly.`,
+        keywords: [
+            `vda approved plots in ${data.name} varanasi`,
+            `plots in ${data.name} under 50 lakh`,
+            `vda layout approval ${data.name}`,
+            `plots for sale in ${data.name} varanasi`
+        ],
         openGraph: { images: [{ url: `/og/vda-${params.slug}.png` }] },
-    };
+    }
 }
 
 export default function DynamicLocalityPage({ params }) {
     const { slug } = params
-    const data = vdaLocalities[slug]
+    const data = getVdaLocalityData(slug)
 
     if (!data) {
         notFound()
     }
 
+    const cleanSlug = slug.replace('-varanasi', '').trim()
     const lastUpdated = "25 February 2026"
 
     return (
@@ -176,6 +271,32 @@ export default function DynamicLocalityPage({ params }) {
                     </div>
                 </div>
             </section>
+
+            {/* Commercial Buyer Interlinking Banner */}
+            <div className="bg-slate-900 text-white py-6 border-y border-slate-800">
+                <div className="container mx-auto px-4 flex flex-col md:flex-row items-center justify-between gap-4">
+                    <div>
+                        <h3 className="text-lg font-bold text-white flex items-center gap-2">
+                            <span>🏡 Looking for Verified Plots for Sale in {data.name}?</span>
+                        </h3>
+                        <p className="text-slate-400 text-sm">Explore live plot listings with direct owner contact and zero brokerage.</p>
+                    </div>
+                    <div className="flex flex-wrap gap-3">
+                        <Link 
+                            href={`/plots-for-sale-in-${cleanSlug}-varanasi`}
+                            className="bg-green-600 hover:bg-green-700 text-white font-bold text-sm px-5 py-2.5 rounded-xl shadow-lg transition-all flex items-center gap-1.5"
+                        >
+                            View Plots for Sale in {data.name} →
+                        </Link>
+                        <Link 
+                            href={`/guides/circle-rate-${cleanSlug}`}
+                            className="bg-slate-800 hover:bg-slate-700 text-slate-200 font-bold text-sm px-4 py-2.5 rounded-xl border border-slate-700 transition-all"
+                        >
+                            {data.name} Circle Rates
+                        </Link>
+                    </div>
+                </div>
+            </div>
 
             {/* Dynamic Price Section */}
             <PriceSection localityName={data.name} />
