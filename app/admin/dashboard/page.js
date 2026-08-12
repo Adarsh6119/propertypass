@@ -50,6 +50,7 @@ import {
 import { PieChart, Pie, Cell, Tooltip, Legend, ResponsiveContainer } from 'recharts'
 
 import { localities as allLocalitiesData } from '@/app/data/localities'
+import { compressImage } from '@/lib/imageCompressor'
 
 // Clean and deduplicate locality list for admin dropdown (240+ localities)
 const ALL_LOCALITIES_LIST = Array.from(
@@ -579,26 +580,26 @@ export default function AdminDashboardPage() {
     }
   }
 
-  const handlePhotoFileUpload = (e) => {
+  const handlePhotoFileUpload = async (e) => {
     const files = Array.from(e.target.files || [])
     if (!files.length) return
 
-    files.forEach(file => {
-      const reader = new FileReader()
-      reader.onloadend = () => {
-        const base64 = reader.result
+    for (const file of files) {
+      try {
+        const compressedBase64 = await compressImage(file)
         setPropertyFormData(prev => {
           const currentPhotos = Array.isArray(prev.photos)
             ? prev.photos
             : (prev.photos ? prev.photos.split(',').map(s => s.trim()).filter(Boolean) : [])
           return {
             ...prev,
-            photos: [...currentPhotos, base64]
+            photos: [...currentPhotos, compressedBase64]
           }
         })
+      } catch (err) {
+        console.error('Failed to compress photo:', err)
       }
-      reader.readAsDataURL(file)
-    })
+    }
   }
 
   const handleRemovePhoto = (indexToRemove) => {
@@ -671,10 +672,15 @@ export default function AdminDashboardPage() {
         ? propertyFormData.photos
         : (propertyFormData.photos ? propertyFormData.photos.split(',').map(s => s.trim()).filter(Boolean) : [])
 
+      // Automatically compress any large photos before sending payload
+      const compressedPhotos = await Promise.all(
+        photosArray.map(photo => compressImage(photo))
+      )
+
       const payload = {
         ...propertyFormData,
         price: parseInt(propertyFormData.price) || 0,
-        photos: photosArray
+        photos: compressedPhotos
       }
 
       const res = await fetch(url, {
@@ -687,12 +693,22 @@ export default function AdminDashboardPage() {
         setPropertyModalOpen(false)
         loadDashboardData()
       } else {
-        const errData = await res.json()
-        alert(errData.error || 'Failed to save property')
+        let errorMsg = 'Failed to save property'
+        if (res.status === 413) {
+          errorMsg = 'Property photos are too large for server payload limits. Please remove some photos or choose smaller files.'
+        } else {
+          try {
+            const errData = await res.json()
+            errorMsg = errData.error || errorMsg
+          } catch (e) {
+            errorMsg = `Server error (${res.status}). Please try again.`
+          }
+        }
+        alert(errorMsg)
       }
     } catch (err) {
       console.error('Failed to save property:', err)
-      alert('Error saving property')
+      alert('Error saving property: ' + (err.message || 'Unknown error'))
     } finally {
       setPropertyLoading(false)
     }

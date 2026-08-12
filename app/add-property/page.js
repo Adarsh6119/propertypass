@@ -17,6 +17,7 @@ import {
 } from 'lucide-react'
 import Navbar from '@/components/Navbar'
 import Footer from '@/components/Footer'
+import { compressImage } from '@/lib/imageCompressor'
 
 const DOCUMENT_TYPES = [
   { id: 'sale_deed', name: 'Sale Deed', description: 'Original sale deed document', required: true },
@@ -141,25 +142,17 @@ export default function AddPropertyPage() {
     try {
       const newPhotos = await Promise.all(
         files.map(async (file) => {
-          if (file.size > 5 * 1024 * 1024) {
-            throw new Error(`File ${file.name} is too large. Max 5MB per photo.`)
-          }
           if (!file.type.startsWith('image/')) {
             throw new Error(`File ${file.name} is not an image.`)
           }
-
-          return new Promise((resolve, reject) => {
-            const reader = new FileReader()
-            reader.onload = () => resolve({
-              id: uuidv4(),
-              name: file.name,
-              data: reader.result,
-              size: file.size,
-              type: file.type
-            })
-            reader.onerror = reject
-            reader.readAsDataURL(file)
-          })
+          const compressedData = await compressImage(file)
+          return {
+            id: uuidv4(),
+            name: file.name,
+            data: compressedData,
+            size: file.size,
+            type: file.type
+          }
         })
       )
 
