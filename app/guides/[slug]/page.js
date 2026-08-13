@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import { notFound } from 'next/navigation';
 import { localities } from '@/app/data/localities';
 import { ArrowRight, MapPin, Calculator, HelpCircle, PhoneCall, CheckCircle2 } from 'lucide-react';
 import BuyerLeadForm from '@/app/components/BuyerLeadForm';
@@ -79,7 +80,10 @@ export async function generateMetadata({ params }) {
 
 export default function CircleRateAreaPage({ params }) {
     const slug = params?.slug || '';
-    const areaSlug = slug.startsWith('circle-rate-') ? slug.replace('circle-rate-', '') : slug;
+    if (!slug.startsWith('circle-rate-')) {
+        notFound();
+    }
+    const areaSlug = slug.replace('circle-rate-', '');
     
     // Find matching locality or fallback gracefully so no page ever 404s
     const matchedLocality = findLocality(areaSlug);
