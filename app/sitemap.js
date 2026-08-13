@@ -50,7 +50,8 @@ export default function sitemap() {
         'illegal-colonies-varanasi',
         'vda-approved-plot-check',
         'up-rera-verification',
-        'sale-deed-vs-agreement'
+        'sale-deed-vs-agreement',
+        'residential-plot-areas-varanasi'
     ].map((slug) => ({
         url: `https://propertypass.in/guides/${slug}`,
         lastModified: new Date(),
