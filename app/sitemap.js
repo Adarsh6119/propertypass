@@ -8,7 +8,7 @@ export default function sitemap() {
             url: `https://propertypass.in/plots-for-sale-in-${cleanSlug}-varanasi`,
             lastModified: new Date(),
             changeFrequency: 'daily',
-            priority: 1.0,
+            priority: 0.9,
         };
     });
 
