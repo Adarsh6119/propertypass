@@ -7,7 +7,8 @@
  * @param {string} options.message - The text message sent to WhatsApp
  * @param {string} [options.locality] - Associated locality (e.g., 'Shivpur')
  * @param {string} [options.waNumber] - Target WhatsApp number (default: '918400565666')
- * @param {string} [options.phone] - User phone if known
+ * @param {string} [options.phone] - Visitor's phone number (captured from form)
+ * @param {string} [options.visitorName] - Visitor's name if provided
  * @param {Object} [options.metadata] - Extra contextual data
  */
 export async function trackAndOpenWhatsApp({
@@ -15,7 +16,8 @@ export async function trackAndOpenWhatsApp({
     message = 'Hi PropertyPass, I need property verification assistance',
     locality = 'General',
     waNumber = '918400565666',
-    phone = '+91 8400565666',
+    phone = '',
+    visitorName = '',
     metadata = {}
 }) {
     const waUrl = `https://wa.me/${waNumber}?text=${encodeURIComponent(message)}`
@@ -29,7 +31,8 @@ export async function trackAndOpenWhatsApp({
                 source_page: sourcePage,
                 intent_message: message,
                 locality,
-                phone,
+                phone: phone || 'Not Captured',
+                visitor_name: visitorName,
                 metadata
             })
         }).catch(err => console.warn('Telemetry logging error:', err))

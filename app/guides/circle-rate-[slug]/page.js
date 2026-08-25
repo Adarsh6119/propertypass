@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import { localities } from '@/app/data/localities';
-import { ArrowRight, MapPin, TrendingUp, ShieldCheck, Calculator, HelpCircle, PhoneCall, CheckCircle2, Building2 } from 'lucide-react';
+import { ArrowRight, MapPin, TrendingUp, ShieldCheck, Calculator, HelpCircle, PhoneCall, CheckCircle2, Building2, CalendarDays } from 'lucide-react';
 
 // Generate all circle-rate pages at build time
 export async function generateStaticParams() {
@@ -90,14 +90,21 @@ export default function CircleRateAreaPage({ params }) {
         ]
     };
 
+    // Last updated date — update this whenever circle rate data is refreshed
+    const lastUpdated = '2026-08-25';
+    const datePublished = '2026-01-15';
+
     const jsonLdArticle = {
         "@context": "https://schema.org",
         "@type": "TechArticle",
         "headline": `Circle Rate ${areaName} Varanasi 2026 — Government Land Rate`,
         "description": `Official circle rate and stamp duty guide for ${areaName}, Varanasi.`,
         "url": `https://propertypass.in/guides/circle-rate-${areaSlug}`,
+        "datePublished": datePublished,
+        "dateModified": lastUpdated,
         "author": { "@type": "Organization", "name": "PropertyPass Research Desk" },
         "publisher": { "@type": "Organization", "name": "PropertyPass", "logo": { "@type": "ImageObject", "url": "https://propertypass.in/icon.png" } },
+        "mainEntityOfPage": `https://propertypass.in/guides/circle-rate-${areaSlug}`,
     };
 
     // Related circle rate pages
@@ -130,6 +137,10 @@ export default function CircleRateAreaPage({ params }) {
                     <div>
                         <p className="text-sm text-green-950 font-bold">Source: UP IGRS (igrsup.gov.in) • Financial Year 2025–2026</p>
                         <p className="text-xs text-green-800 mt-1">Official minimum valuation benchmark for {areaName} registry stamp duty calculations.</p>
+                        <p className="text-xs text-green-700 mt-2 flex items-center gap-1.5 font-semibold">
+                            <CalendarDays className="h-3.5 w-3.5" />
+                            Last Updated: {new Date(lastUpdated).toLocaleDateString('en-IN', { day: 'numeric', month: 'long', year: 'numeric' })} • Published: {new Date(datePublished).toLocaleDateString('en-IN', { day: 'numeric', month: 'long', year: 'numeric' })}
+                        </p>
                     </div>
                 </div>
 

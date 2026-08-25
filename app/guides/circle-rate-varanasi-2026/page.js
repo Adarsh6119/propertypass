@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { Calculator, ShieldCheck, ArrowRight, PhoneCall, HelpCircle, Table, CheckCircle2, FileText, MapPin, Building, Info, AlertTriangle, Scale, ExternalLink, Download } from 'lucide-react';
+import { Calculator, ShieldCheck, ArrowRight, PhoneCall, HelpCircle, Table, CheckCircle2, FileText, MapPin, Building, Info, AlertTriangle, Scale, ExternalLink, Download, CalendarDays } from 'lucide-react';
 import VaranasiCircleRateCalculator from '@/app/components/VaranasiCircleRateCalculator';
 import VaranasiLocalityRateTable from '@/app/components/VaranasiLocalityRateTable';
 
@@ -37,12 +37,18 @@ export const metadata = {
 };
 
 export default function CircleRateGuidePage() {
+    // Last updated date — update this whenever circle rate data is refreshed
+    const lastUpdated = '2026-08-25';
+    const datePublished = '2026-01-15';
+
     const jsonLdArticle = {
         "@context": "https://schema.org",
         "@type": "TechArticle",
         "headline": "Varanasi Circle Rate 2026 — Area-wise Government Land Rates & Registry Guide",
         "description": "Exhaustive baseline guide to government circle rates, stamp duty rates, land unit converters, and registry valuation across major zones in Varanasi.",
         "url": "https://propertypass.in/guides/circle-rate-varanasi-2026",
+        "datePublished": datePublished,
+        "dateModified": lastUpdated,
         "author": {
             "@type": "Organization",
             "name": "PropertyPass Legal & Research Desk",
@@ -194,6 +200,10 @@ export default function CircleRateGuidePage() {
                         </p>
                         <p className="text-xs text-orange-800 mt-1 leading-relaxed">
                             Circle rates define the minimum legally permissible evaluation price for property deeds in Varanasi. Registration below circle rate values attracts penalties under Section 47A of the UP Stamp Act.
+                        </p>
+                        <p className="text-xs text-orange-700 mt-2 flex items-center gap-1.5 font-semibold">
+                            <CalendarDays className="h-3.5 w-3.5" />
+                            Last Updated: {new Date(lastUpdated).toLocaleDateString('en-IN', { day: 'numeric', month: 'long', year: 'numeric' })} • Published: {new Date(datePublished).toLocaleDateString('en-IN', { day: 'numeric', month: 'long', year: 'numeric' })}
                         </p>
                     </div>
                 </div>

@@ -2476,7 +2476,24 @@ export default function AdminDashboardPage() {
                                 <p className="text-xs text-slate-300 line-clamp-2">{lead.message || '—'}</p>
                               </TableCell>
                               <TableCell>
-                                <span className="text-xs font-mono text-green-400">{lead.phone || '—'}</span>
+                                {(() => {
+                                  const p = (lead.phone || '').trim()
+                                  const isAdminNum = p.includes('8400565666')
+                                  const isUncaptured = !p || p === 'Not Captured' || p === '—'
+                                  if (isUncaptured || isAdminNum) {
+                                    return (
+                                      <span className="text-xs font-mono text-amber-400/80 bg-amber-950/40 px-2 py-0.5 rounded border border-amber-800/40" title={isAdminNum ? "Logged before phone-capture modal was added" : "Visitor clicked WhatsApp without entering phone"}>
+                                        {isAdminNum ? '⚠️ Admin (Old)' : '⚠️ Not Captured'}
+                                      </span>
+                                    )
+                                  }
+                                  return (
+                                    <div className="flex flex-col">
+                                      {lead.visitor_name && <span className="text-[11px] font-bold text-slate-200">{lead.visitor_name}</span>}
+                                      <span className="text-xs font-mono font-bold text-green-400">{p}</span>
+                                    </div>
+                                  )
+                                })()}
                               </TableCell>
                               <TableCell>
                                 <Select 
@@ -2513,17 +2530,27 @@ export default function AdminDashboardPage() {
                                 />
                               </TableCell>
                               <TableCell className="text-right">
-                                <Button
-                                  size="sm"
-                                  className="bg-green-600 hover:bg-green-700 h-7 text-[10px] gap-1 font-bold"
-                                  onClick={() => {
-                                    const phone = lead.phone || '918400565666'
-                                    const cleanPhone = phone.replace(/\D/g, '')
-                                    window.open(`https://wa.me/${cleanPhone}`, '_blank')
-                                  }}
-                                >
-                                  <MessageCircle className="h-3 w-3" /> Chat
-                                </Button>
+                                {(() => {
+                                  const p = (lead.phone || '').trim()
+                                  const isAdminNum = p.includes('8400565666')
+                                  const isUncaptured = !p || p === 'Not Captured' || p === '—'
+                                  const disabled = isUncaptured || isAdminNum
+                                  const cleanPhone = p.replace(/\D/g, '')
+
+                                  return (
+                                    <Button
+                                      size="sm"
+                                      disabled={disabled}
+                                      className={`${disabled ? 'bg-slate-800 text-slate-500 cursor-not-allowed' : 'bg-green-600 hover:bg-green-700 text-white'} h-7 text-[10px] gap-1 font-bold`}
+                                      onClick={() => {
+                                        if (disabled) return
+                                        window.open(`https://wa.me/${cleanPhone.startsWith('91') ? cleanPhone : '91' + cleanPhone}`, '_blank')
+                                      }}
+                                    >
+                                      <MessageCircle className="h-3 w-3" /> Chat
+                                    </Button>
+                                  )
+                                })()}
                               </TableCell>
                             </TableRow>
                           )
