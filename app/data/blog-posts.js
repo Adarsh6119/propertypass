@@ -1,5 +1,3 @@
-import { MongoClient } from 'mongodb'
-
 export const staticBlogPosts = [
     {
         id: 'blog-encumbrance-cert',
@@ -109,6 +107,7 @@ export async function getBlogPosts() {
 
     try {
         if (process.env.MONGO_URL) {
+            const { MongoClient } = await import('mongodb')
             const client = new MongoClient(process.env.MONGO_URL, {
                 serverSelectionTimeoutMS: 2000,
                 connectTimeoutMS: 2000,
@@ -147,6 +146,7 @@ export async function getBlogPostBySlug(slug) {
 
     try {
         if (process.env.MONGO_URL) {
+            const { MongoClient } = await import('mongodb')
             const client = new MongoClient(process.env.MONGO_URL, {
                 serverSelectionTimeoutMS: 2000,
                 connectTimeoutMS: 2000,

@@ -1,5 +1,3 @@
-import { MongoClient } from 'mongodb'
-
 export const staticFeaturedProperties = [
     {
         id: 'prop-static-1',
@@ -56,6 +54,7 @@ export const staticFeaturedProperties = [
 export async function getInitialProperties({ featuredOnly = false, locality = '', maxPrice = null } = {}) {
     try {
         if (process.env.MONGO_URL) {
+            const { MongoClient } = await import('mongodb')
             const client = new MongoClient(process.env.MONGO_URL, {
                 serverSelectionTimeoutMS: 2000,
                 connectTimeoutMS: 2000,
@@ -117,6 +116,7 @@ export async function getPropertyById(id) {
 
     try {
         if (process.env.MONGO_URL) {
+            const { MongoClient } = await import('mongodb')
             const client = new MongoClient(process.env.MONGO_URL, {
                 serverSelectionTimeoutMS: 2000,
                 connectTimeoutMS: 2000,
