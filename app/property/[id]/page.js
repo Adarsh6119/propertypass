@@ -1,45 +1,25 @@
-'use client'
-
-import React, { useState, useEffect } from 'react'
-import { useParams } from 'next/navigation'
+import React from 'react'
 import Link from 'next/link'
+import { notFound } from 'next/navigation'
 import {
     Shield, CheckCircle2, MapPin, MessageCircle, Phone, Building2, Home,
-    Loader2, ArrowLeft, IndianRupee, Ruler, BedDouble, Bath, Share2,
-    Calendar, ChevronLeft, ChevronRight, Star, FileCheck2, Navigation
+    ArrowLeft, IndianRupee, Ruler, BedDouble, Bath, Share2,
+    Calendar, Star, FileCheck2, Navigation
 } from 'lucide-react'
 import { Button } from '@/components/ui/button'
 import { Badge } from '@/components/ui/badge'
 import Header from '@/app/components/Header'
 import Footer from '@/app/components/Footer'
-import { trackAndOpenWhatsApp } from '@/app/components/WhatsAppTracker'
+import PropertyGallery from '@/components/property/PropertyGallery'
+import { getPropertyById } from '@/app/data/properties-data'
 
-export default function PropertyDetailPage() {
-    const params = useParams()
-    const [property, setProperty] = useState(null)
-    const [loading, setLoading] = useState(true)
-    const [error, setError] = useState(null)
-    const [activePhoto, setActivePhoto] = useState(0)
-    const [copied, setCopied] = useState(false)
+export async function generateMetadata({ params }) {
+    const property = await getPropertyById(params?.id)
 
-    useEffect(() => {
-        fetchProperty()
-    }, [params.id])
-
-    const fetchProperty = async () => {
-        setLoading(true)
-        try {
-            const res = await fetch(`/api/properties/${params.id}`)
-            if (res.ok) {
-                const data = await res.json()
-                setProperty(data.property)
-            } else {
-                setError('Property not found')
-            }
-        } catch (err) {
-            setError('Failed to load property')
-        } finally {
-            setLoading(false)
+    if (!property) {
+        return {
+            title: 'Property Not Found | PropertyPass',
+            description: 'This property may have been removed or is no longer available.',
         }
     }
 
@@ -50,75 +30,73 @@ export default function PropertyDetailPage() {
         return `₹${price?.toLocaleString('en-IN')}`
     }
 
-    const handleShare = async () => {
-        const url = window.location.href
-        if (navigator.share) {
-            try {
-                await navigator.share({ title: property?.title, url })
-            } catch {}
-        } else {
-            navigator.clipboard.writeText(url)
-            setCopied(true)
-            setTimeout(() => setCopied(false), 2000)
+    return {
+        title: `${property.title} — ${formatPrice(property.price)} | PropertyPass Verified`,
+        description: `${property.title} for sale in ${property.location || 'Varanasi'}. ${property.size || ''} ${property.property_type || 'plot'} at ${formatPrice(property.price)}. VDA approved & document verified by PropertyPass.`,
+        alternates: {
+            canonical: `https://propertypass.in/property/${property.id}`,
+        },
+        openGraph: {
+            title: `${property.title} — ${formatPrice(property.price)}`,
+            description: `${property.size || ''} verified ${property.property_type || 'plot'} in ${property.location || 'Varanasi'}. ${property.verification_status === 'verified' ? '✅ PropertyPass Verified' : ''}`,
+            url: `https://propertypass.in/property/${property.id}`,
+            images: property.photos && property.photos.length > 0
+                ? [{ url: property.photos[0], width: 1200, height: 630 }]
+                : [{ url: '/og-image.jpg', width: 1200, height: 630 }],
+        },
+    }
+}
+
+export default async function PropertyDetailPage({ params }) {
+    const property = await getPropertyById(params?.id)
+
+    if (!property) {
+        notFound()
+    }
+
+    const formatPrice = (price) => {
+        if (!price) return 'Price on Request'
+        if (price >= 10000000) return `₹${(price / 10000000).toFixed(2)} Cr`
+        if (price >= 100000) return `₹${(price / 100000).toFixed(2)} Lakh`
+        return `₹${price?.toLocaleString('en-IN')}`
+    }
+
+    const photos = property.photos && property.photos.length > 0 ? property.photos : []
+    const propertyType = property.property_type || 'plot'
+
+    const productSchema = {
+        "@context": "https://schema.org",
+        "@type": "RealEstateListing",
+        "name": property.title,
+        "description": property.description || `${property.title} in ${property.location || 'Varanasi'}`,
+        "url": `https://propertypass.in/property/${property.id}`,
+        "image": photos[0] || "https://propertypass.in/og-image.jpg",
+        "offers": {
+            "@type": "Offer",
+            "price": property.price || 0,
+            "priceCurrency": "INR",
+            "availability": "https://schema.org/InStock"
+        },
+        "address": {
+            "@type": "PostalAddress",
+            "addressLocality": property.locality || "Varanasi",
+            "addressRegion": "Uttar Pradesh",
+            "addressCountry": "IN"
         }
     }
 
-    const handleWhatsAppEnquiry = () => {
-        const msg = `Hi PropertyPass, I'm interested in: ${property.title} (${formatPrice(property.price)}) in ${property.location || 'Varanasi'}. Property ID: PP-${property.id?.substring(0, 8).toUpperCase()}. Please share more details and arrange a site visit.`
-        trackAndOpenWhatsApp({
-            sourcePage: `Property Detail Page`,
-            message: msg,
-            locality: property.locality || 'General',
-            metadata: { propertyId: property.id, title: property.title, price: property.price }
-        })
-    }
-
-    if (loading) {
-        return (
-            <main className="bg-white min-h-screen">
-                <Header />
-                <div className="pt-24 flex items-center justify-center min-h-[60vh]">
-                    <div className="text-center space-y-4">
-                        <Loader2 className="h-10 w-10 animate-spin text-green-600 mx-auto" />
-                        <p className="text-gray-500 font-medium">Loading property details...</p>
-                    </div>
-                </div>
-                <Footer />
-            </main>
-        )
-    }
-
-    if (error || !property) {
-        return (
-            <main className="bg-white min-h-screen">
-                <Header />
-                <div className="pt-24 flex items-center justify-center min-h-[60vh]">
-                    <div className="text-center space-y-4">
-                        <div className="w-20 h-20 bg-red-50 rounded-full flex items-center justify-center mx-auto">
-                            <Home className="h-10 w-10 text-red-400" />
-                        </div>
-                        <h2 className="text-2xl font-bold text-gray-900">Property Not Found</h2>
-                        <p className="text-gray-500">This property may have been removed or is no longer available.</p>
-                        <Link href="/">
-                            <Button className="bg-green-600 hover:bg-green-700 mt-4">
-                                <ArrowLeft className="h-4 w-4 mr-2" /> Back to Home
-                            </Button>
-                        </Link>
-                    </div>
-                </div>
-                <Footer />
-            </main>
-        )
-    }
-
-    const photos = property.photos && property.photos.length > 0
-        ? property.photos
-        : []
-    const hasPhotos = photos.length > 0
-    const propertyType = property.property_type || 'plot'
+    // Build WhatsApp URL server-side
+    const whatsappMsg = encodeURIComponent(
+        `Hi PropertyPass, I'm interested in: ${property.title} (${formatPrice(property.price)}) in ${property.location || 'Varanasi'}. Property ID: PP-${property.id?.substring(0, 8).toUpperCase()}. Please share more details and arrange a site visit.`
+    )
+    const whatsappUrl = `https://wa.me/918400565666?text=${whatsappMsg}`
 
     return (
         <main className="bg-gray-50 min-h-screen">
+            <script
+                type="application/ld+json"
+                dangerouslySetInnerHTML={{ __html: JSON.stringify(productSchema) }}
+            />
             <Header />
 
             <div className="pt-20">
@@ -137,113 +115,35 @@ export default function PropertyDetailPage() {
 
                 <div className="container mx-auto px-4 sm:px-6 py-6 max-w-6xl">
                     {/* Back Button */}
-                    <button
-                        onClick={() => window.history.back()}
-                        className="flex items-center gap-2 text-sm text-gray-500 hover:text-green-600 font-semibold mb-6 transition-colors"
+                    <Link
+                        href="/vda-approved-hub"
+                        className="flex items-center gap-2 text-sm text-gray-500 hover:text-green-600 font-semibold mb-6 transition-colors w-fit"
                     >
                         <ArrowLeft className="h-4 w-4" /> Back to listings
-                    </button>
+                    </Link>
 
                     <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
                         {/* Left Column — Images + Details */}
                         <div className="lg:col-span-2 space-y-6">
-                            {/* Photo Gallery */}
-                            <div className="bg-white rounded-3xl overflow-hidden shadow-sm border border-gray-100">
-                                {hasPhotos ? (
-                                    <div className="relative">
-                                        <div className="aspect-[16/10] overflow-hidden bg-gray-100">
-                                            <img
-                                                src={photos[activePhoto]}
-                                                alt={`${property.title} — Photo ${activePhoto + 1}`}
-                                                className="w-full h-full object-cover"
-                                            />
-                                        </div>
-                                        {/* Navigation Arrows */}
-                                        {photos.length > 1 && (
-                                            <>
-                                                <button
-                                                    onClick={() => setActivePhoto(prev => prev === 0 ? photos.length - 1 : prev - 1)}
-                                                    className="absolute left-4 top-1/2 -translate-y-1/2 w-10 h-10 bg-white/90 backdrop-blur rounded-full flex items-center justify-center shadow-lg hover:bg-white transition-all"
-                                                >
-                                                    <ChevronLeft className="h-5 w-5 text-gray-700" />
-                                                </button>
-                                                <button
-                                                    onClick={() => setActivePhoto(prev => prev === photos.length - 1 ? 0 : prev + 1)}
-                                                    className="absolute right-4 top-1/2 -translate-y-1/2 w-10 h-10 bg-white/90 backdrop-blur rounded-full flex items-center justify-center shadow-lg hover:bg-white transition-all"
-                                                >
-                                                    <ChevronRight className="h-5 w-5 text-gray-700" />
-                                                </button>
-                                            </>
-                                        )}
-                                        {/* Photo Counter */}
-                                        <div className="absolute bottom-4 right-4 bg-black/60 backdrop-blur text-white text-xs font-bold px-3 py-1.5 rounded-full">
-                                            {activePhoto + 1} / {photos.length}
-                                        </div>
-                                        {/* Status Badges */}
-                                        <div className="absolute top-4 left-4 flex gap-2">
-                                            {property.verification_status === 'verified' && (
-                                                <Badge className="bg-green-600 text-white border-none px-3 py-1 font-bold text-xs shadow-lg">
-                                                    <CheckCircle2 className="h-3 w-3 mr-1" /> VERIFIED
-                                                </Badge>
-                                            )}
-                                            <Badge className="bg-white/90 backdrop-blur text-gray-900 border-none px-3 py-1 font-bold text-xs shadow-lg uppercase">
-                                                {propertyType}
-                                            </Badge>
-                                        </div>
-                                    </div>
-                                ) : (
-                                    <div className="aspect-[16/10] bg-gradient-to-br from-green-50 to-emerald-100 flex items-center justify-center">
-                                        {propertyType === 'flat' || propertyType === 'house' ? (
-                                            <Building2 className="h-24 w-24 text-green-300" />
-                                        ) : (
-                                            <Home className="h-24 w-24 text-green-300" />
-                                        )}
-                                    </div>
-                                )}
-
-                                {/* Thumbnail Strip */}
-                                {photos.length > 1 && (
-                                    <div className="flex gap-2 p-4 overflow-x-auto">
-                                        {photos.map((photo, idx) => (
-                                            <button
-                                                key={idx}
-                                                onClick={() => setActivePhoto(idx)}
-                                                className={`w-16 h-16 rounded-xl overflow-hidden flex-shrink-0 border-2 transition-all ${
-                                                    activePhoto === idx
-                                                        ? 'border-green-500 shadow-md scale-105'
-                                                        : 'border-transparent opacity-60 hover:opacity-100'
-                                                }`}
-                                            >
-                                                <img src={photo} alt={`Thumb ${idx + 1}`} className="w-full h-full object-cover" />
-                                            </button>
-                                        ))}
-                                    </div>
-                                )}
-                            </div>
+                            {/* Photo Gallery (Client Component) */}
+                            <PropertyGallery
+                                photos={photos}
+                                title={property.title}
+                                verificationStatus={property.verification_status}
+                                propertyType={propertyType}
+                            />
 
                             {/* Property Title & Location */}
                             <div className="bg-white rounded-3xl p-6 sm:p-8 shadow-sm border border-gray-100 space-y-4">
-                                <div className="flex items-start justify-between gap-4">
-                                    <div className="space-y-2 flex-1">
-                                        <h1 className="text-2xl sm:text-3xl font-black text-gray-900 tracking-tight leading-tight">
-                                            {property.title}
-                                        </h1>
-                                        <div className="flex items-center gap-2 text-gray-500 font-medium text-sm">
-                                            <MapPin className="h-4 w-4 text-red-500 flex-shrink-0" />
-                                            <span>{property.location || 'Varanasi, Uttar Pradesh'}</span>
-                                        </div>
+                                <div className="space-y-2">
+                                    <h1 className="text-2xl sm:text-3xl font-black text-gray-900 tracking-tight leading-tight">
+                                        {property.title}
+                                    </h1>
+                                    <div className="flex items-center gap-2 text-gray-500 font-medium text-sm">
+                                        <MapPin className="h-4 w-4 text-red-500 flex-shrink-0" />
+                                        <span>{property.location || 'Varanasi, Uttar Pradesh'}</span>
                                     </div>
-                                    <button
-                                        onClick={handleShare}
-                                        className="p-3 rounded-xl border border-gray-200 hover:bg-gray-50 transition-colors flex-shrink-0"
-                                        title="Share Property"
-                                    >
-                                        <Share2 className="h-5 w-5 text-gray-500" />
-                                    </button>
                                 </div>
-                                {copied && (
-                                    <p className="text-xs text-green-600 font-bold">✓ Link copied to clipboard!</p>
-                                )}
 
                                 {/* Key Stats Grid */}
                                 <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 pt-4 border-t border-gray-100">
@@ -332,40 +232,37 @@ export default function PropertyDetailPage() {
 
                         {/* Right Sidebar — Contact & CTA */}
                         <div className="lg:col-span-1 space-y-6">
-                            {/* Sticky Contact Card */}
                             <div className="lg:sticky lg:top-24 space-y-6">
                                 {/* Price Card */}
                                 <div className="bg-white rounded-3xl p-6 shadow-sm border border-gray-100 space-y-5">
                                     <div className="space-y-1">
                                         <p className="text-xs text-gray-400 uppercase font-black tracking-widest">Asking Price</p>
                                         <p className="text-3xl font-black text-gray-900">{formatPrice(property.price)}</p>
-                                        {property.size && (
+                                        {property.size && property.price && (
                                             <p className="text-xs text-gray-400 font-medium">
-                                                ≈ ₹{property.size && property.price
-                                                    ? Math.round(property.price / parseFloat(property.size.replace(/[^0-9.]/g, '') || 1)).toLocaleString('en-IN')
-                                                    : '—'
-                                                } per sq.ft (approx)
+                                                ≈ ₹{Math.round(property.price / parseFloat((property.size || '1').replace(/[^0-9.]/g, '') || 1)).toLocaleString('en-IN')} per sq.ft (approx)
                                             </p>
                                         )}
                                     </div>
 
                                     {/* Primary CTA — WhatsApp */}
-                                    <Button
-                                        className="w-full bg-green-600 hover:bg-green-700 h-14 text-base font-black rounded-2xl gap-3 shadow-lg shadow-green-500/20"
-                                        onClick={handleWhatsAppEnquiry}
+                                    <a
+                                        href={whatsappUrl}
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                        className="w-full bg-green-600 hover:bg-green-700 h-14 text-base font-black rounded-2xl gap-3 shadow-lg shadow-green-500/20 flex items-center justify-center text-white transition-colors"
                                     >
                                         <MessageCircle className="h-5 w-5" /> WhatsApp Enquiry
-                                    </Button>
+                                    </a>
 
                                     {/* Secondary CTA — Call */}
                                     {property.owner_contact && (
-                                        <Button
-                                            variant="outline"
-                                            className="w-full border-gray-200 hover:bg-gray-50 h-12 text-sm font-bold rounded-2xl gap-2"
-                                            onClick={() => window.open(`tel:${property.owner_contact}`, '_self')}
+                                        <a
+                                            href={`tel:${property.owner_contact}`}
+                                            className="w-full border border-gray-200 hover:bg-gray-50 h-12 text-sm font-bold rounded-2xl gap-2 flex items-center justify-center text-gray-700 transition-colors"
                                         >
                                             <Phone className="h-4 w-4 text-green-600" /> Call Now — {property.owner_contact}
-                                        </Button>
+                                        </a>
                                     )}
 
                                     <p className="text-[10px] text-gray-400 text-center font-medium">
@@ -405,19 +302,6 @@ export default function PropertyDetailPage() {
                                             </div>
                                         </div>
                                     </div>
-                                </div>
-
-                                {/* Share Card */}
-                                <div className="bg-white rounded-3xl p-6 shadow-sm border border-gray-100 space-y-3">
-                                    <h3 className="text-sm font-black text-gray-900 uppercase tracking-widest">Share Property</h3>
-                                    <Button
-                                        variant="outline"
-                                        className="w-full border-gray-200 hover:bg-gray-50 h-10 text-xs font-bold rounded-xl gap-2"
-                                        onClick={handleShare}
-                                    >
-                                        <Share2 className="h-4 w-4" />
-                                        {copied ? 'Link Copied!' : 'Copy Property Link'}
-                                    </Button>
                                 </div>
                             </div>
                         </div>

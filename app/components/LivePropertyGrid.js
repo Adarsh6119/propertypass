@@ -19,12 +19,14 @@ import { Badge } from '@/components/ui/badge'
 import { Card, CardContent } from '@/components/ui/card'
 import { trackAndOpenWhatsApp } from '@/app/components/WhatsAppTracker'
 
-export default function LivePropertyGrid({ locality, localityName, maxPrice, showHeading = true, featuredOnly = false }) {
-    const [properties, setProperties] = useState([])
-    const [loading, setLoading] = useState(true)
+export default function LivePropertyGrid({ locality, localityName, maxPrice, showHeading = true, featuredOnly = false, initialProperties = null }) {
+    const [properties, setProperties] = useState(initialProperties || [])
+    const [loading, setLoading] = useState(initialProperties ? false : true)
 
     useEffect(() => {
-        fetchProperties()
+        if (!initialProperties || initialProperties.length === 0) {
+            fetchProperties()
+        }
     }, [locality, featuredOnly])
 
     const fetchProperties = async () => {
@@ -139,22 +141,22 @@ export default function LivePropertyGrid({ locality, localityName, maxPrice, sho
                             {/* Content */}
                             <CardContent className="p-6 flex-1 flex flex-col space-y-4">
                                 <div className="space-y-1.5">
-                                    <h3 className="text-xl font-bold text-gray-900 group-hover:text-green-600 transition-colors tracking-tight leading-tight line-clamp-2">
+                                    <h2 className="text-xl font-bold text-gray-900 group-hover:text-green-600 transition-colors tracking-tight leading-tight line-clamp-2">
                                         {prop.title}
-                                    </h3>
-                                    <div className="flex items-center gap-2 text-slate-400 font-bold text-xs">
+                                    </h2>
+                                    <div className="flex items-center gap-2 text-slate-500 font-medium text-xs">
                                         <MapPin className="h-3.5 w-3.5 text-green-600 flex-shrink-0" />
-                                        <span className="uppercase tracking-widest truncate">{prop.location}</span>
+                                        <span className="truncate">{prop.location}</span>
                                     </div>
                                 </div>
 
                                 <div className="grid grid-cols-2 gap-3 py-4 border-y border-slate-100">
                                     <div className="space-y-0.5">
-                                        <p className="text-[10px] uppercase font-black text-slate-400 tracking-widest">Price</p>
+                                        <p className="text-xs uppercase font-bold text-slate-500 tracking-wider">Price</p>
                                         <p className="text-lg font-black text-gray-900">{formatPrice(prop.price)}</p>
                                     </div>
                                     <div className="space-y-0.5 border-l pl-3">
-                                        <p className="text-[10px] uppercase font-black text-slate-400 tracking-widest">Size</p>
+                                        <p className="text-xs uppercase font-bold text-slate-500 tracking-wider">Size</p>
                                         <p className="text-lg font-black text-gray-900">{prop.size || 'N/A'}</p>
                                     </div>
                                 </div>
@@ -163,7 +165,7 @@ export default function LivePropertyGrid({ locality, localityName, maxPrice, sho
                                 <div className="space-y-2">
                                     {prop.vda_approval_number && (
                                         <div className="flex items-center justify-between">
-                                            <span className="text-[10px] text-slate-400 font-black uppercase tracking-widest">VDA Approval:</span>
+                                            <span className="text-xs text-slate-500 font-semibold">VDA Approval:</span>
                                             <Badge variant="outline" className="text-green-600 border-green-200 bg-green-50 font-black px-3 text-xs">
                                                 {prop.vda_approval_number}
                                             </Badge>
@@ -171,30 +173,32 @@ export default function LivePropertyGrid({ locality, localityName, maxPrice, sho
                                     )}
                                     {prop.bedrooms && (
                                         <div className="flex items-center justify-between">
-                                            <span className="text-[10px] text-slate-400 font-black uppercase tracking-widest">Config:</span>
+                                            <span className="text-xs text-slate-500 font-semibold">Config:</span>
                                             <span className="text-gray-900 font-bold text-xs">
                                                 {prop.bedrooms} BHK{prop.bathrooms ? ` / ${prop.bathrooms} Bath` : ''}
                                             </span>
                                         </div>
                                     )}
                                     <div className="flex items-center justify-between">
-                                        <span className="text-[10px] text-slate-400 font-black uppercase tracking-widest">Verified ID:</span>
-                                        <span className="text-gray-900 font-black text-xs">PP-{prop.id?.substring(0, 8).toUpperCase()}</span>
+                                        <span className="text-xs text-slate-500 font-semibold">Verified ID:</span>
+                                        <span className="text-gray-900 font-bold text-xs">PP-{prop.id?.substring(0, 8).toUpperCase()}</span>
                                     </div>
                                 </div>
 
-                                {/* CTA Buttons */}
-                                <div className="pt-3 flex flex-col gap-2 mt-auto">
-                                    <Link href={`/property/${prop.id}`}>
+                                {/* CTA Buttons - De-cluttered side by side */}
+                                <div className="pt-3 flex items-center gap-2 mt-auto">
+                                    <Link href={`/property/${prop.id}`} className="flex-1">
                                         <Button
-                                            className="w-full bg-slate-900 hover:bg-slate-800 text-white h-12 text-sm font-bold rounded-xl gap-2 shadow-sm"
+                                            className="w-full bg-green-600 hover:bg-green-700 text-white h-11 text-sm font-semibold rounded-xl gap-1.5 shadow-sm"
                                         >
-                                            <Eye className="h-4 w-4 text-green-400" /> View Details & Enquire
+                                            <Eye className="h-4 w-4" /> View Details
                                         </Button>
                                     </Link>
                                     <Button
                                         variant="outline"
-                                        className="w-full border-green-200 text-green-700 hover:bg-green-50 h-10 text-xs font-bold rounded-xl gap-2"
+                                        size="icon"
+                                        aria-label="Enquire on WhatsApp"
+                                        className="h-11 w-11 border-green-200 text-green-700 hover:bg-green-50 rounded-xl flex-shrink-0"
                                         onClick={() => {
                                             const msg = `Hi, I'm interested in: ${prop.title} (${formatPrice(prop.price)}) — ID: PP-${prop.id?.substring(0, 8).toUpperCase()}`
                                             trackAndOpenWhatsApp({
@@ -205,15 +209,15 @@ export default function LivePropertyGrid({ locality, localityName, maxPrice, sho
                                             })
                                         }}
                                     >
-                                        <MessageCircle className="h-4 w-4" /> Quick WhatsApp
+                                        <MessageCircle className="h-5 w-5" />
                                     </Button>
                                 </div>
                             </CardContent>
 
                             {/* Verified Footer */}
                             <div className="px-6 py-3 bg-slate-50 border-t border-slate-100 flex items-center justify-center gap-2">
-                                <CheckCircle2 className="h-3 w-3 text-green-600" />
-                                <span className="text-[9px] font-black text-slate-400 uppercase tracking-widest">PropertyPass Admin Verified</span>
+                                <CheckCircle2 className="h-4 w-4 text-green-600" />
+                                <span className="text-xs font-bold text-slate-600">PropertyPass Admin Verified</span>
                             </div>
                         </Card>
                     ))}

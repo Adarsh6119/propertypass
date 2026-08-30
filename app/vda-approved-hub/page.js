@@ -1,6 +1,5 @@
-'use client'
-
 import React from 'react'
+import Link from 'next/link'
 import {
   Shield,
   CheckCircle2,
@@ -25,16 +24,28 @@ import Footer from '@/components/Footer'
 import LivePropertyGrid from '@/app/components/LivePropertyGrid'
 import BuyerLeadForm from '@/app/components/BuyerLeadForm'
 import StickyLeadBar from '@/app/components/StickyLeadBar'
+import { getInitialProperties } from '@/app/data/properties-data'
 
-// Color system based on requirements
-const colors = {
-  vdaGreen: '#15803d',
-  vdaDarkBlue: '#001f3f',
-  vdaWhite: '#ffffff'
+export const metadata = {
+    title: 'VDA Approved Properties Varanasi 2026 | 474 New Layouts Verified | PropertyPass',
+    description: 'Browse 100% VDA approved plots, flats & land in Varanasi. 474 new layout approvals verified from official vdavns.com records. Zero fraud risk. Direct owner contact.',
+    keywords: ['vda approved plots varanasi', 'vda approved properties varanasi 2026', 'varanasi development authority plots', 'vda layout varanasi'],
+    alternates: {
+        canonical: 'https://propertypass.in/vda-approved-hub',
+    },
+    openGraph: {
+        title: 'VDA Approved Properties Varanasi 2026 | PropertyPass',
+        description: 'Browse 100% VDA approved and verified properties in Varanasi. 474 new layout approvals.',
+        url: 'https://propertypass.in/vda-approved-hub',
+        siteName: 'PropertyPass India',
+        locale: 'en_IN',
+        type: 'website',
+    },
 }
 
-export default function VDAApprovedHub() {
+export default async function VDAApprovedHub() {
   const lastUpdated = "25 February 2026";
+  const initialProperties = await getInitialProperties()
 
   const faqSchema = {
     "@context": "https://schema.org",
@@ -66,7 +77,7 @@ export default function VDAApprovedHub() {
     "image": "https://propertypass.in/logo.png",
     "@id": "",
     "url": "https://propertypass.in/vda-approved-hub",
-    "telephone": "+91-XXXXXXXXXX",
+    "telephone": "+918400565666",
     "address": {
       "@type": "PostalAddress",
       "streetAddress": "Sigra",
@@ -194,9 +205,9 @@ export default function VDAApprovedHub() {
                         </Badge>
                       </td>
                       <td className="p-6">
-                        <Button variant="ghost" className="text-[#15803d] hover:bg-green-50 font-bold p-0 flex items-center gap-1 uppercase text-xs tracking-widest">
+                        <span className="text-[#15803d] font-bold flex items-center gap-1 uppercase text-xs tracking-widest">
                           View Documents <ExternalLink className="h-3 w-3" />
-                        </Button>
+                        </span>
                       </td>
                     </tr>
                   ))}
@@ -211,7 +222,7 @@ export default function VDAApprovedHub() {
       </section>
 
       {/* Live Admin Verified Properties Grid */}
-      <LivePropertyGrid locality="" localityName="Varanasi (All Localities)" />
+      <LivePropertyGrid locality="" localityName="Varanasi (All Localities)" initialProperties={initialProperties} />
 
       {/* Why Choose VDA Section */}
       <section className="py-24 bg-white">
@@ -253,7 +264,7 @@ export default function VDAApprovedHub() {
                 <div className="absolute bottom-8 left-8 right-8">
                   <div className="bg-white/10 backdrop-blur-md p-6 rounded-2xl border border-white/20">
                     <p className="text-white text-lg font-bold mb-2">Did You Know?</p>
-                    <p className="text-white/80 text-sm">Over 1,200+ illegal constructions were sealed in Varanasi last year. Always check for the <span className="text-green-400 font-bold uppercase">VDA SEAl</span> before buying.</p>
+                    <p className="text-white/80 text-sm">Over 1,200+ illegal constructions were sealed in Varanasi last year. Always check for the <span className="text-green-400 font-bold uppercase">VDA SEAL</span> before buying.</p>
                   </div>
                 </div>
               </div>
@@ -272,12 +283,12 @@ export default function VDAApprovedHub() {
 
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
             {[
-              { name: "Pindra", slug: "pindra", count: 42, icon: MapPin, color: "from-green-500 to-emerald-600" },
-              { name: "Shivpur", slug: "shivpur", count: 28, icon: Building2, color: "from-blue-500 to-indigo-600" },
-              { name: "Babatpur", slug: "babatpur", count: 15, icon: LayoutGrid, color: "from-orange-500 to-red-600" },
-              { name: "Mughalsarai", slug: "mughalsarai", count: 12, icon: MapPin, color: "from-purple-500 to-violet-600" },
-              { name: "Sarnath", slug: "sarnath", count: 18, icon: Building2, color: "from-emerald-500 to-green-600" },
-              { name: "Ring Road", slug: "ring-road", count: 35, icon: LayoutGrid, color: "from-rose-500 to-pink-600" }
+              { name: "Pindra", slug: "pindra", count: 42, color: "from-green-500 to-emerald-600" },
+              { name: "Shivpur", slug: "shivpur", count: 28, color: "from-blue-500 to-indigo-600" },
+              { name: "Babatpur", slug: "babatpur", count: 15, color: "from-orange-500 to-red-600" },
+              { name: "Mughalsarai", slug: "mughalsarai", count: 12, color: "from-purple-500 to-violet-600" },
+              { name: "Sarnath", slug: "sarnath", count: 18, color: "from-emerald-500 to-green-600" },
+              { name: "Ring Road", slug: "ring-road", count: 35, color: "from-rose-500 to-pink-600" }
             ].map((area, i) => (
               <Card key={i} className="bg-slate-800 border-none hover:translate-y-[-10px] transition-all duration-300 overflow-hidden group">
                 <CardHeader className="p-0">
@@ -286,18 +297,15 @@ export default function VDAApprovedHub() {
                 <CardContent className="p-8 space-y-4">
                   <div className="flex justify-between items-start">
                     <div className="p-3 bg-slate-700 rounded-xl group-hover:bg-[#15803d] transition-colors">
-                      <area.icon className="h-6 w-6 text-white" />
+                      <MapPin className="h-6 w-6 text-white" />
                     </div>
                     <Badge className="bg-white/10 text-white border-white/20">{area.count} Listings</Badge>
                   </div>
                   <h3 className="text-2xl font-bold text-white uppercase">{area.name}</h3>
                   <p className="text-slate-400 text-sm">Official VDA Layouts verified as of Feb 25, 2026 records.</p>
-                  <Button
-                    className="w-full bg-slate-700 hover:bg-[#15803d] group-hover:shadow-lg group-hover:shadow-green-900/40 border-none transition-all"
-                    onClick={() => window.location.href = `/vda-approved-properties/${area.slug}`}
-                  >
+                  <Link href={`/vda-approved-properties/${area.slug}`} className="w-full bg-slate-700 hover:bg-[#15803d] group-hover:shadow-lg group-hover:shadow-green-900/40 border-none transition-all inline-flex items-center justify-center h-10 rounded-md px-4 text-sm font-medium text-white">
                     Explore Area <ChevronRight className="ml-1 h-4 w-4" />
-                  </Button>
+                  </Link>
                 </CardContent>
               </Card>
             ))}
@@ -342,9 +350,9 @@ export default function VDAApprovedHub() {
             </div>
             <h3 className="text-3xl font-bold mb-4">Are You a Builder?</h3>
             <p className="text-green-100 text-lg mb-8 max-w-xl mx-auto">Submit your VDA details and get the <span className="font-bold underline decoration-white underline-offset-4">VERIFIED</span> badge on your project for FREE.</p>
-            <Button className="bg-white text-[#15803d] hover:bg-slate-100 h-14 px-10 text-lg font-extrabold rounded-2xl shadow-xl">
+            <Link href="/add-property" className="inline-flex items-center bg-white text-[#15803d] hover:bg-slate-100 h-14 px-10 text-lg font-extrabold rounded-2xl shadow-xl">
               Submit Your VDA Project FREE
-            </Button>
+            </Link>
           </div>
         </div>
       </section>

@@ -65,7 +65,7 @@ export default function Navbar() {
                             <span className="text-xl font-extrabold text-gray-900 tracking-tight leading-none">
                                 PropertyPass<span className="text-green-600">.in</span>
                             </span>
-                            <span className="text-[10px] text-gray-500 font-semibold uppercase tracking-wider mt-0.5">
+                            <span className="text-xs text-slate-500 font-semibold mt-0.5">
                                 Varanasi Legal Verification
                             </span>
                         </div>
@@ -79,7 +79,7 @@ export default function Navbar() {
                                 <Link
                                     key={link.href}
                                     href={link.href}
-                                    className={`text-xs font-bold uppercase tracking-wider transition-colors ${isActive ? 'text-green-600 font-black' : 'text-gray-700 hover:text-green-600'}`}
+                                    className={`text-sm font-semibold transition-colors ${isActive ? 'text-green-600 font-bold' : 'text-slate-700 hover:text-green-600'}`}
                                 >
                                     {link.label}
                                 </Link>

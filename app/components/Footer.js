@@ -30,7 +30,7 @@ export default function Footer() {
                     </div>
 
                     <div>
-                        <h4 className="text-lg font-bold mb-4 text-green-500">Buy Verified Plots</h4>
+                        <h3 className="text-lg font-bold mb-4 text-green-500">Buy Verified Plots</h3>
                         <ul className="space-y-2.5 text-gray-400 text-sm">
                             <li><Link href="/vda-approved-hub" className="hover:text-white font-semibold text-green-400">🛡️ VDA Approved Hub</Link></li>
                             <li><Link href="/plots-for-sale-in-sigra-varanasi" className="hover:text-white">Plots for Sale in Sigra</Link></li>
@@ -43,7 +43,7 @@ export default function Footer() {
                     </div>
 
                     <div>
-                        <h4 className="text-lg font-bold mb-6">Quick Links</h4>
+                        <h3 className="text-lg font-bold mb-6">Quick Links</h3>
                         <ul className="space-y-4 text-gray-400 text-sm">
                             <li><Link href="/#features" className="hover:text-white">Features</Link></li>
                             <li><Link href="/#how-it-works" className="hover:text-white">Process</Link></li>
@@ -53,7 +53,7 @@ export default function Footer() {
                     </div>
 
                     <div>
-                        <h4 className="text-lg font-bold mb-6">Contact Us</h4>
+                        <h3 className="text-lg font-bold mb-6">Contact Us</h3>
                         <ul className="space-y-4 text-gray-400 text-sm">
                             <li className="flex items-center gap-3">
                                 <Mail className="h-5 w-5 text-green-500" />
@@ -73,25 +73,25 @@ export default function Footer() {
 
                 {/* Zone Localities Link Block */}
                 <div className="border-t border-gray-900 pt-12 pb-8 mb-8">
-                    <h4 className="text-lg font-bold mb-8 text-white flex items-center gap-2">
+                    <h3 className="text-lg font-bold mb-8 text-white flex items-center gap-2">
                         <MapPin className="h-5 w-5 text-green-500" /> Areas We Serve in Varanasi
-                    </h4>
+                    </h3>
                     <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
                         {Object.entries(zones).map(([zoneName, zoneLocalities]) => (
                             <div key={zoneName}>
-                                <h5 className="text-green-500 font-semibold mb-4 text-sm uppercase tracking-wider">{zoneName}</h5>
-                                <ul className="space-y-2.5 text-sm text-gray-400 flex flex-col flex-wrap max-h-[300px]">
-                                    {zoneLocalities.slice(0, 15).map(loc => (
+                                <h4 className="text-green-500 font-semibold mb-4 text-sm uppercase tracking-wider">{zoneName}</h4>
+                                <ul className="space-y-2 text-sm text-gray-400">
+                                    {zoneLocalities.slice(0, 10).map(loc => (
                                         <li key={loc.slug}>
                                             <Link href={`/plot-verification/${loc.slug}`} className="hover:text-white transition-colors">
                                                 {loc.name}
                                             </Link>
                                         </li>
                                     ))}
-                                    {zoneLocalities.length > 15 && (
+                                    {zoneLocalities.length > 10 && (
                                         <li>
                                             <Link href={`/varanasi-property-verification#${zoneName.toLowerCase().replace(/\s+/g, '-')}`} className="text-green-500 hover:text-green-400 italic text-xs mt-1 inline-block font-medium">
-                                                + {zoneLocalities.length - 15} more areas →
+                                                + {zoneLocalities.length - 10} more areas →
                                             </Link>
                                         </li>
                                     )}

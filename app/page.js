@@ -14,6 +14,7 @@ import AuthRedirect from '@/components/AuthRedirect'
 import InteractiveFeatures from '@/components/InteractiveFeatures'
 import { ScrollToAuthButton, ScrollToHowItWorksButton } from '@/components/ScrollButtons'
 import LivePropertyGrid from '@/app/components/LivePropertyGrid'
+import { getInitialProperties } from '@/app/data/properties-data'
 
 export const metadata = {
   title: 'Plot Verification in Varanasi | RERA & VDA Approved Property Check — PropertyPass',
@@ -153,7 +154,9 @@ const serviceSchema = {
   }
 }
 
-export default function HomePage() {
+export default async function HomePage() {
+  const featuredProperties = await getInitialProperties({ featuredOnly: true })
+
   return (
     <div className="min-h-screen bg-white">
       <script
@@ -370,6 +373,7 @@ export default function HomePage() {
             featuredOnly={true}
             localityName="Featured Verified Plots in Varanasi"
             showHeading={false}
+            initialProperties={featuredProperties}
           />
         </div>
       </section>
@@ -390,7 +394,7 @@ export default function HomePage() {
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
             {howItWorks.map((item, i) => (
               <div key={i} className="relative">
-                <div className="text-6xl font-bold text-green-500/20 absolute -top-4 left-0">{item.step}</div>
+                <div className="text-5xl font-extrabold text-green-400/50 absolute -top-4 left-0 select-none" aria-hidden="true">{item.step}</div>
                 <div className="pt-8">
                   <div className="w-16 h-16 bg-green-500 rounded-2xl flex items-center justify-center mb-4">
                     <item.icon className="h-8 w-8 text-white" />
@@ -432,26 +436,28 @@ export default function HomePage() {
                     ))}
                   </div>
                   <p className="text-gray-700 mb-6 italic">"{review.text}"</p>
-                  <div className="flex items-center gap-4 pt-4 border-t">
-                    <div className="w-14 h-14 rounded-full overflow-hidden bg-gray-100 relative">
-                      <Image
-                        src={review.image}
-                        alt={review.name}
-                        fill
-                        sizes="56px"
-                        className="object-cover"
-                      />
+                  <div className="flex items-center justify-between pt-4 border-t border-slate-100">
+                    <div className="flex items-center gap-3">
+                      <div className="w-12 h-12 rounded-full overflow-hidden bg-gray-100 relative flex-shrink-0">
+                        <Image
+                          src={review.image}
+                          alt={review.name}
+                          fill
+                          sizes="48px"
+                          className="object-cover"
+                        />
+                      </div>
+                      <div>
+                        <p className="font-bold text-gray-900 text-sm">{review.name}</p>
+                        <p className="text-xs text-gray-500">{review.role}</p>
+                        <p className="text-xs text-green-600 flex items-center gap-1">
+                          <MapPin className="h-3 w-3" /> {review.location}
+                        </p>
+                      </div>
                     </div>
-                    <div className="flex-1">
-                      <p className="font-bold text-gray-900">{review.name}</p>
-                      <p className="text-sm text-gray-500">{review.role}</p>
-                      <p className="text-xs text-green-600 flex items-center gap-1">
-                        <MapPin className="h-3 w-3" /> {review.location}
-                      </p>
-                    </div>
-                    <div className="text-right">
-                      <p className="text-2xl font-bold text-green-600">{review.properties}</p>
-                      <p className="text-xs text-gray-500">Properties</p>
+                    <div className="text-right bg-green-50 px-3 py-1.5 rounded-xl flex-shrink-0">
+                      <p className="text-base font-bold text-green-700">{review.properties}</p>
+                      <p className="text-[10px] font-semibold text-green-600 uppercase">Plots</p>
                     </div>
                   </div>
                 </CardContent>

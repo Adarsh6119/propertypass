@@ -1,5 +1,7 @@
 import { localities } from './data/localities';
 import { vdaLocalities } from './data/vda-localities';
+import { staticBlogPosts } from './data/blog-posts';
+import { staticFeaturedProperties } from './data/properties-data';
 
 export default function sitemap() {
     const commercialPlotRoutes = localities.map((loc) => {
@@ -77,15 +79,18 @@ export default function sitemap() {
         priority: 0.9,
     }));
 
-    const blogRoutes = [
-        'property-fraud-varanasi',
-        'mutation-process-varanasi',
-        'encumbrance-certificate-varanasi'
-    ].map((slug) => ({
-        url: `https://propertypass.in/blog/${slug}`,
-        lastModified: new Date(),
+    const blogRoutes = staticBlogPosts.map((post) => ({
+        url: `https://propertypass.in/blog/${post.slug}`,
+        lastModified: new Date(post.date || Date.now()),
         changeFrequency: 'weekly',
         priority: 0.8,
+    }));
+
+    const propertyDetailRoutes = staticFeaturedProperties.map((prop) => ({
+        url: `https://propertypass.in/property/${prop.id}`,
+        lastModified: new Date(prop.createdAt || Date.now()),
+        changeFrequency: 'daily',
+        priority: 0.9,
     }));
 
     return [
@@ -101,6 +106,7 @@ export default function sitemap() {
         ...budgetRoutes,
         ...toolRoutes,
         ...blogRoutes,
+        ...propertyDetailRoutes,
         ...guideRoutes,
         ...colonyCircleRateRoutes,
         ...vdaRoutes,

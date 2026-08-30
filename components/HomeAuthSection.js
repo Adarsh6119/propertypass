@@ -242,10 +242,12 @@ export default function HomeAuthSection() {
         <div className="grid lg:grid-cols-2 gap-12 items-center">
           <div className="text-white">
             <h2 className="text-3xl md:text-4xl font-bold mb-6">
-              Ready to Build Trust with Your Buyers?
+              {authMode === 'signin' ? 'Partner Login & Agent Portal' : 'Join PropertyPass Partner Network'}
             </h2>
             <p className="text-xl text-green-100 mb-8">
-              Join 150+ Varanasi agents who are already closing deals faster with PropertyPass verified listings.
+              {authMode === 'signin'
+                ? 'Sign in to access your verified property listings, track buyer enquiries, and manage document verification.'
+                : 'Join 150+ Varanasi agents closing deals faster with 100% verified legal documentation.'}
             </p>
             <div className="space-y-4">
               {[
