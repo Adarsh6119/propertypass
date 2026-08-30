@@ -105,41 +105,41 @@ export const staticBlogPosts = [
 ]
 
 export async function getBlogPosts() {
+    let posts = staticBlogPosts
+
     try {
-        if (!process.env.MONGO_URL) {
-            return staticBlogPosts
-        }
-
-        const client = new MongoClient(process.env.MONGO_URL, {
-            serverSelectionTimeoutMS: 2000,
-            connectTimeoutMS: 2000,
-        })
-        await client.connect()
-        const db = client.db(process.env.DB_NAME || 'propertypass')
-        const dbPosts = await db.collection('blog_posts')
-            .find({ status: 'published' })
-            .sort({ published_at: -1 })
-            .toArray()
-
-        await client.close()
-
-        if (dbPosts && dbPosts.length > 0) {
-            const cleanedDbPosts = dbPosts.map(({ _id, ...rest }) => rest)
-            // Merge static posts if not present in DB
-            const existingSlugs = new Set(cleanedDbPosts.map(p => p.slug))
-            const merged = [...cleanedDbPosts]
-            staticBlogPosts.forEach(sp => {
-                if (!existingSlugs.has(sp.slug)) {
-                    merged.push(sp)
-                }
+        if (process.env.MONGO_URL) {
+            const client = new MongoClient(process.env.MONGO_URL, {
+                serverSelectionTimeoutMS: 2000,
+                connectTimeoutMS: 2000,
             })
-            return merged
+            await client.connect()
+            const db = client.db(process.env.DB_NAME || 'propertypass')
+            const dbPosts = await db.collection('blog_posts')
+                .find({ status: 'published' })
+                .sort({ published_at: -1 })
+                .toArray()
+
+            await client.close()
+
+            if (dbPosts && dbPosts.length > 0) {
+                const cleanedDbPosts = dbPosts.map(({ _id, ...rest }) => rest)
+                const existingSlugs = new Set(cleanedDbPosts.map(p => p.slug))
+                const merged = [...cleanedDbPosts]
+                staticBlogPosts.forEach(sp => {
+                    if (!existingSlugs.has(sp.slug)) {
+                        merged.push(sp)
+                    }
+                })
+                posts = merged
+            }
         }
     } catch (err) {
         console.warn('MongoDB query failed in getBlogPosts, falling back to static posts:', err.message)
     }
 
-    return staticBlogPosts
+    // Omit heavy HTML content body from listing payload to avoid Vercel oversized ISR error
+    return posts.map(({ content, ...summary }) => summary)
 }
 
 export async function getBlogPostBySlug(slug) {
