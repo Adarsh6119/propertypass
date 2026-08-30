@@ -6,6 +6,8 @@ import { Badge } from '@/components/ui/badge'
 import { Button } from '@/components/ui/button'
 import { Input } from '@/components/ui/input'
 
+export const dynamic = 'force-static'
+
 export const metadata = {
     title: 'PropertyPass Insights | Plot Verification & Varanasi Real Estate Guides',
     description: 'Expert advice on property verification in Varanasi, UP RERA guidelines, VDA approvals, stamp duty rates, and tips for zero-risk real estate investment.',

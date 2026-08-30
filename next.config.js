@@ -1,5 +1,8 @@
 const nextConfig = {
   output: 'standalone',
+  env: {
+    VERCEL_BYPASS_FALLBACK_OVERSIZED_ERROR: '1',
+  },
   images: {
     remotePatterns: [
       {

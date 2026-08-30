@@ -12,6 +12,9 @@ import {
 import ReadingProgressBar from '@/components/blog/ReadingProgressBar'
 import { getBlogPostBySlug, staticBlogPosts } from '@/app/data/blog-posts'
 
+export const dynamic = 'force-static'
+export const dynamicParams = true
+
 export async function generateStaticParams() {
     return staticBlogPosts.map(post => ({
         slug: post.slug
