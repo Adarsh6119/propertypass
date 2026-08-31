@@ -102,6 +102,17 @@ export const staticBlogPosts = [
     }
 ]
 
+// Only these fields are sent to the blog listing page to keep the ISR payload small
+const LISTING_FIELDS = ['id', 'slug', 'title', 'excerpt', 'category', 'author', 'published_at', 'created_at', 'coverImage', 'tags']
+
+function pickListingFields(post) {
+    const picked = {}
+    for (const key of LISTING_FIELDS) {
+        if (post[key] !== undefined) picked[key] = post[key]
+    }
+    return picked
+}
+
 export async function getBlogPosts() {
     let posts = staticBlogPosts
 
@@ -114,17 +125,32 @@ export async function getBlogPosts() {
             })
             await client.connect()
             const db = client.db(process.env.DB_NAME || 'propertypass')
+
+            // Use projection to exclude heavy fields at the database level
+            const listingProjection = {
+                _id: 0,
+                id: 1,
+                slug: 1,
+                title: 1,
+                excerpt: 1,
+                category: 1,
+                author: 1,
+                published_at: 1,
+                created_at: 1,
+                coverImage: 1,
+                tags: 1,
+            }
+
             const dbPosts = await db.collection('blog_posts')
-                .find({ status: 'published' })
+                .find({ status: 'published' }, { projection: listingProjection })
                 .sort({ published_at: -1 })
                 .toArray()
 
             await client.close()
 
             if (dbPosts && dbPosts.length > 0) {
-                const cleanedDbPosts = dbPosts.map(({ _id, ...rest }) => rest)
-                const existingSlugs = new Set(cleanedDbPosts.map(p => p.slug))
-                const merged = [...cleanedDbPosts]
+                const existingSlugs = new Set(dbPosts.map(p => p.slug))
+                const merged = [...dbPosts]
                 staticBlogPosts.forEach(sp => {
                     if (!existingSlugs.has(sp.slug)) {
                         merged.push(sp)
@@ -137,8 +163,8 @@ export async function getBlogPosts() {
         console.warn('MongoDB query failed in getBlogPosts, falling back to static posts:', err.message)
     }
 
-    // Omit heavy HTML content body from listing payload to avoid Vercel oversized ISR error
-    return posts.map(({ content, ...summary }) => summary)
+    // Explicitly pick only listing fields to keep ISR page size well under Vercel's 19 MB limit
+    return posts.map(pickListingFields)
 }
 
 export async function getBlogPostBySlug(slug) {
