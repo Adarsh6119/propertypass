@@ -1,6 +1,6 @@
 'use client'
 
-import { useState } from 'react'
+import { useState, useEffect } from 'react'
 import Link from 'next/link'
 import { Badge } from '@/components/ui/badge'
 import { Button } from '@/components/ui/button'
@@ -15,6 +15,21 @@ export default function BlogFilterUI({ initialPosts = [] }) {
     const [posts, setPosts] = useState(initialPosts)
     const [activeCategory, setActiveCategory] = useState('All')
     const [searchQuery, setSearchQuery] = useState('')
+
+    // Fetch full blog post list from API on mount (includes MongoDB posts)
+    useEffect(() => {
+        fetch('/api/blog/posts')
+            .then(res => res.ok ? res.json() : null)
+            .then(data => {
+                if (data?.posts && data.posts.length > 0) {
+                    // Merge: API posts take priority, then fill in any static-only posts
+                    const apiSlugs = new Set(data.posts.map(p => p.slug))
+                    const staticOnly = initialPosts.filter(p => !apiSlugs.has(p.slug))
+                    setPosts([...data.posts, ...staticOnly])
+                }
+            })
+            .catch(() => { /* keep initial static posts on error */ })
+    }, [])
 
     const categories = ['All', ...Array.from(new Set(posts.map(p => p.category).filter(Boolean)))]
 

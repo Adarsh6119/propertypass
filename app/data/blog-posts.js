@@ -113,6 +113,12 @@ function pickListingFields(post) {
     return picked
 }
 
+// Returns only the lightweight static posts (no MongoDB) for build-time rendering.
+// This keeps the ISR page well under Vercel's 19 MB size limit.
+export function getStaticBlogListingPosts() {
+    return staticBlogPosts.map(pickListingFields)
+}
+
 export async function getBlogPosts() {
     let posts = staticBlogPosts
 

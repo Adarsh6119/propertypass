@@ -1,7 +1,7 @@
 import Header from '@/app/components/Header'
 import Footer from '@/app/components/Footer'
 import BlogFilterUI from '@/components/blog/BlogFilterUI'
-import { getBlogPosts } from '@/app/data/blog-posts'
+import { getStaticBlogListingPosts } from '@/app/data/blog-posts'
 import { Badge } from '@/components/ui/badge'
 import { Button } from '@/components/ui/button'
 import { Input } from '@/components/ui/input'
@@ -32,7 +32,9 @@ export const metadata = {
 }
 
 export default async function BlogListingPage() {
-    const posts = await getBlogPosts()
+    // Only use lightweight static posts at build time to keep ISR page under Vercel's size limit.
+    // BlogFilterUI will fetch the full list (including MongoDB posts) client-side via the API.
+    const posts = getStaticBlogListingPosts()
 
     const blogListSchema = {
         "@context": "https://schema.org",
@@ -94,3 +96,4 @@ export default async function BlogListingPage() {
         </div>
     )
 }
+

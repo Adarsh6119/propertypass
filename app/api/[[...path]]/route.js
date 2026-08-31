@@ -1818,12 +1818,11 @@ async function handleRoute(request, { params }) {
     // GET /api/blog/posts (Public listing)
     if (route === '/blog/posts' && method === 'GET') {
       const posts = await db.collection('blog_posts')
-        .find({ status: 'published' })
+        .find({ status: 'published' }, { projection: { _id: 0, content: 0 } })
         .sort({ published_at: -1 })
         .toArray()
 
-      const cleaned = posts.map(({ _id, ...rest }) => rest)
-      return handleCORS(NextResponse.json({ posts: cleaned }))
+      return handleCORS(NextResponse.json({ posts }))
     }
 
     // GET /api/blog/posts/[slug] (Public detail)
