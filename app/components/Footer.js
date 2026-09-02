@@ -32,23 +32,26 @@ export default function Footer() {
                     <div>
                         <h3 className="text-lg font-bold mb-4 text-green-500">Buy Verified Plots</h3>
                         <ul className="space-y-2.5 text-gray-400 text-sm">
-                            <li><Link href="/vda-approved-hub" className="hover:text-white font-semibold text-green-400">🛡️ VDA Approved Hub</Link></li>
+                            <li><Link href="/residential-plot-in-varanasi" className="hover:text-white font-bold text-green-400">🏡 Residential Plot in Varanasi</Link></li>
+                            <li><Link href="/commercial-plot-in-varanasi" className="hover:text-white font-bold text-amber-400">🏢 Commercial Plot in Varanasi</Link></li>
+                            <li><Link href="/vda-approved-plot-in-varanasi" className="hover:text-white font-bold text-emerald-400">🛡️ VDA Approved Plot in Varanasi</Link></li>
+                            <li><Link href="/vda-approved-hub" className="hover:text-white font-semibold text-green-400">VDA Approved Hub</Link></li>
                             <li><Link href="/plots-for-sale-in-sigra-varanasi" className="hover:text-white">Plots for Sale in Sigra</Link></li>
                             <li><Link href="/plots-for-sale-in-lanka-varanasi" className="hover:text-white">Plots for Sale in Lanka</Link></li>
-                            <li><Link href="/plots-for-sale-in-pindra-varanasi" className="hover:text-white">Plots for Sale in Pindra</Link></li>
-                            <li><Link href="/plots-for-sale-in-shivpur-varanasi" className="hover:text-white">Plots for Sale in Shivpur</Link></li>
-                            <li><Link href="/plots-under-20-lakh-varanasi" className="hover:text-white text-amber-400 font-bold">Plots Under 20 Lakhs</Link></li>
-                            <li><Link href="/plots-under-30-lakh-varanasi" className="hover:text-white text-amber-400 font-bold">Plots Under 30 Lakhs</Link></li>
+                            <li><Link href="/plots-under-20-lakh-varanasi" className="hover:text-white text-gray-300 font-semibold">Plots Under 20 Lakhs</Link></li>
+                            <li><Link href="/plots-under-30-lakh-varanasi" className="hover:text-white text-gray-300 font-semibold">Plots Under 30 Lakhs</Link></li>
                         </ul>
                     </div>
 
                     <div>
-                        <h3 className="text-lg font-bold mb-6">Quick Links</h3>
-                        <ul className="space-y-4 text-gray-400 text-sm">
-                            <li><Link href="/#features" className="hover:text-white">Features</Link></li>
-                            <li><Link href="/#how-it-works" className="hover:text-white">Process</Link></li>
-                            <li><Link href="/blog" className="hover:text-white">Market Blog</Link></li>
-                            <li><Link href="/#pricing" className="hover:text-white">Pricing Plans</Link></li>
+                        <h3 className="text-lg font-bold mb-6">Quick Links & Guides</h3>
+                        <ul className="space-y-2.5 text-gray-400 text-sm">
+                            <li><Link href="/registry-process-in-varanasi" className="hover:text-white font-semibold text-green-400">📜 Property Registry Process 2026</Link></li>
+                            <li><Link href="/tools/stamp-duty-calculator" className="hover:text-white font-semibold text-emerald-400">🧮 Stamp Duty Calculator</Link></li>
+                            <li><Link href="/varanasi-property-verification" className="hover:text-white">Verification Hub</Link></li>
+                            <li><Link href="/blog" className="hover:text-white">Market Blog & Guides</Link></li>
+                            <li><Link href="/#features" className="hover:text-white">Verification Features</Link></li>
+                            <li><Link href="/#how-it-works" className="hover:text-white">How It Works</Link></li>
                         </ul>
                     </div>
 
