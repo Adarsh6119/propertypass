@@ -80,7 +80,7 @@ export default async function BlogPostDetail({ params }) {
         "image": post.coverImage || "https://propertypass.in/og-image.jpg",
         "author": {
             "@type": "Person",
-            "name": post.author || "PropertyPass Team"
+            "name": post.author || "PropertyPass Verification Team"
         },
         "publisher": {
             "@type": "Organization",
@@ -92,9 +92,41 @@ export default async function BlogPostDetail({ params }) {
             }
         },
         "datePublished": post.published_at || post.created_at || "2026-02-01",
-        "dateModified": post.updated_at || post.created_at || "2026-08-25",
+        "dateModified": post.updated_at || post.created_at || "2026-09-05",
         "mainEntityOfPage": `https://propertypass.in/blog/${post.slug}`
     }
+
+    const faqSchema = post.faqs ? {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": post.faqs.map(faq => ({
+            "@type": "Question",
+            "name": faq.q,
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": faq.a
+            }
+        }))
+    } : null
+
+    const howToSchema = post.slug === 'how-to-verify-property-documents-varanasi' ? {
+        "@context": "https://schema.org",
+        "@type": "HowTo",
+        "name": "How to Verify Property Documents in Varanasi",
+        "description": "Step-by-step checklist to verify Sale Deed, Khatauni, Encumbrance Certificate, VDA approval & RERA before buying property in Varanasi.",
+        "step": [
+            { "@type": "HowToStep", "name": "Start with the original Sale Deed", "text": "Verify registration number, book/volume number, and owner details on the original deed." },
+            { "@type": "HowToStep", "name": "Verify Khatauni and Khasra on UP Bhulekh", "text": "Check upbhulekh.gov.in for registered owner name, land classification, and dispute remarks." },
+            { "@type": "HowToStep", "name": "Get an Encumbrance Certificate (EC) from IGRSUP", "text": "Download Form 15/16 from igrsup.gov.in to confirm no active mortgages or liens." },
+            { "@type": "HowToStep", "name": "Check VDA approval status", "text": "Cross-check layout approval number at vdavns.com or VDA office." },
+            { "@type": "HowToStep", "name": "Check Section 143/80 conversion", "text": "Confirm SDM non-agricultural land-use conversion order." },
+            { "@type": "HowToStep", "name": "Check UP RERA registration", "text": "Verify builder township registration on up-rera.in." },
+            { "@type": "HowToStep", "name": "Confirm property tax is paid", "text": "Check municipal corporation and VDA tax receipts." },
+            { "@type": "HowToStep", "name": "Trace the 12-30 year ownership chain", "text": "Trace Sub-Registrar archives for past ownership deeds." },
+            { "@type": "HowToStep", "name": "Verify Aadhaar authentication rule", "text": "Ensure biometric Aadhaar authentication compliance (mandatory Feb 2026)." },
+            { "@type": "HowToStep", "name": "Physical site visit & demarcation", "text": "Demarcate boundaries and survey physical possession." }
+        ]
+    } : null
 
     return (
         <div className="min-h-screen bg-white selection:bg-green-100 selection:text-green-900">
@@ -102,6 +134,18 @@ export default async function BlogPostDetail({ params }) {
                 type="application/ld+json"
                 dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }}
             />
+            {faqSchema && (
+                <script
+                    type="application/ld+json"
+                    dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
+                />
+            )}
+            {howToSchema && (
+                <script
+                    type="application/ld+json"
+                    dangerouslySetInnerHTML={{ __html: JSON.stringify(howToSchema) }}
+                />
+            )}
             <Header />
 
             {/* Reading Progress Indicator */}
