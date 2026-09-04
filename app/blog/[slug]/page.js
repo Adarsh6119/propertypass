@@ -11,6 +11,7 @@ import {
 } from 'lucide-react'
 import ReadingProgressBar from '@/components/blog/ReadingProgressBar'
 import { getBlogPostBySlug, staticBlogPosts } from '@/app/data/blog-posts'
+import BuyerLeadForm from '@/app/components/BuyerLeadForm'
 
 export const dynamic = 'force-static'
 export const dynamicParams = true
@@ -201,26 +202,31 @@ export default async function BlogPostDetail({ params }) {
                 </article>
             </main>
 
-            {/* Call to Action Section */}
-            <section className="bg-gray-900 py-20 relative overflow-hidden">
-                <div className="container mx-auto px-4 relative z-10 text-center">
-                    <Badge className="bg-green-500/20 text-green-400 border-green-500/30 mb-6 px-4 py-2">
-                        Secure Your Investment
-                    </Badge>
-                    <h2 className="text-3xl md:text-5xl font-extrabold text-white mb-6 tracking-tight max-w-2xl mx-auto">
-                        Ready to verify your plot in Varanasi?
-                    </h2>
-                    <p className="text-xl text-gray-400 mb-10 max-w-xl mx-auto">
-                        Don't risk your hard-earned money. Join 500+ satisfied investors
-                        who chose PropertyPass for 100% peace of mind.
-                    </p>
-                    <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-                        <Link href="/varanasi-property-verification" className="bg-green-600 hover:bg-green-700 h-16 px-10 text-lg font-bold rounded-2xl w-full sm:w-auto flex items-center justify-center text-white shadow-2xl">
-                            Start Free Verification
-                        </Link>
-                        <a href="tel:+918400565666" className="h-16 px-10 text-lg font-bold rounded-2xl w-full sm:w-auto border border-gray-700 text-white hover:bg-white/5 flex items-center justify-center">
-                            Talk to Legal Desk
-                        </a>
+            {/* Call to Action Section with Buyer Lead Form */}
+            <section className="bg-slate-900 py-20 relative overflow-hidden">
+                <div className="container mx-auto px-4 relative z-10">
+                    <div className="max-w-5xl mx-auto flex flex-col lg:flex-row items-center gap-12">
+                        <div className="flex-1 space-y-6 text-center lg:text-left">
+                            <Badge className="bg-green-500/20 text-green-400 border-green-500/30 px-4 py-1.5 font-bold uppercase tracking-wider text-xs">
+                                🛡️ Official PropertyPass Legal Desk
+                            </Badge>
+                            <h2 className="text-3xl md:text-5xl font-extrabold text-white tracking-tight leading-tight">
+                                Varanasi Mein Property Fraud Se Bacho. Legal Check Karwao!
+                            </h2>
+                            <p className="text-lg text-gray-300 leading-relaxed">
+                                Token money ya advance pay karne se pehle hamari expert legal team se property documents (Khatauni, 30-year deed chain, VDA layout map approval, EC Form 15/16) verify karwayein.
+                            </p>
+                            <div className="flex flex-wrap items-center justify-center lg:justify-start gap-4 pt-2">
+                                <a href="https://wa.me/918400565666?text=Hi%20PropertyPass%20Legal%20Desk,%20please%20verify%20my%20property%20documents." target="_blank" rel="noopener noreferrer" className="bg-green-600 hover:bg-green-700 text-white font-bold h-14 px-8 rounded-xl flex items-center justify-center gap-2 shadow-xl shadow-green-900/30 transition-all">
+                                    💬 WhatsApp Legal Desk (+91 8400565666)
+                                </a>
+                            </div>
+                        </div>
+
+                        {/* Interactive Lead Form */}
+                        <div className="w-full lg:w-[420px] shrink-0">
+                            <BuyerLeadForm localityName="Property Verification Desk" variant="compact" />
+                        </div>
                     </div>
                 </div>
             </section>

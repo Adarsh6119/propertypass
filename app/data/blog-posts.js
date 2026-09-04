@@ -8,10 +8,12 @@ export const staticBlogPosts = [
         author: 'Legal Team @ PropertyPass',
         published_at: '2026-09-04T00:00:00.000Z',
         created_at: '2026-09-04T00:00:00.000Z',
-        coverImage: 'https://images.pexels.com/photos/8469930/pexels-photo-8469930.jpeg',
+        coverImage: '/images/blog/property-documents-checklist.png',
         tags: ['Document Verification', 'Varanasi Real Estate', 'Title Clearance', 'VDA Approval', 'Khatauni'],
         content: `
             <p className="lead">Varanasi mein zameen ya makan khareedna ek bada financial decision hota hai. Lekin local real estate data ke hisab se, Varanasi ke Sub-Registrar offices (Sadar, Pindra, Raja Talab) mein aane wale lagbhag <strong>30% se 35% property deals</strong> mein incomplete title chain, missing Section 143 conversion, ya unapproved layouts ki wajah se dispute paaye jaate hain. Is detailed legal guide mein hum step-by-step samjhenge ki kisi bhi property ke documents ko kaise rigorously verify kiya jata hai.</p>
+
+            <img src="/images/blog/property-documents-checklist.png" alt="Property Documents Verification Checklist Varanasi" className="w-full h-auto rounded-3xl border border-gray-200 shadow-xl my-8" />
 
             <h2>Why Document Verification is Non-Negotiable in Varanasi</h2>
             <p>Varanasi city ki rapid growth — jaise Varanasi Ring Road Phase 1 & 2, Babatpur Airport Corridor expansion, aur Shivpur-Paharia commercial development — ke chalte zameen ke daam tezi se badhe hain. Iske sath hi fake power of attorney, agricultural land ko residential bolkar bechna, aur ek hi plot par multiple token advance lene jaise scams bhi badhe hain. Thorough document check aapke mehnat ki kamai ko permanent fraud se bachata hai.</p>
@@ -139,10 +141,12 @@ export const staticBlogPosts = [
         author: 'Legal Desk @ PropertyPass',
         published_at: '2026-09-04T00:00:00.000Z',
         created_at: '2026-09-04T00:00:00.000Z',
-        coverImage: 'https://images.pexels.com/photos/8469931/pexels-photo-8469931.jpeg',
+        coverImage: '/images/blog/up-bhulekh-khasra-guide.png',
         tags: ['Land Ownership', 'UP Bhulekh', 'Khatauni', 'Varanasi', 'Khasra Search'],
         content: `
             <p className="lead">Varanasi mein zameen khareedte samay sabse bada risk ye hota hai ki jo vyakti aapko zameen bech raha hai, kya wahi revenue records aur Sub-Registrar records mein **actual aur sole legal owner** hai? Kai cases mein dekha gaya hai ki General Power of Attorney (GPA) holder, co-sharer (hissedar), ya unassigned legal heir bina baki hissedaron ki permission ke zameen bechne ki koshish karte hain. Is guide mein hum detail mein samjhenge ki Varanasi mein zameen ki sahi malkiyat (land ownership) kaise verify karein.</p>
+
+            <img src="/images/blog/up-bhulekh-khasra-guide.png" alt="UP Bhulekh Land Ownership Verification Guide" className="w-full h-auto rounded-3xl border border-gray-200 shadow-xl my-8" />
 
             <h2>Method 1: Real-Time Ownership Check via UP Bhulekh Portal</h2>
             <p>Uttar Pradesh sarkar ka official portal <a href="https://upbhulekh.gov.in" target="_blank" rel="noopener noreferrer" className="text-green-700 font-bold underline">upbhulekh.gov.in</a> sabhi Tehsil revenue records ko digital format mein provide karta hai. Varanasi mein ownership check karne ke steps:</p>
@@ -226,10 +230,12 @@ export const staticBlogPosts = [
         author: 'Plot Safety Desk @ PropertyPass',
         published_at: '2026-09-04T00:00:00.000Z',
         created_at: '2026-09-04T00:00:00.000Z',
-        coverImage: 'https://images.pexels.com/photos/8469932/pexels-photo-8469932.jpeg',
+        coverImage: '/images/blog/plot-verification-checklist.png',
         tags: ['Plot Verification', 'VDA Approved', 'Varanasi Plots', 'Land Checklist', 'UP RERA'],
         content: `
             <p className="lead">Varanasi ke rapidly growing corridors (Shivpur, Babatpur Airport Road, Sarnath, Paharia, aur Ring Road Phase 1/2) mein residential plots ki demand bohot tez hai. Lekin is demand ke sath hi **unapproved illegal colonies, double allotment, aur disputed land selling** ki shikayatein bhi tezi se badhi hain. Is complete guide mein hum dekhenge ki kisi bhi plot ko finalize karne se pehle kaun-se 7 crucial steps follow karne chahiye.</p>
+
+            <img src="/images/blog/plot-verification-checklist.png" alt="Plot Verification Checklist Varanasi" className="w-full h-auto rounded-3xl border border-gray-200 shadow-xl my-8" />
 
             <h2>Step 1: Check VDA Layout Approval & Colony Status</h2>
             <p>Varanasi Development Authority (VDA) ke rules ke mutabiq, kisi bhi private colony ya land sub-division ke liye VDA se layout approval (VDA Master Plan 2031 sanction letter) hona mandatory hai. Unapproved colony mein plot lene par:</p>
@@ -314,10 +320,12 @@ export const staticBlogPosts = [
         author: 'Registry Desk @ PropertyPass',
         published_at: '2026-09-04T00:00:00.000Z',
         created_at: '2026-09-04T00:00:00.000Z',
-        coverImage: 'https://images.pexels.com/photos/8469930/pexels-photo-8469930.jpeg',
+        coverImage: '/images/blog/property-documents-checklist.png',
         tags: ['Required Documents', 'Varanasi Property', 'Registry Checklist', 'Stamp Duty', 'Sale Deed'],
         content: `
             <p className="lead">Varanasi mein property khareedte samay (Sub-Registrar Office Sadar, Pindra, ya Raja Talab mein Sale Deed execute karte samay) agar ek bhi zaroori document missing ho, toh registry halt ho sakti hai ya baad mein **Mutation (Dakhil Kharij)** reject ho sakta hai. Is article mein hum 5 distinct categories mein divided full legal document checklist share kar rahe hain.</p>
+
+            <img src="/images/blog/property-documents-checklist.png" alt="Property Documents Required Checklist Varanasi" className="w-full h-auto rounded-3xl border border-gray-200 shadow-xl my-8" />
 
             <h2>Category 1: Essential Seller Ownership Documents</h2>
             <p>Property finalized karne se pehle seller se niche diye gaye original / certified documents demand karein:</p>
@@ -403,10 +411,12 @@ export const staticBlogPosts = [
         author: 'Bhulekh Desk @ PropertyPass',
         published_at: '2026-09-04T00:00:00.000Z',
         created_at: '2026-09-04T00:00:00.000Z',
-        coverImage: 'https://images.pexels.com/photos/8469931/pexels-photo-8469931.jpeg',
+        coverImage: '/images/blog/up-bhulekh-khasra-guide.png',
         tags: ['UP Bhulekh', 'Khasra Khatauni', 'Land Records', 'Varanasi Tehsil', 'Bhu Naksha'],
         content: `
             <p className="lead">Uttar Pradesh Revenue Department ka portal <a href="https://upbhulekh.gov.in" target="_blank" rel="noopener noreferrer" className="text-green-700 font-bold underline">upbhulekh.gov.in</a> Varanasi ki sabhi tehsils (**Sadar**, **Pindra**, **Raja Talab**) ke land records ko online check karne ki facility deta hai. Is guide mein hum dekhenge ki Khasra-Khatauni nakal kaise nikalein aur uske alag-alag columns ko sahi tareeqe se kaise samjhein.</p>
+
+            <img src="/images/blog/up-bhulekh-khasra-guide.png" alt="How to Check Land Records UP Bhulekh Varanasi" className="w-full h-auto rounded-3xl border border-gray-200 shadow-xl my-8" />
 
             <h2>Step 1: Access Official UP Bhulekh Portal</h2>
             <p>Browser mein <a href="https://upbhulekh.gov.in" target="_blank" rel="noopener noreferrer" className="text-green-700 font-bold underline">upbhulekh.gov.in</a> open karein. Main page par **"Khatauni (Adhikar Abhilekh) ki Nakal Dekhein"** link par click karein. Aapko Screen Captcha enter karna hoga.</p>
@@ -503,10 +513,12 @@ export const staticBlogPosts = [
         author: 'Digital Safety Desk @ PropertyPass',
         published_at: '2026-09-04T00:00:00.000Z',
         created_at: '2026-09-04T00:00:00.000Z',
-        coverImage: 'https://images.pexels.com/photos/8469930/pexels-photo-8469930.jpeg',
+        coverImage: '/images/blog/online-property-verification-guide.png',
         tags: ['Online Verification', 'IGRSUP', 'UP Bhulekh', 'VDA Portal', 'UP RERA', 'Nagar Nigam'],
         content: `
             <p className="lead">Aaj Uttar Pradesh sarkar ne zameen aur property verification ke processes ko digital bana diya hai. Agar aap Varanasi (Shivpur, Babatpur, Sarnath, Paharia, Sigra, Lanka ya Rohania) mein property khareed rahe hain, toh aap **ghar baithe 90% legal verification** 5 official government portals ke zariye khud kar sakte hain. Is master guide mein hum sabhi 5 portals ka step-by-step usage samjhenge.</p>
+
+            <img src="/images/blog/online-property-verification-guide.png" alt="Online Property Verification Guide Varanasi 5 Portals" className="w-full h-auto rounded-3xl border border-gray-200 shadow-xl my-8" />
 
             <h2>Portal 1: IGRS UP (igrsup.gov.in) — Registered Deed & Encumbrance Check</h2>
             <p>Stamp and Registration Department UP ka main portal <a href="https://igrsup.gov.in" target="_blank" rel="noopener noreferrer" className="text-green-700 font-bold underline">igrsup.gov.in</a> aapko ye facilities deta hai:</p>
@@ -524,7 +536,7 @@ export const staticBlogPosts = [
                     <div className="inline-flex items-center gap-2 px-3 py-1 bg-green-500/20 border border-green-500/30 text-green-400 text-xs font-bold rounded-full uppercase tracking-wider">
                         💻 1-Click Online Verification
                     </div>
-                    <h3 className="text-2xl font-bold text-white tracking-tight">Sabhी 5 UP Portals Par Property Verify Karwani Hai?</h3>
+                    <h3 className="text-2xl font-bold text-white tracking-tight">Sabhi 5 UP Portals Par Property Verify Karwani Hai?</h3>
                     <p className="text-sm text-gray-300 leading-relaxed max-w-2xl">
                         Aapko alag-alag portals par rukaawat aane ki zaroorat nahi hai. PropertyPass Legal Desk IGRSUP, UP Bhulekh, VDA PMS, UP RERA, aur Nagar Nigam portals se data extract karke unified legal check report 24 hours mein deliver karta hai.
                     </p>
@@ -620,7 +632,7 @@ export const staticBlogPosts = [
         author: 'Legal Team @ PropertyPass',
         published_at: '2026-02-10T00:00:00.000Z',
         created_at: '2026-02-10T00:00:00.000Z',
-        coverImage: 'https://images.pexels.com/photos/8469930/pexels-photo-8469930.jpeg',
+        coverImage: '/images/blog/property-documents-checklist.png',
         tags: ['Encumbrance', 'IGRS UP', 'Title Clearance', 'Varanasi Real Estate'],
         content: `
             <p className="lead">Varanasi me kisi bhi plot ya zameen ko khareedne se pehle sabse zaruri certificate <strong>Encumbrance Certificate (EC)</strong> hota hai. Ye is baat ka saboot hota hai ki zameen kisi bank me pledged/mortgaged nahi hai aur na hi ispar koi tisra vyakti legal claim kar raha hai.</p>
@@ -659,7 +671,7 @@ export const staticBlogPosts = [
         author: 'PropertyPass Legal Desk',
         published_at: '2026-09-01T00:00:00.000Z',
         created_at: '2026-02-01T00:00:00.000Z',
-        coverImage: 'https://images.pexels.com/photos/8469931/pexels-photo-8469931.jpeg',
+        coverImage: '/images/blog/up-bhulekh-khasra-guide.png',
         tags: ['Dakhil Kharij', 'UP Bhulekh', 'VDA Mutation', 'Nagar Nigam Varanasi', 'Khatauni', 'Tehsil Varanasi'],
         content: `
             <p className="lead">Registry hone ke baad zameen ya makan ke naye malik ka naam government records me update karwane ke process ko <strong>Mutation (Dakhil Kharij / नामांतरण)</strong> kehte hain. Mutation ka matlab ownership records me naam badalna hai — ye khud me title transfer nahi karta, title transfer registered sale deed se hota hai.</p>
@@ -682,7 +694,7 @@ export const staticBlogPosts = [
         author: 'PropertyPass Security Desk',
         published_at: '2026-01-20T00:00:00.000Z',
         created_at: '2026-01-20T00:00:00.000Z',
-        coverImage: 'https://images.pexels.com/photos/8469932/pexels-photo-8469932.jpeg',
+        coverImage: '/images/blog/plot-verification-checklist.png',
         tags: ['Fraud Protection', 'VDA Approved', 'Plot Safety', 'Varanasi'],
         content: `
             <p className="lead">Varanasi mein zameen khareedte samay sabse badi chunauti <strong>illegal colonies aur fake layouts</strong> hain. In 7 tareekon se aap kisi bhi property scam se bach sakte hain.</p>
