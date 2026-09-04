@@ -172,13 +172,13 @@ export async function generateMetadata({ params }) {
         if (!data) return {}
         const localityName = data.name || 'Varanasi'
         return {
-            title: `Plots for Sale in ${localityName} Varanasi 2026 | Buy VDA Approved Land`,
-            description: `Verified plots and land for sale in ${localityName}, Varanasi starting from ₹15 Lakhs. Check VDA approval status, legal documents & buy directly from verified owners. Zero fraud guarantee.`,
-            keywords: [`plots for sale in ${localityName} varanasi`, `buy plot in ${localityName} varanasi`, `land for sale in ${localityName}`, `vda approved plots in ${localityName}`],
+            title: `Plots & Land Property in ${localityName} Varanasi (2026) | Buy VDA Approved Land`,
+            description: `Looking for land or property in ${localityName}, Varanasi? Browse verified residential plots for sale, VDA layout approvals & current circle rates with zero brokerage.`,
+            keywords: [`plots for sale in ${localityName} varanasi`, `property in ${localityName} varanasi`, `buy plot in ${localityName} varanasi`, `land for sale in ${localityName}`, `vda approved plots in ${localityName}`],
             alternates: { canonical: `https://propertypass.in/${slug}` },
             openGraph: {
-                title: `Plots for Sale in ${localityName} Varanasi | Verified Land Listings`,
-                description: `Browse 100% document-checked residential plots for sale in ${localityName}, Varanasi. Direct owner contacts & zero brokerage.`,
+                title: `Plots & Land Property in ${localityName} Varanasi | Verified Listings`,
+                description: `Browse 100% document-checked residential plots & land property for sale in ${localityName}, Varanasi. Direct owner contacts & zero brokerage.`,
                 url: `https://propertypass.in/${slug}`,
                 images: [{ url: '/og-image.jpg', width: 1200, height: 630 }]
             }
@@ -473,12 +473,12 @@ export default function RootDynamicPage({ params }) {
         const priceRange = data.priceTrend?.priceRange || '₹3,500 - ₹8,500 / sq.ft'
 
         const faqs = [
+            { q: `What should I verify before buying land or plot property in ${localityName}, Varanasi?`, a: `Before purchasing land or plot property in ${localityName}, ensure the title deed is free of encumbrances, verify whether the plot falls under a VDA-approved layout, and check the latest official circle rates to estimate stamp duty fees accurately.` },
             { q: `What is the average plot price per sqft in ${localityName}, Varanasi?`, a: `Plot prices in ${localityName} range from ${priceRange} depending on road width (12ft, 20ft, 30ft+), distance from the main highway, VDA approval status, and whether the plot is in a registered layout or standalone. Corner plots and main road facing plots command 15-25% premium.` },
             { q: `Are plots in ${localityName} VDA (Varanasi Development Authority) approved?`, a: `PropertyPass only lists VDA verified plots. However, not all plots in ${localityName} are VDA approved. Many are in illegal colonies or have disputed ownership. Always verify the VDA layout map number, Khasra/Khata records, and 30-year sale deed chain through PropertyPass before paying any advance.` },
             { q: `What is the total registry cost for a plot in ${localityName} Varanasi?`, a: `Total registry cost in ${localityName} includes stamp duty (7% for male, 6% for female buyers) + 1% registration fee calculated on property valuation. For a ₹25 lakh plot, expect approximately ₹1.75–2 lakh total registration cost. PropertyPass assists with complete registry documentation.` },
             { q: `Can I get a bank loan for buying a plot in ${localityName}?`, a: `Yes! Bank land/construction loans from SBI, HDFC, ICICI, and PNB are available up to 80% of property valuation for VDA-approved plots in ${localityName}. PropertyPass provides free bank loan documentation assistance.` },
-            { q: `How do I verify if a plot in ${localityName} is legally safe?`, a: `Use PropertyPass 5-step verification: (1) Revenue Record check — Khata/Khasra, (2) Sale Deed chain — 30 years, (3) VDA Layout Map — approval number, (4) Encumbrance Certificate — no existing liens, (5) Physical Boundary — on-ground inspection. Never buy without completing all 5 steps.` },
-            { q: `What is the expected ROI on plots in ${localityName} Varanasi?`, a: `Based on historical data, ${localityName} has delivered approximately ${yearlyGrowth}% annual appreciation. With Ring Road expansion, Airport corridor development, and Kashi Vishwanath corridor effects, we project continued strong growth for the next 3-5 years.` }
+            { q: `How do I verify if a plot in ${localityName} is legally safe?`, a: `Use PropertyPass 5-step verification: (1) Revenue Record check — Khata/Khasra, (2) Sale Deed chain — 30 years, (3) VDA Layout Map — approval number, (4) Encumbrance Certificate — no existing liens, (5) Physical Boundary — on-ground inspection. Never buy without completing all 5 steps.` }
         ]
 
         const realEstateSchema = {
@@ -567,6 +567,9 @@ export default function RootDynamicPage({ params }) {
                 <section className="py-6 bg-white border-b">
                     <div className="container mx-auto px-4">
                         <div className="flex flex-wrap items-center justify-center gap-3">
+                            <Link href={`/property-in-${cleanSlug}-varanasi`} className="flex items-center gap-2 px-4 py-2.5 rounded-xl bg-gray-50 border border-gray-200 text-sm font-bold text-gray-700 hover:border-green-500 hover:bg-green-50 transition-all">
+                                <Building2 className="h-4 w-4 text-green-600" /> Property in {localityName} Hub
+                            </Link>
                             <Link href={`/guides/circle-rate-${cleanSlug}`} className="flex items-center gap-2 px-4 py-2.5 rounded-xl bg-gray-50 border border-gray-200 text-sm font-bold text-gray-700 hover:border-green-500 hover:bg-green-50 transition-all">
                                 <BarChart3 className="h-4 w-4 text-green-600" /> {localityName} Circle Rate
                             </Link>

@@ -21,6 +21,13 @@ export default function sitemap() {
         priority: 0.9,
     }));
 
+    const propertyInLocalityRoutes = ['shivpur', 'paharia', 'lanka', 'sigra', 'sarnath', 'babatpur', 'rohania'].map((cleanSlug) => ({
+        url: `https://propertypass.in/property-in-${cleanSlug}-varanasi`,
+        lastModified: new Date(),
+        changeFrequency: 'weekly',
+        priority: 0.9,
+    }));
+
     const vdaRoutes = localities.map((loc) => {
         const cleanSlug = loc.slug.replace('-varanasi', '').trim();
         return {
@@ -107,6 +114,7 @@ export default function sitemap() {
         { url: 'https://propertypass.in/privacy', lastModified: new Date(), changeFrequency: 'yearly', priority: 0.3 },
         { url: 'https://propertypass.in/terms', lastModified: new Date(), changeFrequency: 'yearly', priority: 0.3 },
         ...commercialPlotRoutes,
+        ...propertyInLocalityRoutes,
         ...budgetRoutes,
         ...toolRoutes,
         ...blogRoutes,
