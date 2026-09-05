@@ -313,84 +313,465 @@ export const staticBlogPosts = [
     {
         id: 'blog-check-land-ownership',
         slug: 'how-to-check-land-ownership-varanasi',
-        title: 'How to Check Land Ownership in Varanasi (UP Bhulekh & Registry Guide)',
-        excerpt: 'Discover how to verify exact land ownership in Varanasi, UP online & offline. Step-by-step guide to check Khasra, Khatauni, Tehsil records & legal heir entitlement.',
+        title: 'How to Check Land Ownership in Varanasi: Complete Guide (2026)',
+        excerpt: 'Step-by-step guide to checking land ownership in Varanasi using UP Bhulekh, Bhu Naksha, IGRS UP and VDA records — plus documents to collect and fraud red flags.',
         category: 'Ownership Verification',
-        author: 'Legal Desk @ PropertyPass',
-        published_at: '2026-09-04T00:00:00.000Z',
+        author: 'PropertyPass Legal Desk',
+        published_at: '2026-09-05T00:00:00.000Z',
         created_at: '2026-09-04T00:00:00.000Z',
         coverImage: '/images/blog/up-bhulekh-khasra-guide.png',
-        tags: ['Land Ownership', 'UP Bhulekh', 'Khatauni', 'Varanasi', 'Khasra Search'],
+        imageAlt: 'How to Check Land Ownership in Varanasi — UP Bhulekh, Bhu Naksha, IGRS UP & VDA',
+        tags: ['check land ownership Varanasi', 'UP Bhulekh Varanasi', 'Varanasi khasra khatauni', 'IGRS UP', 'VDA Varanasi', 'nazul land Varanasi'],
+        faqs: [
+            {
+                q: "Is the Khatauni copy downloaded from UP Bhulekh legally valid proof of ownership?",
+                a: "It's genuine government data and is reliable for preliminary verification and due diligence, but it isn't treated as a certified legal document. For a loan application, court matter, or formal dispute, get a certified copy through the Tehsil or the certified-copy process instead of using the downloaded printout."
+            },
+            {
+                q: "Is there a fee to check khasra or khatauni details online?",
+                a: "Viewing and downloading the Khatauni on UP Bhulekh is free. Fees apply for certified copies obtained offline and for services like Encumbrance Certificates on IGRS UP — check the current fee shown on the portal at the time you apply, since government fee schedules change periodically."
+            },
+            {
+                q: "How do I find out if a plot in old Varanasi is nazul or freehold?",
+                a: "Check the land classification and remarks on the Khatauni, and confirm directly with the Nazul section at the Tehsil/district administration. Don't rely on a verbal assurance from the seller or broker — this is exactly the kind of detail worth a lawyer's time before you commit."
+            },
+            {
+                q: "What does it mean if the Khatauni still shows a deceased relative's or previous owner's name?",
+                a: "It means mutation was never completed after the last transfer or inheritance. The land may still be legally theirs to sell in practice (through the heirs), but you'll want the mutation resolved — or at minimum clearly explained and documented — before or as part of the transaction."
+            },
+            {
+                q: "Can I check Varanasi land records from outside India?",
+                a: "Yes — Bhulekh, Bhu Naksha, IGRS UP, VDA and Nagar Nigam are all standard websites accessible from anywhere. Certified copies and in-person verification, however, will need someone with power of attorney or a local lawyer acting on your behalf in Varanasi."
+            },
+            {
+                q: "What's the practical difference between Bhulekh, Bhu Naksha, and IGRS UP?",
+                a: "Bhulekh tells you who the revenue department has recorded as the owner. Bhu Naksha shows you the plot's physical shape, size and location on a map. IGRS UP tells you whether a sale was actually registered and what else — mortgages, prior sales — is registered against the property. You need all three; none of them substitutes for the others."
+            },
+            {
+                q: "Who do I contact if an online record looks wrong?",
+                a: "For Bhulekh/Khatauni errors, raise it with the local Lekhpal or Tehsildar. For IGRS/registration issues, use the grievance section on igrsup.gov.in or contact the relevant Sub-Registrar Office. For VDA zoning or colony-approval queries, VDA's helpdesk (contact details are on vdavns.com) can clarify."
+            }
+        ],
         content: `
-            <p className="lead">Varanasi mein zameen khareedte samay sabse bada risk ye hota hai ki jo vyakti aapko zameen bech raha hai, kya wahi revenue records aur Sub-Registrar records mein **actual aur sole legal owner** hai? Kai cases mein dekha gaya hai ki General Power of Attorney (GPA) holder, co-sharer (hissedar), ya unassigned legal heir bina baki hissedaron ki permission ke zameen bechne ki koshish karte hain. Is guide mein hum detail mein samjhenge ki Varanasi mein zameen ki sahi malkiyat (land ownership) kaise verify karein.</p>
+            <div className="mb-6 p-4 bg-gray-50 border border-gray-200 rounded-2xl text-xs text-gray-500 font-semibold flex items-center justify-between">
+                <span>📅 <strong>Last updated:</strong> September 2026</span>
+                <span>🛡️ <strong>Reviewed by:</strong> PropertyPass Legal Desk</span>
+            </div>
 
-            <img src="/images/blog/up-bhulekh-khasra-guide.png" alt="UP Bhulekh Land Ownership Verification Guide" className="w-full h-auto rounded-3xl border border-gray-200 shadow-xl my-8" />
+            <p className="lead text-lg text-gray-800 font-medium leading-relaxed mb-6">
+                Buying land in Varanasi — or making sure your own family's land is correctly recorded — starts with one question: <strong>whose name is actually on the government record?</strong> In Uttar Pradesh, that answer lives across four different departments, not one, and Varanasi has a few local quirks (old-city leasehold land, a fast-expanding development authority, agricultural plots being sold as "residential") that trip up buyers who only check the obvious portal.
+            </p>
 
-            <h2>Method 1: Real-Time Ownership Check via UP Bhulekh Portal</h2>
-            <p>Uttar Pradesh sarkar ka official portal <a href="https://upbhulekh.gov.in" target="_blank" rel="noopener noreferrer" className="text-green-700 font-bold underline">upbhulekh.gov.in</a> sabhi Tehsil revenue records ko digital format mein provide karta hai. Varanasi mein ownership check karne ke steps:</p>
-            <ol className="list-decimal list-inside space-y-2 my-4 text-gray-700 font-medium">
-                <li>Portal par <strong>"Khatauni (Adhikar Abhilekh) ki Nakal Dekhein"</strong> option par click karein.</li>
-                <li>District list mein <strong>Varanasi</strong> select karein.</li>
-                <li>Tehsil select karein: <strong>Sadar</strong> (Urban & inner city areas like Shivpur, Sarnath, Sigra, Paharia), <strong>Pindra</strong> (Airport & North corridor), ya <strong>Raja Talab</strong> (South-West corridor).</li>
-                <li>Apna Gram (Village/Mauza) chunein.</li>
-                <li>Ownership search karne ke 3 tareeqe hain: <strong>(A) Khasra/Gata Number</strong>, <strong>(B) Khata Number</strong>, ya <strong>(C) Khatedar ke Naam dwara Search</strong>.</li>
+            <p className="text-gray-700 leading-relaxed mb-6">
+                This guide walks through every official way to verify land ownership in Varanasi, online and offline, in the order you should actually do them.
+            </p>
+
+            <img src="/images/blog/up-bhulekh-khasra-guide.png" alt="How to Check Land Ownership in Varanasi — UP Bhulekh, Bhu Naksha, IGRS UP & VDA" className="w-full h-auto rounded-3xl border border-gray-200 shadow-xl my-8" />
+
+            <div className="my-8 p-6 bg-green-50/80 border border-green-200 rounded-3xl shadow-sm">
+                <h3 className="text-xl font-bold text-green-950 mb-3 flex items-center gap-2">
+                    <span>⚡</span> Quick Answer Checklist
+                </h3>
+                <ul className="space-y-2.5 text-sm text-green-900 font-medium">
+                    <li className="flex items-start gap-2">
+                        <span className="text-green-600 font-bold">1.</span>
+                        <span>Look up the <strong>Khatauni</strong> (ownership record) on UP Bhulekh (<a href="https://upbhulekh.gov.in" target="_blank" rel="noopener noreferrer" className="underline font-bold text-green-800">upbhulekh.gov.in</a>) using district, tehsil, village and khasra/khata number.</span>
+                    </li>
+                    <li className="flex items-start gap-2">
+                        <span className="text-green-600 font-bold">2.</span>
+                        <span>Cross-check the plot's shape and boundaries on <strong>Bhu Naksha UP</strong> (<a href="https://upbhunaksha.gov.in" target="_blank" rel="noopener noreferrer" className="underline font-bold text-green-800">upbhunaksha.gov.in</a>).</span>
+                    </li>
+                    <li className="flex items-start gap-2">
+                        <span className="text-green-600 font-bold">3.</span>
+                        <span>Verify the registered sale deed and pull an Encumbrance Certificate on <strong>IGRS UP</strong> (<a href="https://igrsup.gov.in" target="_blank" rel="noopener noreferrer" className="underline font-bold text-green-800">igrsup.gov.in</a>).</span>
+                    </li>
+                    <li className="flex items-start gap-2">
+                        <span className="text-green-600 font-bold">4.</span>
+                        <span>If inside city limits, check <strong>Varanasi Nagar Nigam</strong> property tax records (<a href="https://nnvns.org.in" target="_blank" rel="noopener noreferrer" className="underline font-bold text-green-800">nnvns.org.in</a>) and the <strong>VDA</strong> (<a href="https://vdavns.com" target="_blank" rel="noopener noreferrer" className="underline font-bold text-green-800">vdavns.com</a>) master-plan zone & approved-colony list.</span>
+                    </li>
+                    <li className="flex items-start gap-2">
+                        <span className="text-green-600 font-bold">5.</span>
+                        <span>For anything above a small value, get a certified copy from the Tehsil/Sub-Registrar office and have a property lawyer run a title search before paying anything.</span>
+                    </li>
+                </ul>
+            </div>
+
+            <p className="text-gray-700 leading-relaxed mb-6">
+                Everything below explains each of these in detail, plus the documents to collect and the warning signs that mean you should walk away.
+            </p>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">The Four Record Systems Behind Every Varanasi Property</h2>
+
+            <p className="text-gray-700 leading-relaxed mb-4">
+                Most guides send you straight to one portal. The reason people still get caught out is that no single UP portal tells the whole story — each one only answers part of the question:
+            </p>
+
+            <div className="overflow-x-auto my-6 border border-gray-200 rounded-2xl shadow-sm bg-white">
+                <table className="w-full text-left text-sm text-gray-700 border-collapse">
+                    <thead className="bg-slate-900 text-white font-bold text-xs uppercase">
+                        <tr>
+                            <th className="p-3.5">System</th>
+                            <th className="p-3.5">What it tells you</th>
+                            <th className="p-3.5">Who maintains it</th>
+                        </tr>
+                    </thead>
+                    <tbody className="divide-y divide-gray-100 font-medium">
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Revenue records (Bhulekh)</td>
+                            <td className="p-3.5">Who the land is recorded to, plot size, land type (agricultural/other)</td>
+                            <td className="p-3.5">UP Revenue Department, via the Lekhpal/Patwari and Tehsildar</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Registration records (IGRS)</td>
+                            <td className="p-3.5">Whether a sale deed was actually registered, and what else is registered against the plot (mortgages, prior sales)</td>
+                            <td className="p-3.5">Stamp & Registration Department</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Municipal records (Nagar Nigam)</td>
+                            <td className="p-3.5">Who is paying property/house tax on a built-up urban property</td>
+                            <td className="p-3.5">Varanasi Nagar Nigam</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Planning records (VDA)</td>
+                            <td className="p-3.5">Whether the land use is legally residential/commercial, and whether the colony or layout is approved</td>
+                            <td className="p-3.5">Varanasi Development Authority</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <p className="text-gray-700 leading-relaxed mb-6">
+                A property can look clean on one of these and still have a problem on another — for example, a Khatauni showing clear agricultural ownership, on land a broker is marketing as a "residential plot" with no VDA layout approval behind it. Treat the four systems as a checklist, not alternatives.
+            </p>
+
+            <h3 className="text-xl font-bold text-gray-900 mt-8 mb-4">Quick Reference Table of Every Varanasi Property Portal</h3>
+
+            <div className="overflow-x-auto my-6 border border-gray-200 rounded-2xl shadow-sm bg-white">
+                <table className="w-full text-left text-sm text-gray-700 border-collapse">
+                    <thead className="bg-green-900 text-white font-bold text-xs uppercase">
+                        <tr>
+                            <th className="p-3.5">Portal</th>
+                            <th className="p-3.5">Purpose</th>
+                            <th className="p-3.5">Website</th>
+                        </tr>
+                    </thead>
+                    <tbody className="divide-y divide-gray-100 font-medium">
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">UP Bhulekh</td>
+                            <td className="p-3.5">Khasra, Khatauni, ownership records</td>
+                            <td className="p-3.5"><a href="https://upbhulekh.gov.in" target="_blank" rel="noopener noreferrer" className="text-green-700 underline font-bold">upbhulekh.gov.in</a></td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Bhu Naksha UP</td>
+                            <td className="p-3.5">Plot boundary map</td>
+                            <td className="p-3.5"><a href="https://upbhunaksha.gov.in" target="_blank" rel="noopener noreferrer" className="text-green-700 underline font-bold">upbhunaksha.gov.in</a></td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">IGRS UP</td>
+                            <td className="p-3.5">Deed search, Encumbrance Certificate, stamp duty</td>
+                            <td className="p-3.5"><a href="https://igrsup.gov.in" target="_blank" rel="noopener noreferrer" className="text-green-700 underline font-bold">igrsup.gov.in</a></td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">UP RERA</td>
+                            <td className="p-3.5">Builder/project registration status</td>
+                            <td className="p-3.5"><a href="https://up-rera.in" target="_blank" rel="noopener noreferrer" className="text-green-700 underline font-bold">up-rera.in</a></td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Varanasi Nagar Nigam</td>
+                            <td className="p-3.5">Property/house tax records</td>
+                            <td className="p-3.5"><a href="https://nnvns.org.in" target="_blank" rel="noopener noreferrer" className="text-green-700 underline font-bold">nnvns.org.in</a></td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">VDA</td>
+                            <td className="p-3.5">Master plan, approved colonies, layout plans</td>
+                            <td className="p-3.5"><a href="https://vdavns.com" target="_blank" rel="noopener noreferrer" className="text-green-700 underline font-bold">vdavns.com</a></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Step 1: Check the Khatauni on UP Bhulekh</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                The Khatauni (also called the Record of Rights) is the core ownership document for any plot in Uttar Pradesh. It names the recorded owner(s), the khasra/gata number, the area, the land classification, and any revenue-department remarks against the plot.
+            </p>
+            <ol className="list-decimal list-inside space-y-2 mb-4 text-gray-700 font-medium">
+                <li>Go to <a href="https://upbhulekh.gov.in" target="_blank" rel="noopener noreferrer" className="text-green-700 font-bold underline">upbhulekh.gov.in</a>.</li>
+                <li>On the homepage, click <strong>"खतौनी (अधिकार अभिलेख) की नकल देखें"</strong> — Khatauni ki Nakal Dekhein (View Copy of Khatauni/Record of Rights).</li>
+                <li>Complete the captcha to proceed.</li>
+                <li>Select District: <strong>Varanasi</strong>, then the correct Tehsil (<strong>Sadar</strong>, <strong>Pindra</strong>, or <strong>Rajatalab</strong>), then the Village.</li>
+                <li>Search using whichever detail you have: Khasra/Gata number, Khata number, or the Khatedar's (owner's) name.</li>
+                <li>The record will display the current recorded owner(s), area, and land type. You can view, download or print it.</li>
             </ol>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                <strong>What to look for:</strong> does the name on the Khatauni match the name of the person selling you the land, or the name you expect on your own family's record? If the record still shows a deceased relative or a previous owner, mutation was never completed — see the documents section below on why that matters.
+            </p>
+            <p className="text-gray-700 leading-relaxed mb-6">
+                <strong>One important limit:</strong> a Khatauni printed from the website is meant for preliminary verification and due diligence, not as a certified legal document. If you need a certified copy for a court case, a loan application, or a formal dispute, you'll still need to apply for one through the Tehsil/Lekhpal or the certified-copy option on the portal.
+            </p>
 
-            <h2>Method 2: Understanding Khatauni Columns for Legal Ownership</h2>
-            <p>Khatauni extract screen par aane ke baad niche diye gaye columns ko dhyan se padhein:</p>
-            <ul className="list-disc list-inside space-y-2 my-4 text-gray-700">
-                <li><strong>Column 1 (Khasra No / Gata No):</strong> Plot ya land parcel ka unique survey number.</li>
-                <li><strong>Column 2 (Khatedar ka Naam & Pata):</strong> Owner ka exact naam, uske pita/pati ka naam, aur nivaas sthan. Matches your seller's Aadhaar & PAN card.</li>
-                <li><strong>Column 3 (Hektare / Area):</strong> Land owner ke naam darjkul kshetraphal (total area in hectares).</li>
-                <li><strong>Column 5/6 (Aadesh & Tippani):</strong> SDM Court / Tehsildar Court ke mutation orders, mortgage entries, aur stay orders.</li>
-            </ul>
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Step 2: Confirm the Plot's Boundaries on Bhu Naksha</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                The Khatauni tells you who owns a plot; Bhu Naksha UP (<a href="https://upbhunaksha.gov.in" target="_blank" rel="noopener noreferrer" className="text-green-700 font-bold underline">upbhunaksha.gov.in</a>) tells you where it is and what shape it is — this is the cadastral map layer, run separately from Bhulekh.
+            </p>
+            <ol className="list-decimal list-inside space-y-2 mb-4 text-gray-700 font-medium">
+                <li>Go to <a href="https://upbhunaksha.gov.in" target="_blank" rel="noopener noreferrer" className="text-green-700 font-bold underline">upbhunaksha.gov.in</a> and select District (Varanasi), Tehsil and Village.</li>
+                <li>Either click the plot directly on the visual map or type in the plot/gata number.</li>
+                <li>Click <strong>Map Report</strong> to see the boundary, neighbouring plots, and exact measurements.</li>
+                <li>Download the Plot Report PDF for your records.</li>
+            </ol>
+            <p className="text-gray-700 leading-relaxed mb-6">
+                This step matters more than people expect in Varanasi, where informal sub-division of ancestral agricultural land is common. A seller can show you a Khatauni for a khasra number while the physical plot they're pointing to on the ground is a different shape or size. Bhu Naksha is how you catch that mismatch before you pay a token amount.
+            </p>
 
+            <!-- Mid-Article Legal Desk CTA -->
             <div className="my-8 p-6 md:p-8 bg-slate-900 text-white rounded-3xl shadow-xl border border-slate-800 relative overflow-hidden">
                 <div className="relative z-10 space-y-4">
                     <div className="inline-flex items-center gap-2 px-3 py-1 bg-green-500/20 border border-green-500/30 text-green-400 text-xs font-bold rounded-full uppercase tracking-wider">
-                        🛡️ Legal Advisory Services
+                        🛡️ PropertyPass Legal Desk Support
                     </div>
-                    <h3 className="text-2xl font-bold text-white tracking-tight">Zameen Ke Malkiyat (Ownership) Par Doubt Hai?</h3>
+                    <h3 className="text-2xl font-bold text-white tracking-tight">Need Lawyers to Check Land Ownership Records in Varanasi?</h3>
                     <p className="text-sm text-gray-300 leading-relaxed max-w-2xl">
-                        Co-ownership, legal heir disputes, ya ancestral land cases mein Bhulekh records samjhna tough ho sakta hai. PropertyPass Legal Desk aapke seller ki exact share percentage aur title history audit karke clear legal certificate deta hai.
+                        Don't rely on unverified claims. Our expert property lawyers in Varanasi cross-check Tehsil Khatauni, Bhu Naksha boundaries, 30-year IGRSUP sale deeds, and VDA master-plan zoning so you buy with 100% legal clarity.
                     </p>
                     <div className="pt-2 flex flex-col sm:flex-row items-center gap-4">
-                        <a href="https://wa.me/918400565666?text=Hi%20Legal%20Team,%20I%20want%20to%20verify%20land%20ownership%20in%20Varanasi." target="_blank" rel="noopener noreferrer" className="w-full sm:w-auto bg-green-600 hover:bg-green-700 text-white font-bold text-sm px-6 py-3.5 rounded-xl flex items-center justify-center gap-2 transition-all shadow-lg shadow-green-900/30">
+                        <a href="https://wa.me/918400565666?text=Hi%20PropertyPass%20Legal%20Team,%20I%20want%20to%20check%20land%20ownership%20in%20Varanasi." target="_blank" rel="noopener noreferrer" className="w-full sm:w-auto bg-green-600 hover:bg-green-700 text-white font-bold text-sm px-6 py-3.5 rounded-xl flex items-center justify-center gap-2 transition-all shadow-lg shadow-green-900/30">
                             📱 Connect with Legal Desk on WhatsApp (+91 8400565666) →
                         </a>
-                        <a href="/varanasi-property-verification" className="w-full sm:w-auto bg-gray-800 hover:bg-gray-700 text-gray-200 border border-gray-700 font-bold text-sm px-6 py-3.5 rounded-xl flex items-center justify-center transition-all">
-                            Verify Ownership Online
+                        <a href="/tools/document-checklist" className="w-full sm:w-auto bg-gray-800 hover:bg-gray-700 text-gray-200 border border-gray-700 font-bold text-sm px-6 py-3.5 rounded-xl flex items-center justify-center transition-all">
+                            Use Document Checklist Tool
                         </a>
                     </div>
                 </div>
             </div>
 
-            <h2>Method 3: Checking Joint Ownership & Partition (Batwara) Status</h2>
-            <p>Varanasi mein zyadatar rural aur semi-urban plots joint ancestral ownership mein hote hain. Agar Khatauni mein 5 bhaiyon ya co-sharers ke naam ek sath darj hain:</p>
-            <ul className="list-disc list-inside space-y-2 my-4 text-gray-700">
-                <li>Bina <strong>Mutual Registered Partition Deed (Aapas-Dhari Batwara)</strong> ya SDM Court Partition Order (Section 116 UP Revenue Code) ke koi bhi ek co-owner physical boundary demarcate karke zameen nahi bech sakta.</li>
-                <li>Sabhi co-sharers ko Sale Deed mein No-Objection Signatory (Saha-Vikreta) banna padega ya apna registered partition deed dikhana padega.</li>
-            </ul>
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Step 3: Verify the Registered Deed and Pull an Encumbrance Certificate on IGRS UP</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                Ownership on the revenue side (Bhulekh) is one thing; whether the sale that created that ownership was properly registered is a separate check, done on <strong>IGRS UP</strong> (<a href="https://igrsup.gov.in" target="_blank" rel="noopener noreferrer" className="text-green-700 font-bold underline">igrsup.gov.in</a>) — the Integrated Grievance Redressal System run by the Stamp and Registration Department.
+            </p>
+            <ol className="list-decimal list-inside space-y-2 mb-4 text-gray-700 font-medium">
+                <li>Visit <a href="https://igrsup.gov.in" target="_blank" rel="noopener noreferrer" className="text-green-700 font-bold underline">igrsup.gov.in</a> and open <strong>"सम्पत्ति विवरण खोजें"</strong> (Search Property Details) under the property search section.</li>
+                <li>Choose the district (Varanasi) and the relevant Sub-Registrar Office (SRO), then search by registration/document number, registration year, or the parties' names.</li>
+                <li>To check the registration status of a specific deed, use the document-number search — this confirms the deed was genuinely registered and wasn't fabricated.</li>
+                <li>To apply for an <strong>Encumbrance Certificate (EC)</strong> — the record of every mortgage, charge, or prior sale registered against the plot over a chosen period — use the EC option and enter the property's location details.</li>
+                <li>IGRS UP also has a stamp duty and registration fee calculator, useful once you're ready to move ahead with a purchase (or check our guide on <a href="/guides/registry-cost-varanasi" className="text-green-700 font-bold underline">Registry & Stamp Duty Costs in Varanasi</a>).</li>
+            </ol>
+            <p className="text-gray-700 leading-relaxed mb-6">
+                The EC is arguably the single most important document in this whole process: if someone claims clear ownership but the EC shows an outstanding mortgage or a second registered sale of the same plot, that's your answer. Note that an EC only covers registered transactions — unregistered agreements or informal transfers won't show up, which is another reason not to rely on IGRS alone.
+            </p>
 
-            <h2>Method 4: Verification of Power of Attorney (GPA / SPA)</h2>
-            <p>Agar zameen ka owner bahar rehta hai aur Seller Power of Attorney (Mukhtarnama) ke zariye deal kar raha hai:</p>
-            <ul className="list-disc list-inside space-y-2 my-4 text-gray-700">
-                <li>Uttar Pradesh mein <strong>Unregistered Power of Attorney completely invalid</strong> hai. GPA Sub-Registrar office mein registered honi chahiye.</li>
-                <li>GPA mein **"Power to Sell land parcel Khasra No. XYZ"** explicitly mention hona chahiye.</li>
-                <li>IGRSUP portal se GPA active status aur GPA giver ka live survival certificate verify karein.</li>
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Step 4: When You Need to Go in Person — Tehsil and Sub-Registrar Offices</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                Online portals are for verification and due diligence; certified copies for legal use, and any correction to a record, still require an in-person visit. Varanasi district has three tehsils, each with its own Tehsildar and Sub-Divisional Magistrate:
+            </p>
+            <ul className="list-disc list-inside space-y-2 mb-4 text-gray-700 font-medium">
+                <li><strong>Sadar</strong> — covers Varanasi city and the core urban area (Shivpur, Sigra, Sarnath, Paharia, Cantt).</li>
+                <li><strong>Pindra</strong> — the northwestern part of the district, around 24 km from the city (Babatpur Airport corridor).</li>
+                <li><strong>Rajatalab</strong> — the southwestern part of the district (GT Road, Rohania corridor).</li>
             </ul>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                For land under a given tehsil, the local Lekhpal (village-level revenue official) and Tehsildar are who you'd approach for a certified Khatauni copy, to report a mutation that hasn't gone through, or to raise a dispute. For registered documents, the relevant Sub-Registrar Office (SRO) — there are multiple SROs across the district, matched to specific tehsils/areas — issues certified copies of sale deeds and other registered instruments, and can confirm registration details in person if the online search doesn't resolve your query.
+            </p>
+            <p className="text-gray-700 leading-relaxed mb-6">
+                If you're unsure which tehsil or SRO covers a specific plot, the Varanasi district administration's official site (<a href="https://varanasi.nic.in" target="_blank" rel="noopener noreferrer" className="text-green-700 font-bold underline">varanasi.nic.in</a>) lists current contact details for the Collectorate and each tehsil office.
+            </p>
 
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Step 5: Buying Inside City Limits? Check Nagar Nigam and VDA Too</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                If the property sits within Varanasi's urban/municipal area rather than being purely agricultural land in a rural revenue village, two more checks apply:
+            </p>
+            <div className="space-y-4 mb-6">
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">1. Varanasi Nagar Nigam (Municipal Corporation)</h4>
+                    <p className="text-sm text-gray-700 leading-relaxed">
+                        Property or "house" tax records show who is currently paying tax on a built-up property — a useful independent cross-check against the seller's claimed ownership. Visit <a href="https://nnvns.org.in" target="_blank" rel="noopener noreferrer" className="text-green-700 font-bold underline">nnvns.org.in</a> (or <a href="https://propertytax.nnvns.org.in" target="_blank" rel="noopener noreferrer" className="text-green-700 font-bold underline">propertytax.nnvns.org.in</a>) and search using the House Number or Unique Property ID. If the name on the tax record doesn't match the seller, ask why before proceeding.
+                    </p>
+                </div>
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">2. Varanasi Development Authority (VDA)</h4>
+                    <p className="text-sm text-gray-700 leading-relaxed">
+                        Established in 1974, VDA governs planned development for Varanasi city plus a wide surrounding belt of villages. Before buying a plot marketed as "residential" or inside a "colony," check on <a href="https://vdavns.com" target="_blank" rel="noopener noreferrer" className="text-green-700 font-bold underline">vdavns.com</a> or our <a href="/vda-approved-hub" className="text-green-700 font-bold underline">VDA Approved Hub</a>:
+                    </p>
+                    <ul className="list-disc list-inside space-y-1.5 mt-2 text-xs text-gray-700">
+                        <li><strong>Master Plan / land-use map</strong> — confirms whether the plot is actually zoned residential, agricultural, or commercial.</li>
+                        <li><strong>Approved vs unapproved colony lists</strong> — buying in an unapproved colony carries real risk: no guaranteed roads/drainage, and no legal layout protection.</li>
+                        <li><strong>Layout approvals</strong> for private colonies and group housing to confirm advertised plans are genuine.</li>
+                    </ul>
+                </div>
+            </div>
+            <p className="text-gray-700 leading-relaxed mb-6">
+                If land shown as agricultural in the Khatauni is being sold for construction, it legally needs a conversion order (commonly referred to as a <strong>Section 143 / Section 80 conversion</strong> under UP land revenue laws) from the Sub-Divisional Magistrate before VDA will approve any building layout on it, and that order needs to be reflected in the mutated land record. A plot without this is not construction-ready — regardless of what a broker tells you.
+            </p>
+
+            <div className="my-8 p-6 bg-amber-50 border-2 border-amber-300 rounded-3xl shadow-sm">
+                <h3 className="text-xl font-extrabold text-amber-950 mb-3 flex items-center gap-2">
+                    <span>⚠️</span> Special Alert: Nazul (Leasehold) Land in Old Varanasi
+                </h3>
+                <p className="text-sm text-amber-900 leading-relaxed mb-4">
+                    This is the one issue most generic "how to check land records" articles skip, and it matters immensely in Varanasi specifically. Large parts of the old city — areas near the ghats, Godowlia, Chowk, and older residential lanes — sit on <strong>Nazul land</strong>: land that legally belongs to the state government and was historically leased out, rather than sold outright, to occupants or builders.
+                </p>
+                <ul className="space-y-2 text-xs text-amber-900 font-medium">
+                    <li className="flex items-start gap-2">
+                        <span className="font-bold text-amber-700">•</span>
+                        <span><strong>Nazul land is not automatically freehold:</strong> Even if a family has lived on a nazul plot for generations, the underlying title may still be a government lease, affecting your legal right to sell or mortgage it freely.</span>
+                    </li>
+                    <li className="flex items-start gap-2">
+                        <span className="font-bold text-amber-700">•</span>
+                        <span><strong>Freehold conversion is currently blocked:</strong> Following a March 2024 Uttar Pradesh government ordinance, nazul land can no longer be converted from leasehold to freehold in favour of private individuals or entities. Legislative updates continue, but as of 2026: do NOT assume a nazul plot can be converted to full private ownership.</span>
+                    </li>
+                    <li className="flex items-start gap-2">
+                        <span className="font-bold text-amber-700">•</span>
+                        <span><strong>How to check:</strong> Look at the land classification/remarks column on the Khatauni, and confirm lease status directly with the Tehsil Nazul Section.</span>
+                    </li>
+                </ul>
+                <p className="text-xs font-bold text-amber-950 mt-3">
+                    Rule of thumb: If a deal depends on a nazul plot being "converted to freehold soon," treat that as a major red flag until verified by a property lawyer.
+                </p>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Documents You Should Collect and Cross-Check</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                Beyond online portal searches, ask the seller (or gather, if verifying family property) for these physical documents:
+            </p>
+            <ul className="list-disc list-inside space-y-2 mb-4 text-gray-700 font-medium">
+                <li><strong>Registered sale deed</strong> (and mother deed — the earliest document establishing original ownership — plus all link deeds in between).</li>
+                <li><strong>Current Khatauni / mutation extract</strong> showing the seller's name as the recorded owner.</li>
+                <li><strong>Encumbrance Certificate (EC)</strong> covering a 12–30 year period.</li>
+                <li><strong>Nagar Nigam Property tax receipts</strong> showing dues are cleared.</li>
+                <li><strong>Land-use conversion order</strong> (Section 143/80), if agricultural land is sold for residential building.</li>
+                <li><strong>Identity & Authority documents</strong> — Aadhaar/PAN of seller, plus registered Power of Attorney if an agent is executing the deal.</li>
+                <li><strong>NOC</strong> from society, bank, or development authority if ever mortgaged.</li>
+            </ul>
+            <p className="text-gray-700 leading-relaxed mb-6">
+                A useful rule: if the seller can't produce the mother deed or explain a gap in the ownership chain, that gap doesn't disappear just because everything else looks fine — it needs to be resolved before paying any material amount. Explore our comprehensive <a href="/tools/document-checklist" className="text-green-700 font-bold underline">Property Document Verification Guide & Checklist</a>.
+            </p>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Buying a Flat or Plot From a Builder? Check UP RERA Too</h2>
+            <p className="text-gray-700 leading-relaxed mb-6">
+                If you're buying into a group housing project, apartment scheme, or township marketed by a builder, check UP RERA (<a href="https://up-rera.in" target="_blank" rel="noopener noreferrer" className="text-green-700 font-bold underline">up-rera.in</a>). Any residential or commercial project over 500 sq metres or with more than 8 units is legally required to register. Search by project name, promoter name, or RERA registration number to view approved layouts, promised possession dates, and registered buyer complaints. If a builder project doesn't appear on RERA, treat that as a dealbreaker. (Read more in our <a href="/up-rera-verification" className="text-green-700 font-bold underline">UP RERA Verification Guide for Varanasi</a>).
+            </p>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Red Flags That Should Make You Pause</h2>
+            <div className="space-y-3 my-6">
+                <div className="p-4 bg-red-50 rounded-2xl border border-red-200 text-sm text-red-950 font-medium">
+                    🚩 <strong>Name mismatch:</strong> Name on the Khatauni doesn't match the person claiming to sell.
+                </div>
+                <div className="p-4 bg-red-50 rounded-2xl border border-red-200 text-sm text-red-950 font-medium">
+                    🚩 <strong>Missing mutation:</strong> No mutation entry after a supposed prior sale — record still shows an earlier owner.
+                </div>
+                <div className="p-4 bg-red-50 rounded-2xl border border-red-200 text-sm text-red-950 font-medium">
+                    🚩 <strong>Encumbrances:</strong> EC shows an active bank mortgage, prior registered sale, or court stay order.
+                </div>
+                <div className="p-4 bg-red-50 rounded-2xl border border-red-200 text-sm text-red-950 font-medium">
+                    🚩 <strong>Agricultural plot trap:</strong> Agricultural land sold as "residential" with no SDM conversion order and no VDA layout approval.
+                </div>
+                <div className="p-4 bg-red-50 rounded-2xl border border-red-200 text-sm text-red-950 font-medium">
+                    🚩 <strong>Unapproved layout:</strong> Colony doesn't appear on VDA's approved-colonies list.
+                </div>
+                <div className="p-4 bg-red-50 rounded-2xl border border-red-200 text-sm text-red-950 font-medium">
+                    🚩 <strong>Missing mother deed:</strong> Seller can't produce original mother deed or explain a break in title chain.
+                </div>
+                <div className="p-4 bg-red-50 rounded-2xl border border-red-200 text-sm text-red-950 font-medium">
+                    🚩 <strong>Token money pressure:</strong> Heavy pressure to pay a large token advance before completing portal checks.
+                </div>
+                <div className="p-4 bg-red-50 rounded-2xl border border-red-200 text-sm text-red-950 font-medium">
+                    🚩 <strong>Unrealistically low price:</strong> Price far below official <a href="/tools/circle-rate-finder" className="text-red-900 underline font-bold">Varanasi Circle Rates</a> without legal justification.
+                </div>
+                <div className="p-4 bg-red-50 rounded-2xl border border-red-200 text-sm text-red-950 font-medium">
+                    🚩 <strong>Nazul promises:</strong> Vague promises about pending "freehold conversion" on Nazul leasehold land.
+                </div>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Quick Recap: Your Verification Checklist</h2>
+            <div className="p-6 bg-slate-50 border border-slate-200 rounded-3xl shadow-sm mb-8">
+                <ul className="space-y-3 text-sm text-slate-800 font-medium">
+                    <li className="flex items-center gap-3">
+                        <span className="w-5 h-5 rounded-md bg-green-600 text-white flex items-center justify-center text-xs font-bold">✓</span>
+                        <span>Khatauni checked on UP Bhulekh — owner name matches</span>
+                    </li>
+                    <li className="flex items-center gap-3">
+                        <span className="w-5 h-5 rounded-md bg-green-600 text-white flex items-center justify-center text-xs font-bold">✓</span>
+                        <span>Plot boundary and area confirmed on Bhu Naksha</span>
+                    </li>
+                    <li className="flex items-center gap-3">
+                        <span className="w-5 h-5 rounded-md bg-green-600 text-white flex items-center justify-center text-xs font-bold">✓</span>
+                        <span>Sale deed registration verified and Encumbrance Certificate pulled on IGRS UP</span>
+                    </li>
+                    <li className="flex items-center gap-3">
+                        <span className="w-5 h-5 rounded-md bg-green-600 text-white flex items-center justify-center text-xs font-bold">✓</span>
+                        <span>Land-use / nazul status confirmed (agricultural vs. residential; leasehold vs. freehold)</span>
+                    </li>
+                    <li className="flex items-center gap-3">
+                        <span className="w-5 h-5 rounded-md bg-green-600 text-white flex items-center justify-center text-xs font-bold">✓</span>
+                        <span>Nagar Nigam property tax record checked, if urban property</span>
+                    </li>
+                    <li className="flex items-center gap-3">
+                        <span className="w-5 h-5 rounded-md bg-green-600 text-white flex items-center justify-center text-xs font-bold">✓</span>
+                        <span>VDA master plan zone and colony-approval status checked, if inside VDA's area</span>
+                    </li>
+                    <li className="flex items-center gap-3">
+                        <span className="w-5 h-5 rounded-md bg-green-600 text-white flex items-center justify-center text-xs font-bold">✓</span>
+                        <span>RERA registration checked, if buying from a builder</span>
+                    </li>
+                    <li className="flex items-center gap-3">
+                        <span className="w-5 h-5 rounded-md bg-green-600 text-white flex items-center justify-center text-xs font-bold">✓</span>
+                        <span>Mother deed, link deeds, and 12–30 year EC reviewed by a property lawyer</span>
+                    </li>
+                    <li className="flex items-center gap-3">
+                        <span className="w-5 h-5 rounded-md bg-green-600 text-white flex items-center justify-center text-xs font-bold">✓</span>
+                        <span>Certified copies obtained from Tehsil/SRO for anything you plan to rely on legally</span>
+                    </li>
+                </ul>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Frequently Asked Questions (FAQs)</h2>
+            <div className="space-y-4 my-6">
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-2">Is the Khatauni copy downloaded from UP Bhulekh legally valid proof of ownership?</h4>
+                    <p className="text-sm text-gray-600 leading-relaxed">It's genuine government data and is reliable for preliminary verification and due diligence, but it isn't treated as a certified legal document. For a loan application, court matter, or formal dispute, get a certified copy through the Tehsil or the certified-copy process instead of using the downloaded printout.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-2">Is there a fee to check khasra or khatauni details online?</h4>
+                    <p className="text-sm text-gray-600 leading-relaxed">Viewing and downloading the Khatauni on UP Bhulekh is free. Fees apply for certified copies obtained offline and for services like Encumbrance Certificates on IGRS UP — check the current fee shown on the portal at the time you apply, since government fee schedules change periodically.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-2">How do I find out if a plot in old Varanasi is nazul or freehold?</h4>
+                    <p className="text-sm text-gray-600 leading-relaxed">Check the land classification and remarks on the Khatauni, and confirm directly with the Nazul section at the Tehsil/district administration. Don't rely on a verbal assurance from the seller or broker — this is exactly the kind of detail worth a lawyer's time before you commit.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-2">What does it mean if the Khatauni still shows a deceased relative's or previous owner's name?</h4>
+                    <p className="text-sm text-gray-600 leading-relaxed">It means mutation was never completed after the last transfer or inheritance. The land may still be legally theirs to sell in practice (through the heirs), but you'll want the mutation resolved — or at minimum clearly explained and documented — before or as part of the transaction.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-2">Can I check Varanasi land records from outside India?</h4>
+                    <p className="text-sm text-gray-600 leading-relaxed">Yes — Bhulekh, Bhu Naksha, IGRS UP, VDA and Nagar Nigam are all standard websites accessible from anywhere. Certified copies and in-person verification, however, will need someone with power of attorney or a local lawyer acting on your behalf in Varanasi.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-2">What's the practical difference between Bhulekh, Bhu Naksha, and IGRS UP?</h4>
+                    <p className="text-sm text-gray-600 leading-relaxed">Bhulekh tells you who the revenue department has recorded as the owner. Bhu Naksha shows you the plot's physical shape, size and location on a map. IGRS UP tells you whether a sale was actually registered and what else — mortgages, prior sales — is registered against the property. You need all three; none of them substitutes for the others.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-2">Who do I contact if an online record looks wrong?</h4>
+                    <p className="text-sm text-gray-600 leading-relaxed">For Bhulekh/Khatauni errors, raise it with the local Lekhpal or Tehsildar. For IGRS/registration issues, use the grievance section on igrsup.gov.in or contact the relevant Sub-Registrar Office. For VDA zoning or colony-approval queries, VDA's helpdesk (contact details are on vdavns.com) can clarify.</p>
+                </div>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">A Final Note</h2>
+            <p className="text-gray-700 leading-relaxed mb-6">
+                Government portal names, fee schedules, and exact procedures in Uttar Pradesh do get updated from time to time, and Nazul land policy in particular has been an active, evolving legal area since 2024 — so treat this guide as a map of where to look and what questions to ask, and confirm current fees and forms directly on the official portals when you're ready to act. For any transaction above modest value, the cost of a property lawyer running a full title search is small compared to the cost of an ownership dispute later. <em>This article is written to inform, not as legal advice.</em>
+            </p>
+
+            <!-- End-Article Legal Desk CTA -->
             <div className="my-12 p-8 md:p-10 bg-gradient-to-br from-green-900 via-emerald-950 to-slate-900 text-white rounded-3xl shadow-2xl border border-green-800/40 relative overflow-hidden text-center md:text-left">
                 <div className="flex flex-col md:flex-row items-center justify-between gap-8">
                     <div className="space-y-3 max-w-2xl">
-                        <span className="inline-block bg-green-500/20 text-green-300 border border-green-500/30 text-xs font-bold px-3.5 py-1 rounded-full uppercase tracking-wider">Expert Legal Verification</span>
-                        <h3 className="text-2xl md:text-3xl font-extrabold text-white">Seller Ki Ownership Sahi Hai Ya Nahi Check Karein</h3>
+                        <span className="inline-block bg-green-500/20 text-green-300 border border-green-500/30 text-xs font-bold px-3.5 py-1 rounded-full uppercase tracking-wider">100% Legal Ownership Safety</span>
+                        <h3 className="text-2xl md:text-3xl font-extrabold text-white">Get Land Ownership Verified by Varanasi's Legal Desk</h3>
                         <p className="text-sm text-gray-300 leading-relaxed">
-                            PropertyPass Legal Desk par apne plot ka Khasra Number aur seller details WhatsApp karein. Hum 24 ghante mein Tehsil records aur Sub-Registrar Index-II verify karke ownership status batate hain.
+                            Share your property details or Khasra/Khatauni copy on WhatsApp. Our legal team will audit UP Bhulekh revenue records, Bhu Naksha maps, Sub-Registrar IGRSUP deeds, and VDA master plan zoning before you pay any token advance.
                         </p>
                     </div>
                     <div className="shrink-0 flex flex-col gap-3 w-full md:w-auto">
-                        <a href="https://wa.me/918400565666?text=Hi%20Legal%20Desk,%20please%20check%20land%20ownership%20details%20for%20my%20Varanasi%20plot." target="_blank" rel="noopener noreferrer" className="bg-green-500 hover:bg-green-600 text-gray-950 font-black text-base px-8 py-4 rounded-2xl flex items-center justify-center gap-2 transition-all shadow-xl shadow-green-500/20">
+                        <a href="https://wa.me/918400565666?text=Hi%20Legal%20Desk,%20please%20verify%20land%20ownership%20details%20for%20my%20Varanasi%20property." target="_blank" rel="noopener noreferrer" className="bg-green-500 hover:bg-green-600 text-gray-950 font-black text-base px-8 py-4 rounded-2xl flex items-center justify-center gap-2 transition-all shadow-xl shadow-green-500/20">
                             💬 WhatsApp Legal Desk (+91 8400565666)
                         </a>
                         <p className="text-[11px] text-gray-400 text-center">Fast response within 30 mins • Confidential & Official Audit</p>
@@ -402,85 +783,451 @@ export const staticBlogPosts = [
     {
         id: 'blog-verify-plot-before-buying',
         slug: 'how-to-verify-plot-before-buying-varanasi',
-        title: 'How to Verify a Plot Before Buying in Varanasi (7-Step Due Diligence)',
-        excerpt: 'Comprehensive buyer checklist for plot verification in Varanasi. Verify VDA layout approval, UP RERA status, road width, high-tension wire setbacks & title clearance.',
+        title: 'How to Verify a Plot Before Buying in Varanasi: Complete Legal Checklist (2026)',
+        excerpt: 'A complete checklist to verify a plot in Varanasi — Bhulekh records, VDA approval, Nazul land, Section 143, and Encumbrance Certificate — before you pay.',
         category: 'Plot Verification',
-        author: 'Plot Safety Desk @ PropertyPass',
-        published_at: '2026-09-04T00:00:00.000Z',
-        created_at: '2026-09-04T00:00:00.000Z',
+        author: 'PropertyPass Legal Desk',
+        published_at: '2026-09-05T00:00:00.000Z',
+        created_at: '2026-09-05T00:00:00.000Z',
         coverImage: '/images/blog/plot-verification-checklist.png',
-        tags: ['Plot Verification', 'VDA Approved', 'Varanasi Plots', 'Land Checklist', 'UP RERA'],
+        imageAlt: 'How to verify a plot before buying in Varanasi — complete legal checklist 2026',
+        tags: ['verify plot before buying in Varanasi', 'plot verification Varanasi', 'land verification documents UP', 'VDA approved layout', 'Nazul land Varanasi', 'Bhulekh khatauni check', 'encumbrance certificate UP', 'Section 143 land conversion'],
+        faqs: [
+            {
+                q: "Is it safe to buy Nazul land in Varanasi?",
+                a: "It can be bought, but it needs specialist handling. Nazul land is leasehold government property, and converting it to a freely transferable freehold title depends on state policy that has changed more than once in recent years and remains under legislative review. Get a lawyer to confirm the current lease terms and transfer permissions before paying anything."
+            },
+            {
+                q: "What is \"Section 143,\" and why does it matter for a plot in Varanasi?",
+                a: "It's the process (historically under Section 143 of the UP Zamindari Abolition and Land Reforms Act, 1950, now technically under Section 80 of the UP Revenue Code, 2006) by which the Sub-Divisional Magistrate formally converts land from agricultural to residential, commercial, or industrial use. Without this conversion reflected in the Khatauni, land legally remains agricultural even if it's being sold and marketed as a residential plot."
+            },
+            {
+                q: "Can I safely buy a plot from someone holding Power of Attorney for the owner?",
+                a: "Not on the strength of the POA alone. The Supreme Court's ruling in Suraj Lamp & Industries v. State of Haryana (2011) confirmed that a General Power of Attorney doesn't transfer ownership — only a registered sale deed does. Confirm the POA is registered and still valid, and get direct confirmation from the actual owner where possible."
+            },
+            {
+                q: "How do I check if a colony in Varanasi is VDA-approved?",
+                a: "VDA publishes lists of approved and unauthorised colonies (via vdavns.com). Even then, check that the specific gata/arazi number on the layout sanction matches your plot — approval doesn't automatically cover neighbouring survey numbers in the same general area."
+            },
+            {
+                q: "How many years should an Encumbrance Certificate cover?",
+                a: "A 12–13 year EC is the common minimum for loan purposes, but requesting a 30-year EC gives a more complete picture for an outright purchase, since it's more likely to surface older mortgages, partitions, or attachments."
+            },
+            {
+                q: "The Khatauni shows the land as agricultural — can I still buy it to build a house?",
+                a: "You can, but only if you get the Section 143/Section 80 conversion order and VDA layout approval in place before or as a binding condition of the sale. Building on unconverted agricultural land without those approvals risks future enforcement action."
+            },
+            {
+                q: "Do I need to check RERA if I'm buying a single plot from an individual owner?",
+                a: "No — RERA registration applies to developer or promoter-led real estate projects, not to an individual selling their own ancestral or personally-owned plot. It becomes relevant if you're buying inside a marketed plotted township or colony run by a developer."
+            },
+            {
+                q: "What's the difference between the Khatauni and the Encumbrance Certificate?",
+                a: "The Khatauni is the revenue department's record of who currently holds recorded rights to the land and how it's classified (agricultural or otherwise). The Encumbrance Certificate is the registration department's separate record of registered transactions — sales, mortgages, gift and partition deeds — against the property over a chosen period. You need both; neither one alone gives the full picture."
+            }
+        ],
         content: `
-            <p className="lead">Varanasi ke rapidly growing corridors (Shivpur, Babatpur Airport Road, Sarnath, Paharia, aur Ring Road Phase 1/2) mein residential plots ki demand bohot tez hai. Lekin is demand ke sath hi **unapproved illegal colonies, double allotment, aur disputed land selling** ki shikayatein bhi tezi se badhi hain. Is complete guide mein hum dekhenge ki kisi bhi plot ko finalize karne se pehle kaun-se 7 crucial steps follow karne chahiye.</p>
+            <div className="mb-6 p-4 bg-gray-50 border border-gray-200 rounded-2xl text-xs text-gray-500 font-semibold flex items-center justify-between">
+                <span>📅 <strong>Last updated:</strong> September 2026</span>
+                <span>🛡️ <strong>Reviewed by:</strong> PropertyPass Legal Desk</span>
+            </div>
 
-            <img src="/images/blog/plot-verification-checklist.png" alt="Plot Verification Checklist Varanasi" className="w-full h-auto rounded-3xl border border-gray-200 shadow-xl my-8" />
+            <p className="lead text-lg text-gray-800 font-medium leading-relaxed mb-6">
+                Varanasi's real estate market has been expanding fast. The Varanasi Development Authority's (VDA) master plan now covers the city and hundreds of surrounding villages stretching toward Ramnagar and the Chandauli border, and new "plotted colonies" keep appearing along the Ring Road, the airport corridor, and the roads leading out toward Sarnath. That growth is exactly why plot verification here deserves more care than a generic checklist.
+            </p>
 
-            <h2>Step 1: Check VDA Layout Approval & Colony Status</h2>
-            <p>Varanasi Development Authority (VDA) ke rules ke mutabiq, kisi bhi private colony ya land sub-division ke liye VDA se layout approval (VDA Master Plan 2031 sanction letter) hona mandatory hai. Unapproved colony mein plot lene par:</p>
-            <ul className="list-disc list-inside space-y-2 my-4 text-gray-700">
-                <li>VDA dwara future mein demolition drive chal sakti hai.</li>
-                <li>Ghar banane ke liye VDA se Naksha (Building Plan) pass nahi hota.</li>
-                <li>Electricity connection, municipal sewage, aur paved road amenities nahi milti.</li>
+            <p className="text-gray-700 leading-relaxed mb-6">
+                Varanasi is one of the oldest continuously inhabited cities in the world, and its land records carry that history. A meaningful share of land in the older parts of the city is Nazul land — government property leased out for decades rather than sold outright. Ancestral plots are often still undivided among several legal heirs. And a lot of what's being marketed as a "residential plot" on the city's expanding edges is, on paper, still farmland that has never been through the formal conversion or layout-approval process.
+            </p>
+
+            <p className="text-gray-700 leading-relaxed mb-6">
+                None of this means you shouldn't buy land in Varanasi. It means you verify it properly, in the right order, before you hand over any money. This guide walks through exactly that — the records to pull, the portals to use, and the local quirks (Nazul status, Section 143 conversion, VDA approval, heritage buffer zones) that trip up buyers here specifically. It's written to help you ask the right questions and read the right documents. It isn't legal advice for your particular transaction — pair it with a local property lawyer before you sign anything.
+            </p>
+
+            <img src="/images/blog/plot-verification-checklist.png" alt="How to verify a plot before buying in Varanasi — complete legal checklist 2026" className="w-full h-auto rounded-3xl border border-gray-200 shadow-xl my-8" />
+
+            <div className="my-8 p-6 bg-green-50/90 border border-green-200 rounded-3xl shadow-sm">
+                <h3 className="text-xl font-extrabold text-green-950 mb-3 flex items-center gap-2">
+                    <span>⚡</span> The Short Version (6 Things to Remember)
+                </h3>
+                <ol className="space-y-2.5 text-sm text-green-900 font-medium list-decimal list-inside">
+                    <li><strong>Pull the Khatauni for the exact khasra number</strong> from the UP Bhulekh portal — don't rely on what the seller tells you it says.</li>
+                    <li><strong>Check the land-use classification.</strong> If it's still recorded as agricultural, ask for the conversion order before treating it as a buildable residential plot.</li>
+                    <li><strong>Confirm VDA approval for the specific plot</strong>, not just "the colony has houses in it already."</li>
+                    <li><strong>Get an Encumbrance Certificate</strong> covering as long a period as the portal allows.</li>
+                    <li><strong>Verify who's actually allowed to sell it</strong> — check for co-heirs, and never rely on a Power of Attorney alone.</li>
+                    <li><strong>Only a registered sale deed transfers ownership.</strong> Everything else — token money, an agreement to sell, a GPA — is a promise, not a title.</li>
+                </ol>
+                <p className="text-xs text-green-800 mt-4 font-semibold">
+                    The rest of this guide explains how to actually do each of these, plus the document list, red flags, and answers to the questions buyers ask most.
+                </p>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Why Varanasi Plots Need Extra Diligence</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                A few things make land verification in Varanasi different from, say, a plotted layout in a newer NCR suburb:
+            </p>
+            <ul className="space-y-3 my-4 text-gray-700">
+                <li className="p-4 bg-gray-50 rounded-2xl border border-gray-200">
+                    <strong className="text-gray-900 font-bold block mb-1">Ancestral, undivided property</strong>
+                    A lot of land here has passed down through generations without formal partition. The person selling you the plot may be one of several legal heirs, and a sale that isn't signed by all of them (or backed by a proper release deed) can be challenged later.
+                </li>
+                <li className="p-4 bg-gray-50 rounded-2xl border border-gray-200">
+                    <strong className="text-gray-900 font-bold block mb-1">Nazul land</strong>
+                    Several pockets of the city sit on land technically owned by the state government and only leased to private occupants, sometimes for 15 to 99 years. This land can't simply be resold like freehold property, and state policy on regularising it has shifted more than once in the last few years.
+                </li>
+                <li className="p-4 bg-gray-50 rounded-2xl border border-gray-200">
+                    <strong className="text-gray-900 font-bold block mb-1">Farmland sold as "plots"</strong>
+                    As the city expands outward, agricultural land near the outskirts is frequently subdivided and marketed as residential plots before it has legally been converted or before any layout has VDA approval.
+                </li>
+                <li className="p-4 bg-gray-50 rounded-2xl border border-gray-200">
+                    <strong className="text-gray-900 font-bold block mb-1">Heritage and riverfront restrictions</strong>
+                    Land near Sarnath and the Ganga ghats can fall inside Archaeological Survey of India (ASI) buffer zones, which restrict construction independently of what VDA or the revenue department says.
+                </li>
+                <li className="p-4 bg-gray-50 rounded-2xl border border-gray-200">
+                    <strong className="text-gray-900 font-bold block mb-1">Overlapping local authorities</strong>
+                    Depending on exactly where the plot sits, it may fall under Varanasi Nagar Nigam, the separate Varanasi Cantonment Board, VDA's outer planning area, or — if it's on the Mughalsarai side — the neighbouring Chandauli district's revenue records altogether (Chandauli was carved out of Varanasi district in 1997).
+                </li>
             </ul>
-            <p>VDA official site <a href="https://vdavns.com" target="_blank" rel="noopener noreferrer" className="text-green-700 font-bold underline">vdavns.com</a> par dekhein ki layout number registered list mein hai ya nahi.</p>
+            <p className="text-gray-700 leading-relaxed mb-6 font-medium">
+                With that context, here's the step-by-step process.
+            </p>
 
-            <h2>Step 2: UP RERA Registration Verification</h2>
-            <p>Agar aap kisi builder ya developer se planned colony / township mein plot khareed rahe hain (500 sq.meter se bada project ya 8+ plots), toh project ka **UP RERA Registration Number** <a href="https://up-rera.in" target="_blank" rel="noopener noreferrer" className="text-green-700 font-bold underline">up-rera.in</a> par verify karein. Check karein ki builder ke dwara committed completion date aur layout maps approved hain ya nahi.</p>
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Step 1: Read the Sale Deed and Trace the Ownership Chain</h2>
+            <p className="text-gray-700 leading-relaxed mb-6">
+                Start with the current owner's sale deed (or the document by which they acquired the property — inheritance, gift, or purchase). Then trace backward: who owned it before them, and how did that transfer happen? Each link in the chain should be a properly registered document. Aim to trace ownership back at least 12–13 years, and ideally 30 years if the documents are available — this is also the period most banks and lawyers use for a standard title search. Watch for gaps, names that don't match across generations, or transfers that were never registered.
+            </p>
 
-            <h2>Step 3: Revenue Sajra Map (Form 41/45) vs On-Ground Physical Measurement</h2>
-            <p>Sirf seller ke dikhaye gaye plot boundaries par bharosa na karein. Tehsil se Mauza ka **Sajra (Revenue Map)** mangwayein aur local Lekhpal / Surveyor se on-ground measurement karwayein:</p>
-            <ul className="list-disc list-inside space-y-2 my-4 text-gray-700">
-                <li>Check karein ki plot ka Khasra Gata Number sajra map par wahi hai jo sale deed mein likha ja raha hai.</li>
-                <li>Check karein ki plot ke samne ki road width actual mein 20ft / 30ft hai ya sirf kagaz par.</li>
-            </ul>
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Step 2: Pull the Khatauni and Khasra from UP Bhulekh</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                Uttar Pradesh's land records are digitised on the Bhulekh UP portal (<a href="https://upbhulekh.gov.in" target="_blank" rel="noopener noreferrer" className="text-green-700 font-bold underline">upbhulekh.gov.in</a>). To check a plot:
+            </p>
+            <ol className="list-decimal list-inside space-y-2 mb-4 text-gray-700 font-medium bg-gray-50 p-4 rounded-2xl border border-gray-200">
+                <li>Go to the portal and select "Khatauni (अधिकार अभिलेख) की नकल देखें."</li>
+                <li>Choose district Varanasi, then the correct tehsil — Varanasi district has three: Sadar, Pindra, and Rajatalab — then the village.</li>
+                <li>Search by khasra (plot) number, khata number, or the owner's (khatedar's) name.</li>
+            </ol>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                The record that comes up will show the recorded owner's name, the land's classification (agricultural/krishi versus abadi/residential), the area, and recent mutation entries. Two things to double-check: that the khatedar's name actually matches the person selling to you, and that you've selected the correct district. If the plot is on the Mughalsarai side (now Pandit Deen Dayal Upadhyaya Nagar), its Khatauni sits under Chandauli district, not Varanasi, even though the area falls within VDA's planning limits — searching under the wrong district will show no record at all, which some sellers use to claim (falsely) that the land is "clean."
+            </p>
+            <p className="text-gray-700 leading-relaxed mb-6">
+                A printed copy from the portal is useful for a first check, but a certified copy from the tehsil carries more weight for formal purposes.
+            </p>
 
+            <!-- Mid-Article Legal Desk CTA -->
             <div className="my-8 p-6 md:p-8 bg-slate-900 text-white rounded-3xl shadow-xl border border-slate-800 relative overflow-hidden">
                 <div className="relative z-10 space-y-4">
                     <div className="inline-flex items-center gap-2 px-3 py-1 bg-green-500/20 border border-green-500/30 text-green-400 text-xs font-bold rounded-full uppercase tracking-wider">
-                        🛡️ On-Site Plot Verification
+                        🛡️ PropertyPass Legal Desk Support
                     </div>
-                    <h3 className="text-2xl font-bold text-white tracking-tight">Varanasi Mein Plot Pass Karwane Se Pehle Verification Certificate Lein</h3>
+                    <h3 className="text-2xl font-bold text-white tracking-tight">Need Legal Experts to Verify Your Plot Documents in Varanasi?</h3>
                     <p className="text-sm text-gray-300 leading-relaxed max-w-2xl">
-                        PropertyPass team physical site survey, VDA masterplan map matching, Khasra record audit, aur 30-year deed chain check karke aapko 100% verified status report deti hai.
+                        Don't risk paying token money on disputed land. Our local legal team audits Bhulekh Khasra records, VDA layout approvals, 30-year deed chains, and Encumbrance Certificates to guarantee 100% legal safety.
                     </p>
                     <div className="pt-2 flex flex-col sm:flex-row items-center gap-4">
-                        <a href="https://wa.me/918400565666?text=Hi%20PropertyPass%20Team,%20I%20want%20on-site%20plot%20verification%20in%20Varanasi." target="_blank" rel="noopener noreferrer" className="w-full sm:w-auto bg-green-600 hover:bg-green-700 text-white font-bold text-sm px-6 py-3.5 rounded-xl flex items-center justify-center gap-2 transition-all shadow-lg shadow-green-900/30">
-                            📱 Connect on WhatsApp (+91 8400565666) →
+                        <a href="https://wa.me/918400565666?text=Hi%20PropertyPass%20Legal%20Desk,%20I%20want%20to%20verify%20my%20plot%20in%20Varanasi." target="_blank" rel="noopener noreferrer" className="w-full sm:w-auto bg-green-600 hover:bg-green-700 text-white font-bold text-sm px-6 py-3.5 rounded-xl flex items-center justify-center gap-2 transition-all shadow-lg shadow-green-900/30">
+                            📱 Connect with Legal Desk on WhatsApp (+91 8400565666) →
                         </a>
-                        <a href="/plot-verification/shivpur-varanasi" className="w-full sm:w-auto bg-gray-800 hover:bg-gray-700 text-gray-200 border border-gray-700 font-bold text-sm px-6 py-3.5 rounded-xl flex items-center justify-center transition-all">
-                            Verify Plot Online
+                        <a href="/tools/document-checklist" className="w-full sm:w-auto bg-gray-800 hover:bg-gray-700 text-gray-200 border border-gray-700 font-bold text-sm px-6 py-3.5 rounded-xl flex items-center justify-center transition-all">
+                            Use Document Checklist Tool
                         </a>
                     </div>
                 </div>
             </div>
 
-            <h2>Step 4: Setback Buffers Check (High-Tension Wire & River Buffer)</h2>
-            <p>Varanasi mein kai plots mein High-Tension (HT) electric transmission lines ya Varuna/Assi river streams ke paas restrictions hoti hain:</p>
-            <ul className="list-disc list-inside space-y-2 my-4 text-gray-700">
-                <li>High-Tension power lines ke neeche kisi bhi type ka permanent construction strictly illegal hai.</li>
-                <li>River bed & Nala buffer zones (100 meters to 200 meters) mein construction prohibited hota hai.</li>
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Step 3: Find Out Whether It's Nazul Land</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                "Nazul" refers to land owned by the state government but historically leased out to individuals or institutions rather than sold outright, often for terms of 15 to 99 years. It's common across older Uttar Pradesh cities, including Varanasi, and it doesn't behave like freehold property — a leaseholder generally can't resell, subdivide, or change its use without the government's consent, and full "freeholding" has been the subject of shifting state policy for years. The Uttar Pradesh Nazul Properties (Management and Utilisation for Public Purposes) Bill, first introduced in 2024, has moved between the state assembly, the legislative council, and a select committee without being finalised — meaning the rules on converting Nazul leases into clean, freely transferable titles could still change.
+            </p>
+            <p className="text-gray-700 leading-relaxed mb-6">
+                If the Khatauni entry or the seller mentions Nazul, government, or "pattadari" land, treat it as a step that needs a specialist, not a standard purchase. Ask for the original lease deed, the most recent renewal order, and any written government permission for transfer, and get a lawyer to confirm the current status before paying anything.
+            </p>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Step 4: Confirm the Land-Use Classification (and Look for a Conversion Order)</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                Many plots on Varanasi's outer edges are still recorded as agricultural in the Khatauni, even when they're being actively marketed as residential plots. Converting agricultural land to residential, commercial, or industrial use is a formal process — historically done under Section 143 of the UP Zamindari Abolition and Land Reforms Act, 1950, and now technically handled under Section 80 of the UP Revenue Code, 2006 (which replaced Section 143, though "Section 143 conversion" is still the term everyone uses in practice). Either way, it works the same: a revenue official (the Lekhpal) surveys the land, the Tehsildar endorses the report, and the Sub-Divisional Magistrate issues a declaration converting the land's classification — which then needs to be reflected in the Khatauni before any building or layout approval is valid.
+            </p>
+            <p className="text-gray-700 leading-relaxed mb-6">
+                If a plot is marketed as a residential-ready site but its Khatauni still shows agricultural use with no conversion order on file, don't treat that as a minor paperwork gap — any construction on it risks future enforcement action, and it usually means no valid layout approval exists either (see the next step). Note also that land linked to SC/ST landholders or subject to ceiling-related restrictions can require additional District Magistrate permission before a change of use or sale, so ask specifically if that applies.
+            </p>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Step 5: Verify VDA's Layout Approval — for This Specific Plot</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                The Varanasi Development Authority (VDA), set up in 1974, governs planned development across the city and a large surrounding area under its Master Plan 2031, which zones land as residential, commercial, industrial, institutional, heritage/conservation, green, or agricultural. VDA also publishes lists of officially approved colonies and separately flags unauthorised ones (available on <a href="https://vdavns.com" target="_blank" rel="noopener noreferrer" className="text-green-700 font-bold underline">vdavns.com</a> and on our <a href="/vda-approved-hub" className="text-green-700 font-bold underline">VDA Approved Hub</a>), which is worth checking before you assume "the colony already has houses in it" means it was ever sanctioned.
+            </p>
+            <p className="text-sm font-bold text-gray-900 mb-2">A few things buyers routinely miss here:</p>
+            <ul className="list-disc list-inside space-y-2 mb-6 text-gray-700">
+                <li><strong>Approval is plot-specific.</strong> A VDA layout sanction is tied to a particular gata/arazi (survey) number. It doesn't automatically extend to the neighbouring plot just because it's in the same area — match the survey number on the actual sanction letter to your plot's khasra number, not just the general locality.</li>
+                <li><strong>Heritage zones carry extra restrictions.</strong> Land near Sarnath or the Ganga ghats can fall inside an Archaeological Survey of India buffer around a protected monument. Under the Ancient Monuments and Archaeological Sites and Remains Act, 1958, construction is banned outright within 100 metres of a protected monument, and permission from the National Monuments Authority is required for construction in the next 200 metres beyond that (i.e., up to 300 metres from the monument). If a plot sits anywhere close to Sarnath or a protected ghat structure, verify the exact distance with the ASI and VDA — a local layout approval doesn't override this.</li>
+                <li><strong>Ramnagar and the Mughalsarai side follow separate plans.</strong> Both fall within VDA's broader jurisdiction but are governed by their own zonal plans rather than the core-city map, so don't assume rules that apply near the city centre automatically apply there.</li>
+                <li><strong>Approved-looking doesn't mean approved.</strong> VDA has, on more than one occasion, taken enforcement action — including demolitions and complaints against builders — over plotted developments and buildings that didn't match their sanctioned layout. An occupied-looking colony is not proof that it was ever approved. Check verified areas like <a href="/vda-approved-properties/shivpur" className="text-green-700 font-bold underline">Shivpur VDA plots</a> or <a href="/vda-approved-properties/babatpur" className="text-green-700 font-bold underline">Babatpur VDA plots</a> directly.</li>
             </ul>
 
-            <h2>Step 5: Check Nazul Land, Ceiling Land & Gaon Sabha Restrictions</h2>
-            <p>Uttar Pradesh mein **Nazul Land (Government leased land)** aur **Ceiling Surplus Land** ko private individuals legally sell nahi kar sakte. Ensure karein ki plot Gaon Sabha (Panchayat land) ya Gram Samaj land pool mein reserved na ho.</p>
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Step 6: Get an Encumbrance Certificate via IGRSUP</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                The Encumbrance Certificate (EC) is issued through the IGRSUP portal (<a href="https://igrsup.gov.in" target="_blank" rel="noopener noreferrer" className="text-green-700 font-bold underline">igrsup.gov.in</a>) — Uttar Pradesh's Integrated Grievance Redressal System for the Stamp and Registration Department. It lists every registered transaction against the property for a period you specify: prior sales, mortgages, gift deeds, partition deeds, and court attachments. Request the longest period the portal allows rather than the bare minimum a lender might ask for — a 12–13 year EC is common for loan purposes, but a 30-year search gives a fuller picture for an outright purchase.
+            </p>
+            <p className="text-gray-700 leading-relaxed mb-6">
+                One important limitation: an EC only reflects registered transactions. An unregistered family dispute or an informal claim that was never filed with the registrar won't show up here, which is why an EC should support, not replace, a lawyer's independent title search.
+            </p>
 
-            <h2>Step 6: Bank Loan Eligibility Test</h2>
-            <p>SBI, HDFC, ICICI, ya PNB jaise leading nationalized banks se plot loan eligibility check karwayein. Nationalized banks Bina VDA approval aur clean title ke 1 rupee ka loan sanction nahi karte — isliye bank approval check ek strong safety filter hai.</p>
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Step 7: Confirm Mutation (Dakhil-Kharij) Actually Happened</h2>
+            <p className="text-gray-700 leading-relaxed mb-6">
+                Registering a sale deed and updating the revenue record (mutation, or dakhil-kharij) are two separate steps — a seller can have a properly registered deed while the Khatauni still shows an earlier owner, sometimes a deceased parent whose name was never formally updated. Cross-check the current khatedar name on Bhulekh against the person who will actually sign as seller, and ask for the mutation order if there's any mismatch.
+            </p>
 
-            <h2>Step 7: Local Possession Inspection & Neighbor Inquiries</h2>
-            <p>Plot par actual physical possession kiska hai? Border boundary wall bani hai ya nahi? Local neighbors aur village pradhan se inquire karein ki pichle 5 saal mein is plot par koi dispute ya court stay toh nahi raha.</p>
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Step 8: Verify the Seller's Identity, Heirs, and Any Power of Attorney</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                Confirm the seller's identity through standard ID documents (Aadhaar, PAN). Then go further on two points that come up often in Varanasi specifically:
+            </p>
+            <ul className="list-disc list-inside space-y-2 mb-6 text-gray-700">
+                <li><strong>Inheritance and co-heirs.</strong> If the property came through inheritance — which is common for older, undivided family land — check whether every legal heir has either signed the sale or executed a registered release deed in favour of the seller. A sale by only one of several heirs is a frequent source of later disputes.</li>
+                <li><strong>Power of Attorney.</strong> If someone other than the recorded owner is selling on the strength of a Power of Attorney, know the legal position: in Suraj Lamp & Industries Pvt. Ltd. v. State of Haryana (2011), the Supreme Court held that a General Power of Attorney — or a Sale Agreement + GPA + Will combination — does not by itself transfer ownership. Only a registered sale deed executed with the actual titleholder's authority does that. If a POA is involved, confirm it's registered, still valid (not revoked, and the grantor is still alive and hasn't since sold the property directly), and where possible get direct confirmation from the actual owner rather than relying solely on the attorney-holder's word.</li>
+            </ul>
 
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Step 9: Rule Out Litigation and Government Acquisition</h2>
+            <p className="text-gray-700 leading-relaxed mb-6">
+                Bhulekh sometimes flags an active revenue dispute against a khasra number, but civil suits filed in the district courts or the Allahabad High Court won't necessarily show up there — a lawyer's litigation search covering both revenue and civil records is more reliable than the online portal alone. Separately, check with VDA or the relevant road authority whether the plot falls inside any proposed acquisition, road-widening, or expressway alignment — Varanasi has several active infrastructure projects in progress, and land under acquisition carries very different risk than an unencumbered plot, even if it looks fine on the ground today.
+            </p>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Step 10: If It's Part of a Builder's Project, Check UP RERA</h2>
+            <p className="text-gray-700 leading-relaxed mb-6">
+                If you're buying into a developer-marketed plotted colony or township rather than an individual's ancestral plot, check the project's registration on <a href="https://up-rera.in" target="_blank" rel="noopener noreferrer" className="text-green-700 font-bold underline">up-rera.in</a> under "Registered Projects," searching by project or promoter name. UP RERA's rules were amended again in 2026 to let buyers file complaints even against projects that should have registered but didn't, so a project's absence from the list isn't necessarily the end of the story — but a registered, RERA-compliant project gives you materially more recourse if something goes wrong. This step doesn't apply if you're buying a single plot directly from its individual owner.
+            </p>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Step 11: Clear Property Tax and Local Dues</h2>
+            <p className="text-gray-700 leading-relaxed mb-6">
+                Ask for the latest property tax receipt and confirm there are no pending dues, since arrears typically transfer with the property. Check through Varanasi Nagar Nigam's portal (<a href="https://nnvns.org.in" target="_blank" rel="noopener noreferrer" className="text-green-700 font-bold underline">nnvns.org.in</a>) for plots within the municipal corporation area, or the separate Varanasi Cantonment Board portal if the plot falls within cantonment limits — these are two different authorities with two different systems.
+            </p>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Step 12: Physical Site Visit, Boundary Survey, and Final Legal Sign-Off</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                Visit the site in person — ideally more than once, including after rain, given that some low-lying pockets near the river are prone to waterlogging. Bring a licensed surveyor or Amin to match the physical boundaries against the Bhu-Naksha (cadastral map) available through Bhulekh, and confirm the access road is a genuine public right-of-way rather than a private path a neighbour could block later. Talk to people living nearby; local knowledge of disputes travels faster than paperwork does.
+            </p>
+            <p className="text-gray-700 leading-relaxed mb-6">
+                Finally, have a property lawyer prepare a written title-search report and either draft or vet the sale deed. Registration happens at the Sub-Registrar office for the tehsil where the property sits (Sadar, Pindra, or Rajatalab), and this — not the sale agreement, not the token payment, not a POA — is the step that actually transfers legal title.
+            </p>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Stamp Duty and Registration Charges in Varanasi</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                Stamp duty and registration follow Uttar Pradesh's statewide rates, calculated on whichever is higher: the agreement value or the government-notified circle rate for that locality (set by the District Magistrate and checkable on our <a href="/tools/stamp-duty-calculator" className="text-green-700 font-bold underline">Stamp Duty Calculator</a> and <a href="/guides/circle-rate-varanasi-2026" className="text-green-700 font-bold underline">Circle Rate Finder</a> or the IGRSUP calculator).
+            </p>
+
+            <div className="overflow-x-auto my-6 border border-gray-200 rounded-2xl shadow-sm bg-white">
+                <table className="w-full text-left text-sm text-gray-700 border-collapse">
+                    <thead className="bg-slate-900 text-white font-bold text-xs uppercase">
+                        <tr>
+                            <th className="p-3.5">Buyer category</th>
+                            <th className="p-3.5">Stamp duty</th>
+                            <th className="p-3.5">Registration fee</th>
+                        </tr>
+                    </thead>
+                    <tbody className="divide-y divide-gray-100 font-medium">
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Male buyer (sole ownership)</td>
+                            <td className="p-3.5 text-green-700 font-bold">7% of property value</td>
+                            <td className="p-3.5">1%</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Female buyer (sole ownership)</td>
+                            <td className="p-3.5 text-green-700 font-bold">6% of property value</td>
+                            <td className="p-3.5">1%</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Joint ownership (male + female)</td>
+                            <td className="p-3.5 text-green-700 font-bold">6.5% of property value</td>
+                            <td className="p-3.5">1%</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Gift/transfer between blood relatives</td>
+                            <td className="p-3.5 text-green-700 font-bold">Flat ₹5,000 + ₹1,000 processing</td>
+                            <td className="p-3.5">Capped separately</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <p className="text-gray-700 leading-relaxed mb-6 text-sm">
+                Uttar Pradesh has also periodically offered women buyers an additional rebate on properties below a certain value — the exact threshold and rebate amount have changed more than once, so confirm the current figure on the IGRSUP calculator or with the Sub-Registrar before budgeting around it.
+            </p>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Quick Document Checklist</h2>
+            <div className="overflow-x-auto my-6 border border-gray-200 rounded-2xl shadow-sm bg-white">
+                <table className="w-full text-left text-sm text-gray-700 border-collapse">
+                    <thead className="bg-slate-900 text-white font-bold text-xs uppercase">
+                        <tr>
+                            <th className="p-3 w-12 text-center">#</th>
+                            <th className="p-3">Required Document</th>
+                            <th className="p-3">Authority / Source</th>
+                        </tr>
+                    </thead>
+                    <tbody className="divide-y divide-gray-100 font-medium">
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3 text-center font-bold text-green-700">1</td>
+                            <td className="p-3 font-bold text-gray-900">Original sale deed(s) in ownership chain</td>
+                            <td className="p-3">Sub-Registrar (12–30 years)</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3 text-center font-bold text-green-700">2</td>
+                            <td className="p-3 font-bold text-gray-900">Certified Khatauni/Khasra copy</td>
+                            <td className="p-3"><a href="https://upbhulekh.gov.in" target="_blank" rel="noopener noreferrer" className="text-green-700 underline font-bold">upbhulekh.gov.in</a> / Tehsil</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3 text-center font-bold text-green-700">3</td>
+                            <td className="p-3 font-bold text-gray-900">Encumbrance Certificate (EC Form 15/16)</td>
+                            <td className="p-3"><a href="https://igrsup.gov.in" target="_blank" rel="noopener noreferrer" className="text-green-700 underline font-bold">igrsup.gov.in</a></td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3 text-center font-bold text-green-700">4</td>
+                            <td className="p-3 font-bold text-gray-900">Mutation (dakhil-kharij) order</td>
+                            <td className="p-3">Tehsildar Court / Revenue Record</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3 text-center font-bold text-green-700">5</td>
+                            <td className="p-3 font-bold text-gray-900">Land-use conversion order (Sec 143/80)</td>
+                            <td className="p-3">SDM Order (if ex-agricultural)</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3 text-center font-bold text-green-700">6</td>
+                            <td className="p-3 font-bold text-gray-900">VDA-approved layout sanction letter</td>
+                            <td className="p-3"><a href="https://vdavns.com" target="_blank" rel="noopener noreferrer" className="text-green-700 underline font-bold">vdavns.com</a> / VDA Hub</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3 text-center font-bold text-green-700">7</td>
+                            <td className="p-3 font-bold text-gray-900">UP RERA registration certificate</td>
+                            <td className="p-3"><a href="https://up-rera.in" target="_blank" rel="noopener noreferrer" className="text-green-700 underline font-bold">up-rera.in</a> (for projects)</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3 text-center font-bold text-green-700">8</td>
+                            <td className="p-3 font-bold text-gray-900">Latest property tax receipt</td>
+                            <td className="p-3">Varanasi Nagar Nigam / Cantonment Board</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3 text-center font-bold text-green-700">9</td>
+                            <td className="p-3 font-bold text-gray-900">Seller's ID/PAN & Legal Heirs' Consent</td>
+                            <td className="p-3">Seller / Registered Release Deeds</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3 text-center font-bold text-green-700">10</td>
+                            <td className="p-3 font-bold text-gray-900">Registered Power of Attorney (if used)</td>
+                            <td className="p-3">Sub-Registrar with Owner Confirmation</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3 text-center font-bold text-green-700">11</td>
+                            <td className="p-3 font-bold text-gray-900">Lawyer's title-search & no-litigation report</td>
+                            <td className="p-3">Independent Legal Counsel</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3 text-center font-bold text-green-700">12</td>
+                            <td className="p-3 font-bold text-gray-900">Site visit & boundary survey map</td>
+                            <td className="p-3">Bhu-Naksha + Licensed Surveyor / Amin</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Red Flags Worth Pausing On</h2>
+            <div className="space-y-4 my-6">
+                <div className="p-5 bg-red-50/90 rounded-2xl border border-red-200">
+                    <h4 className="font-bold text-red-950 text-base mb-1">🚨 Unrealistic Below-Circle Rate Pricing</h4>
+                    <p className="text-sm text-red-900 leading-relaxed">Price noticeably below the area's circle rate, paired with pressure to close quickly or in cash.</p>
+                </div>
+                <div className="p-5 bg-red-50/90 rounded-2xl border border-red-200">
+                    <h4 className="font-bold text-red-950 text-base mb-1">📄 Missing Original Documents</h4>
+                    <p className="text-sm text-red-900 leading-relaxed">Seller can produce only photocopies or notary printouts, not original registered deeds.</p>
+                </div>
+                <div className="p-5 bg-red-50/90 rounded-2xl border border-red-200">
+                    <h4 className="font-bold text-red-950 text-base mb-1">⚠️ GPA / Agreement-to-Sell Only Deal</h4>
+                    <p className="text-sm text-red-900 leading-relaxed">The deal is structured only as a Power of Attorney plus an Agreement to Sell, with no registered sale deed offered.</p>
+                </div>
+                <div className="p-5 bg-red-50/90 rounded-2xl border border-red-200">
+                    <h4 className="font-bold text-red-950 text-base mb-1">🌾 Unconverted Farmland Sold as "Residential"</h4>
+                    <p className="text-sm text-red-900 leading-relaxed">Khatauni still shows agricultural (krishi) land with no Section 143/80 conversion order, despite the plot being sold as a buildable site.</p>
+                </div>
+                <div className="p-5 bg-red-50/90 rounded-2xl border border-red-200">
+                    <h4 className="font-bold text-red-950 text-base mb-1">❌ Unapproved VDA Colony</h4>
+                    <p className="text-sm text-red-900 leading-relaxed">The colony or gata number does not appear on VDA's official approved layout list at vdavns.com.</p>
+                </div>
+                <div className="p-5 bg-red-50/90 rounded-2xl border border-red-200">
+                    <h4 className="font-bold text-red-950 text-base mb-1">👥 Multiple Co-Heirs Without Release Deeds</h4>
+                    <p className="text-sm text-red-900 leading-relaxed">Several family members have a legal claim on undivided ancestral land, but not all are signing the sale deed.</p>
+                </div>
+                <div className="p-5 bg-red-50/90 rounded-2xl border border-red-200">
+                    <h4 className="font-bold text-red-950 text-base mb-1">🏛️ Nazul Land Without Transfer Clearance</h4>
+                    <p className="text-sm text-red-900 leading-relaxed">Land described as Nazul or government leasehold without a current valid lease deed and written state permission for transfer.</p>
+                </div>
+                <div className="p-5 bg-red-50/90 rounded-2xl border border-red-200">
+                    <h4 className="font-bold text-red-950 text-base mb-1">📐 Boundary Mismatch with Bhu-Naksha</h4>
+                    <p className="text-sm text-red-900 leading-relaxed">On-ground physical boundaries don't match the Bhu-Naksha cadastral map, or a neighbour disputes the boundary line during site inspection.</p>
+                </div>
+                <div className="p-5 bg-red-50/90 rounded-2xl border border-red-200">
+                    <h4 className="font-bold text-red-950 text-base mb-1">🛑 Resistance to Legal Opinion</h4>
+                    <p className="text-sm text-red-900 leading-relaxed">Seller or broker shows reluctance to let you commission an independent Encumbrance Certificate or lawyer's title opinion before paying token money.</p>
+                </div>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">How Long This Takes, and What It Costs</h2>
+            <p className="text-gray-700 leading-relaxed mb-6">
+                Most of the online checks — Bhulekh, the IGRSUP encumbrance application, VDA's colony list, and a UP RERA search — can be done in a single sitting once you have the khasra number, though a certified copy or a processed EC application can take anywhere from a few days to a couple of weeks depending on the tehsil or registrar's workload. Government fees for these individual checks are nominal. The two costs worth actually budgeting for are the stamp duty and registration fee (a fixed percentage of the property's value, set out above) and your lawyer's and surveyor's professional fees for the title search and site verification — on a purchase this size, that's not the place to cut corners.
+            </p>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Frequently Asked Questions</h2>
+            <div className="space-y-4 my-6">
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">Is it safe to buy Nazul land in Varanasi?</h4>
+                    <p className="text-sm text-gray-600">It can be bought, but it needs specialist handling. Nazul land is leasehold government property, and converting it to a freely transferable freehold title depends on state policy that has changed more than once in recent years and remains under legislative review. Get a lawyer to confirm the current lease terms and transfer permissions before paying anything.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">What is "Section 143," and why does it matter for a plot in Varanasi?</h4>
+                    <p className="text-sm text-gray-600">It's the process (historically under Section 143 of the UP Zamindari Abolition and Land Reforms Act, 1950, now technically under Section 80 of the UP Revenue Code, 2006) by which the Sub-Divisional Magistrate formally converts land from agricultural to residential, commercial, or industrial use. Without this conversion reflected in the Khatauni, land legally remains agricultural even if it's being sold and marketed as a residential plot.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">Can I safely buy a plot from someone holding Power of Attorney for the owner?</h4>
+                    <p className="text-sm text-gray-600">Not on the strength of the POA alone. The Supreme Court's ruling in Suraj Lamp & Industries v. State of Haryana (2011) confirmed that a General Power of Attorney doesn't transfer ownership — only a registered sale deed does. Confirm the POA is registered and still valid, and get direct confirmation from the actual owner where possible.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">How do I check if a colony in Varanasi is VDA-approved?</h4>
+                    <p className="text-sm text-gray-600">VDA publishes lists of approved and unauthorised colonies (via vdavns.com). Even then, check that the specific gata/arazi number on the layout sanction matches your plot — approval doesn't automatically cover neighbouring survey numbers in the same general area.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">How many years should an Encumbrance Certificate cover?</h4>
+                    <p className="text-sm text-gray-600">A 12–13 year EC is the common minimum for loan purposes, but requesting a 30-year EC gives a more complete picture for an outright purchase, since it's more likely to surface older mortgages, partitions, or attachments.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">The Khatauni shows the land as agricultural — can I still buy it to build a house?</h4>
+                    <p className="text-sm text-gray-600">You can, but only if you get the Section 143/Section 80 conversion order and VDA layout approval in place before or as a binding condition of the sale. Building on unconverted agricultural land without those approvals risks future enforcement action.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">Do I need to check RERA if I'm buying a single plot from an individual owner?</h4>
+                    <p className="text-sm text-gray-600">No — RERA registration applies to developer or promoter-led real estate projects, not to an individual selling their own ancestral or personally-owned plot. It becomes relevant if you're buying inside a marketed plotted township or colony run by a developer.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">What's the difference between the Khatauni and the Encumbrance Certificate?</h4>
+                    <p className="text-sm text-gray-600">The Khatauni is the revenue department's record of who currently holds recorded rights to the land and how it's classified (agricultural or otherwise). The Encumbrance Certificate is the registration department's separate record of registered transactions — sales, mortgages, gift and partition deeds — against the property over a chosen period. You need both; neither one alone gives the full picture.</p>
+                </div>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Final Word</h2>
+            <p className="text-gray-700 leading-relaxed mb-6">
+                Verifying a plot in Varanasi really comes down to checking four separate things that all have to line up: what the revenue record says (Bhulekh), what the planning authority permits (VDA), what the registrar's records confirm is unencumbered (IGRSUP), and what you can actually see and measure on the ground. Skipping any one of these — trusting "it's been in the family for years" or "it'll get regularised eventually" without paperwork to back it up — is the pattern behind most of the plot disputes buyers run into here. Take the time, or the professional help, to check all four before you sign anything.
+            </p>
+
+            <div className="p-4 bg-amber-50 border border-amber-200 rounded-2xl text-xs text-amber-900 leading-relaxed mb-8">
+                <strong>Disclaimer:</strong> This article is for general information and reflects publicly available rules, portals, and rates at the time of writing. Stamp duty rates, RERA regulations, and Nazul land policy in Uttar Pradesh have changed more than once in recent years and may change again. It is not legal or financial advice — verify current rules directly with the relevant authority (the Sub-Registrar, VDA, your Tehsil office, or UP RERA) and consult a property lawyer before signing any agreement or making a payment.
+            </div>
+
+            <!-- End-Article Legal Desk CTA -->
             <div className="my-12 p-8 md:p-10 bg-gradient-to-br from-green-900 via-emerald-950 to-slate-900 text-white rounded-3xl shadow-2xl border border-green-800/40 relative overflow-hidden text-center md:text-left">
                 <div className="flex flex-col md:flex-row items-center justify-between gap-8">
                     <div className="space-y-3 max-w-2xl">
-                        <span className="inline-block bg-green-500/20 text-green-300 border border-green-500/30 text-xs font-bold px-3.5 py-1 rounded-full uppercase tracking-wider">Zero Fraud Guarantee</span>
-                        <h3 className="text-2xl md:text-3xl font-extrabold text-white">Varanasi Mein Plot Final Karne Se Pehle Advice Lein</h3>
+                        <span className="inline-block bg-green-500/20 text-green-300 border border-green-500/30 text-xs font-bold px-3.5 py-1 rounded-full uppercase tracking-wider">100% Legal & Fraud Guarantee</span>
+                        <h3 className="text-2xl md:text-3xl font-extrabold text-white">Get Your Varanasi Plot Checked by Our Legal Desk</h3>
                         <p className="text-sm text-gray-300 leading-relaxed">
-                            Plot location name aur seller details PropertyPass Legal Desk par WhatsApp karein. Hum 24 hours mein complete legal & map validation report share karenge.
+                            Share your khasra details or document copies on WhatsApp. PropertyPass Legal Desk will audit Tehsil Bhulekh records, IGRSUP deed history, and VDA master plan zoning before you pay any token advance.
                         </p>
                     </div>
                     <div className="shrink-0 flex flex-col gap-3 w-full md:w-auto">
-                        <a href="https://wa.me/918400565666?text=Hi%20Legal%20Desk,%20please%20verify%20my%20plot%20details%20in%20Varanasi." target="_blank" rel="noopener noreferrer" className="bg-green-500 hover:bg-green-600 text-gray-950 font-black text-base px-8 py-4 rounded-2xl flex items-center justify-center gap-2 transition-all shadow-xl shadow-green-500/20">
+                        <a href="https://wa.me/918400565666?text=Hi%20Legal%20Desk,%20please%20verify%20my%20Varanasi%20plot%20documents." target="_blank" rel="noopener noreferrer" className="bg-green-500 hover:bg-green-600 text-gray-950 font-black text-base px-8 py-4 rounded-2xl flex items-center justify-center gap-2 transition-all shadow-xl shadow-green-500/20">
                             💬 WhatsApp Legal Desk (+91 8400565666)
                         </a>
                         <p className="text-[11px] text-gray-400 text-center">Fast response within 30 mins • Confidential & Official Audit</p>
@@ -492,82 +1239,437 @@ export const staticBlogPosts = [
     {
         id: 'blog-documents-required-to-buy',
         slug: 'documents-required-to-buy-property-varanasi',
-        title: 'Documents Required to Buy Property in Varanasi (2026 Checklist)',
-        excerpt: 'Complete checklist of essential documents required to buy a plot, house, or flat in Varanasi. Learn what seller documents, buyer KYC, stamp duty papers & registry documents you need.',
+        title: 'Documents Required to Buy Property in Varanasi: The Complete Buyer\'s Checklist',
+        excerpt: 'Every document you need to buy property in Varanasi — sale deed, Khatauni, EC, VDA approval, RERA — plus the local risks generic checklists miss.',
         category: 'Legal Documentation',
-        author: 'Registry Desk @ PropertyPass',
-        published_at: '2026-09-04T00:00:00.000Z',
-        created_at: '2026-09-04T00:00:00.000Z',
+        author: 'PropertyPass Legal Desk',
+        published_at: '2026-09-05T00:00:00.000Z',
+        created_at: '2026-09-05T00:00:00.000Z',
         coverImage: '/images/blog/property-documents-checklist.png',
-        tags: ['Required Documents', 'Varanasi Property', 'Registry Checklist', 'Stamp Duty', 'Sale Deed'],
+        imageAlt: 'Every document required to buy property in Varanasi checklist 2026',
+        tags: ['Documents Required', 'Varanasi Property Checklist', 'Sale Deed Varanasi', 'UP Bhulekh Khatauni', 'Encumbrance Certificate UP', 'VDA Approved Layout', 'Stamp Duty Varanasi'],
+        faqs: [
+            {
+                q: "What is the single most important document when buying property in Varanasi?",
+                a: "No one document is sufficient on its own. The sale deed establishes the chain of ownership, the Khatauni confirms the current revenue record, and the Encumbrance Certificate confirms the property is free of undisclosed loans or claims — you need all three together, not any one in isolation."
+            },
+            {
+                q: "Is checking UP Bhulekh online enough, or do I still need an in-person verification?",
+                a: "Bhulekh and IGRSUP cover most standard digital verification. But for old-city, riverside, or trust-land properties, a physical Tehsil-level check is often the only way to catch issues like Waqf classification or undocumented family disputes that don't show up cleanly online."
+            },
+            {
+                q: "How do I check if a colony in Varanasi is VDA-approved?",
+                a: "Use the approved-colony checker at vdavns.com/colony. Very small plots may qualify for simplified self-certification instead of full layout approval."
+            },
+            {
+                q: "What is the current stamp duty for property registration in Varanasi?",
+                a: "As of 2026, it's 7% for male buyers, 6% for sole female ownership, and 6.5% for joint ownership, plus a flat 1% registration fee — calculated on whichever is higher between the transaction value and the government circle rate. Confirm the exact current figures, including any applicable women's rebate, on the IGRSUP calculator before budgeting."
+            },
+            {
+                q: "Can NRIs buy property in Varanasi?",
+                a: "Yes, subject to FEMA regulations, with restrictions on purchasing agricultural land. The core document checklist is the same, with extra time typically needed for attestation and remote verification."
+            },
+            {
+                q: "What extra documents does a bank ask for when I'm taking a home loan?",
+                a: "Beyond the standard checklist, expect the bank to want the sanctioned building plan, its own independent EC pull, and a review by its panel lawyer — who will re-verify much of this list regardless of what you've already gathered."
+            },
+            {
+                q: "Is it safe to buy property near the Ganga ghats in Varanasi?",
+                a: "It can be, but it needs extra verification. Properties within 200 metres of the riverbank fall under specific VDA repair and reconstruction rules, and a broader 100-metre floodplain restriction on fresh construction also applies. Confirm the exact zoning status with VDA before you commit, rather than after."
+            },
+            {
+                q: "How long does full document verification take?",
+                a: "When documents are already in order, verification is usually straightforward. It's incomplete records, pending mutations, or contested family ownership — common in Varanasi's older neighbourhoods — that turn a simple check into a weeks-long process."
+            }
+        ],
         content: `
-            <p className="lead">Varanasi mein property khareedte samay (Sub-Registrar Office Sadar, Pindra, ya Raja Talab mein Sale Deed execute karte samay) agar ek bhi zaroori document missing ho, toh registry halt ho sakti hai ya baad mein **Mutation (Dakhil Kharij)** reject ho sakta hai. Is article mein hum 5 distinct categories mein divided full legal document checklist share kar rahe hain.</p>
+            <div className="mb-6 p-4 bg-gray-50 border border-gray-200 rounded-2xl text-xs text-gray-500 font-semibold flex items-center justify-between">
+                <span>📅 <strong>Last updated:</strong> September 2026</span>
+                <span>🛡️ <strong>Reviewed by:</strong> PropertyPass Legal Desk</span>
+            </div>
 
-            <img src="/images/blog/property-documents-checklist.png" alt="Property Documents Required Checklist Varanasi" className="w-full h-auto rounded-3xl border border-gray-200 shadow-xl my-8" />
+            <p className="lead text-lg text-gray-800 font-medium leading-relaxed mb-6">
+                Varanasi is one of the oldest continuously inhabited cities on earth, and its property records carry that history. Land here has passed through generations of undivided families, temple trusts, and endowments, long before "khata" and "khasra" numbers were ever digitised. That's exactly why a generic, pan-India property checklist can leave a buyer exposed in Varanasi in ways it wouldn't in a planned city like Noida or Gurugram.
+            </p>
 
-            <h2>Category 1: Essential Seller Ownership Documents</h2>
-            <p>Property finalized karne se pehle seller se niche diye gaye original / certified documents demand karein:</p>
-            <ul className="list-disc list-inside space-y-2 my-4 text-gray-700 font-medium">
-                <li><strong>Mother Deed & Previous Sale Deeds (30-Year Chain):</strong> Purane sabhi bikri nama aur ownership transfer documents.</li>
-                <li><strong>Current Khatauni Extract (UP Bhulekh RoR):</strong> Tehsil dwara issued latest Khatauni copy (Max 15 days old).</li>
-                <li><strong>Mutation Order Copy (Dakhil Kharij Aadesh):</strong> Tehsildar Court / Nagar Nigam / VDA mutation order copy confirming seller's updated name.</li>
-                <li><strong>Encumbrance Certificate (EC Form 16):</strong> IGRSUP portal se issued nil-lien certificate.</li>
-                <li><strong>Section 143/80 SDM Order:</strong> Krishi se aabadi land-use conversion order (Agricultural plots ke liye).</li>
+            <p className="text-gray-700 leading-relaxed mb-6">
+                This guide covers every document you actually need — from the seller's title chain to your own KYC paperwork — and then goes further, into the local traps (temple trust land, riverside construction bans, undivided havelis) that catch out buyers who only followed a generic list.
+            </p>
+
+            <img src="/images/blog/property-documents-checklist.png" alt="Every document required to buy property in Varanasi checklist 2026" className="w-full h-auto rounded-3xl border border-gray-200 shadow-xl my-8" />
+
+            <div className="my-8 p-6 bg-green-50/90 border border-green-200 rounded-3xl shadow-sm">
+                <h3 className="text-xl font-extrabold text-green-950 mb-3 flex items-center gap-2">
+                    <span>📋</span> Quick Answer: The Full Document Checklist
+                </h3>
+                
+                <h4 className="font-bold text-green-900 text-sm mt-3 mb-2 uppercase tracking-wide">From the Seller / About the Property</h4>
+                <ul className="space-y-2 text-sm text-green-900 font-medium list-disc list-inside">
+                    <li><strong>Sale deed and complete chain of title:</strong> Mother deed and all prior deeds (ideally traced back 30 years).</li>
+                    <li><strong>Khatauni and Khasra copy:</strong> Latest revenue record from the UP Bhulekh portal (<a href="https://upbhulekh.gov.in" target="_blank" rel="noopener noreferrer" className="underline font-bold text-green-800">upbhulekh.gov.in</a>).</li>
+                    <li><strong>Encumbrance Certificate (EC Form 15/16):</strong> Nil-lien proof from IGRSUP (<a href="https://igrsup.gov.in" target="_blank" rel="noopener noreferrer" className="underline font-bold text-green-800">igrsup.gov.in</a>).</li>
+                    <li><strong>Mutation (Dakhil-Kharij / दाखिल-खारिज) record:</strong> Tehsil revenue entry confirming current seller's name.</li>
+                    <li><strong>VDA-approved layout status:</strong> VDA colony sanction letter or self-certification for small plots (via <a href="https://vdavns.com" target="_blank" rel="noopener noreferrer" className="underline font-bold text-green-800">vdavns.com</a>).</li>
+                    <li><strong>Sanctioned building map & Completion/Occupancy certificate:</strong> Mandatory for built-up structures.</li>
+                    <li><strong>Latest property tax receipt:</strong> Paid receipt from Nagar Nigam Varanasi (<a href="https://nnvns.org.in" target="_blank" rel="noopener noreferrer" className="underline font-bold text-green-800">nnvns.org.in</a>).</li>
+                    <li><strong>Relevant NOCs:</strong> Housing society NOC, Bank Loan Closure NOC (if mortgaged), Fire/Pollution NOC where applicable.</li>
+                    <li><strong>UP RERA registration certificate:</strong> Mandatory for builder townships/under-construction projects (<a href="https://up-rera.in" target="_blank" rel="noopener noreferrer" className="underline font-bold text-green-800">up-rera.in</a>).</li>
+                    <li><strong>Registered Power of Attorney:</strong> Registered POA with direct owner consent (not merely a notary copy).</li>
+                </ul>
+
+                <h4 className="font-bold text-green-900 text-sm mt-5 mb-2 uppercase tracking-wide">From You, the Buyer</h4>
+                <ul className="space-y-2 text-sm text-green-900 font-medium list-disc list-inside">
+                    <li><strong>PAN Card:</strong> Mandatory for any property transaction above ₹10 lakh (TDS verification if &gt; ₹50 lakh).</li>
+                    <li><strong>Aadhaar Card:</strong> Mandatory biometric verification at Sub-Registrar desktop.</li>
+                    <li><strong>Address Proof & Photographs:</strong> Valid ID proof + 4 passport-size photographs.</li>
+                    <li><strong>Loan Sanction Letter:</strong> Bank sanction letter and income paperwork if financing.</li>
+                </ul>
+
+                <h4 className="font-bold text-green-900 text-sm mt-5 mb-2 uppercase tracking-wide">On Registration Day</h4>
+                <ul className="space-y-2 text-sm text-green-900 font-medium list-disc list-inside">
+                    <li><strong>Original IDs:</strong> Buyer, seller, and 2 witnesses (Gawah).</li>
+                    <li><strong>E-stamp Receipt:</strong> SHCIL e-stamp paper receipt.</li>
+                    <li><strong>Registration Fee Receipt:</strong> 1% IGRSUP registration fee payment challan.</li>
+                    <li><strong>Passport Photos:</strong> All parties present at Sub-Registrar Sadar/Pindra/Rajatalab.</li>
+                </ul>
+                <p className="text-xs text-green-800 mt-4 font-semibold">
+                    The rest of this guide explains what each of these actually means, where to get it in Varanasi specifically, and the risks that are unique to this city.
+                </p>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Why Varanasi Needs a More Careful Checklist Than Most Cities</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                Three things make Varanasi's property paperwork trickier than average:
+            </p>
+            <ul className="space-y-3 my-4 text-gray-700">
+                <li className="p-4 bg-gray-50 rounded-2xl border border-gray-200">
+                    <strong className="text-gray-900 font-bold block mb-1">Layered ownership history</strong>
+                    Old-city neighbourhoods like Lanka, Assi, and the ghats have parcels that have been in the same family — or the same temple trust — for well over a century, often without a clean, individually-recorded title.
+                </li>
+                <li className="p-4 bg-gray-50 rounded-2xl border border-gray-200">
+                    <strong className="text-gray-900 font-bold block mb-1">Heavy overlay of religious and endowment land</strong>
+                    Math (मठ) and temple trust land, and in some pockets, Waqf-registered land, is sometimes sold as if it were ordinary private property.
+                </li>
+                <li className="p-4 bg-gray-50 rounded-2xl border border-gray-200">
+                    <strong className="text-gray-900 font-bold block mb-1">Development and heritage restrictions layered on top of ownership</strong>
+                    Even when title is clean, the Varanasi Development Authority (VDA) and heritage/riverfront rules can restrict what you're allowed to build or rebuild — something a sale deed alone will never tell you.
+                </li>
             </ul>
+            <p className="text-gray-700 leading-relaxed mb-6 font-medium">
+                Keep this in mind as you go through the list below: in Varanasi, clean title and buildable/approved status are two separate questions, and you need to verify both.
+            </p>
 
-            <h2>Category 2: Statutory & Authority Clearances</h2>
-            <ul className="list-disc list-inside space-y-2 my-4 text-gray-700">
-                <li><strong>VDA Approved Layout Map & Approval Letter:</strong> Varanasi Development Authority dwara approved layout drawing copy.</li>
-                <li><strong>UP RERA Certificate & Quarter Compliance:</strong> Commercial / Group Housing / Builder plots ke liye RERA registration certificate.</li>
-                <li><strong>NOC from Financial Institutions:</strong> Agar pehle koi bank loan active tha, toh Bank Clearance NOC & Released Deed copy.</li>
-            </ul>
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Part 1: Documents About the Property (Seller-Side)</h2>
 
+            <h3 className="text-xl font-bold text-gray-900 mt-6 mb-3">1. Sale Deed and the Chain of Title</h3>
+            <p className="text-gray-700 leading-relaxed mb-6">
+                The sale deed is the legal instrument that actually transfers ownership from seller to buyer, and it's the document every subsequent claim to the property rests on. Don't stop at the most recent sale deed — ask for the mother deed and every sale deed in the chain before it. For resale property in the old city especially, try to trace ownership back a full 30 years. A short or broken chain is one of the most common ways a defective title stays hidden until after money has changed hands.
+            </p>
+
+            <h3 className="text-xl font-bold text-gray-900 mt-6 mb-3">2. Khatauni and Khasra (UP Bhulekh)</h3>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                In UP's revenue system, the Khatauni (खतौनी) is the ownership and revenue record naming the legal holder of a plot, and the Khasra/Gata (खसरा/गाटा) number identifies the specific parcel. Both are available free on the state's Bhulekh portal at <a href="https://upbhulekh.gov.in" target="_blank" rel="noopener noreferrer" className="text-green-700 font-bold underline">upbhulekh.gov.in</a>:
+            </p>
+            <ol className="list-decimal list-inside space-y-2 mb-4 text-gray-700 font-medium bg-gray-50 p-4 rounded-2xl border border-gray-200">
+                <li>Select district Varanasi.</li>
+                <li>Choose your tehsil — Varanasi Sadar, Pindra, Arajiline, Kashi Vidyapeeth, or Sewapuri.</li>
+                <li>Select the village (Gram / Mauza).</li>
+                <li>Search by Khasra/Gata number, or by owner name if you don't have the number.</li>
+                <li>Cross-check that the name shown matches your seller exactly.</li>
+            </ol>
+            <p className="text-gray-700 leading-relaxed mb-6">
+                The portal also has a "plot sale status" lookup, which is worth running separately — it flags whether the plot shows as already sold or under restriction. Treat Bhulekh as your starting point, not your final word: it tells you who the revenue record currently names as owner, but not whether that property is mortgaged, disputed, or under a court order. That's what the next document is for. Learn more in our <a href="/blog/how-to-check-land-records-up-bhulekh-varanasi" className="text-green-700 font-bold underline">UP Bhulekh Varanasi Guide</a>.
+            </p>
+
+            <!-- Mid-Article Legal Desk CTA -->
             <div className="my-8 p-6 md:p-8 bg-slate-900 text-white rounded-3xl shadow-xl border border-slate-800 relative overflow-hidden">
                 <div className="relative z-10 space-y-4">
                     <div className="inline-flex items-center gap-2 px-3 py-1 bg-green-500/20 border border-green-500/30 text-green-400 text-xs font-bold rounded-full uppercase tracking-wider">
-                        📄 Registry Document Assistance
+                        📄 Registry File Preparation Assistance
                     </div>
-                    <h3 className="text-2xl font-bold text-white tracking-tight">Registry Ke Liye Document File Tayyar Karwani Hai?</h3>
+                    <h3 className="text-2xl font-bold text-white tracking-tight">Need Legal Help Preparing Your Property Documents File in Varanasi?</h3>
                     <p className="text-sm text-gray-300 leading-relaxed max-w-2xl">
-                        PropertyPass Legal Team aapke sale deed draft, E-Stamp paper calculation, IGRSUP token generation, aur Tehsil document verification dossier ko end-to-end prepare karti hai.
+                        PropertyPass Legal Desk checks Mother Deeds, Bhulekh Khatauni records, IGRSUP Encumbrance Certificates, and VDA approvals to assemble a 100% dispute-free buyer dossier before registration.
                     </p>
                     <div className="pt-2 flex flex-col sm:flex-row items-center gap-4">
-                        <a href="https://wa.me/918400565666?text=Hi%20PropertyPass,%20I%20need%20help%20preparing%20registry%20documents%20in%20Varanasi." target="_blank" rel="noopener noreferrer" className="w-full sm:w-auto bg-green-600 hover:bg-green-700 text-white font-bold text-sm px-6 py-3.5 rounded-xl flex items-center justify-center gap-2 transition-all shadow-lg shadow-green-900/30">
-                            📱 Connect with Legal Team on WhatsApp (+91 8400565666) →
+                        <a href="https://wa.me/918400565666?text=Hi%20PropertyPass%20Legal%20Desk,%20I%20need%20help%20verifying%20property%20documents%20in%20Varanasi." target="_blank" rel="noopener noreferrer" className="w-full sm:w-auto bg-green-600 hover:bg-green-700 text-white font-bold text-sm px-6 py-3.5 rounded-xl flex items-center justify-center gap-2 transition-all shadow-lg shadow-green-900/30">
+                            📱 Connect on WhatsApp (+91 8400565666) →
                         </a>
-                        <a href="/guides/registry-cost-varanasi" className="w-full sm:w-auto bg-gray-800 hover:bg-gray-700 text-gray-200 border border-gray-700 font-bold text-sm px-6 py-3.5 rounded-xl flex items-center justify-center transition-all">
-                            Calculate Registry Cost
+                        <a href="/tools/document-checklist" className="w-full sm:w-auto bg-gray-800 hover:bg-gray-700 text-gray-200 border border-gray-700 font-bold text-sm px-6 py-3.5 rounded-xl flex items-center justify-center transition-all">
+                            Use Document Checklist Tool
                         </a>
                     </div>
                 </div>
             </div>
 
-            <h2>Category 3: Buyer & Seller Identity (KYC Documents)</h2>
-            <ul className="list-disc list-inside space-y-2 my-4 text-gray-700">
-                <li><strong>Aadhaar Card Copy:</strong> Verified with linked mobile OTP at Sub-Registrar biometric desktop.</li>
-                <li><strong>PAN Card Copy:</strong> Mandatory for property transactions exceeding ₹5 Lakhs (TDS Form 26QB verification if deal value > ₹50 Lakhs).</li>
-                <li><strong>Passport Size Photographs:</strong> 4 copies of Buyer, Seller, and 2 Witnesses (Gawah).</li>
+            <h3 className="text-xl font-bold text-gray-900 mt-6 mb-3">3. Encumbrance Certificate (EC)</h3>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                The EC — sometimes listed on government portals as the "Twelve Years" certificate, and known informally as Barah Sala (बारह साला) — lists every registered transaction against a property: sales, mortgages, gift deeds, court attachments. Apply through <a href="https://igrsup.gov.in" target="_blank" rel="noopener noreferrer" className="text-green-700 font-bold underline">igrsup.gov.in</a> under Citizen Online Services:
+            </p>
+            <ol className="list-decimal list-inside space-y-2 mb-4 text-gray-700 font-medium bg-gray-50 p-4 rounded-2xl border border-gray-200">
+                <li>Log in or register with your mobile number and email.</li>
+                <li>Enter district Varanasi, tehsil, village, and the survey/plot details.</li>
+                <li>Choose your search period (12 to 30 years).</li>
+                <li>Upload the title deed and an ID proof.</li>
+                <li>Pay the fee (roughly ₹100–₹500, depending on district and period).</li>
+                <li>Download the digitally signed EC once processed.</li>
+            </ol>
+            <p className="text-gray-700 leading-relaxed mb-6">
+                The "twelve years" default is a minimum, not a recommendation. For anything in the old city, or any property that's changed hands more than once, ask for a 30-year EC — a shorter search window is exactly how older disputes and undischarged mortgages stay invisible. Read our step-by-step <a href="/blog/encumbrance-certificate-varanasi" className="text-green-700 font-bold underline">Varanasi EC Guide</a>.
+            </p>
+
+            <h3 className="text-xl font-bold text-gray-900 mt-6 mb-3">4. Mutation (Dakhil-Kharij) Records</h3>
+            <p className="text-gray-700 leading-relaxed mb-6">
+                Mutation is the update of revenue records after a sale, gift, or inheritance, processed at the Lekhpal/Tehsil level. If the Khatauni still shows a previous owner's name — even though your seller claims ownership through inheritance or an earlier purchase — that's a pending mutation, and it's a real title risk, not a paperwork formality. Confirm mutation is complete before you proceed. Check our <a href="/blog/mutation-process-varanasi" className="text-green-700 font-bold underline">Varanasi Mutation Guide</a> for detailed steps.
+            </p>
+
+            <h3 className="text-xl font-bold text-gray-900 mt-6 mb-3">5. VDA Layout/Colony Approval Status</h3>
+            <p className="text-gray-700 leading-relaxed mb-6">
+                The Varanasi Development Authority governs planned development across a large area that includes the city and surrounding villages. Before buying any plot, check whether the colony or layout itself is VDA-approved, using the checker at <a href="https://vdavns.com" target="_blank" rel="noopener noreferrer" className="text-green-700 font-bold underline">vdavns.com</a> or our <a href="/vda-approved-hub" className="text-green-700 font-bold underline">VDA Approved Hub</a>. An unapproved colony can mean registration difficulties, loan rejections, or future regularisation and demolition risk — even if the seller's individual title is otherwise clean. Very small plots (up to 100 sq. m. residential or 30 sq. m. commercial) qualify for a simplified self-certification route rather than full map approval, so don't assume "no formal approval on file" always means a problem — but do get it confirmed either way.
+            </p>
+
+            <h3 className="text-xl font-bold text-gray-900 mt-6 mb-3">6. Sanctioned Building Plan, Completion and Occupancy Certificates</h3>
+            <p className="text-gray-700 leading-relaxed mb-6">
+                For any constructed property, ask for the VDA/Nagar Nigam-sanctioned building map and confirm the actual structure matches it. Deviations — an extra floor, an extended balcony — can mean compounding penalties or, in serious cases, demolition exposure that transfers to you as the new owner. A completion certificate (and occupancy certificate, where applicable) confirms the construction was signed off as per the approved plan, which also matters for getting utility connections in newer developments.
+            </p>
+
+            <h3 className="text-xl font-bold text-gray-900 mt-6 mb-3">7. Property Tax Receipts (Nagar Nigam Varanasi)</h3>
+            <p className="text-gray-700 leading-relaxed mb-6">
+                Get the latest paid property tax receipt from Nagar Nigam Varanasi (NNVNS, via <a href="https://nnvns.org.in" target="_blank" rel="noopener noreferrer" className="text-green-700 font-bold underline">nnvns.org.in</a>), and confirm there are no outstanding dues. It's worth being clear on this distinction: VDA approves layouts and construction; Nagar Nigam handles municipal tax and civic services. Buyers sometimes get an NOC from one and assume it covers the other — it doesn't, and you may need clearances from both bodies depending on the property.
+            </p>
+
+            <h3 className="text-xl font-bold text-gray-900 mt-6 mb-3">8. NOCs — Society, Bank, Fire/Pollution</h3>
+            <ul className="list-disc list-inside space-y-2 mb-6 text-gray-700">
+                <li><strong>Society NOC, for flats or group housing:</strong> Confirms no pending maintenance dues or internal disputes.</li>
+                <li><strong>Bank NOC (Lien Release Certificate):</strong> Mandatory if the seller currently has an active home loan on the property. Skip this and you inherit the bank's charge along with the property — the EC will show it, but only if you've actually pulled one.</li>
+                <li><strong>Fire/Pollution NOCs:</strong> Mainly relevant for commercial property or larger group housing projects.</li>
             </ul>
 
-            <h2>Category 4: Stamp Duty & Sub-Registrar Fee Papers</h2>
-            <ul className="list-disc list-inside space-y-2 my-4 text-gray-700">
-                <li><strong>E-Stamp Paper (SHCIL):</strong> Stock Holding Corporation of India issued non-judicial e-stamp paper (7% for Male buyers, 6% for Female buyers in UP).</li>
-                <li><strong>IGRSUP Appointment Application & Challan:</strong> Pre-booked slot token receipt and 1% registration fee payment challan.</li>
+            <h3 className="text-xl font-bold text-gray-900 mt-6 mb-3">9. UP RERA Registration (for Builder / Under-Construction Property)</h3>
+            <p className="text-gray-700 leading-relaxed mb-6">
+                For any project still under construction, check its registration on the official UP RERA portal (<a href="https://up-rera.in" target="_blank" rel="noopener noreferrer" className="text-green-700 font-bold underline">up-rera.in</a>). RERA registration is meant to guarantee a defined delivery timeline and escrow-protected funds — but treat a "RERA registered" badge in a brochure as a starting point, not proof. UP RERA has itself flagged a large number of older-registered projects where promoters never uploaded the sanctioned map or land-ownership documents to the portal. Check that the actual documents are visible on the RERA listing for that specific project, not just that a registration number exists.
+            </p>
+
+            <h3 className="text-xl font-bold text-gray-900 mt-6 mb-3">10. Power of Attorney — Read This Before You Rely on One</h3>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                If the person selling to you isn't the recorded owner but is acting "on behalf of" the owner via a Power of Attorney, be careful. The Supreme Court's ruling in <em>Suraj Lamp & Industries v. State of Haryana (2011–12)</em> settled that a sale carried out purely through a Power of Attorney — without an actual registered sale deed — does not legally transfer ownership. A genuine POA used for management or to authorise someone to execute a registered sale deed on the real owner's behalf is still valid; what's not valid is treating the POA document itself as a substitute for title.
+            </p>
+            <p className="text-sm font-bold text-gray-900 mb-2">Before proceeding with a POA deal:</p>
+            <ul className="list-disc list-inside space-y-2 mb-6 text-gray-700">
+                <li>Confirm the POA is registered at the Sub-Registrar office, not merely notarised.</li>
+                <li>Confirm it explicitly authorises sale, not just management or maintenance.</li>
+                <li>Confirm it hasn't been revoked and the grantor is alive.</li>
+                <li>Where possible, have the actual owner ratify or co-sign the transaction directly.</li>
             </ul>
 
-            <h2>Category 5: Tax & Utility Clearance Receipts</h2>
-            <ul className="list-disc list-inside space-y-2 my-4 text-gray-700">
-                <li><strong>Nagar Nigam Property Tax Receipt:</strong> Latest paid Griha-Kar receipt in Varanasi municipal limits.</li>
-                <li><strong>Jal Kal & PVVNL No-Dues Receipt:</strong> Water bill and electricity meter bill clear status receipts.</li>
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Part 2: Your Own Documents as the Buyer</h2>
+            <ul className="list-disc list-inside space-y-2 mb-6 text-gray-700">
+                <li><strong>PAN Card:</strong> Mandatory under Income Tax rules for any immovable property transaction above ₹10 lakh (TDS 26QB applicable for deals above ₹50 lakh).</li>
+                <li><strong>Aadhaar Card:</strong> Mandatory for biometric Aadhaar verification at the Sub-Registrar office (UP mandate from Feb 2026).</li>
+                <li><strong>Valid Address Proof:</strong> Passport, Voter ID, or Driving Licence.</li>
+                <li><strong>Passport-Size Photographs:</strong> 4 recent colored photos for registry forms.</li>
+                <li><strong>Loan Sanction Letter:</strong> Bank sanction letter and supporting income/KYC documents if financing the purchase.</li>
+            </ul>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                <strong>NRI Buyers Note:</strong> If you're an NRI buying property in Varanasi, the same core checklist applies, with added FEMA compliance and restrictions on buying agricultural land — factor in extra time for document attestation at the Indian Embassy and remote verification.
+            </p>
+            <p className="text-gray-700 leading-relaxed mb-6">
+                <strong>Home Loan Note:</strong> If you're taking a home loan, expect the bank's panel lawyer to re-verify much of this list independently. That's not a duplication to skip — a bank's rejection of a title, even after you're satisfied with it, is a major warning sign worth taking seriously.
+            </p>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Part 3: What Happens on Registration Day</h2>
+            <ol className="list-decimal list-inside space-y-3 mb-6 text-gray-700 bg-gray-50 p-5 rounded-2xl border border-gray-200 font-medium">
+                <li><strong>Appointment Slot:</strong> Book an online appointment through IGRSUP for the Sub-Registrar's office having jurisdiction (Sadar, Pindra, or Rajatalab).</li>
+                <li><strong>E-Stamp Purchase:</strong> Purchase non-judicial e-stamp paper for the calculated stamp duty value via the IGRSUP-linked SHCIL portal.</li>
+                <li><strong>Carry Originals:</strong> Bring original IDs of buyer, seller, and two witnesses (Gawah), plus the sale deed draft, EC, and fee receipts.</li>
+                <li><strong>Biometric Verification:</strong> Biometric thumbprint scan and photo capture of buyer, seller, and witnesses are completed at the Sub-Registrar desktop.</li>
+                <li><strong>Fee Payment & Presentation:</strong> Pay the 1% registration fee challan and submit the document presentation file.</li>
+                <li><strong>Collection:</strong> Collect your registered sale deed copy (certified digital copies typically issue within 1–3 working days).</li>
+            </ol>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Part 4: What It Will Cost — Stamp Duty and Registration in UP</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                Both stamp duty and registration fee are calculated on whichever is higher: the government-notified circle rate or the actual transaction value. Circle rates vary by locality and even by specific Khasra number in Varanasi — calculate exact numbers using our <a href="/tools/stamp-duty-calculator" className="text-green-700 font-bold underline">Stamp Duty Calculator</a> and <a href="/guides/circle-rate-varanasi-2026" className="text-green-700 font-bold underline">Circle Rate Finder</a> before budgeting.
+            </p>
+
+            <div className="overflow-x-auto my-6 border border-gray-200 rounded-2xl shadow-sm bg-white">
+                <table className="w-full text-left text-sm text-gray-700 border-collapse">
+                    <thead className="bg-slate-900 text-white font-bold text-xs uppercase">
+                        <tr>
+                            <th className="p-3.5">Buyer Category</th>
+                            <th className="p-3.5">Stamp Duty</th>
+                            <th className="p-3.5">Registration Fee</th>
+                        </tr>
+                    </thead>
+                    <tbody className="divide-y divide-gray-100 font-medium">
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Male (sole owner)</td>
+                            <td className="p-3.5 text-green-700 font-bold">7% of property value</td>
+                            <td className="p-3.5">1%</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Female (sole owner)</td>
+                            <td className="p-3.5 text-green-700 font-bold">6% (with additional rebate on properties up to set threshold)</td>
+                            <td className="p-3.5">1%</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Joint ownership (male + female)</td>
+                            <td className="p-3.5 text-green-700 font-bold">6.5% of property value</td>
+                            <td className="p-3.5">1%</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Gift/transfer between blood relatives</td>
+                            <td className="p-3.5 text-green-700 font-bold">Flat ₹5,000 + ₹1,000 processing</td>
+                            <td className="p-3.5">Capped at ₹20,000</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <p className="text-gray-700 leading-relaxed mb-6 text-sm">
+                <strong>A caution on the women's rebate specifically:</strong> Different official notifications and lenders currently describe this benefit differently — some cite a flat rebate on smaller-value properties, others a percentage rebate up to a much higher threshold. These thresholds get revised, so confirm the exact figure applicable to your transaction using the IGRSUP calculator before you finalise your budget.
+            </p>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Part 5: Varanasi-Specific Risks a Generic Checklist Won't Flag</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                This is where most "documents required" articles stop short — and where buyers in Varanasi actually get caught out:
+            </p>
+            <div className="space-y-4 my-6">
+                <div className="p-4 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">1. Temple Trust (Math) & Endowment Land</h4>
+                    <p className="text-sm text-gray-600 leading-relaxed">Parts of the old city, Lanka, and Assi include land held by religious trusts rather than individuals. A trust cannot be sold like ordinary private property without the trust deed and proper trustee authorisation — verify this specifically, don't assume a sale deed alone settles it.</p>
+                </div>
+                <div className="p-4 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">2. Waqf-Registered Land</h4>
+                    <p className="text-sm text-gray-600 leading-relaxed">Some parcels are classified as Waqf property and are sometimes sold as if privately owned. Only a Tehsil-level classification check can confirm this correctly — it won't always be obvious from a Bhulekh printout.</p>
+                </div>
+                <div className="p-4 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">3. Undivided Family Property & Old Havelis</h4>
+                    <p className="text-sm text-gray-600 leading-relaxed">Multiple co-heirs holding a single property is common in Varanasi's older residential pockets. A sale by one heir without the knowledge or consent of the others is a recurring dispute pattern — confirm every legal heir has signed off, not just the person you're dealing with.</p>
+                </div>
+                <div className="p-4 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">4. The 200-Metre Ganga Riverbank Zone</h4>
+                    <p className="text-sm text-gray-600 leading-relaxed">Following building-safety concerns in the old city, VDA has laid out specific rules for repair and reconstruction within 200 metres of the Ganga riverbank — some maintenance work is permitted without prior approval, but significant reconstruction is not. Separately, a broader national floodplain rule restricts fresh construction within 100 metres of the river. If you're buying anything near the ghats, confirm the property's exact status with VDA before you commit, not after.</p>
+                </div>
+                <div className="p-4 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">5. Heritage & Monument Buffer Zones</h4>
+                    <p className="text-sm text-gray-600 leading-relaxed">Areas near protected monuments — including around Sarnath and the wider Kashi Vishwanath corridor — carry construction and modification restrictions tied to their protected status (ASI 100m/300m buffer rules).</p>
+                </div>
+                <div className="p-4 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">6. Boundary Overlaps in Dense Mohallas</h4>
+                    <p className="text-sm text-gray-600 leading-relaxed">In closely built neighbourhoods such as Sigra, Shivpur, and Bhelupur, informally understood boundaries between neighbours don't always match the official Bhu-Naksha map. A site visit and a map cross-check both matter here.</p>
+                </div>
+                <div className="p-4 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">7. Undisclosed Acquisition Notices</h4>
+                    <p className="text-sm text-gray-600 leading-relaxed">Land along active development corridors — Ring Road expansion and other VDA project areas — can carry acquisition notices that a seller may not proactively mention. Ask directly, and check with VDA if the property sits anywhere near an active corridor.</p>
+                </div>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Part 6: Documents by Property Type, at a Glance</h2>
+            <div className="overflow-x-auto my-6 border border-gray-200 rounded-2xl shadow-sm bg-white">
+                <table className="w-full text-left text-sm text-gray-700 border-collapse">
+                    <thead className="bg-slate-900 text-white font-bold text-xs uppercase">
+                        <tr>
+                            <th className="p-3.5">Property Type</th>
+                            <th className="p-3.5">Standard Checklist, Plus</th>
+                        </tr>
+                    </thead>
+                    <tbody className="divide-y divide-gray-100 font-medium">
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Resale plot</td>
+                            <td className="p-3.5">Full 30-year title chain; Khatauni updated in current owner's name; VDA colony-approval status.</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Resale flat or house</td>
+                            <td className="p-3.5">Completion/occupancy certificate; society NOC; cleared maintenance dues.</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">VDA-allotted plot or flat</td>
+                            <td className="p-3.5">Allotment letter; VDA payment/EMI ledger (via PMS portal); possession letter.</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Under-construction (builder) project</td>
+                            <td className="p-3.5">UP RERA certificate with documents actually visible on portal; builder-buyer agreement; construction-linked payment schedule.</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Agricultural land converted for residential use</td>
+                            <td className="p-3.5">Land-use conversion order (Section 143/80 SDM order) from competent revenue authority, in addition to standard title documents.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Part 7: Mistakes That Cost Buyers Real Money</h2>
+            <ul className="space-y-3 my-6 text-gray-700">
+                <li className="p-4 bg-red-50/80 rounded-2xl border border-red-200 text-red-950 font-medium">
+                    ❌ <strong>Treating a Bhulekh printout as sufficient on its own</strong> — it shows the last recorded owner, not existing loans or pending court cases against the property.
+                </li>
+                <li className="p-4 bg-red-50/80 rounded-2xl border border-red-200 text-red-950 font-medium">
+                    ❌ <strong>Accepting a photocopied or unregistered Power of Attorney at face value</strong> — Supreme Court ruled GPA alone does not transfer legal title.
+                </li>
+                <li className="p-4 bg-red-50/80 rounded-2xl border border-red-200 text-red-950 font-medium">
+                    ❌ <strong>Trusting a "RERA registered" claim without checking</strong> that actual sanctioned documents are uploaded to the project's RERA listing.
+                </li>
+                <li className="p-4 bg-red-50/80 rounded-2xl border border-red-200 text-red-950 font-medium">
+                    ❌ <strong>Paying token or advance money</strong> before the Khatauni name-match has been independently confirmed.
+                </li>
+                <li className="p-4 bg-red-50/80 rounded-2xl border border-red-200 text-red-950 font-medium">
+                    ❌ <strong>Assuming a colony is VDA-approved</strong> just because neighbouring plots already have houses built on them.
+                </li>
+                <li className="p-4 bg-red-50/80 rounded-2xl border border-red-200 text-red-950 font-medium">
+                    ❌ <strong>Skipping an in-person Tehsil-level check</strong> for old-city or riverside property — this is precisely where digital portals routinely miss trust-land, Waqf classification, and boundary disputes.
+                </li>
             </ul>
 
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Frequently Asked Questions</h2>
+            <div className="space-y-4 my-6">
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">What is the single most important document when buying property in Varanasi?</h4>
+                    <p className="text-sm text-gray-600">No one document is sufficient on its own. The sale deed establishes the chain of ownership, the Khatauni confirms the current revenue record, and the Encumbrance Certificate confirms the property is free of undisclosed loans or claims — you need all three together, not any one in isolation.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">Is checking UP Bhulekh online enough, or do I still need an in-person verification?</h4>
+                    <p className="text-sm text-gray-600">Bhulekh and IGRSUP cover most standard digital verification. But for old-city, riverside, or trust-land properties, a physical Tehsil-level check is often the only way to catch issues like Waqf classification or undocumented family disputes that don't show up cleanly online.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">How do I check if a colony in Varanasi is VDA-approved?</h4>
+                    <p className="text-sm text-gray-600">Use the approved-colony checker at vdavns.com/colony. Very small plots may qualify for simplified self-certification instead of full layout approval.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">What is the current stamp duty for property registration in Varanasi?</h4>
+                    <p className="text-sm text-gray-600">As of 2026, it's 7% for male buyers, 6% for sole female ownership, and 6.5% for joint ownership, plus a flat 1% registration fee — calculated on whichever is higher between the transaction value and the government circle rate. Confirm the exact current figures, including any applicable women's rebate, on the IGRSUP calculator before budgeting.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">Can NRIs buy property in Varanasi?</h4>
+                    <p className="text-sm text-gray-600">Yes, subject to FEMA regulations, with restrictions on purchasing agricultural land. The core document checklist is the same, with extra time typically needed for attestation and remote verification.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">What extra documents does a bank ask for when I'm taking a home loan?</h4>
+                    <p className="text-sm text-gray-600">Beyond the standard checklist, expect the bank to want the sanctioned building plan, its own independent EC pull, and a review by its panel lawyer — who will re-verify much of this list regardless of what you've already gathered.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">Is it safe to buy property near the Ganga ghats in Varanasi?</h4>
+                    <p className="text-sm text-gray-600">It can be, but it needs extra verification. Properties within 200 metres of the riverbank fall under specific VDA repair and reconstruction rules, and a broader 100-metre floodplain restriction on fresh construction also applies. Confirm the exact zoning status with VDA before you commit, rather than after.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">How long does full document verification take?</h4>
+                    <p className="text-sm text-gray-600">When documents are already in order, verification is usually straightforward. It's incomplete records, pending mutations, or contested family ownership — common in Varanasi's older neighbourhoods — that turn a simple check into a weeks-long process.</p>
+                </div>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Before You Sign Anything</h2>
+            <p className="text-gray-700 leading-relaxed mb-6">
+                Every document on this list is checkable — but cross-referencing a sale deed, a 30-year EC, a Khatauni, VDA approval status, and a Tehsil-level trust/Waqf check is exactly the kind of work that's easy to under-do when you're excited about a property and eager to close. If you'd rather have this verified independently before you commit any money, PropertyPass Legal Desk runs fixed-price document verification — sale deed, Khatauni, EC, and VDA status checked and reported back to you in writing.
+            </p>
+
+            <!-- End-Article Legal Desk CTA -->
             <div className="my-12 p-8 md:p-10 bg-gradient-to-br from-green-900 via-emerald-950 to-slate-900 text-white rounded-3xl shadow-2xl border border-green-800/40 relative overflow-hidden text-center md:text-left">
                 <div className="flex flex-col md:flex-row items-center justify-between gap-8">
                     <div className="space-y-3 max-w-2xl">
-                        <span className="inline-block bg-green-500/20 text-green-300 border border-green-500/30 text-xs font-bold px-3.5 py-1 rounded-full uppercase tracking-wider">Free Legal Consultation</span>
-                        <h3 className="text-2xl md:text-3xl font-extrabold text-white">Registry Documents Cross-Check Karwane Ke Liye Connect Karein</h3>
+                        <span className="inline-block bg-green-500/20 text-green-300 border border-green-500/30 text-xs font-bold px-3.5 py-1 rounded-full uppercase tracking-wider">100% Verified Buyer Dossier</span>
+                        <h3 className="text-2xl md:text-3xl font-extrabold text-white">Get Your Property Document File Verified in Varanasi</h3>
                         <p className="text-sm text-gray-300 leading-relaxed">
-                            Apne property transaction documents PropertyPass Legal Desk WhatsApp par share karein. Hum Sub-Registrar checklist se match karke instant legal feedback denge.
+                            Send your property details or document copies on WhatsApp. PropertyPass Legal Desk will audit Mother Deeds, Bhulekh Khasra records, IGRSUP deed history, and VDA approvals before you pay any advance.
                         </p>
                     </div>
                     <div className="shrink-0 flex flex-col gap-3 w-full md:w-auto">
@@ -583,54 +1685,125 @@ export const staticBlogPosts = [
     {
         id: 'blog-check-land-records-up-bhulekh',
         slug: 'how-to-check-land-records-up-bhulekh-varanasi',
-        title: 'How to Check Land Records on UP Bhulekh in Varanasi (Khasra & Khatauni)',
-        excerpt: 'Step-by-step guide to check Khasra, Khatauni & land records in Varanasi online via UP Bhulekh (upbhulekh.gov.in). Learn how to read columns & verify ownership.',
+        title: 'UP Bhulekh Varanasi: Check Land Records Online (2026 Guide)',
+        excerpt: 'Step-by-step guide to check Khatauni, Khasra, Bhu-Naksha and mutation status for Varanasi on UP Bhulekh — free, official, no tehsil visit needed.',
         category: 'Land Records',
         author: 'Bhulekh Desk @ PropertyPass',
-        published_at: '2026-09-04T00:00:00.000Z',
-        created_at: '2026-09-04T00:00:00.000Z',
+        published_at: '2026-09-05T00:00:00.000Z',
+        created_at: '2026-09-05T00:00:00.000Z',
         coverImage: '/images/blog/up-bhulekh-khasra-guide.png',
-        tags: ['UP Bhulekh', 'Khasra Khatauni', 'Land Records', 'Varanasi Tehsil', 'Bhu Naksha'],
+        imageAlt: 'UP Bhulekh Varanasi check land records online 2026 guide',
+        tags: ['UP Bhulekh Varanasi', 'check land records online', 'Varanasi Khatauni Khasra', 'Bhu Naksha UP', 'Varanasi Tehsils', 'Sadar Pindra Rajatalab', 'Dakhil Kharij Varanasi'],
+        faqs: [
+            {
+                q: "Is checking UP Bhulekh for Varanasi free?",
+                a: "Yes. Viewing and downloading the informational copy of Khatauni or Khasra records costs nothing. Only certified copies, issued by the tehsil office for legal use, carry a small fee."
+            },
+            {
+                q: "What are the tehsils in Varanasi district?",
+                a: "Varanasi Sadar, Pindra, and Rajatalab. You'll need to pick the correct one before searching for a village."
+            },
+            {
+                q: "Can I check Varanasi land records without a Gata number?",
+                a: "Yes, by owner name — though it's less precise, since names can have spelling variations in older records."
+            },
+            {
+                q: "Do I need to log in to use UP Bhulekh?",
+                a: "No. Public record search doesn't require any login, OTP, or registration. If a website asks for an OTP to \"view\" your land record, it isn't the official portal."
+            },
+            {
+                q: "What's the difference between Khatauni and Khasra?",
+                a: "Khatauni is owner-level — it lists everything a person or family holds. Khasra is plot-level — it details one specific parcel's area, boundaries, and classification."
+            }
+        ],
         content: `
-            <p className="lead">Uttar Pradesh Revenue Department ka portal <a href="https://upbhulekh.gov.in" target="_blank" rel="noopener noreferrer" className="text-green-700 font-bold underline">upbhulekh.gov.in</a> Varanasi ki sabhi tehsils (**Sadar**, **Pindra**, **Raja Talab**) ke land records ko online check karne ki facility deta hai. Is guide mein hum dekhenge ki Khasra-Khatauni nakal kaise nikalein aur uske alag-alag columns ko sahi tareeqe se kaise samjhein.</p>
+            <div className="mb-6 p-4 bg-gray-50 border border-gray-200 rounded-2xl text-xs text-gray-500 font-semibold flex items-center justify-between">
+                <span>📅 <strong>Last updated:</strong> September 2026</span>
+                <span>🛡️ <strong>Reviewed by:</strong> PropertyPass Legal Desk</span>
+            </div>
 
-            <img src="/images/blog/up-bhulekh-khasra-guide.png" alt="How to Check Land Records UP Bhulekh Varanasi" className="w-full h-auto rounded-3xl border border-gray-200 shadow-xl my-8" />
+            <p className="lead text-lg text-gray-800 font-medium leading-relaxed mb-6">
+                Buying a plot in Sewapuri, checking your ancestral share in Pindra, or just confirming your name is correctly recorded after a registry in Varanasi Sadar — all of it starts with one government portal. This guide walks through exactly how to check land records for Varanasi district on UP Bhulekh, what each document means, and the mistakes that most often trip people up.
+            </p>
 
-            <h2>Step 1: Access Official UP Bhulekh Portal</h2>
-            <p>Browser mein <a href="https://upbhulekh.gov.in" target="_blank" rel="noopener noreferrer" className="text-green-700 font-bold underline">upbhulekh.gov.in</a> open karein. Main page par **"Khatauni (Adhikar Abhilekh) ki Nakal Dekhein"** link par click karein. Aapko Screen Captcha enter karna hoga.</p>
+            <img src="/images/blog/up-bhulekh-khasra-guide.png" alt="UP Bhulekh Varanasi check land records online 2026 guide" className="w-full h-auto rounded-3xl border border-gray-200 shadow-xl my-8" />
 
-            <h2>Step 2: Select District, Tehsil & Village (Mauza)</h2>
-            <ol className="list-decimal list-inside space-y-2 my-4 text-gray-700 font-medium">
-                <li><strong>District:</strong> Dropdown mein se <strong>Varanasi</strong> select karein.</li>
-                <li><strong>Tehsil:</strong> Apne plot ke location ke mutabiq Tehsil select karein:
-                    <ul className="list-disc list-inside ml-6 mt-1 text-xs text-gray-600 font-normal">
-                        <li><strong>Tehsil Sadar:</strong> Shivpur, Sarnath, Paharia, Sigra, Lanka, Pandeypur, Ring Road Phase 1.</li>
-                        <li><strong>Tehsil Pindra:</strong> Babatpur Airport, Pindra, Phoolpur corridor.</li>
-                        <li><strong>Tehsil Raja Talab:</strong> Mohansarai, Rohania, Mirzamurad corridor.</li>
-                    </ul>
-                </li>
-                <li><strong>Gram (Village):</strong> Apne Mauza / Village name ka pehla akshar select karke village name par click karein.</li>
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">What Is UP Bhulekh, in Plain Terms</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                UP Bhulekh (<a href="https://upbhulekh.gov.in" target="_blank" rel="noopener noreferrer" className="text-green-700 font-bold underline">upbhulekh.gov.in</a>) is the Uttar Pradesh Board of Revenue's official digital land record system. "Bhu" means land, "Lekh" means record — together, it's simply the state's written record of who owns what. Before this went online, anyone wanting to check a plot's ownership in Varanasi had to travel to the tehsil office, request the register, and often wait days for a clerk to pull the file. Today the same record is available for free, in minutes, from a phone or laptop.
+            </p>
+            <p className="text-gray-700 leading-relaxed mb-6">
+                For Varanasi specifically, records are organised under the district's three tehsils — <strong>Varanasi Sadar, Pindra, and Rajatalab</strong> — and then by village within each tehsil. Every plot search on the portal starts by narrowing down to these three levels: <em>district → tehsil → village</em>.
+            </p>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Why This Matters More in Varanasi Than You'd Think</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                Varanasi is one of the fastest-changing property markets in eastern UP — rapid urban expansion around the Ring Road, airport-adjacent villages in Pindra turning from farmland into residential colonies, and a steady flow of ancestral land being divided among heirs. That combination creates exactly the conditions where land disputes happen: unclear boundaries, incomplete mutations after inheritance, and land still classified as agricultural even though it's being sold as a residential plot.
+            </p>
+            <p className="text-gray-700 leading-relaxed mb-6">
+                Checking the record before you pay a rupee — not after — is what prevents most of this. A five-minute search tells you three things a seller might not volunteer: who is actually the recorded owner, whether the plot carries a dispute flag, and whether the land is even legally classified for the use you intend.
+            </p>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">The Four Documents You'll Encounter</h2>
+            <div className="overflow-x-auto my-6 border border-gray-200 rounded-2xl shadow-sm bg-white">
+                <table className="w-full text-left text-sm text-gray-700 border-collapse">
+                    <thead className="bg-slate-900 text-white font-bold text-xs uppercase">
+                        <tr>
+                            <th className="p-3.5">Document</th>
+                            <th className="p-3.5">What It Tells You</th>
+                        </tr>
+                    </thead>
+                    <tbody className="divide-y divide-gray-100 font-medium">
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Khatauni</td>
+                            <td className="p-3.5">The ownership record — who holds the land, and what share</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Khasra</td>
+                            <td className="p-3.5">Plot-level detail — area, boundaries, land type (agricultural, abadi/residential, banjar)</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Gata number</td>
+                            <td className="p-3.5">The unique numeric ID for a specific plot — the most reliable thing to search by</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Bhu-Naksha</td>
+                            <td className="p-3.5">The digital map showing the plot's actual boundaries against neighbouring land</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p className="text-gray-700 leading-relaxed mb-6 font-medium text-sm">
+                💡 <em>A Khatauni tells you who; a Khasra tells you what; Bhu-Naksha tells you where exactly. For a proper check before buying, you want all three, not just one.</em>
+            </p>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Step-by-Step: Checking Khatauni (Ownership Record) for a Varanasi Plot</h2>
+            <ol className="list-decimal list-inside space-y-3 mb-6 text-gray-700 bg-gray-50 p-5 rounded-2xl border border-gray-200 font-medium">
+                <li>Go to <a href="https://upbhulekh.gov.in" target="_blank" rel="noopener noreferrer" className="text-green-700 font-bold underline">upbhulekh.gov.in</a>. Type the address directly — don't search for it, since several lookalike sites copy government portals and show outdated or fake data.</li>
+                <li>Click <strong>"Khatauni (Adhikar Abhilekh)"</strong> on the homepage — this is the ownership-record section.</li>
+                <li>Enter the captcha exactly as shown. If it's unreadable, refresh it rather than guessing.</li>
+                <li>Select <strong>District → Tehsil → Village</strong>. For Varanasi, choose "Varanasi" as the district, then pick Sadar, Pindra, or Rajatalab depending on where the plot is. Getting the village wrong is the single most common reason a search fails — several villages across the three tehsils have similar-sounding names.</li>
+                <li>Search using one of three fields: <strong>Khata number, Gata/Khasra number, or the owner's name</strong>. If you have a Gata number from an existing document, use that — it removes any ambiguity from spelling.</li>
+                <li>Review the result. You'll see the owner's name, the Gata number, area, land classification, and any recorded remarks.</li>
+                <li>Download or print the record for your own reference.</li>
             </ol>
 
-            <h2>Step 3: Search Land Record by 4 Search Options</h2>
-            <ul className="list-disc list-inside space-y-2 my-4 text-gray-700">
-                <li><strong>Khasra / Gata Number dwara:</strong> Agar aapko plot ka Gata number pata hai (e.g. Gata No. 452).</li>
-                <li><strong>Khata Number dwara:</strong> Unique khata ledger number.</li>
-                <li><strong>Khatedar ke Naam dwara:</strong> Seller ke naam ya uske father ke naam se search karein.</li>
-                <li><strong>Namantaran (Mutation) Tarikh dwara:</strong> Mutation order date dwara search.</li>
-            </ul>
+            <p className="text-gray-700 leading-relaxed mb-6 text-sm">
+                <strong>One caution:</strong> What you download here is an informational copy. It's fine for your own due diligence, but if you're taking this to a bank for a home loan or using it during registration, you'll need a certified copy, which is issued (for a small fee) by the tehsil revenue office.
+            </p>
 
+            <!-- Mid-Article Legal Desk CTA -->
             <div className="my-8 p-6 md:p-8 bg-slate-900 text-white rounded-3xl shadow-xl border border-slate-800 relative overflow-hidden">
                 <div className="relative z-10 space-y-4">
                     <div className="inline-flex items-center gap-2 px-3 py-1 bg-green-500/20 border border-green-500/30 text-green-400 text-xs font-bold rounded-full uppercase tracking-wider">
                         🌐 UP Bhulekh Legal Audit
                     </div>
-                    <h3 className="text-2xl font-bold text-white tracking-tight">UP Bhulekh Record Samajhne Mein Help Chahiye?</h3>
+                    <h3 className="text-2xl font-bold text-white tracking-tight">Need Help Reading UP Bhulekh Records for Your Varanasi Plot?</h3>
                     <p className="text-sm text-gray-300 leading-relaxed max-w-2xl">
-                        Bhulekh par darj purani tippani, bank mortgage entries, ya court stay orders ko decode karna complex hota hai. PropertyPass Legal Desk aapko certified Khatauni aur Bhulekh audit report provide karta hai.
+                        Bhulekh remarks (Tippani), bank mortgage entries, and court stay orders can be hard to decode. PropertyPass Legal Desk audits Tehsil Bhulekh extracts and provides a clear status report.
                     </p>
                     <div className="pt-2 flex flex-col sm:flex-row items-center gap-4">
-                        <a href="https://wa.me/918400565666?text=Hi%20Legal%20Team,%20I%20need%20help%20reading%20UP%20Bhulekh%20Khatauni%20for%20my%20Varanasi%20plot." target="_blank" rel="noopener noreferrer" className="w-full sm:w-auto bg-green-600 hover:bg-green-700 text-white font-bold text-sm px-6 py-3.5 rounded-xl flex items-center justify-center gap-2 transition-all shadow-lg shadow-green-900/30">
+                        <a href="https://wa.me/918400565666?text=Hi%20Legal%20Desk,%20please%20audit%20my%20UP%20Bhulekh%20Khatauni%20for%20my%20Varanasi%20plot." target="_blank" rel="noopener noreferrer" className="w-full sm:w-auto bg-green-600 hover:bg-green-700 text-white font-bold text-sm px-6 py-3.5 rounded-xl flex items-center justify-center gap-2 transition-all shadow-lg shadow-green-900/30">
                             📱 Connect with Legal Desk on WhatsApp (+91 8400565666) →
                         </a>
                         <a href="/tools/circle-rate-finder" className="w-full sm:w-auto bg-gray-800 hover:bg-gray-700 text-gray-200 border border-gray-700 font-bold text-sm px-6 py-3.5 rounded-xl flex items-center justify-center transition-all">
@@ -640,36 +1813,126 @@ export const staticBlogPosts = [
                 </div>
             </div>
 
-            <h2>Step 4: How to Read Khatauni Columns Correctly</h2>
-            <div className="space-y-3 my-6">
-                <div className="p-4 bg-gray-50 rounded-xl border border-gray-200">
-                    <h4 className="font-bold text-gray-900 text-sm">Column 1: Khasra / Gata Number</h4>
-                    <p className="text-xs text-gray-600">Shows the survey number of the land parcel. Ensure all sub-numbers (e.g. 452/1, 452/2) match exact sale deed boundaries.</p>
+            <h3 className="text-xl font-bold text-gray-900 mt-6 mb-3">Searching by Owner Name (When You Don't Have a Gata Number)</h3>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                This is the path most families use for ancestral land. A few things to know:
+            </p>
+            <ul className="list-disc list-inside space-y-2 mb-6 text-gray-700">
+                <li>Names in old revenue records often follow older spellings — try a couple of variants if the first search returns nothing.</li>
+                <li>Land inherited but not yet formally transferred will still show the deceased or previous owner's name, because the ownership record only updates after "mutation" (Dakhil-Kharij) is completed at the tehsil.</li>
+                <li>Once you find a matching name, cross-check the Gata number shown against any paperwork you already hold, so you're confident it's the correct plot and not a different person with the same name.</li>
+            </ul>
+
+            <h3 className="text-xl font-bold text-gray-900 mt-6 mb-3">Checking Khasra Details and Land Classification</h3>
+            <p className="text-gray-700 leading-relaxed mb-6">
+                The Khasra tells you what the land actually is on paper, which matters a lot if you're planning to build. Land recorded as "Krishi" (agricultural) can't simply be treated as residential — using or selling it that way without conversion can create registration and loan problems later. Search using the Khasra/Gata number tab (same district–tehsil–village flow as above), and check the classification field in the result before you go further.
+            </p>
+
+            <h3 className="text-xl font-bold text-gray-900 mt-6 mb-3">Checking Boundaries on Bhu-Naksha</h3>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                Ownership on paper is only half the picture — boundaries matter just as much, especially with the amount of land subdivision happening around Varanasi's outskirts.
+            </p>
+            <ol className="list-decimal list-inside space-y-2 mb-6 text-gray-700 bg-gray-50 p-4 rounded-2xl border border-gray-200 font-medium">
+                <li>Visit <a href="https://upbhunaksha.gov.in" target="_blank" rel="noopener noreferrer" className="text-green-700 font-bold underline">upbhunaksha.gov.in</a> (a separate portal from Bhulekh).</li>
+                <li>Select district (Varanasi), tehsil, and village from the panel on the left.</li>
+                <li>Enter the Gata number to highlight the plot on the map.</li>
+                <li>Compare the mapped boundary against the physical plot you've been shown — this is where encroachment or boundary mismatches show up.</li>
+                <li>Download the plot map as a PDF for your records.</li>
+            </ol>
+
+            <h3 className="text-xl font-bold text-gray-900 mt-6 mb-3">Checking for Disputes and Mutation Status</h3>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                Before paying any advance, look for two things in the Khatauni record:
+            </p>
+            <ul className="list-disc list-inside space-y-3 mb-6 text-gray-700">
+                <li><strong>Dispute notation</strong> — if a plot has an active revenue or court dispute attached, it will carry a remark in the record. Buying into a disputed plot means inheriting that dispute.</li>
+                <li><strong>Mutation status</strong> — if a sale or inheritance hasn't been formally updated, the record still shows the earlier owner. This is common enough in Varanasi's older mohallas and villages that it's worth checking as routine, not just when something looks off.</li>
+            </ul>
+            <p className="text-gray-700 leading-relaxed mb-6">
+                If mutation is pending, the fix is to approach the tehsil (Sadar, Pindra, or Rajatalab, depending on the plot) and initiate or follow up on the Dakhil-Kharij process before the transaction goes further. Read our detailed <a href="/blog/mutation-process-varanasi" className="text-green-700 font-bold underline">Varanasi Mutation Guide</a> for the full step-by-step process.
+            </p>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Common Problems and Quick Fixes</h2>
+            <div className="overflow-x-auto my-6 border border-gray-200 rounded-2xl shadow-sm bg-white">
+                <table className="w-full text-left text-sm text-gray-700 border-collapse">
+                    <thead className="bg-slate-900 text-white font-bold text-xs uppercase">
+                        <tr>
+                            <th className="p-3.5">Problem</th>
+                            <th className="p-3.5">Likely Cause</th>
+                            <th className="p-3.5">Fix</th>
+                        </tr>
+                    </thead>
+                    <tbody className="divide-y divide-gray-100 font-medium">
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-red-900">Portal won't load</td>
+                            <td className="p-3.5">Heavy server traffic</td>
+                            <td className="p-3.5">Try early morning or late evening</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-red-900">Captcha keeps failing</td>
+                            <td className="p-3.5">Misread characters</td>
+                            <td className="p-3.5">Refresh and re-enter carefully</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-red-900">"No record found"</td>
+                            <td className="p-3.5">Wrong village selected</td>
+                            <td className="p-3.5">Recheck tehsil and village — don't assume, verify</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-red-900">Owner name search empty</td>
+                            <td className="p-3.5">Spelling variation in old records</td>
+                            <td className="p-3.5">Try alternate spellings, or switch to Gata number search</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-red-900">Bhu-Naksha map not loading</td>
+                            <td className="p-3.5">Browser/extension issue</td>
+                            <td className="p-3.5">Use updated Chrome/Firefox, disable ad blockers temporarily</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">A Quick Real-World Example</h2>
+            <p className="text-gray-700 leading-relaxed mb-6 p-5 bg-amber-50 border border-amber-200 rounded-2xl">
+                Say you're looking at a plot in Sewapuri (Varanasi Sadar tehsil) that's being sold as residential. You search the Khasra using the Gata number the seller gave you and find two things: the land is still classified as agricultural, and the recorded owner's name doesn't match the seller. That's two red flags in under five minutes — enough reason to pause and ask for the mutation and land-use conversion to be sorted before you go further, rather than finding out after money has changed hands.
+            </p>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Frequently Asked Questions</h2>
+            <div className="space-y-4 my-6">
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">Is checking UP Bhulekh for Varanasi free?</h4>
+                    <p className="text-sm text-gray-600">Yes. Viewing and downloading the informational copy of Khatauni or Khasra records costs nothing. Only certified copies, issued by the tehsil office for legal use, carry a small fee.</p>
                 </div>
-                <div className="p-4 bg-gray-50 rounded-xl border border-gray-200">
-                    <h4 className="font-bold text-gray-900 text-sm">Column 2: Khatedar Name & Father's Name</h4>
-                    <p className="text-xs text-gray-600">List of all registered owners. If multiple names are listed, it is a joint property requiring signature of all co-owners.</p>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">What are the tehsils in Varanasi district?</h4>
+                    <p className="text-sm text-gray-600">Varanasi Sadar, Pindra, and Rajatalab. You'll need to pick the correct one before searching for a village.</p>
                 </div>
-                <div className="p-4 bg-gray-50 rounded-xl border border-gray-200">
-                    <h4 className="font-bold text-gray-900 text-sm">Column 3: Total Land Area (in Hectares)</h4>
-                    <p className="text-xs text-gray-600">Area is mentioned in Hectares (1 Hectare = 10,000 sq.meters = approx 1,07,639 sq.ft). Convert to sq.ft to match plot size.</p>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">Can I check Varanasi land records without a Gata number?</h4>
+                    <p className="text-sm text-gray-600">Yes, by owner name — though it's less precise, since names can have spelling variations in older records.</p>
                 </div>
-                <div className="p-4 bg-red-50/70 rounded-xl border border-red-200">
-                    <h4 className="font-bold text-red-950 text-sm">Column 5/6: Tippani / Order Entries (MOST CRITICAL)</h4>
-                    <p className="text-xs text-red-900">Check for bank loan liens (Bandhak), court injunctions (Sthanagan Aadesh), or Gram Sabha acquisition notices. If any active stay is mentioned, DO NOT pay advance.</p>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">Do I need to log in to use UP Bhulekh?</h4>
+                    <p className="text-sm text-gray-600">No. Public record search doesn't require any login, OTP, or registration. If a website asks for an OTP to "view" your land record, it isn't the official portal.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">What's the difference between Khatauni and Khasra?</h4>
+                    <p className="text-sm text-gray-600">Khatauni is owner-level — it lists everything a person or family holds. Khasra is plot-level — it details one specific parcel's area, boundaries, and classification.</p>
                 </div>
             </div>
 
-            <h2>Step 5: Bhu Naksha Check via upbhunaksha.gov.in</h2>
-            <p>Khatauni ke sath-sath official Bhu-Naksha portal <a href="https://upbhunaksha.gov.in" target="_blank" rel="noopener noreferrer" className="text-green-700 font-bold underline">upbhunaksha.gov.in</a> par dekhein ki plot ka physical shape, road touch, aur neighboring plot numbers cadastral map se match ho rahe hain ya nahi.</p>
+            <div className="p-4 bg-amber-50 border border-amber-200 rounded-2xl text-xs text-amber-900 leading-relaxed mb-8">
+                <strong>Disclaimer:</strong> This article is for general informational purposes. Always verify current details directly on upbhulekh.gov.in and upbhunaksha.gov.in, and consult the relevant tehsil office or a property lawyer for anything with legal or financial weight.
+            </div>
 
+            <!-- End-Article Legal Desk CTA -->
             <div className="my-12 p-8 md:p-10 bg-gradient-to-br from-green-900 via-emerald-950 to-slate-900 text-white rounded-3xl shadow-2xl border border-green-800/40 relative overflow-hidden text-center md:text-left">
                 <div className="flex flex-col md:flex-row items-center justify-between gap-8">
                     <div className="space-y-3 max-w-2xl">
                         <span className="inline-block bg-green-500/20 text-green-300 border border-green-500/30 text-xs font-bold px-3.5 py-1 rounded-full uppercase tracking-wider">Official Bhulekh Audit</span>
-                        <h3 className="text-2xl md:text-3xl font-extrabold text-white">UP Bhulekh Record Extract & Title Check</h3>
+                        <h3 className="text-2xl md:text-3xl font-extrabold text-white">UP Bhulekh Record Extract & Title Audit</h3>
                         <p className="text-sm text-gray-300 leading-relaxed">
-                            Khasra number aur Village name PropertyPass Legal Desk par send karein. Hum official Tehsil Bhulekh extract analyze karke title report provide karenge.
+                            Share your Khasra number and village name on WhatsApp. PropertyPass Legal Desk will audit official Tehsil Bhulekh extracts and issue a clear land status report.
                         </p>
                     </div>
                     <div className="shrink-0 flex flex-col gap-3 w-full md:w-auto">
@@ -685,114 +1948,254 @@ export const staticBlogPosts = [
     {
         id: 'blog-verify-property-online',
         slug: 'how-to-verify-property-online-varanasi',
-        title: 'How to Verify Property Online in Varanasi: Portal-by-Portal Guide (2026)',
-        excerpt: 'Complete online property verification guide for Varanasi. Search IGRSUP, UP Bhulekh, UP RERA, VDA PMS & Nagar Nigam portals step-by-step from home.',
+        title: 'How to Verify Property Online in Varanasi (2026 Step-by-Step Guide)',
+        excerpt: 'Learn how to verify property online in Varanasi using UP Bhulekh, IGRSUP, and UP RERA. Complete guide to checking khatauni, encumbrance certificate, and title before you buy.',
         category: 'Online Verification',
         author: 'Digital Safety Desk @ PropertyPass',
-        published_at: '2026-09-04T00:00:00.000Z',
-        created_at: '2026-09-04T00:00:00.000Z',
+        published_at: '2026-09-05T00:00:00.000Z',
+        created_at: '2026-09-05T00:00:00.000Z',
         coverImage: '/images/blog/online-property-verification-guide.png',
-        tags: ['Online Verification', 'IGRSUP', 'UP Bhulekh', 'VDA Portal', 'UP RERA', 'Nagar Nigam'],
+        tags: ['verify property online Varanasi', 'UP Bhulekh Varanasi', 'IGRSUP EC', 'UP RERA Varanasi', 'Property Verification Guide'],
+        faqs: [
+            {
+                question: 'Is it free to check land records on Bhulekh UP?',
+                answer: 'Yes, viewing the Khatauni, Khasra, and Bhu-Naksha records on the official UP Bhulekh portal is free. You only pay a nominal fee for certified/official copies or for services like the Encumbrance Certificate on IGRSUP.'
+            },
+            {
+                question: 'How many years of Encumbrance Certificate should I get for a Varanasi property?',
+                answer: 'Most due-diligence advice recommends 12–30 years, especially for older properties in central Varanasi where land may have changed hands multiple times or been informally divided among family members.'
+            },
+            {
+                question: 'Can I verify property ownership using just the owner\'s name?',
+                answer: 'You can search by owner\'s name on Bhulekh if you don\'t have the khata or khasra number, but it\'s less reliable in villages or mohallas where several people share similar names. Wherever possible, verify using the khasra/khata number instead.'
+            },
+            {
+                question: 'Do I need to check RERA for a resale flat, not a new one?',
+                answer: 'Yes — even a resale unit belongs to a project that should have been RERA-registered when it originally launched (if it met the size/unit threshold). Checking the original registration and its QPR history still tells you a lot about the builder\'s reliability.'
+            },
+            {
+                question: 'Which tehsils in Varanasi should I know for land records?',
+                answer: 'Varanasi district is divided into five tehsils for land record purposes: Varanasi Sadar, Pindra, Arajiline, Kashi Vidyapeeth, and Sewapuri. You\'ll need to select the correct one on Bhulekh to find your village or mohalla.'
+            }
+        ],
         content: `
-            <p className="lead">Aaj Uttar Pradesh sarkar ne zameen aur property verification ke processes ko digital bana diya hai. Agar aap Varanasi (Shivpur, Babatpur, Sarnath, Paharia, Sigra, Lanka ya Rohania) mein property khareed rahe hain, toh aap **ghar baithe 90% legal verification** 5 official government portals ke zariye khud kar sakte hain. Is master guide mein hum sabhi 5 portals ka step-by-step usage samjhenge.</p>
+            <p className="lead">
+                Buying property in Varanasi — whether it's a house near Assi Ghat, a plot in Ramnagar, or a flat in Sigra — is one of the biggest financial decisions you'll ever make. And in a city as old as Kashi, land records can carry generations of history: partitions, inheritances, disputed boundaries, and sometimes more than one claimant to the same plot.
+            </p>
 
-            <img src="/images/blog/online-property-verification-guide.png" alt="Online Property Verification Guide Varanasi 5 Portals" className="w-full h-auto rounded-3xl border border-gray-200 shadow-xl my-8" />
+            <p className="text-gray-700 leading-relaxed mb-6">
+                The good news is that you no longer need to depend on a lawyer, a broker, or a trip to the tehsil office to catch most red flags. Uttar Pradesh has digitized its land and registration records, and you can verify almost everything about a Varanasi property from your phone — ownership, encumbrances, RERA status, and more.
+            </p>
 
-            <h2>Portal 1: IGRS UP (igrsup.gov.in) — Registered Deed & Encumbrance Check</h2>
-            <p>Stamp and Registration Department UP ka main portal <a href="https://igrsup.gov.in" target="_blank" rel="noopener noreferrer" className="text-green-700 font-bold underline">igrsup.gov.in</a> aapko ye facilities deta hai:</p>
-            <ul className="list-disc list-inside space-y-2 my-4 text-gray-700">
-                <li><strong>Property Khojein (Index-II Search):</strong> District Varanasi, Sub-Registrar Office, aur seller ke naam dwara pichle 20+ saal ki registered sale deeds ki digital copy khojein.</li>
-                <li><strong>Bhar-Mukti Praman Patra (Encumbrance Certificate):</strong> Online apply karke Form 15/16 download karein ki property par bank loan ya dispute registered hai ya nahi.</li>
-                <li><strong>Stamp Duty Evaluation:</strong> Official circle rate schedule ke hisab se exact stamp duty aur registration fee calculate karein.</li>
+            <p className="text-gray-700 leading-relaxed mb-6">
+                This guide walks you through every official portal and step you need, in order, so you don't miss anything before you sign a single rupee away.
+            </p>
+
+            <img src="/images/blog/online-property-verification-guide.png" alt="How to Verify Property Online in Varanasi 2026 Guide" className="w-full h-auto rounded-3xl border border-gray-200 shadow-xl my-8" />
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Why Property Verification Matters More in Varanasi</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                Varanasi's real estate has a few quirks that make due diligence especially important:
+            </p>
+            <ul className="list-disc list-inside space-y-3 mb-6 text-gray-700">
+                <li><strong>Old, subdivided family land:</strong> Many residential plots in areas like Sigra, Nagwa, and Bhelupur trace back through several generations of undivided family holdings, which increases the chance of unrecorded co-owners.</li>
+                <li><strong>Trust and religious institution properties:</strong> The city has a large number of plots historically linked to temples, trusts, and endowments, where ownership and transfer rights can be restricted.</li>
+                <li><strong>Ghat and riverside zones:</strong> Land near the Ganga is subject to special municipal, heritage, and environmental restrictions that a plain sale deed won't reveal.</li>
+                <li><strong>Rapid peripheral development:</strong> Areas like Ramnagar, Chandauli border zones, and the Varanasi Ring Road corridor are seeing fast development, which also attracts fraudulent resale of the same plot to multiple buyers.</li>
+            </ul>
+            <p className="text-gray-700 leading-relaxed mb-6 font-medium">
+                Digital verification closes most of these gaps before you pay a single advance.
+            </p>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Step 1: Check Land Records on the UP Bhulekh Portal</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                Your first stop should be <strong>Bhulekh</strong>, the Uttar Pradesh government's digitized land records system, maintained by the state's Board of Revenue.
+            </p>
+            <div className="p-4 bg-emerald-50 border border-emerald-200 rounded-2xl mb-6">
+                <p className="text-sm text-emerald-900 font-bold mb-1">Official Portal Link:</p>
+                <a href="https://upbhulekh.gov.in" target="_blank" rel="noopener noreferrer" className="text-emerald-700 text-base font-extrabold underline">upbhulekh.gov.in</a>
+            </div>
+
+            <h3 className="text-xl font-bold text-gray-900 mt-6 mb-3">What you can check here:</h3>
+            <ul className="list-disc list-inside space-y-2 mb-6 text-gray-700">
+                <li><strong>Khatauni</strong> — the ownership and revenue register showing the legal khatedar (recorded owner), survey number, and land area.</li>
+                <li><strong>Khasra</strong> — the plot-identification number tied to that specific parcel.</li>
+                <li><strong>Bhu-Naksha</strong> — the cadastral map showing the plot's boundaries and neighboring parcels (available separately at <a href="https://upbhunaksha.gov.in" target="_blank" rel="noopener noreferrer" className="text-green-700 font-bold underline">upbhunaksha.gov.in</a>).</li>
             </ul>
 
-            <h2>Portal 2: UP Bhulekh (upbhulekh.gov.in) — Real-Time Ownership Check</h2>
-            <p>Revenue Department ka official portal <a href="https://upbhulekh.gov.in" target="_blank" rel="noopener noreferrer" className="text-green-700 font-bold underline">upbhulekh.gov.in</a> real-time ownership, Khasra-Khatauni RoR extract, aur Tehsildar court mutation orders check karne ke liye use hota hai.</p>
+            <h3 className="text-xl font-bold text-gray-900 mt-6 mb-3">How to check Khatauni for a Varanasi property</h3>
+            <ol className="list-decimal list-inside space-y-3 mb-6 text-gray-700 bg-gray-50 p-5 rounded-2xl border border-gray-200 font-medium">
+                <li>Go to the Bhulekh UP homepage and select the option to view the Khatauni copy (listed in Hindi as <strong>खतौनी की नक़ल देखें</strong>).</li>
+                <li>Enter the security code (captcha) shown on screen.</li>
+                <li>From the dropdowns, select <strong>District: Varanasi</strong>, then the correct tehsil — <strong>Varanasi Sadar, Pindra, Arajiline, Kashi Vidyapeeth, or Sewapuri</strong> — followed by the village or mohalla name.</li>
+                <li>Enter the khata number or khasra/gata number if you have it. If you don't, search by the recorded owner's name instead — though this is less reliable when several people share similar names.</li>
+                <li>Submit the search to view the record on-screen, and save or print it for your file.</li>
+            </ol>
+
+            <p className="text-gray-700 leading-relaxed mb-6 p-4 bg-amber-50 border border-amber-200 rounded-2xl text-sm">
+                <strong>What to look for:</strong> Does the name on the khatauni exactly match the name of the person selling you the property? Any mismatch — even a slight spelling difference — is worth questioning before you proceed.
+            </p>
 
             <div className="my-8 p-6 md:p-8 bg-slate-900 text-white rounded-3xl shadow-xl border border-slate-800 relative overflow-hidden">
                 <div className="relative z-10 space-y-4">
                     <div className="inline-flex items-center gap-2 px-3 py-1 bg-green-500/20 border border-green-500/30 text-green-400 text-xs font-bold rounded-full uppercase tracking-wider">
-                        💻 1-Click Online Verification
+                        🌐 UP Bhulekh Title Audit
                     </div>
-                    <h3 className="text-2xl font-bold text-white tracking-tight">Sabhi 5 UP Portals Par Property Verify Karwani Hai?</h3>
+                    <h3 className="text-2xl font-bold text-white tracking-tight">Need Help Reading UP Bhulekh Records for Your Varanasi Plot?</h3>
                     <p className="text-sm text-gray-300 leading-relaxed max-w-2xl">
-                        Aapko alag-alag portals par rukaawat aane ki zaroorat nahi hai. PropertyPass Legal Desk IGRSUP, UP Bhulekh, VDA PMS, UP RERA, aur Nagar Nigam portals se data extract karke unified legal check report 24 hours mein deliver karta hai.
+                        Bhulekh remarks (Tippani), bank mortgage entries, and Tehsildar stay orders can be confusing. PropertyPass Legal Desk audits Tehsil Bhulekh extracts and delivers an official status report in 24 hours.
                     </p>
                     <div className="pt-2 flex flex-col sm:flex-row items-center gap-4">
-                        <a href="https://wa.me/918400565666?text=Hi%20Legal%20Team,%20I%20want%20online%20property%20verification%20for%20my%20Varanasi%20deal." target="_blank" rel="noopener noreferrer" className="w-full sm:w-auto bg-green-600 hover:bg-green-700 text-white font-bold text-sm px-6 py-3.5 rounded-xl flex items-center justify-center gap-2 transition-all shadow-lg shadow-green-900/30">
+                        <a href="https://wa.me/918400565666?text=Hi%20Legal%20Desk,%20please%20audit%20my%20UP%20Bhulekh%20Khatauni%20for%20my%20Varanasi%20property." target="_blank" rel="noopener noreferrer" className="w-full sm:w-auto bg-green-600 hover:bg-green-700 text-white font-bold text-sm px-6 py-3.5 rounded-xl flex items-center justify-center gap-2 transition-all shadow-lg shadow-green-900/30">
                             📱 Connect with Legal Desk on WhatsApp (+91 8400565666) →
                         </a>
-                        <a href="/varanasi-property-verification" className="w-full sm:w-auto bg-gray-800 hover:bg-gray-700 text-gray-200 border border-gray-700 font-bold text-sm px-6 py-3.5 rounded-xl flex items-center justify-center transition-all">
-                            Start Free Verification Online
+                        <a href="/tools/circle-rate-finder" className="w-full sm:w-auto bg-gray-800 hover:bg-gray-700 text-gray-200 border border-gray-700 font-bold text-sm px-6 py-3.5 rounded-xl flex items-center justify-center transition-all">
+                            Check Circle Rates Online
                         </a>
                     </div>
                 </div>
             </div>
 
-            <h2>Portal 3: VDA PMS Portal (vdapms.in / vdavns.com) — Layout Approval Check</h2>
-            <p>Varanasi Development Authority ke online portal <a href="https://vdapms.in" target="_blank" rel="noopener noreferrer" className="text-green-700 font-bold underline">vdapms.in</a> par:</p>
-            <ul className="list-disc list-inside space-y-2 my-4 text-gray-700">
-                <li>Check karein ki colony layout map VDA dwara approved hai ya nahi.</li>
-                <li>Check karein ki VDA dwara mark ki gayi **Illegal Colonies List** mein aapki colony ka naam toh nahi hai.</li>
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Step 2: Verify the Registration History on IGRSUP</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                Once you've confirmed the land record, move to <strong>IGRSUP</strong> (Integrated Grievance Redressal System, Uttar Pradesh) — the portal run by the state's Stamp and Registration Department.
+            </p>
+            <div className="p-4 bg-emerald-50 border border-emerald-200 rounded-2xl mb-6">
+                <p className="text-sm text-emerald-900 font-bold mb-1">Official Portal Link:</p>
+                <a href="https://igrsup.gov.in" target="_blank" rel="noopener noreferrer" className="text-emerald-700 text-base font-extrabold underline">igrsup.gov.in</a>
+            </div>
+            <p className="text-gray-700 leading-relaxed mb-6">
+                This is where you check whether the property has actually been legally registered in the seller's name, and whether it's free of financial or legal claims.
+            </p>
+
+            <h3 className="text-xl font-bold text-gray-900 mt-6 mb-3">a) Encumbrance Certificate (EC)</h3>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                An EC is arguably the single most important document in property verification — it lists every registered transaction against the property (sale, mortgage, gift, lease) for a chosen period, so you can see if there's an existing loan or lien on it.
+            </p>
+            <ol className="list-decimal list-inside space-y-2 mb-6 text-gray-700 bg-gray-50 p-4 rounded-2xl border border-gray-200 font-medium">
+                <li>On the IGRSUP portal, find the <strong>Encumbrance Certificate</strong> service.</li>
+                <li>Click Apply, fill in the property location details, and specify the number of years you want the search to cover — typically <strong>12 to 30 years</strong> is recommended for older Varanasi properties.</li>
+                <li>Pay the nominal application fee online.</li>
+                <li>The certificate is generated on your account within a few working days (standard processing is usually 7–15 working days; some offices offer a faster paid option).</li>
+            </ol>
+
+            <h3 className="text-xl font-bold text-gray-900 mt-6 mb-3">b) E-Stamp Verification</h3>
+            <p className="text-gray-700 leading-relaxed mb-6">
+                Sellers sometimes present stamp paper for the agreement. Use the <strong>Verify E-Stamp</strong> module on IGRSUP to confirm the stamp's authenticity by entering its unique serial number — this takes seconds and rules out forged stamp paper outright.
+            </p>
+
+            <h3 className="text-xl font-bold text-gray-900 mt-6 mb-3">c) Property/Registry Search and Circle Rate</h3>
+            <p className="text-gray-700 leading-relaxed mb-6">
+                IGRSUP also lets you look up the official government circle rate for the property's location, which helps you sanity-check whether the sale price quoted to you is realistic, and search for basic registry details tied to the plot.
+            </p>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Step 3: Confirm RERA Registration (For Flats, Plots in a Colony, or Builder Projects)</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                If you're buying into a builder project — an apartment, a group housing plot, or a residential colony anywhere in Varanasi — check its status on UP RERA before paying any booking amount.
+            </p>
+            <div className="p-4 bg-emerald-50 border border-emerald-200 rounded-2xl mb-6">
+                <p className="text-sm text-emerald-900 font-bold mb-1">Official Portal Link:</p>
+                <a href="https://up-rera.in" target="_blank" rel="noopener noreferrer" className="text-emerald-700 text-base font-extrabold underline">up-rera.in</a>
+            </div>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                Under Uttar Pradesh's RERA rules, any project with a plot area above 500 square metres or more than 8 apartments must be registered before it can even be advertised. Here's how to check:
+            </p>
+            <ol className="list-decimal list-inside space-y-2 mb-6 text-gray-700 bg-gray-50 p-4 rounded-2xl border border-gray-200 font-medium">
+                <li>Go to <a href="https://up-rera.in" target="_blank" rel="noopener noreferrer" className="text-green-700 font-bold underline">up-rera.in</a> and open the <strong>Registered Projects</strong> section under Important Links.</li>
+                <li>Search by project name, promoter name, or registration number.</li>
+                <li>Review the project's registration status, approved layout, promised completion date, and Quarterly Progress Reports (QPR) — these show actual construction progress against what was promised.</li>
+                <li>Separately, click <strong>Promoters</strong> and search the builder's name to check their track record and any complaint history.</li>
+            </ol>
+            <p className="text-gray-700 leading-relaxed mb-6 font-medium text-sm">
+                💡 <em>Newer projects often carry a QR code on brochures and agreements — scanning it takes you directly to the verified RERA project page, including escrow account details. If a project isn't listed at all and it should be, that alone is a serious red flag.</em>
+            </p>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Step 4: Cross-Check the Basics With a Simple Document Checklist</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                Even after the portal checks above, keep this checklist handy when reviewing any property in Varanasi:
+            </p>
+            <ul className="list-disc list-inside space-y-3 mb-6 text-gray-700">
+                <li><strong>Sale deed chain</strong> — does the seller's name match the most recent registered sale deed, and can they show an unbroken chain of ownership going back at least 12–13 years?</li>
+                <li><strong>Mutation (Dakhil-Kharij) record</strong> — has the property been formally mutated into the current owner's name after the last sale or inheritance? A khatauni that still shows the previous owner's name is a warning sign.</li>
+                <li><strong>Property tax receipts</strong> — recent Varanasi Nagar Nigam property tax receipts in the seller's name support (though don't replace) ownership claims.</li>
+                <li><strong>No-dues/NOC</strong> — for society or colony properties, a no-objection certificate from the housing society or development authority.</li>
+                <li><strong>Approved building plan</strong> — for constructed properties, check that construction matches the sanctioned map from the Varanasi Development Authority (VDA).</li>
             </ul>
 
-            <h2>Portal 4: UP RERA (up-rera.in) — Builder & Project Legitimacy</h2>
-            <p>Agar aap builder project mein flat ya plot le rahe hain, toh <a href="https://up-rera.in" target="_blank" rel="noopener noreferrer" className="text-green-700 font-bold underline">up-rera.in</a> par Builder Project Registration Number daalkar promoter history, bank escow account details, aur buyer complaint history check karein.</p>
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Common Red Flags to Watch For</h2>
+            <div className="space-y-3 mb-6">
+                <div className="p-4 bg-red-50 border border-red-200 rounded-2xl flex items-start gap-3">
+                    <span className="text-red-600 text-lg">🚩</span>
+                    <p className="text-sm text-red-900 font-medium">The name on the khatauni doesn't match the seller, or hasn't been mutated after the last transaction.</p>
+                </div>
+                <div className="p-4 bg-red-50 border border-red-200 rounded-2xl flex items-start gap-3">
+                    <span className="text-red-600 text-lg">🚩</span>
+                    <p className="text-sm text-red-900 font-medium">The Encumbrance Certificate shows an active mortgage, lien, or an unusually high number of recent transactions on the same plot.</p>
+                </div>
+                <div className="p-4 bg-red-50 border border-red-200 rounded-2xl flex items-start gap-3">
+                    <span className="text-red-600 text-lg">🚩</span>
+                    <p className="text-sm text-red-900 font-medium">A builder project is missing from the UP RERA registered projects list.</p>
+                </div>
+                <div className="p-4 bg-red-50 border border-red-200 rounded-2xl flex items-start gap-3">
+                    <span className="text-red-600 text-lg">🚩</span>
+                    <p className="text-sm text-red-900 font-medium">The seller is reluctant to share the khasra/khata number or original registered sale deed for you to cross-check independently.</p>
+                </div>
+                <div className="p-4 bg-red-50 border border-red-200 rounded-2xl flex items-start gap-3">
+                    <span className="text-red-600 text-lg">🚩</span>
+                    <p className="text-sm text-red-900 font-medium">The stamp paper shown to you doesn't verify against its serial number on IGRSUP.</p>
+                </div>
+            </div>
+            <p className="text-gray-700 leading-relaxed mb-6">
+                None of these automatically mean fraud — but each one is a reason to pause, ask direct questions, and involve a local property lawyer before moving forward.
+            </p>
 
-            <h2>Portal 5: Nagar Nigam Varanasi (nnvns.org.in) — Property Tax & Dues Check</h2>
-            <p>Built-up houses ya commercial shops ke liye <a href="https://nnvns.org.in" target="_blank" rel="noopener noreferrer" className="text-green-700 font-bold underline">nnvns.org.in</a> par House ID / Property Tax Bill number daalkar check karein ki koi previous tax dues ya municipal penalties pending toh nahi hain.</p>
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Frequently Asked Questions</h2>
+            <div className="space-y-4 my-6">
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">Is it free to check land records on Bhulekh UP?</h4>
+                    <p className="text-sm text-gray-600">Yes, viewing the Khatauni, Khasra, and Bhu-Naksha records on the official UP Bhulekh portal is free. You only pay a nominal fee for certified/official copies or for services like the Encumbrance Certificate on IGRSUP.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">How many years of Encumbrance Certificate should I get for a Varanasi property?</h4>
+                    <p className="text-sm text-gray-600">Most due-diligence advice recommends 12–30 years, especially for older properties in central Varanasi where land may have changed hands multiple times or been informally divided among family members.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">Can I verify property ownership using just the owner's name?</h4>
+                    <p className="text-sm text-gray-600">You can search by owner's name on Bhulekh if you don't have the khata or khasra number, but it's less reliable in villages or mohallas where several people share similar names. Wherever possible, verify using the khasra/khata number instead.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">Do I need to check RERA for a resale flat, not a new one?</h4>
+                    <p className="text-sm text-gray-600">Yes — even a resale unit belongs to a project that should have been RERA-registered when it originally launched (if it met the size/unit threshold). Checking the original registration and its QPR history still tells you a lot about the builder's reliability.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">Which tehsils in Varanasi should I know for land records?</h4>
+                    <p className="text-sm text-gray-600">Varanasi district is divided into five tehsils for land record purposes: Varanasi Sadar, Pindra, Arajiline, Kashi Vidyapeeth, and Sewapuri. You'll need to select the correct one on Bhulekh to find your village or mohalla.</p>
+                </div>
+            </div>
 
-            <h2>Summary Comparison of Verification Portals</h2>
-            <div className="overflow-x-auto my-6 border border-gray-200 rounded-2xl shadow-sm">
-                <table className="w-full text-left text-sm text-gray-700 border-collapse">
-                    <thead className="bg-gray-100 font-bold text-gray-900 border-b">
-                        <tr>
-                            <th className="p-3">Portal Name</th>
-                            <th className="p-3">Official URL</th>
-                            <th className="p-3">Primary Verification Use Case</th>
-                        </tr>
-                    </thead>
-                    <tbody className="divide-y">
-                        <tr>
-                            <td className="p-3 font-semibold">IGRS UP</td>
-                            <td className="p-3 text-xs text-green-700 font-bold">igrsup.gov.in</td>
-                            <td className="p-3">Registered Sale Deeds, EC Form 15/16, Stamp Duty</td>
-                        </tr>
-                        <tr>
-                            <td className="p-3 font-semibold">UP Bhulekh</td>
-                            <td className="p-3 text-xs text-green-700 font-bold">upbhulekh.gov.in</td>
-                            <td className="p-3">Real-time Khasra, Khatauni title & Tehsil court stays</td>
-                        </tr>
-                        <tr>
-                            <td className="p-3 font-semibold">VDA PMS</td>
-                            <td className="p-3 text-xs text-green-700 font-bold">vdapms.in / vdavns.com</td>
-                            <td className="p-3">VDA layout approval & illegal colony blacklist</td>
-                        </tr>
-                        <tr>
-                            <td className="p-3 font-semibold">UP RERA</td>
-                            <td className="p-3 text-xs text-green-700 font-bold">up-rera.in</td>
-                            <td className="p-3">Builder registration & project timeline compliance</td>
-                        </tr>
-                        <tr>
-                            <td className="p-3 font-semibold">Nagar Nigam</td>
-                            <td className="p-3 text-xs text-green-700 font-bold">nnvns.org.in</td>
-                            <td className="p-3">Municipal property tax payment & House ID match</td>
-                        </tr>
-                    </tbody>
-                </table>
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Final Word</h2>
+            <p className="text-gray-700 leading-relaxed mb-6">
+                Verifying property online in Varanasi comes down to three portals used together: <strong>Bhulekh</strong> for the land record itself, <strong>IGRSUP</strong> for registration and encumbrance history, and <strong>UP RERA</strong> for builder and project credibility. Run all three checks, match every name and number against what the seller has told you, and don't skip the Encumbrance Certificate no matter how trustworthy the seller seems. It's the one document that will show you what the seller might not.
+            </p>
+            <p className="text-gray-700 leading-relaxed mb-8 p-4 bg-emerald-50 border border-emerald-200 rounded-2xl font-medium">
+                When in doubt — especially with older or subdivided Varanasi properties — get a local property lawyer to review your findings before you register the sale deed.
+            </p>
+
+            <div className="p-4 bg-amber-50 border border-amber-200 rounded-2xl text-xs text-amber-900 leading-relaxed mb-8">
+                <strong>Disclaimer:</strong> This article is for general informational purposes. Always verify current details directly on official portals (upbhulekh.gov.in, igrsup.gov.in, up-rera.in), and consult a qualified property lawyer for legal due diligence.
             </div>
 
             <div className="my-12 p-8 md:p-10 bg-gradient-to-br from-green-900 via-emerald-950 to-slate-900 text-white rounded-3xl shadow-2xl border border-green-800/40 relative overflow-hidden text-center md:text-left">
                 <div className="flex flex-col md:flex-row items-center justify-between gap-8">
                     <div className="space-y-3 max-w-2xl">
                         <span className="inline-block bg-green-500/20 text-green-300 border border-green-500/30 text-xs font-bold px-3.5 py-1 rounded-full uppercase tracking-wider">Fast-Track Online Verification</span>
-                        <h3 className="text-2xl md:text-3xl font-extrabold text-white">Ghar Baithe Varanasi Property Report Paayein</h3>
+                        <h3 className="text-2xl md:text-3xl font-extrabold text-white">Get a Complete Property Pass Verification Report</h3>
                         <p className="text-sm text-gray-300 leading-relaxed">
-                            PropertyPass Legal Desk par apne plot ki details WhatsApp karein. Humari digital team 5-government portals se audit report nikal kar 24 ghante mein aapke WhatsApp par bhej degi.
+                            Share your plot details or Khatauni copy on WhatsApp. PropertyPass Legal Desk will run 5-portal verification (UP Bhulekh, IGRSUP, RERA, VDA & Nagar Nigam) and send a full legal report in 24 hours.
                         </p>
                     </div>
                     <div className="shrink-0 flex flex-col gap-3 w-full md:w-auto">
-                        <a href="https://wa.me/918400565666?text=Hi%20Legal%20Desk,%20please%20do%20online%20property%20verification%20for%20my%20deal." target="_blank" rel="noopener noreferrer" className="bg-green-500 hover:bg-green-600 text-gray-950 font-black text-base px-8 py-4 rounded-2xl flex items-center justify-center gap-2 transition-all shadow-xl shadow-green-500/20">
+                        <a href="https://wa.me/918400565666?text=Hi%20Legal%20Desk,%20please%20verify%20my%20Varanasi%20property%20online." target="_blank" rel="noopener noreferrer" className="bg-green-500 hover:bg-green-600 text-gray-950 font-black text-base px-8 py-4 rounded-2xl flex items-center justify-center gap-2 transition-all shadow-xl shadow-green-500/20">
                             💬 WhatsApp Legal Desk (+91 8400565666)
                         </a>
                         <p className="text-[11px] text-gray-400 text-center">Fast response within 30 mins • Confidential & Official Audit</p>
