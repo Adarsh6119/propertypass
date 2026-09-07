@@ -2287,6 +2287,1214 @@ export const staticBlogPosts = [
                 <li><strong>Double Registry:</strong> Ek hi Khasra plot ko do alag logon ko bech dena.</li>
             </ul>
         `
+    },
+    {
+        id: 'blog-vda-naksha-pass',
+        slug: 'vda-naksha-pass-kaise-kare-2026',
+        title: 'VDA Naksha Pass Kaise Kare 2026: Complete Online Process for Building Plan Approval in Varanasi',
+        excerpt: 'VDA naksha pass kaise kare 2026 — Step-by-step guide to getting your house, shop, or commercial building map approved online by Varanasi Development Authority. Learn about the new FASTPASS portal, required documents, fees, and status check.',
+        category: 'Building Approval',
+        author: 'PropertyPass Legal Desk',
+        published_at: '2026-09-07T00:00:00.000Z',
+        created_at: '2026-09-07T00:00:00.000Z',
+        coverImage: '/images/blog/vda-naksha-pass-guide.png',
+        imageAlt: 'VDA Naksha Pass Online Process 2026 — Building Plan Approval Varanasi FASTPASS Portal',
+        tags: ['VDA naksha pass', 'building plan approval Varanasi', 'FASTPASS portal UP', 'map approval VDA 2026', 'naksha pass online Varanasi', 'VDA building bylaws 2026'],
+        faqs: [
+            {
+                q: "Can I still get my naksha approved on UPOBPAS?",
+                a: "No. UPOBPAS stopped accepting new applications from June 20, 2026. All new applications now go through the new FASTPASS system on the map.up.gov.in portal."
+            },
+            {
+                q: "Up to how many square metres can I build in the VDA area without full plan approval?",
+                a: "Residential plots up to 100 sq. m and commercial plots up to 30 sq. m don't require full approval, but online registration and self-certification on the portal — with a ₹1 fee — is still mandatory."
+            },
+            {
+                q: "How long does it take to get a naksha approved?",
+                a: "For low-risk plots using self-certification, approval typically comes through within minutes. For medium and high-risk categories, after the system's auto-scrutiny and officer review, approval usually comes within a defined timeframe (typically a few weeks)."
+            },
+            {
+                q: "Do I need to visit the VDA office to get my naksha approved?",
+                a: "No, the entire process is now online. Applicants in the low-risk category can apply themselves from home, while medium/high-risk applications must be submitted online through a registered architect."
+            },
+            {
+                q: "How does naksha approval work for houses near the Ganga?",
+                a: "Buildings within 200 metres of the Ganga require repair/reconstruction permission through VDA's separate special procedure, which includes additional permissions and guidelines. Contact VDA's Map Facilitation Cell for detailed information."
+            },
+            {
+                q: "Why is Aadhaar required for the application?",
+                a: "To prevent fraud and ensure that the correct property owner is applying, Aadhaar-based e-KYC has been made mandatory for every naksha application."
+            }
+        ],
+        content: `
+            <div className="mb-6 p-4 bg-gray-50 border border-gray-200 rounded-2xl text-xs text-gray-500 font-semibold flex items-center justify-between">
+                <span>📅 <strong>Last updated:</strong> September 2026</span>
+                <span>🛡️ <strong>Reviewed by:</strong> PropertyPass Legal Desk</span>
+            </div>
+
+            <p className="lead text-lg text-gray-800 font-medium leading-relaxed mb-6">
+                If you're planning to build a house, shop, commercial building, or any structure in Varanasi, the very first and most important step is getting your building plan (<strong>naksha</strong>) approved by VDA — the <strong>Varanasi Development Authority</strong>. Constructing without an approved map isn't just illegal — it can lead to sealing, heavy penalties, or even demolition down the line.
+            </p>
+
+            <p className="text-gray-700 leading-relaxed mb-6">
+                Here's the good news: in 2026, the Uttar Pradesh government has made the entire map approval process faster and simpler than ever before. The old UPOBPAS portal has now stopped accepting new applications, and it has been replaced by a new, quicker system called <strong>FASTPASS</strong>, which is already active in Varanasi and other major UP cities. In this guide, we'll walk you through the fully updated process — which portal to use, what documents you need, how much it costs, and the exact step-by-step procedure.
+            </p>
+
+            <img src="/images/blog/vda-naksha-pass-guide.png" alt="VDA Naksha Pass Online Process 2026 — Building Plan Approval Varanasi FASTPASS Portal" className="w-full h-auto rounded-3xl border border-gray-200 shadow-xl my-8" />
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Why Getting Your VDA Naksha Approved Is Important</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                The Varanasi Development Authority (VDA) was established on August 19, 1974, and is responsible for the planned development of Varanasi city along with roughly 793 sq. km of surrounding area covering 600+ villages. Within this entire development zone, no new construction — residential, commercial, or institutional — can legally be undertaken without an approved building plan from VDA.
+            </p>
+
+            <div className="my-6 p-6 bg-green-50/80 border border-green-200 rounded-3xl shadow-sm">
+                <h3 className="text-lg font-bold text-green-950 mb-3 flex items-center gap-2">
+                    <span>✅</span> Benefits of Getting Your Naksha Approved
+                </h3>
+                <ul className="space-y-2.5 text-sm text-green-900 font-medium">
+                    <li className="flex items-start gap-2">
+                        <span className="text-green-600 font-bold mt-0.5">•</span>
+                        <span>Your construction is <strong>fully legal</strong> and compliant with building norms</span>
+                    </li>
+                    <li className="flex items-start gap-2">
+                        <span className="text-green-600 font-bold mt-0.5">•</span>
+                        <span>Getting a <strong>home loan</strong> from a bank becomes much easier</span>
+                    </li>
+                    <li className="flex items-start gap-2">
+                        <span className="text-green-600 font-bold mt-0.5">•</span>
+                        <span>No issues in getting <strong>electricity/water connections</strong> and a completion certificate later</span>
+                    </li>
+                    <li className="flex items-start gap-2">
+                        <span className="text-green-600 font-bold mt-0.5">•</span>
+                        <span>Buyers <strong>trust the property more</strong> when you sell it</span>
+                    </li>
+                    <li className="flex items-start gap-2">
+                        <span className="text-green-600 font-bold mt-0.5">•</span>
+                        <span>You avoid <strong>sealing, penalties, and demolition</strong> action</span>
+                    </li>
+                </ul>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">The Biggest 2026 Update: UPOBPAS Is Shut Down, FASTPASS Is the New System</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                This is critical information every applicant needs to know. For several years, building plan approvals were processed through the <strong>UPOBPAS</strong> (Uttar Pradesh Online Building Plan Approval System) portal. However, under a government order (G.O. No. 1149/Aath-3-26-26, dated June 12, 2026), UPOBPAS stopped accepting new applications with effect from <strong>June 20, 2026</strong>. Even processing of old pending files on that portal was discontinued after <strong>July 28, 2026</strong>.
+            </p>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                The switch happened because UPOBPAS had been facing frequent complaints of slow servers, technical glitches, and applications getting stuck. In its place, the government launched a new, lighter, faster portal called <strong>FASTPASS (Fast and Simplified Trust Based Plan Approval System)</strong>, rolled out on priority in Lucknow, Noida, Ghaziabad, Kanpur, Prayagraj, and <strong>Varanasi</strong>. All new naksha applications in the VDA area are now being processed through this new system.
+            </p>
+
+            <div className="my-6 p-5 bg-amber-50 border border-amber-300 rounded-2xl">
+                <p className="text-sm text-amber-900 font-semibold leading-relaxed">
+                    <strong>🔗 New portal:</strong> Applications now begin on the government's official portal, <a href="https://map.up.gov.in" target="_blank" rel="noopener noreferrer" className="text-amber-800 underline font-bold">map.up.gov.in</a>. This is a common portal for all Development Authorities (DA) and Awas Vikas Parishad (AVP) across Uttar Pradesh — you simply need to select VDA as your authority.
+                </p>
+            </div>
+
+            <div className="my-6 p-5 bg-blue-50 border border-blue-200 rounded-2xl">
+                <p className="text-sm text-blue-900 font-semibold leading-relaxed">
+                    <strong>💡 Tip:</strong> If your architect or agent is still only talking about the old UPOBPAS portal, double-check the current process with VDA's helpline or office directly, since this transition is still fairly recent.
+                </p>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Building Bylaws 2026: Naksha Approval Now Split Into 3 Risk Categories</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                The UP government has replaced the old 2008 bylaws with the new <strong>UP Model Building Bylaws 2025-26</strong>, uniformly applicable across all development authorities. Under these rules, every construction is now classified by risk level, and each category follows a different process:
+            </p>
+
+            <div className="overflow-x-auto my-6 border border-gray-200 rounded-2xl shadow-sm bg-white">
+                <table className="w-full text-left text-sm text-gray-700 border-collapse">
+                    <thead className="bg-slate-900 text-white font-bold text-xs uppercase">
+                        <tr>
+                            <th className="p-3.5">Category</th>
+                            <th className="p-3.5">Plot Size</th>
+                            <th className="p-3.5">Process</th>
+                            <th className="p-3.5">Fee</th>
+                        </tr>
+                    </thead>
+                    <tbody className="divide-y divide-gray-100 font-medium">
+                        <tr className="hover:bg-green-50/50">
+                            <td className="p-3.5 font-bold text-green-700">Low Risk</td>
+                            <td className="p-3.5">Residential: up to 100 sq. m<br/>Commercial: up to 30 sq. m</td>
+                            <td className="p-3.5">Self-certification — register on the portal, map approved instantly</td>
+                            <td className="p-3.5 font-bold text-green-700">₹1 (nominal)</td>
+                        </tr>
+                        <tr className="hover:bg-amber-50/50">
+                            <td className="p-3.5 font-bold text-amber-700">Medium Risk</td>
+                            <td className="p-3.5">Roughly 100 to 500 sq. m</td>
+                            <td className="p-3.5">Trust-based online approval — map prepared by registered architect; auto-scrutiny</td>
+                            <td className="p-3.5">Auto-calculated based on plot size</td>
+                        </tr>
+                        <tr className="hover:bg-red-50/50">
+                            <td className="p-3.5 font-bold text-red-700">High Risk</td>
+                            <td className="p-3.5">Above 500 sq. m; group housing, commercial towers, hotels, etc.</td>
+                            <td className="p-3.5">Full web-based scrutiny; application through licensed architect; multiple NOCs</td>
+                            <td className="p-3.5">Varies by plot size and usage</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <p className="text-gray-700 leading-relaxed mb-6">
+                This change benefits small plot owners the most — homes up to 100 sq. m and shops up to 30 sq. m can now be <strong>self-certified in just a few minutes</strong>, without needing an architect's fee or a scrutiny process.
+            </p>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Documents Required to Get Your VDA Naksha Approved</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                Keep these documents ready before starting your application — scanned copies will need to be uploaded:
+            </p>
+
+            <div className="overflow-x-auto my-6 border border-gray-200 rounded-2xl shadow-sm bg-white">
+                <table className="w-full text-left text-sm text-gray-700 border-collapse">
+                    <thead className="bg-slate-900 text-white font-bold text-xs uppercase">
+                        <tr>
+                            <th className="p-3 w-12 text-center">#</th>
+                            <th className="p-3">Document</th>
+                            <th className="p-3">Notes</th>
+                        </tr>
+                    </thead>
+                    <tbody className="divide-y divide-gray-100 font-medium">
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3 text-center font-bold text-green-700">1</td>
+                            <td className="p-3 font-bold text-gray-900">Proof of Plot/Land Ownership</td>
+                            <td className="p-3">Sale deed/registry, mutation (dakhil-kharij) copy</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3 text-center font-bold text-green-700">2</td>
+                            <td className="p-3 font-bold text-gray-900">Aadhaar Card</td>
+                            <td className="p-3">Aadhaar-based e-KYC is mandatory during application</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3 text-center font-bold text-green-700">3</td>
+                            <td className="p-3 font-bold text-gray-900">PAN Card</td>
+                            <td className="p-3">For identity verification</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3 text-center font-bold text-green-700">4</td>
+                            <td className="p-3 font-bold text-gray-900">Khatauni / Bhulekh Copy & Site Location Plan</td>
+                            <td className="p-3">Download from <a href="https://upbhulekh.gov.in" target="_blank" rel="noopener noreferrer" className="text-green-700 underline font-bold">upbhulekh.gov.in</a></td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3 text-center font-bold text-green-700">5</td>
+                            <td className="p-3 font-bold text-gray-900">Property Tax / House Tax Receipt</td>
+                            <td className="p-3">If there's already an existing structure on the plot</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3 text-center font-bold text-green-700">6</td>
+                            <td className="p-3 font-bold text-gray-900">Site Plan & Building Drawings</td>
+                            <td className="p-3">For medium/high-risk: prepared by a COA-registered architect</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3 text-center font-bold text-green-700">7</td>
+                            <td className="p-3 font-bold text-gray-900">Structural Stability Certificate</td>
+                            <td className="p-3">For larger/taller constructions</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3 text-center font-bold text-green-700">8</td>
+                            <td className="p-3 font-bold text-gray-900">Affidavit / Declaration</td>
+                            <td className="p-3">In prescribed format (available on the portal)</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3 text-center font-bold text-green-700">9</td>
+                            <td className="p-3 font-bold text-gray-900">NOCs (where applicable)</td>
+                            <td className="p-3">Fire Dept, Pollution Board, Airport Authority (funnel zone), Ganga proximity (200m)</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3 text-center font-bold text-green-700">10</td>
+                            <td className="p-3 font-bold text-gray-900">Passport-Size Photo & Mobile Number</td>
+                            <td className="p-3">For OTP verification during application</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div className="my-6 p-5 bg-red-50 border border-red-200 rounded-2xl">
+                <p className="text-sm text-red-900 font-semibold leading-relaxed">
+                    <strong>⚠️ Note:</strong> For buildings located within 200 metres of the Ganga in Kashi, VDA follows a <strong>separate special procedure</strong> for repair/reconstruction permission. If your property falls in this zone, check with VDA about this in advance.
+                </p>
+            </div>
+
+            <!-- Mid-Article Legal Desk CTA -->
+            <div className="my-8 p-6 md:p-8 bg-slate-900 text-white rounded-3xl shadow-xl border border-slate-800 relative overflow-hidden">
+                <div className="relative z-10 space-y-4">
+                    <div className="inline-flex items-center gap-2 px-3 py-1 bg-green-500/20 border border-green-500/30 text-green-400 text-xs font-bold rounded-full uppercase tracking-wider">
+                        🛡️ PropertyPass Legal Desk Support
+                    </div>
+                    <h3 className="text-2xl font-bold text-white tracking-tight">Need Help Getting Your VDA Naksha Approved?</h3>
+                    <p className="text-sm text-gray-300 leading-relaxed max-w-2xl">
+                        Our expert team in Varanasi can guide you through the entire FASTPASS application process — from document preparation and architect coordination to portal submission and status tracking. Don't let technical glitches or paperwork delays hold up your construction.
+                    </p>
+                    <div className="pt-2 flex flex-col sm:flex-row items-center gap-4">
+                        <a href="https://wa.me/918400565666?text=Hi%20PropertyPass%20Team,%20I%20need%20help%20with%20my%20VDA%20naksha%20approval%20in%20Varanasi." target="_blank" rel="noopener noreferrer" className="w-full sm:w-auto bg-green-600 hover:bg-green-700 text-white font-bold text-sm px-6 py-3.5 rounded-xl flex items-center justify-center gap-2 transition-all shadow-lg shadow-green-900/30">
+                            📱 Connect on WhatsApp (+91 8400565666) →
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Step-by-Step Online Process to Get Your VDA Naksha Approved</h2>
+
+            <h3 className="text-xl font-bold text-gray-900 mt-8 mb-4">For Low-Risk Plots (up to 100 sq. m residential / 30 sq. m commercial)</h3>
+
+            <div className="space-y-3 my-6">
+                <div className="flex items-start gap-4 p-4 bg-gray-50 rounded-2xl border border-gray-200">
+                    <span className="flex-shrink-0 w-8 h-8 rounded-full bg-green-600 text-white flex items-center justify-center font-bold text-sm">1</span>
+                    <div>
+                        <p className="font-bold text-gray-900 mb-1">Open the Portal</p>
+                        <p className="text-sm text-gray-600">Go to <a href="https://map.up.gov.in" target="_blank" rel="noopener noreferrer" className="text-green-700 underline font-bold">map.up.gov.in</a> in your browser.</p>
+                    </div>
+                </div>
+                <div className="flex items-start gap-4 p-4 bg-gray-50 rounded-2xl border border-gray-200">
+                    <span className="flex-shrink-0 w-8 h-8 rounded-full bg-green-600 text-white flex items-center justify-center font-bold text-sm">2</span>
+                    <div>
+                        <p className="font-bold text-gray-900 mb-1">Register</p>
+                        <p className="text-sm text-gray-600">Sign up with your name and mobile number. The system generates a login ID and password for you.</p>
+                    </div>
+                </div>
+                <div className="flex items-start gap-4 p-4 bg-gray-50 rounded-2xl border border-gray-200">
+                    <span className="flex-shrink-0 w-8 h-8 rounded-full bg-green-600 text-white flex items-center justify-center font-bold text-sm">3</span>
+                    <div>
+                        <p className="font-bold text-gray-900 mb-1">Complete Aadhaar e-KYC</p>
+                        <p className="text-sm text-gray-600">Verify your identity through Aadhaar-based e-KYC.</p>
+                    </div>
+                </div>
+                <div className="flex items-start gap-4 p-4 bg-gray-50 rounded-2xl border border-gray-200">
+                    <span className="flex-shrink-0 w-8 h-8 rounded-full bg-green-600 text-white flex items-center justify-center font-bold text-sm">4</span>
+                    <div>
+                        <p className="font-bold text-gray-900 mb-1">Select VDA</p>
+                        <p className="text-sm text-gray-600">From the list of development authorities, choose <strong>"Varanasi Development Authority (VDA)"</strong> and enter your property details — khasra/plot number, location, area.</p>
+                    </div>
+                </div>
+                <div className="flex items-start gap-4 p-4 bg-gray-50 rounded-2xl border border-gray-200">
+                    <span className="flex-shrink-0 w-8 h-8 rounded-full bg-green-600 text-white flex items-center justify-center font-bold text-sm">5</span>
+                    <div>
+                        <p className="font-bold text-gray-900 mb-1">Select Case Type & Sub-Type</p>
+                        <p className="text-sm text-gray-600">Choose Residential Single Dwelling Unit or the relevant category.</p>
+                    </div>
+                </div>
+                <div className="flex items-start gap-4 p-4 bg-gray-50 rounded-2xl border border-gray-200">
+                    <span className="flex-shrink-0 w-8 h-8 rounded-full bg-green-600 text-white flex items-center justify-center font-bold text-sm">6</span>
+                    <div>
+                        <p className="font-bold text-gray-900 mb-1">Confirm Land Use</p>
+                        <p className="text-sm text-gray-600">Confirm that your land's use matches what's approved under the master plan (residential/commercial).</p>
+                    </div>
+                </div>
+                <div className="flex items-start gap-4 p-4 bg-gray-50 rounded-2xl border border-gray-200">
+                    <span className="flex-shrink-0 w-8 h-8 rounded-full bg-green-600 text-white flex items-center justify-center font-bold text-sm">7</span>
+                    <div>
+                        <p className="font-bold text-gray-900 mb-1">Enter Plot Details</p>
+                        <p className="text-sm text-gray-600">Front, rear, and side setbacks, building height, total covered area, parking space, and entry/exit gate details.</p>
+                    </div>
+                </div>
+                <div className="flex items-start gap-4 p-4 bg-gray-50 rounded-2xl border border-gray-200">
+                    <span className="flex-shrink-0 w-8 h-8 rounded-full bg-green-600 text-white flex items-center justify-center font-bold text-sm">8</span>
+                    <div>
+                        <p className="font-bold text-gray-900 mb-1">Upload Documents</p>
+                        <p className="text-sm text-gray-600">Upload scanned copies of all required documents listed above.</p>
+                    </div>
+                </div>
+                <div className="flex items-start gap-4 p-4 bg-gray-50 rounded-2xl border border-gray-200">
+                    <span className="flex-shrink-0 w-8 h-8 rounded-full bg-green-600 text-white flex items-center justify-center font-bold text-sm">9</span>
+                    <div>
+                        <p className="font-bold text-gray-900 mb-1">Fill the Self-Declaration / Affidavit</p>
+                        <p className="text-sm text-gray-600">Confirm that construction will comply with the bylaws.</p>
+                    </div>
+                </div>
+                <div className="flex items-start gap-4 p-4 bg-green-50 rounded-2xl border border-green-300">
+                    <span className="flex-shrink-0 w-8 h-8 rounded-full bg-green-600 text-white flex items-center justify-center font-bold text-sm">10</span>
+                    <div>
+                        <p className="font-bold text-green-900 mb-1">Pay ₹1 Fee and Submit ✅</p>
+                        <p className="text-sm text-green-800">The portal's software automatically checks your inputs, and if all norms are met, a self-certified map and approval certificate becomes <strong>available for download within minutes</strong>.</p>
+                    </div>
+                </div>
+            </div>
+
+            <h3 className="text-xl font-bold text-gray-900 mt-10 mb-4">For Medium and High-Risk Plots</h3>
+
+            <div className="space-y-3 my-6">
+                <div className="flex items-start gap-4 p-4 bg-gray-50 rounded-2xl border border-gray-200">
+                    <span className="flex-shrink-0 w-8 h-8 rounded-full bg-amber-600 text-white flex items-center justify-center font-bold text-sm">1</span>
+                    <div>
+                        <p className="font-bold text-gray-900 mb-1">Hire a COA-Registered Architect</p>
+                        <p className="text-sm text-gray-600">For this category, applications can only be submitted through the architect's login, not directly by the applicant. Verify architect registration at <a href="https://coa.gov.in" target="_blank" rel="noopener noreferrer" className="text-green-700 underline font-bold">coa.gov.in</a>.</p>
+                    </div>
+                </div>
+                <div className="flex items-start gap-4 p-4 bg-gray-50 rounded-2xl border border-gray-200">
+                    <span className="flex-shrink-0 w-8 h-8 rounded-full bg-amber-600 text-white flex items-center justify-center font-bold text-sm">2</span>
+                    <div>
+                        <p className="font-bold text-gray-900 mb-1">Architect Submits Application</p>
+                        <p className="text-sm text-gray-600">The architect logs into <a href="https://map.up.gov.in" target="_blank" rel="noopener noreferrer" className="text-green-700 underline font-bold">map.up.gov.in</a> with their registration number, enters your property details, and uploads the CAD drawing (in PreDCR format).</p>
+                    </div>
+                </div>
+                <div className="flex items-start gap-4 p-4 bg-gray-50 rounded-2xl border border-gray-200">
+                    <span className="flex-shrink-0 w-8 h-8 rounded-full bg-amber-600 text-white flex items-center justify-center font-bold text-sm">3</span>
+                    <div>
+                        <p className="font-bold text-gray-900 mb-1">Auto-Scrutiny by System</p>
+                        <p className="text-sm text-gray-600">The system automatically scrutinizes the drawing — checking setbacks, FAR, parking, and height against norms, and flags any deficiencies immediately.</p>
+                    </div>
+                </div>
+                <div className="flex items-start gap-4 p-4 bg-gray-50 rounded-2xl border border-gray-200">
+                    <span className="flex-shrink-0 w-8 h-8 rounded-full bg-amber-600 text-white flex items-center justify-center font-bold text-sm">4</span>
+                    <div>
+                        <p className="font-bold text-gray-900 mb-1">Integrated NOC Collection</p>
+                        <p className="text-sm text-gray-600">Required NOCs (fire, environment, etc.) are integrated into the same online application — no need to visit multiple departments.</p>
+                    </div>
+                </div>
+                <div className="flex items-start gap-4 p-4 bg-gray-50 rounded-2xl border border-gray-200">
+                    <span className="flex-shrink-0 w-8 h-8 rounded-full bg-amber-600 text-white flex items-center justify-center font-bold text-sm">5</span>
+                    <div>
+                        <p className="font-bold text-gray-900 mb-1">Pay Scrutiny & Map Fee Online</p>
+                        <p className="text-sm text-gray-600">The system auto-calculates fees based on plot size. Payment via debit/credit card, net banking, or UPI.</p>
+                    </div>
+                </div>
+                <div className="flex items-start gap-4 p-4 bg-gray-50 rounded-2xl border border-gray-200">
+                    <span className="flex-shrink-0 w-8 h-8 rounded-full bg-amber-600 text-white flex items-center justify-center font-bold text-sm">6</span>
+                    <div>
+                        <p className="font-bold text-gray-900 mb-1">VDA Officer Review</p>
+                        <p className="text-sm text-gray-600">The file goes to VDA's respective zonal officer/town planner for approval. A site inspection may also be conducted if required.</p>
+                    </div>
+                </div>
+                <div className="flex items-start gap-4 p-4 bg-green-50 rounded-2xl border border-green-300">
+                    <span className="flex-shrink-0 w-8 h-8 rounded-full bg-green-600 text-white flex items-center justify-center font-bold text-sm">7</span>
+                    <div>
+                        <p className="font-bold text-green-900 mb-1">Download Approved Map ✅</p>
+                        <p className="text-sm text-green-800">Once approved, download the <strong>digitally signed provisional sanction letter and approved map</strong> from the portal.</p>
+                    </div>
+                </div>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">How Much Does It Cost to Get a Naksha Approved?</h2>
+
+            <div className="overflow-x-auto my-6 border border-gray-200 rounded-2xl shadow-sm bg-white">
+                <table className="w-full text-left text-sm text-gray-700 border-collapse">
+                    <thead className="bg-slate-900 text-white font-bold text-xs uppercase">
+                        <tr>
+                            <th className="p-3.5">Category</th>
+                            <th className="p-3.5">Fee Structure</th>
+                        </tr>
+                    </thead>
+                    <tbody className="divide-y divide-gray-100 font-medium">
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-green-700">Low-Risk (≤100 sq. m residential / ≤30 sq. m commercial)</td>
+                            <td className="p-3.5"><strong className="text-green-700">Just ₹1</strong> — no scrutiny charges at all</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-amber-700">Medium & High-Risk</td>
+                            <td className="p-3.5">Auto-calculated on the portal based on plot area, construction type (residential/commercial), and DM circle rate</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <p className="text-gray-700 leading-relaxed mb-6">
+                Payment is fully online — via <strong>debit/credit card, net banking, or UPI</strong>. For medium and high-risk plots, use the portal's fee calculator or contact VDA's Map Facilitation Cell for the exact amount.
+            </p>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">How to Check Your Application Status</h2>
+            <ul className="list-disc list-inside space-y-2 mb-4 text-gray-700">
+                <li>Log in to the portal and check your file number or mobile number in the <strong>dashboard/citizen search section</strong> to view your status.</li>
+                <li>For applications submitted earlier on the old UPOBPAS portal, you can still check the status of files submitted before July 28, 2026, through the "Online UPOBPAS Map Status" feature on <a href="https://upobpas.in" target="_blank" rel="noopener noreferrer" className="text-green-700 underline font-bold">upobpas.in</a>.</li>
+                <li>For any issues, contact VDA's helpline directly.</li>
+            </ul>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Important Things to Keep in Mind</h2>
+
+            <div className="space-y-4 my-6">
+                <div className="p-5 bg-amber-50/80 rounded-2xl border border-amber-200">
+                    <h4 className="font-bold text-amber-950 text-base mb-1">📋 Verify Land Use First</h4>
+                    <p className="text-sm text-amber-900 leading-relaxed">Before applying, make sure your plot's land use, as shown in VDA's approved master plan (Varanasi Master Plan 2031), matches your intended use. A map prepared on incorrect land use can get rejected.</p>
+                </div>
+                <div className="p-5 bg-amber-50/80 rounded-2xl border border-amber-200">
+                    <h4 className="font-bold text-amber-950 text-base mb-1">🏛️ Special Rules Near the Ganga & Heritage Areas</h4>
+                    <p className="text-sm text-amber-900 leading-relaxed">Ghat areas of Kashi, land within 200 metres of the Ganga, and old-city heritage zones may have additional permissions and ASI guidelines beyond the standard rules.</p>
+                </div>
+                <div className="p-5 bg-amber-50/80 rounded-2xl border border-amber-200">
+                    <h4 className="font-bold text-amber-950 text-base mb-1">🆔 Aadhaar-Based Verification Is Mandatory</h4>
+                    <p className="text-sm text-amber-900 leading-relaxed">To prevent fraudulent naksha approvals under fake names, Aadhaar e-KYC is now compulsory — applications can't proceed without it.</p>
+                </div>
+                <div className="p-5 bg-red-50/80 rounded-2xl border border-red-200">
+                    <h4 className="font-bold text-red-950 text-base mb-1">🚫 Avoid Unregistered Architects</h4>
+                    <p className="text-sm text-red-900 leading-relaxed">Always get your map prepared by a Council of Architecture (COA)-registered architect; you can verify their registration at <a href="https://coa.gov.in" target="_blank" rel="noopener noreferrer" className="text-green-700 underline font-bold">coa.gov.in</a>.</p>
+                </div>
+                <div className="p-5 bg-red-50/80 rounded-2xl border border-red-200">
+                    <h4 className="font-bold text-red-950 text-base mb-1">⛔ Never Construct Without an Approved Naksha</h4>
+                    <p className="text-sm text-red-900 leading-relaxed">VDA continues to take strict action against illegal construction, including sealing and demolition — continuing construction even after a notice can lead to sealing along with police action.</p>
+                </div>
+                <div className="p-5 bg-blue-50/80 rounded-2xl border border-blue-200">
+                    <h4 className="font-bold text-blue-950 text-base mb-1">📜 Don't Forget the Completion Certificate</h4>
+                    <p className="text-sm text-blue-900 leading-relaxed">Once construction is finished, apply for the "Completion Certificate" through the same portal, or you may face issues getting electricity and water connections.</p>
+                </div>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">VDA Helpline and Contact Information</h2>
+
+            <div className="overflow-x-auto my-6 border border-gray-200 rounded-2xl shadow-sm bg-white">
+                <table className="w-full text-left text-sm text-gray-700 border-collapse">
+                    <thead className="bg-green-900 text-white font-bold text-xs uppercase">
+                        <tr>
+                            <th className="p-3.5">Contact</th>
+                            <th className="p-3.5">Details</th>
+                        </tr>
+                    </thead>
+                    <tbody className="divide-y divide-gray-100 font-medium">
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Website</td>
+                            <td className="p-3.5"><a href="https://vdavns.com" target="_blank" rel="noopener noreferrer" className="text-green-700 underline font-bold">vdavns.com</a></td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Vice-Chairman Office</td>
+                            <td className="p-3.5">0542-2282455</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Secretary Office</td>
+                            <td className="p-3.5">0542-2280326</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Helpline / Control Room</td>
+                            <td className="p-3.5 font-bold text-green-700">7518102822</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Email</td>
+                            <td className="p-3.5"><a href="mailto:vcvda.vns@nic.in" className="text-green-700 underline font-bold">vcvda.vns@nic.in</a>, <a href="mailto:vda-varanasi@nic.in" className="text-green-700 underline font-bold">vda-varanasi@nic.in</a></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Frequently Asked Questions (FAQs)</h2>
+            <div className="space-y-4 my-6">
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">Can I still get my naksha approved on UPOBPAS?</h4>
+                    <p className="text-sm text-gray-600">No. UPOBPAS stopped accepting new applications from June 20, 2026. All new applications now go through the new FASTPASS system on the <a href="https://map.up.gov.in" target="_blank" rel="noopener noreferrer" className="text-green-700 underline font-bold">map.up.gov.in</a> portal.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">Up to how many square metres can I build without full plan approval?</h4>
+                    <p className="text-sm text-gray-600">Residential plots up to 100 sq. m and commercial plots up to 30 sq. m don't require full approval, but online registration and self-certification on the portal — with a ₹1 fee — is still mandatory.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">How long does it take to get a naksha approved?</h4>
+                    <p className="text-sm text-gray-600">For low-risk plots using self-certification, approval typically comes through within minutes. For medium and high-risk categories, after the system's auto-scrutiny and officer review, approval usually comes within a few weeks.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">Do I need to visit the VDA office to get my naksha approved?</h4>
+                    <p className="text-sm text-gray-600">No, the entire process is now online. Low-risk applicants can apply from home, while medium/high-risk applications must be submitted online through a registered architect.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">How does naksha approval work for houses near the Ganga?</h4>
+                    <p className="text-sm text-gray-600">Buildings within 200 metres of the Ganga require repair/reconstruction permission through VDA's separate special procedure, which includes additional permissions and guidelines. Contact VDA's Map Facilitation Cell for details.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">Why is Aadhaar required for the application?</h4>
+                    <p className="text-sm text-gray-600">To prevent fraud and ensure that the correct property owner is applying, Aadhaar-based e-KYC has been made mandatory for every naksha application.</p>
+                </div>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Conclusion</h2>
+            <p className="text-gray-700 leading-relaxed mb-6">
+                Getting your naksha approved by VDA in 2026 is faster, easier, and more transparent than ever before — especially for small plot owners, who can now self-certify their map from home in a matter of minutes, without paying architect fees or making repeated office visits. Just remember that the old UPOBPAS portal no longer works — always start a new application on <a href="https://map.up.gov.in" target="_blank" rel="noopener noreferrer" className="text-green-700 underline font-bold">map.up.gov.in</a>, keep your documents ready, and make sure you follow basic norms like correct land use and setbacks before applying.
+            </p>
+            <p className="text-gray-700 leading-relaxed mb-6">
+                If you're ever unsure, don't hesitate to reach out to VDA's Map Facilitation Cell or helpline. And before starting construction, get your property documents verified — use PropertyPass's free <a href="/tools/document-checklist" className="text-green-700 font-bold underline">Property Document Checklist Tool</a> or connect with our <a href="/vda-approved-hub" className="text-green-700 font-bold underline">VDA Approved Properties Hub</a>.
+            </p>
+
+            <div className="my-6 p-5 bg-gray-100 border border-gray-300 rounded-2xl">
+                <p className="text-xs text-gray-500 font-medium leading-relaxed">
+                    <strong>Disclaimer:</strong> Government portals, fees, and rules change from time to time. Before applying, please check VDA's official website (<a href="https://vdavns.com" target="_blank" rel="noopener noreferrer" className="text-gray-600 underline">vdavns.com</a>) or the portal (<a href="https://map.up.gov.in" target="_blank" rel="noopener noreferrer" className="text-gray-600 underline">map.up.gov.in</a>) for the latest updates.
+                </p>
+            </div>
+
+            <!-- End-Article Legal Desk CTA -->
+            <div className="my-12 p-8 md:p-10 bg-gradient-to-br from-green-900 via-emerald-950 to-slate-900 text-white rounded-3xl shadow-2xl border border-green-800/40 relative overflow-hidden text-center md:text-left">
+                <div className="flex flex-col md:flex-row items-center justify-between gap-8">
+                    <div className="space-y-3 max-w-2xl">
+                        <span className="inline-block bg-green-500/20 text-green-300 border border-green-500/30 text-xs font-bold px-3.5 py-1 rounded-full uppercase tracking-wider">VDA Naksha Approval Assistance</span>
+                        <h3 className="text-2xl md:text-3xl font-extrabold text-white">Need Expert Help With Your Building Plan Approval?</h3>
+                        <p className="text-sm text-gray-300 leading-relaxed">
+                            From document preparation to architect coordination, portal submission to status tracking — our Varanasi-based team handles the entire naksha approval process. Share your property details on WhatsApp and get started today.
+                        </p>
+                    </div>
+                    <div className="shrink-0 flex flex-col gap-3 w-full md:w-auto">
+                        <a href="https://wa.me/918400565666?text=Hi%20PropertyPass%20Team,%20I%20need%20help%20with%20my%20VDA%20naksha%20approval%20in%20Varanasi." target="_blank" rel="noopener noreferrer" className="bg-green-500 hover:bg-green-600 text-gray-950 font-black text-base px-8 py-4 rounded-2xl flex items-center justify-center gap-2 transition-all shadow-xl shadow-green-500/20">
+                            💬 WhatsApp Legal Desk (+91 8400565666)
+                        </a>
+                        <p className="text-[11px] text-gray-400 text-center">Fast response within 30 mins • Confidential & Official Audit</p>
+                    </div>
+                </div>
+            </div>
+        `
+    },
+    {
+        id: 'blog-vda-map-approval-time-and-fees',
+        slug: 'vda-house-map-approval-time-and-fees',
+        title: 'VDA House Map Approval: How Much Time and Fees Does It Take? (2026 Complete Guide)',
+        excerpt: 'How much time and fees does it take to get a house map approved by VDA in Varanasi? See the official 2026 Varanasi Development Authority fee chart, timelines by low/medium/high risk category, and a full worked fee calculation example.',
+        category: 'Building Approval',
+        author: 'PropertyPass Legal Desk',
+        published_at: '2026-09-07T00:00:00.000Z',
+        created_at: '2026-09-07T00:00:00.000Z',
+        coverImage: '/images/blog/vda-map-approval-fees-time.png',
+        imageAlt: 'VDA House Map Approval Time and Fees 2026 — Varanasi Building Plan Fee Chart',
+        tags: ['VDA house map approval time and fees', 'VDA fee chart 2026', 'FASTPASS VDA Varanasi', 'naksha pass cost Varanasi', 'VDA building construction permission fee'],
+        faqs: [
+            {
+                q: "Which category gets the fastest naksha approval from VDA?",
+                a: "The low-risk category (residential up to 100 sq. m / commercial up to 30 sq. m) — self-certification gets your naksha approved within minutes."
+            },
+            {
+                q: "Which category has the lowest fee?",
+                a: "The low-risk category costs just a nominal ₹1. For a standard residential plot (medium/high risk), the building construction permission fee is only ₹0.5 per sq. m, while commercial buildings go up to ₹30 per sq. m."
+            },
+            {
+                q: "Does the fee include the architect's charges?",
+                a: "No. All the fees mentioned are only VDA's government charges. The architect/engineer's professional fee, structural certificate cost, and NOC fees are separate and vary depending on the professional or agency you engage."
+            },
+            {
+                q: "Does the fee change every year?",
+                a: "Yes — VDA's board has approved a provision for automatic annual increases in development charges from April 1 each year, based on the Income Tax Department's cost index, so always check current rates before applying."
+            },
+            {
+                q: "What happens if the naksha isn't approved within the expected timeframe?",
+                a: "If there's a deficiency in your application, the portal notifies you and gives you a chance to respond. For repeated delays, you can file a complaint with VDA's helpline or through the Jansunwai portal."
+            },
+            {
+                q: "Does compounding (shaman) take longer than a regular naksha approval?",
+                a: "Yes, generally it does — because it involves a site inspection, verification of existing construction, and an additional compounding fee calculation."
+            }
+        ],
+        content: `
+            <div className="mb-6 p-4 bg-gray-50 border border-gray-200 rounded-2xl text-xs text-gray-500 font-semibold flex items-center justify-between">
+                <span>📅 <strong>Last updated:</strong> September 2026</span>
+                <span>🛡️ <strong>Reviewed by:</strong> PropertyPass Legal Desk</span>
+            </div>
+
+            <p className="lead text-lg text-gray-800 font-medium leading-relaxed mb-6">
+                Before building a house, shop, or any structure in Varanasi, the biggest question people ask is — <strong>how long will it actually take to get the naksha approved by VDA, and what will the total fee come to?</strong> This question matters even more in 2026, because the entire system has changed — the old UPOBPAS portal has been shut down, the new <a href="/blog/vda-naksha-pass-kaise-kare-2026" className="text-green-700 font-bold underline">FASTPASS system</a> is now in force, and VDA itself has released a fresh, updated fee structure.
+            </p>
+
+            <p className="text-gray-700 leading-relaxed mb-6">
+                In this blog, we'll walk you through VDA's official fee chart, the real timeline for each category, and a complete worked example so you can estimate the total cost and waiting time for your own plot.
+            </p>
+
+            <img src="/images/blog/vda-map-approval-fees-time.png" alt="VDA House Map Approval Time and Fees 2026 — Varanasi Building Plan Fee Chart" className="w-full h-auto rounded-3xl border border-gray-200 shadow-xl my-8" />
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Why Time and Fees Depend on the Category</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                Under the new UP Model Building Bylaws 2025-26, every construction is classified by risk level, and both the timeline and fee structure differ for each category:
+            </p>
+            <ul className="list-disc list-inside space-y-2 mb-6 text-gray-700">
+                <li><strong>Low Risk</strong> — Residential up to 100 sq. m, Commercial up to 30 sq. m</li>
+                <li><strong>Medium Risk</strong> — Residential up to 500 sq. m, Commercial up to 200 sq. m (through an architect)</li>
+                <li><strong>High Risk</strong> — Larger plots, group housing, commercial towers, hotels, etc.</li>
+            </ul>
+            <p className="text-gray-700 leading-relaxed mb-6">
+                So there's no single answer to "how long does VDA take to approve a naksha" — it entirely depends on which category your plot falls into.
+            </p>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">VDA Naksha Approval Timeline</h2>
+
+            <div className="overflow-x-auto my-6 border border-gray-200 rounded-2xl shadow-sm bg-white">
+                <table className="w-full text-left text-sm text-gray-700 border-collapse">
+                    <thead className="bg-slate-900 text-white font-bold text-xs uppercase">
+                        <tr>
+                            <th className="p-3.5">Category</th>
+                            <th className="p-3.5">Process</th>
+                            <th className="p-3.5">Estimated Time</th>
+                        </tr>
+                    </thead>
+                    <tbody className="divide-y divide-gray-100 font-medium">
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Low Risk (up to 100 sq. m residential / 30 sq. m commercial)</td>
+                            <td className="p-3.5">Self-certification on the portal</td>
+                            <td className="p-3.5 text-green-700 font-bold">Just a few minutes — auto-generated upon uploading documents</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Medium Risk (100–500 sq. m residential / 30–200 sq. m commercial)</td>
+                            <td className="p-3.5">Trust-based auto-approval with an architect-certified map</td>
+                            <td className="p-3.5">Relatively fast (typically within a few days) once certified by architect</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">High Risk (above 500 sq. m, group housing, commercial)</td>
+                            <td className="p-3.5">Full web-based scrutiny + manual review + NOCs</td>
+                            <td className="p-3.5">Usually a few weeks, depending on NOC requirements</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <p className="text-gray-700 leading-relaxed mb-6">
+                <strong>Worth noting:</strong> Under the old UPOBPAS system, the government claimed a 15-day approval window, but in practice, frequent server issues caused delays — which is exactly why the government shut it down and replaced it with FASTPASS. Under the new system, recent data from other UP development authorities shows around 75% of applications are being approved within the stipulated timeframe, and applicants can track their file and NOC status live on the portal.
+            </p>
+
+            <!-- Mid-Article CTA -->
+            <div className="my-8 p-6 md:p-8 bg-slate-900 text-white rounded-3xl shadow-xl border border-slate-800 relative overflow-hidden">
+                <div className="relative z-10 space-y-4">
+                    <div className="inline-flex items-center gap-2 px-3 py-1 bg-green-500/20 border border-green-500/30 text-green-400 text-xs font-bold rounded-full uppercase tracking-wider">
+                        ⚡ FASTPASS Map Approval Support
+                    </div>
+                    <h3 className="text-2xl font-bold text-white tracking-tight">Need Assistance with VDA Map Submission & Fee Estimation?</h3>
+                    <p className="text-sm text-gray-300 leading-relaxed max-w-2xl">
+                        Our expert team in Varanasi helps you calculate exact VDA fees, prepare architectural blueprints, coordinate with registered architects, and file your application error-free on the map.up.gov.in portal.
+                    </p>
+                    <div className="pt-2 flex flex-col sm:flex-row items-center gap-4">
+                        <a href="https://wa.me/918400565666?text=Hi%20PropertyPass%20Team,%20I%20need%20help%20calculating%20fees%20and%20submitting%20my%20VDA%20naksha." target="_blank" rel="noopener noreferrer" className="w-full sm:w-auto bg-green-600 hover:bg-green-700 text-white font-bold text-sm px-6 py-3.5 rounded-xl flex items-center justify-center gap-2 transition-all shadow-lg shadow-green-900/30">
+                            📱 Chat with Map Facilitation Team on WhatsApp (+91 8400565666) →
+                        </a>
+                        <a href="/vda-approved-hub" className="w-full sm:w-auto bg-gray-800 hover:bg-gray-700 text-gray-200 border border-gray-700 font-bold text-sm px-6 py-3.5 rounded-xl flex items-center justify-center transition-all">
+                            Explore VDA Approved Hub
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">VDA's Official Fee Structure — Financial Year 2025-26</h2>
+            <p className="text-gray-700 leading-relaxed mb-6">
+                VDA officially announced a new fee structure effective from April 1, 2025, under directives issued on March 28, 2025. This fee chart is still in effect and is the most reliable source for understanding the actual cost of your application:
+            </p>
+
+            <h3 className="text-xl font-bold text-gray-900 mt-8 mb-4">1. Building Construction Permission Fee</h3>
+            <p className="text-gray-700 leading-relaxed mb-4">This fee is charged per square metre of your built-up area:</p>
+
+            <div className="overflow-x-auto my-6 border border-gray-200 rounded-2xl shadow-sm bg-white">
+                <table className="w-full text-left text-sm text-gray-700 border-collapse">
+                    <thead className="bg-green-900 text-white font-bold text-xs uppercase">
+                        <tr>
+                            <th className="p-3.5">Building Use</th>
+                            <th className="p-3.5">Fee (per sq. m)</th>
+                        </tr>
+                    </thead>
+                    <tbody className="divide-y divide-gray-100 font-medium">
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Commercial / Shopping Complex / Shopping Mall / Cinema / Multiplex / Mixed Use / Office</td>
+                            <td className="p-3.5 font-bold text-green-800">₹30</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Group Housing</td>
+                            <td className="p-3.5 font-bold text-green-800">₹15</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Residential Plot & Other Uses</td>
+                            <td className="p-3.5 font-bold text-green-800">₹0.5</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h3 className="text-xl font-bold text-gray-900 mt-8 mb-4">2. Development/Layout Permission Fee — For Colonies and Layouts</h3>
+            <p className="text-gray-700 leading-relaxed mb-4">If you're developing a colony or a large layout (not applicable to a single house map):</p>
+
+            <div className="overflow-x-auto my-6 border border-gray-200 rounded-2xl shadow-sm bg-white">
+                <table className="w-full text-left text-sm text-gray-700 border-collapse">
+                    <thead className="bg-slate-900 text-white font-bold text-xs uppercase">
+                        <tr>
+                            <th className="p-3.5">Plot Area</th>
+                            <th className="p-3.5">Fee</th>
+                        </tr>
+                    </thead>
+                    <tbody className="divide-y divide-gray-100 font-medium">
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Up to 1.0 hectare</td>
+                            <td className="p-3.5 font-bold text-slate-900">₹10,000</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">1.0 to 2.5 hectares</td>
+                            <td className="p-3.5 font-bold text-slate-900">₹20,000</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">2.5 to 5.0 hectares</td>
+                            <td className="p-3.5 font-bold text-slate-900">₹30,000</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Above 5.0 hectares</td>
+                            <td className="p-3.5 font-bold text-slate-900">₹30,000 + ₹15,000 for every additional 5.0 hectares</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h3 className="text-xl font-bold text-gray-900 mt-8 mb-4">3. Inspection Fee</h3>
+            <ul className="list-disc list-inside space-y-2 mb-6 text-gray-700">
+                <li><strong>For building construction permission:</strong> ₹20</li>
+                <li><strong>For development permission:</strong> ₹10</li>
+            </ul>
+
+            <h3 className="text-xl font-bold text-gray-900 mt-8 mb-4">4. Other Charges</h3>
+            <ul className="list-disc list-inside space-y-2 mb-6 text-gray-700">
+                <li><strong>Ambar Shulk (stacking fee):</strong> ₹0.50 per sq. m</li>
+                <li><strong>External Development Charges (EDC):</strong>
+                    <ul className="list-circle list-inside ml-6 mt-1 space-y-1 text-gray-600">
+                        <li>General area: ₹1,450</li>
+                        <li>Varanasi region: ₹1,025</li>
+                        <li>Pt. Deendayal Upadhyay Nagar: ₹1,025</li>
+                    </ul>
+                </li>
+            </ul>
+
+            <h3 className="text-xl font-bold text-gray-900 mt-8 mb-4">5. Low-Risk Self-Certification (FASTPASS) Fee</h3>
+            <p className="text-gray-700 leading-relaxed mb-6">
+                If your plot falls in the low-risk category (residential up to 100 sq. m / commercial up to 30 sq. m), you don't need to go through the detailed fee structure above at all — you can get your naksha approved through self-certification on the portal for a <strong>nominal ₹1 fee</strong>, with no separate scrutiny charges.
+            </p>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Fee Calculation Example</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                Let's say you have a <strong>250 sq. m residential plot</strong> (this falls under the medium-risk category, so the map must be filed through an architect):
+            </p>
+
+            <div className="p-6 bg-slate-50 border border-slate-200 rounded-3xl space-y-3 my-6">
+                <div className="flex justify-between items-center text-sm text-slate-700 border-b border-slate-200 pb-2">
+                    <span>Building construction permission fee (250 × ₹0.5):</span>
+                    <span className="font-bold text-slate-900">₹125</span>
+                </div>
+                <div className="flex justify-between items-center text-sm text-slate-700 border-b border-slate-200 pb-2">
+                    <span>Inspection fee:</span>
+                    <span className="font-bold text-slate-900">₹20</span>
+                </div>
+                <div className="flex justify-between items-center text-sm text-slate-700 border-b border-slate-200 pb-2">
+                    <span>Ambar shulk (stacking fee 250 × ₹0.50):</span>
+                    <span className="font-bold text-slate-900">₹125</span>
+                </div>
+                <div className="flex justify-between items-center text-sm text-slate-700 border-b border-slate-200 pb-2">
+                    <span>External development charges (Varanasi region):</span>
+                    <span className="font-bold text-slate-900">₹1,025</span>
+                </div>
+                <div className="flex justify-between items-center text-base font-extrabold text-green-800 pt-1">
+                    <span>Estimated Total Government Fee:</span>
+                    <span>₹1,295</span>
+                </div>
+                <p className="text-xs text-slate-500 mt-2">
+                    * Covers only VDA's fixed charges — excludes architect fees, structural engineer certificates, or external NOC fees.
+                </p>
+            </div>
+
+            <p className="text-gray-700 leading-relaxed mb-6">
+                Now, if that same 250 sq. m plot were for <strong>commercial</strong> use (shopping complex/office) instead, just the building construction permission fee alone would be 250 × ₹30 = <strong>₹7,500</strong> — so the fee difference between residential and commercial use is substantial.
+            </p>
+
+            <div className="p-4 bg-amber-50 border border-amber-200 rounded-2xl text-sm text-amber-900 my-6">
+                <strong>Keep in mind:</strong> This is only an illustrative example. Your actual fee depends on your plot's exact area, height, use, and any additional applicable conditions. Always confirm the exact amount using the portal's fee calculator or by contacting VDA's Map Facilitation Cell. Also try our <a href="/tools/stamp-duty-calculator" className="font-bold underline text-amber-950">Stamp Duty Calculator</a> and <a href="/tools/circle-rate-finder" className="font-bold underline text-amber-950">Circle Rate Finder</a> when planning property purchases.
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Factors That Affect Both Time and Fees</h2>
+            <div className="space-y-4 my-6">
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">1. Plot Category (Low / Medium / High Risk)</h4>
+                    <p className="text-sm text-gray-600">The larger and riskier the construction, the more scrutiny, authority checks, and time it requires.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">2. Building Use</h4>
+                    <p className="text-sm text-gray-600">Commercial, group housing, or mixed-use buildings are charged several times more per sq. m than residential (₹0.5 vs. ₹15–₹30).</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">3. Document Completeness</h4>
+                    <p className="text-sm text-gray-600">Incomplete or incorrect documents cause the file to bounce back repeatedly — review our <a href="/tools/document-checklist" className="text-green-700 font-bold underline">Document Checklist Tool</a> before applying.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">4. Applicable NOCs</h4>
+                    <p className="text-sm text-gray-600">Additional NOCs from fire, environment, traffic, or airport authorities can extend overall processing time.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">5. Ganga-Adjacent & Heritage Areas</h4>
+                    <p className="text-sm text-gray-600">Properties within 200 metres of the Ganga in Kashi, or in designated heritage zones, require extra clearance levels.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">6. Architect's Experience</h4>
+                    <p className="text-sm text-gray-600">A COA-registered, experienced architect who submits a properly formatted drawing gets approval faster with zero rejections.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">7. Compounding (Shaman) Fee</h4>
+                    <p className="text-sm text-gray-600">If you've already constructed without prior approval, a separate compounding fee applies on top of standard charges.</p>
+                </div>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">What to Do If There's a Delay</h2>
+            <ul className="list-disc list-inside space-y-3 mb-6 text-gray-700">
+                <li>Log in to the portal (<a href="https://map.up.gov.in" target="_blank" rel="noopener noreferrer" className="text-green-700 font-bold underline">map.up.gov.in</a>) to check your file's live status — you can clearly see which department or officer is reviewing it.</li>
+                <li>If the file is held up due to a missing document or NOC, respond immediately through the query section available on the portal.</li>
+                <li>For persistent delays, contact VDA's Map Facilitation Cell or helpline (7518102822) directly.</li>
+                <li>For serious unresolved complaints, you can file an official grievance on the UP Jansunwai portal (<a href="https://jansunwai.up.nic.in" target="_blank" rel="noopener noreferrer" className="text-green-700 font-bold underline">jansunwai.up.nic.in</a>).</li>
+            </ul>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Frequently Asked Questions (FAQs)</h2>
+            <div className="space-y-4 my-6">
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">Which category gets the fastest naksha approval from VDA?</h4>
+                    <p className="text-sm text-gray-600">The low-risk category (residential up to 100 sq. m / commercial up to 30 sq. m) — self-certification gets your naksha approved within minutes.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">Which category has the lowest fee?</h4>
+                    <p className="text-sm text-gray-600">The low-risk category costs just a nominal ₹1. For a standard residential plot (medium/high risk), the building construction permission fee is only ₹0.5 per sq. m, while commercial buildings go up to ₹30 per sq. m.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">Does the fee include the architect's charges?</h4>
+                    <p className="text-sm text-gray-600">No. All the fees mentioned above are only VDA's government charges. The architect/engineer's professional fee, structural certificate cost, and NOC fees are separate and vary depending on the professional or agency you engage.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">Does the fee change every year?</h4>
+                    <p className="text-sm text-gray-600">Yes — VDA's board has already approved a provision for automatic annual increases in development charges from April 1 each year, based on the Income Tax Department's cost index, so always check the current rates on the portal before applying.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">What happens if the naksha isn't approved within the expected timeframe?</h4>
+                    <p className="text-sm text-gray-600">If there's a deficiency in your application, the portal notifies you and gives you a chance to respond. For repeated delays, you can file a complaint with VDA's helpline or through the Jansunwai portal.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">Does compounding (shaman) take longer than a regular naksha approval?</h4>
+                    <p className="text-sm text-gray-600">Yes, generally it does — because it involves a site inspection, verification of the existing construction, and an additional compounding fee calculation, which typically takes somewhat longer than approving a fresh naksha.</p>
+                </div>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Conclusion</h2>
+            <p className="text-gray-700 leading-relaxed mb-6">
+                Both the time and fees for getting your naksha approved by VDA depend entirely on your plot's size, use, and category (Low/Medium/High Risk). For small residential plots (up to 100 sq. m), the process is now nearly free and completes within minutes, while larger or commercial buildings face significantly higher per-sq.-m fees and can take a few weeks for approval. Always check the current fee and processing time on VDA's official website (<a href="https://vdavns.com" target="_blank" rel="noopener noreferrer" className="text-green-700 font-bold underline">vdavns.com</a>) and portal (<a href="https://map.up.gov.in" target="_blank" rel="noopener noreferrer" className="text-green-700 font-bold underline">map.up.gov.in</a>) before applying.
+            </p>
+            <p className="text-xs text-gray-500 italic mb-8">
+                *Note: The fees mentioned in this blog are based on VDA's official announcement for Financial Year 2025-26. For the latest and most accurate fee information, please check current notices on vdavns.com or the map.up.gov.in portal.*
+            </p>
+
+            <!-- End-Article CTA -->
+            <div className="my-12 p-8 md:p-10 bg-gradient-to-br from-green-900 via-emerald-950 to-slate-900 text-white rounded-3xl shadow-2xl border border-green-800/40 relative overflow-hidden text-center md:text-left">
+                <div className="flex flex-col md:flex-row items-center justify-between gap-8">
+                    <div className="space-y-3 max-w-2xl">
+                        <span className="inline-block bg-green-500/20 text-green-300 border border-green-500/30 text-xs font-bold px-3.5 py-1 rounded-full uppercase tracking-wider">VDA Fee Estimation & Fastpass Filing</span>
+                        <h3 className="text-2xl md:text-3xl font-extrabold text-white">Get Complete Naksha Approval Assistance in Varanasi</h3>
+                        <p className="text-sm text-gray-300 leading-relaxed">
+                            Need help estimating your exact VDA fees or filing your map through a registered architect? Our Varanasi legal desk provides end-to-end support for house map approvals.
+                        </p>
+                    </div>
+                    <div className="shrink-0 flex flex-col gap-3 w-full md:w-auto">
+                        <a href="https://wa.me/918400565666?text=Hi%20PropertyPass%20Team,%20I%20need%20help%20with%20VDA%20naksha%20fee%20calculation%20and%20map%20approval." target="_blank" rel="noopener noreferrer" className="bg-green-500 hover:bg-green-600 text-gray-950 font-black text-base px-8 py-4 rounded-2xl flex items-center justify-center gap-2 transition-all shadow-xl shadow-green-500/20">
+                            💬 WhatsApp Legal Desk (+91 8400565666)
+                        </a>
+                        <p className="text-[11px] text-gray-400 text-center">Fast response within 30 mins • Confidential & Official Audit</p>
+                    </div>
+                </div>
+            </div>
+        `
+    },
+    {
+        id: 'blog-vda-leasehold-to-freehold-conversion',
+        slug: 'vda-leasehold-to-freehold-conversion-varanasi',
+        title: 'VDA Plot/Property Freehold Kaise Karayein: Leasehold to Freehold Conversion Guide 2026 (Varanasi)',
+        excerpt: 'Complete guide to converting your VDA leasehold plot or property into freehold in Varanasi — official freehold fee, levy charges, required documents, and the step-by-step online process via janhit.upda.in in 2026.',
+        category: 'Property Rights',
+        author: 'PropertyPass Legal Desk',
+        published_at: '2026-09-07T00:00:00.000Z',
+        created_at: '2026-09-07T00:00:00.000Z',
+        coverImage: '/images/blog/vda-leasehold-to-freehold-guide.png',
+        imageAlt: 'VDA Leasehold to Freehold Conversion Guide Varanasi 2026 — Official Janhit UP Portal Process',
+        tags: ['VDA leasehold to freehold conversion', 'VDA freehold fee 2026', 'janhit upda in Varanasi', 'VDA property conversion charges', 'VDA Sampatti Vibhag Varanasi'],
+        faqs: [
+            {
+                q: "What is the freehold conversion fee charged by VDA?",
+                a: "VDA charges a freehold fee equal to 12% of the assessed cost of the land, plus a levy charge calculated at 2% per annum from 1 May 1998 to the date of application, plus a flat ₹2,500 online application/service fee."
+            },
+            {
+                q: "Where do I apply for VDA freehold conversion online?",
+                a: "Applications are submitted through janhit.upda.in, the Uttar Pradesh Housing & Urban Planning Department's Janhit Guarantee portal, under the 'OFHS – Application for Freehold' service, after selecting Varanasi Development Authority (VDA) from the list of authorities."
+            },
+            {
+                q: "Can I convert my property to freehold if I still owe VDA money?",
+                a: "No. All outstanding dues — including instalments, ground rent, and other applicable charges — must be cleared before VDA will process your freehold conversion application."
+            },
+            {
+                q: "What if the original allottee has passed away?",
+                a: "The property is first transferred to the legal heirs upon submission of the required succession documents (death certificate, legal heir/succession certificate, etc.), after which the legal heir can apply for freehold conversion."
+            },
+            {
+                q: "Can I mortgage a leasehold property for a loan?",
+                a: "Yes, but only after obtaining an NOC from VDA. This requirement applies whether the property is leasehold or has already been converted to freehold."
+            },
+            {
+                q: "Is there a deadline to apply for freehold conversion?",
+                a: "There's no widely publicized cut-off date for VDA's freehold scheme itself, but keep in mind that the levy charge is time-based (2% per annum from 1 May 1998 to your application date) — so the earlier you apply, the lower this component is."
+            },
+            {
+                q: "Do I need a lawyer to apply for freehold conversion?",
+                a: "It's not mandatory — the process can be completed through the janhit.upda.in portal yourself. However, if your case involves inheritance, a mortgaged property, or missing original documents, consulting a property lawyer can help avoid delays."
+            }
+        ],
+        content: `
+            <div className="mb-6 p-4 bg-gray-50 border border-gray-200 rounded-2xl text-xs text-gray-500 font-semibold flex items-center justify-between">
+                <span>📅 <strong>Last updated:</strong> September 2026</span>
+                <span>🛡️ <strong>Reviewed by:</strong> PropertyPass Legal Desk</span>
+            </div>
+
+            <p className="lead text-lg text-gray-800 font-medium leading-relaxed mb-6">
+                If you own a plot or house allotted by the <strong>Varanasi Development Authority (VDA)</strong> on a leasehold basis, you may have heard your neighbours or relatives talking about "converting it to freehold." This isn't just paperwork — it's one of the most important steps you can take to secure full, permanent ownership of your property in Varanasi. A leasehold property technically still belongs to VDA, with you holding it only for a lease term; a freehold property becomes completely and permanently yours.
+            </p>
+
+            <p className="text-gray-700 leading-relaxed mb-6">
+                In this guide, we'll walk you through exactly how VDA's leasehold-to-freehold conversion works in 2026 — the official conversion fee structure (12% + 2% levy), the documents you'll need, and the step-by-step online process via <a href="https://janhit.upda.in" target="_blank" rel="noopener noreferrer" className="text-green-700 font-bold underline">janhit.upda.in</a>.
+            </p>
+
+            <img src="/images/blog/vda-leasehold-to-freehold-guide.png" alt="VDA Leasehold to Freehold Conversion Guide Varanasi 2026 — Official Janhit UP Portal Process" className="w-full h-auto rounded-3xl border border-gray-200 shadow-xl my-8" />
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Leasehold vs Freehold: What's the Real Difference?</h2>
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-6 my-6">
+                <div className="p-6 bg-slate-50 border border-slate-200 rounded-3xl">
+                    <h3 className="text-lg font-bold text-slate-900 mb-2 flex items-center gap-2">
+                        <span>📜</span> Leasehold Property
+                    </h3>
+                    <p className="text-sm text-slate-600 leading-relaxed">
+                        VDA (as the original land-owning authority) allots the plot/house to you on a long-term lease. Legally, the land still belongs to VDA, and you hold rights over it only for the lease period, subject to VDA's terms and conditions.
+                    </p>
+                </div>
+                <div className="p-6 bg-green-50/80 border border-green-200 rounded-3xl">
+                    <h3 className="text-lg font-bold text-green-950 mb-2 flex items-center gap-2">
+                        <span>🏛️</span> Freehold Property
+                    </h3>
+                    <p className="text-sm text-green-900 leading-relaxed">
+                        Once converted, you become the absolute owner of both the land and the structure on it, with no restrictions tied to a lease. You get full rights to sell, transfer, mortgage, or pass it on to heirs without needing VDA's permission for routine transactions.
+                    </p>
+                </div>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Why Should You Convert Your VDA Property to Freehold?</h2>
+            <ul className="list-disc list-inside space-y-3 mb-6 text-gray-700">
+                <li><strong>Full, permanent ownership:</strong> No dependency on lease renewal or VDA's continued consent.</li>
+                <li><strong>Easier home loans:</strong> Banks and NBFCs strongly prefer lending against freehold property, since the title is cleaner and more secure.</li>
+                <li><strong>Smoother resale:</strong> Buyers pay a premium for freehold property and face far fewer complications during legal due diligence.</li>
+                <li><strong>Simplified inheritance:</strong> Transferring freehold property to legal heirs is far less procedurally complex than a leasehold transfer.</li>
+                <li><strong>No recurring lease restrictions:</strong> Freedom in how you modify the property (subject to standard <a href="/blog/vda-house-map-approval-time-and-fees" className="text-green-700 font-bold underline">VDA building bylaws & map approval</a>).</li>
+            </ul>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Eligibility for VDA Freehold Conversion</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                Before applying, keep the following essential criteria in mind (based on VDA's published terms for allotted properties):
+            </p>
+            <div className="space-y-4 my-6">
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">1. Valid Allotment / Lease Document</h4>
+                    <p className="text-sm text-gray-600">You (or your legal heirs, in case of the original allottee's demise) must hold a valid VDA allotment or lease document for the property.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">2. All VDA Dues Must Be Cleared</h4>
+                    <p className="text-sm text-gray-600">All financial dues owed to VDA — instalments, ground rent, maintenance charges, interest — must be cleared before conversion is permitted.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">3. Bank NOC for Mortgaged Property</h4>
+                    <p className="text-sm text-gray-600">If the property has been mortgaged to a bank or financial institution, you will need a formal No Objection Certificate (NOC) from the mortgagee before freehold conversion can proceed.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">4. Legal Heir Succession</h4>
+                    <p className="text-sm text-gray-600">In case of the original allottee's death, the property is transferred to legal heirs upon submission of succession documents, and the freehold application can then be filed by the mutated legal heir.</p>
+                </div>
+            </div>
+
+            <!-- Mid-Article CTA -->
+            <div className="my-8 p-6 md:p-8 bg-slate-900 text-white rounded-3xl shadow-xl border border-slate-800 relative overflow-hidden">
+                <div className="relative z-10 space-y-4">
+                    <div className="inline-flex items-center gap-2 px-3 py-1 bg-green-500/20 border border-green-500/30 text-green-400 text-xs font-bold rounded-full uppercase tracking-wider">
+                        🛡️ VDA Property Conversion Support
+                    </div>
+                    <h3 className="text-2xl font-bold text-white tracking-tight">Need Expert Help Converting Your VDA Property to Freehold?</h3>
+                    <p className="text-sm text-gray-300 leading-relaxed max-w-2xl">
+                        Our Varanasi-based legal desk assists with VDA Sampatti Vibhag dues verification, succession/mutation clearance, Janhit portal submission, and freehold deed registration.
+                    </p>
+                    <div className="pt-2 flex flex-col sm:flex-row items-center gap-4">
+                        <a href="https://wa.me/918400565666?text=Hi%20PropertyPass%20Team,%20I%20want%20to%20convert%20my%20VDA%20leasehold%20property%20to%20freehold%20in%20Varanasi." target="_blank" rel="noopener noreferrer" className="w-full sm:w-auto bg-green-600 hover:bg-green-700 text-white font-bold text-sm px-6 py-3.5 rounded-xl flex items-center justify-center gap-2 transition-all shadow-lg shadow-green-900/30">
+                            📱 WhatsApp Legal Desk (+91 8400565666) →
+                        </a>
+                        <a href="/tools/document-checklist" className="w-full sm:w-auto bg-gray-800 hover:bg-gray-700 text-gray-200 border border-gray-700 font-bold text-sm px-6 py-3.5 rounded-xl flex items-center justify-center transition-all">
+                            Use Document Checklist Tool
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">VDA Freehold Conversion Fee & Charges (Official)</h2>
+            <p className="text-gray-700 leading-relaxed mb-6">
+                VDA has officially defined the fee components required for converting a leasehold plot or house into freehold:
+            </p>
+
+            <div className="overflow-x-auto my-6 border border-gray-200 rounded-2xl shadow-sm bg-white">
+                <table className="w-full text-left text-sm text-gray-700 border-collapse">
+                    <thead className="bg-slate-900 text-white font-bold text-xs uppercase">
+                        <tr>
+                            <th className="p-3.5">Fee Head</th>
+                            <th className="p-3.5">Rate / Calculation Basis</th>
+                            <th className="p-3.5">Details</th>
+                        </tr>
+                    </thead>
+                    <tbody className="divide-y divide-gray-100 font-medium">
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">1. Freehold Fee</td>
+                            <td className="p-3.5 font-bold text-green-700">12% of land cost</td>
+                            <td className="p-3.5">Charged on the assessed value of the land to register the property in freehold mode.</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">2. Levy Charge</td>
+                            <td className="p-3.5 font-bold text-amber-700">2% per annum</td>
+                            <td className="p-3.5">Calculated from 1 May 1998 up to the date of your application. The longer you delay, the higher the cumulative levy.</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">3. Portal Service Fee</td>
+                            <td className="p-3.5 font-bold text-slate-900">₹2,500 flat</td>
+                            <td className="p-3.5">Online processing charge on Janhit portal as per G.O. No. 1829/8-3-18-187 Vividh/18 T.C. (6 Nov 2018).</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div className="p-6 bg-slate-50 border border-slate-200 rounded-3xl my-6">
+                <h3 className="text-base font-bold text-slate-900 mb-2">💡 Worked Calculation Example</h3>
+                <p className="text-sm text-slate-700 leading-relaxed mb-3">
+                    Suppose the VDA assessed land cost for your leasehold plot is <strong>₹10,00,000</strong>:
+                </p>
+                <ul className="list-disc list-inside space-y-1.5 text-sm text-slate-700 font-medium">
+                    <li><strong>Freehold Fee (12% of ₹10,00,000):</strong> ₹1,20,000</li>
+                    <li><strong>Levy Charge (2% per annum from 1 May 1998 to application date):</strong> Varies based on elapsed years</li>
+                    <li><strong>Online Application Fee:</strong> ₹2,500</li>
+                </ul>
+                <p className="text-xs text-slate-500 mt-3 italic">
+                    * Exact figures depend on VDA's official land rate evaluation for your specific layout/colony. Always confirm the final assessment letter from VDA Sampatti Vibhag before transferring funds. Use our <a href="/tools/circle-rate-finder" className="text-green-700 font-bold underline">Circle Rate Finder</a> and <a href="/tools/stamp-duty-calculator" className="text-green-700 font-bold underline">Stamp Duty Calculator</a> to budget registry costs.
+                </p>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Documents Required for Freehold Conversion</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                Prepare scanned copies of the following documents before starting your application on the Janhit portal:
+            </p>
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+                <div className="p-4 bg-gray-50 border border-gray-200 rounded-2xl text-sm text-gray-800 font-medium">
+                    📄 Original VDA Allotment / Demand Letter
+                </div>
+                <div className="p-4 bg-gray-50 border border-gray-200 rounded-2xl text-sm text-gray-800 font-medium">
+                    📜 Registered Lease Deed (if executed)
+                </div>
+                <div className="p-4 bg-gray-50 border border-gray-200 rounded-2xl text-sm text-gray-800 font-medium">
+                    🔑 Possession Letter / Certificate
+                </div>
+                <div className="p-4 bg-gray-50 border border-gray-200 rounded-2xl text-sm text-gray-800 font-medium">
+                    🧾 Latest VDA Property Tax & Dues Clearance Receipt
+                </div>
+                <div className="p-4 bg-gray-50 border border-gray-200 rounded-2xl text-sm text-gray-800 font-medium">
+                    🪪 Applicant's Aadhaar Card & PAN Card
+                </div>
+                <div className="p-4 bg-gray-50 border border-gray-200 rounded-2xl text-sm text-gray-800 font-medium">
+                    📸 Passport-size Photographs
+                </div>
+                <div className="p-4 bg-gray-50 border border-gray-200 rounded-2xl text-sm text-gray-800 font-medium">
+                    🖊️ Signed Affidavit (Declaration of non-transfer & active possession)
+                </div>
+                <div className="p-4 bg-gray-50 border border-gray-200 rounded-2xl text-sm text-gray-800 font-medium">
+                    🏦 Bank NOC (if property is currently mortgaged)
+                </div>
+                <div className="p-4 bg-gray-50 border border-gray-200 rounded-2xl text-sm text-gray-800 font-medium">
+                    🏛️ Succession/Death Certificate & Co-heir NOC (if allottee is deceased)
+                </div>
+                <div className="p-4 bg-gray-50 border border-gray-200 rounded-2xl text-sm text-gray-800 font-medium">
+                    📋 VDA Mutation Order Copy (if transferred previously)
+                </div>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Step-by-Step: How to Apply for VDA Freehold Conversion Online</h2>
+            <div className="space-y-4 my-6">
+                <div className="p-5 bg-green-50/80 rounded-2xl border border-green-200">
+                    <h4 className="font-bold text-green-950 text-base mb-1">Step 1: Visit the Portal</h4>
+                    <p className="text-sm text-green-900">Go to <a href="https://janhit.upda.in" target="_blank" rel="noopener noreferrer" className="font-bold underline">janhit.upda.in</a> (also accessible via "Lease to Freehold" under Janhit Services on VDA's portal <a href="https://vdapms.in" target="_blank" rel="noopener noreferrer" className="font-bold underline">vdapms.in</a>).</p>
+                </div>
+                <div className="p-5 bg-green-50/80 rounded-2xl border border-green-200">
+                    <h4 className="font-bold text-green-950 text-base mb-1">Step 2: Select Varanasi Development Authority</h4>
+                    <p className="text-sm text-green-900">Select <strong>Varanasi Development Authority (VDA)</strong> from the list of development authorities.</p>
+                </div>
+                <div className="p-5 bg-green-50/80 rounded-2xl border border-green-200">
+                    <h4 className="font-bold text-green-950 text-base mb-1">Step 3: Access Online Freehold Service (OFHS)</h4>
+                    <p className="text-sm text-green-900">Click on the <strong>OFHS – Conversion of Leasehold Property into Freehold Property</strong> service module.</p>
+                </div>
+                <div className="p-5 bg-green-50/80 rounded-2xl border border-green-200">
+                    <h4 className="font-bold text-green-950 text-base mb-1">Step 4: Login & Fill Application Form</h4>
+                    <p className="text-sm text-green-900">Register with your mobile number, fill allotment/lease details, plot number, scheme name, and current possession details.</p>
+                </div>
+                <div className="p-5 bg-green-50/80 rounded-2xl border border-green-200">
+                    <h4 className="font-bold text-green-950 text-base mb-1">Step 5: Upload Documents & Pay Application Fee</h4>
+                    <p className="text-sm text-green-900">Upload scanned documents and pay the ₹2,500 portal service fee online via Net Banking, Debit/Credit Card, or UPI.</p>
+                </div>
+                <div className="p-5 bg-green-50/80 rounded-2xl border border-green-200">
+                    <h4 className="font-bold text-green-950 text-base mb-1">Step 6: Fee Demand & Final Registry</h4>
+                    <p className="text-sm text-green-900">VDA Property Department verifies records, issues the formal demand letter (12% fee + 2% levy). Upon payment, VDA executes and registers the Freehold Conveyance Deed.</p>
+                </div>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">VDA Property Department & Helpline Details</h2>
+            <div className="p-6 bg-slate-900 text-white rounded-3xl shadow-lg border border-slate-800 my-6 space-y-3">
+                <div className="flex flex-col sm:flex-row sm:justify-between text-sm border-b border-slate-800 pb-2">
+                    <span className="text-slate-400">Official VDA Portal:</span>
+                    <a href="https://vdavns.com" target="_blank" rel="noopener noreferrer" className="text-green-400 underline font-bold">vdavns.com</a>
+                </div>
+                <div className="flex flex-col sm:flex-row sm:justify-between text-sm border-b border-slate-800 pb-2">
+                    <span className="text-slate-400">Freehold Application Portal:</span>
+                    <a href="https://janhit.upda.in" target="_blank" rel="noopener noreferrer" className="text-green-400 underline font-bold">janhit.upda.in</a>
+                </div>
+                <div className="flex flex-col sm:flex-row sm:justify-between text-sm border-b border-slate-800 pb-2">
+                    <span className="text-slate-400">Control Room / Helpline:</span>
+                    <span className="font-bold text-white">7518102822</span>
+                </div>
+                <div className="flex flex-col sm:flex-row sm:justify-between text-sm border-b border-slate-800 pb-2">
+                    <span className="text-slate-400">Vice-Chairman Office:</span>
+                    <span className="font-bold text-white">0542-2282455</span>
+                </div>
+                <div className="flex flex-col sm:flex-row sm:justify-between text-sm">
+                    <span className="text-slate-400">Official Email:</span>
+                    <span className="font-bold text-white">vcvda.vns@nic.in / vda-varanasi@nic.in</span>
+                </div>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Frequently Asked Questions (FAQs)</h2>
+            <div className="space-y-4 my-6">
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">What is the freehold conversion fee charged by VDA?</h4>
+                    <p className="text-sm text-gray-600">VDA charges a freehold fee equal to 12% of the assessed cost of the land, plus a levy charge calculated at 2% per annum from 1 May 1998 to the date of application, plus a flat ₹2,500 online application/service fee.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">Where do I apply for VDA freehold conversion online?</h4>
+                    <p className="text-sm text-gray-600">Applications are submitted through janhit.upda.in, the Uttar Pradesh Housing & Urban Planning Department's Janhit Guarantee portal, under the "OFHS – Application for Freehold" service, after selecting Varanasi Development Authority (VDA) from the list of authorities.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">Can I convert my property to freehold if I still owe VDA money?</h4>
+                    <p className="text-sm text-gray-600">No. All outstanding dues — including instalments, ground rent, and other applicable charges — must be cleared before VDA will process your freehold conversion application.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">What if the original allottee has passed away?</h4>
+                    <p className="text-sm text-gray-600">The property is first transferred to the legal heirs upon submission of the required succession documents (death certificate, legal heir/succession certificate, etc.), after which the legal heir can apply for freehold conversion.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">Can I mortgage a leasehold property for a loan?</h4>
+                    <p className="text-sm text-gray-600">Yes, but only after obtaining an NOC from VDA. This requirement applies whether the property is leasehold or has already been converted to freehold.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">Is there a deadline to apply for freehold conversion?</h4>
+                    <p className="text-sm text-gray-600">There's no widely publicized cut-off date for VDA's freehold scheme itself, but keep in mind that the levy charge is time-based (2% per annum from 1 May 1998 to your application date) — so the earlier you apply, the lower this particular component is likely to be.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">Do I need a lawyer to apply for freehold conversion?</h4>
+                    <p className="text-sm text-gray-600">It's not mandatory — the process can be completed through the janhit.upda.in portal yourself. However, if your case involves inheritance, a mortgaged property, or missing original documents, consulting a property lawyer or a documentation consultant can help avoid delays.</p>
+                </div>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Conclusion</h2>
+            <p className="text-gray-700 leading-relaxed mb-6">
+                Converting your VDA plot or property from leasehold to freehold is one of the most valuable steps you can take as a property owner in Varanasi — it gives you complete ownership, makes loans and resale far easier, and removes the lingering restrictions that come with a lease. The process is now fully online through the <a href="https://janhit.upda.in" target="_blank" rel="noopener noreferrer" className="text-green-700 font-bold underline">janhit.upda.in</a> portal, with a clearly published fee structure — 12% of land cost as the freehold fee, plus the applicable 2% per annum levy charge, plus a ₹2,500 processing fee.
+            </p>
+            <p className="text-xs text-gray-500 italic mb-8">
+                *Note: Fee structures, portals, and government orders are periodically revised. Before applying, please verify the current freehold fee, levy rate, and required documents directly with VDA's Property Department or on vdavns.com / janhit.upda.in.*
+            </p>
+
+            <!-- End-Article CTA -->
+            <div className="my-12 p-8 md:p-10 bg-gradient-to-br from-green-900 via-emerald-950 to-slate-900 text-white rounded-3xl shadow-2xl border border-green-800/40 relative overflow-hidden text-center md:text-left">
+                <div className="flex flex-col md:flex-row items-center justify-between gap-8">
+                    <div className="space-y-3 max-w-2xl">
+                        <span className="inline-block bg-green-500/20 text-green-300 border border-green-500/30 text-xs font-bold px-3.5 py-1 rounded-full uppercase tracking-wider">VDA Freehold Conversion Assistance</span>
+                        <h3 className="text-2xl md:text-3xl font-extrabold text-white">Need Help Converting Your VDA Property to Freehold?</h3>
+                        <p className="text-sm text-gray-300 leading-relaxed">
+                            Share your VDA allotment or lease details on WhatsApp. Our legal desk in Varanasi audits Sampatti Vibhag dues, verifies documents, and manages your Janhit portal application.
+                        </p>
+                    </div>
+                    <div className="shrink-0 flex flex-col gap-3 w-full md:w-auto">
+                        <a href="https://wa.me/918400565666?text=Hi%20Legal%20Desk,%20please%20help%20me%20with%20VDA%20leasehold%20to%20freehold%20conversion." target="_blank" rel="noopener noreferrer" className="bg-green-500 hover:bg-green-600 text-gray-950 font-black text-base px-8 py-4 rounded-2xl flex items-center justify-center gap-2 transition-all shadow-xl shadow-green-500/20">
+                            💬 WhatsApp Legal Desk (+91 8400565666)
+                        </a>
+                        <p className="text-[11px] text-gray-400 text-center">Fast response within 30 mins • Confidential & Official Audit</p>
+                    </div>
+                </div>
+            </div>
+        `
     }
 ]
 
