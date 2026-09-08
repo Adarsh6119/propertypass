@@ -1,5 +1,1151 @@
 export const staticBlogPosts = [
     {
+        id: 'blog-vda-completion-certificate-guide',
+        slug: 'how-to-get-completion-certificate-occupancy-certificate-from-vda',
+        title: 'How to Get Completion Certificate / Occupancy Certificate from VDA (2026 Guide)',
+        excerpt: 'Step-by-step guide to apply for Completion cum Occupancy Certificate from VDA (Varanasi Development Authority) online — documents, fees, timeline, and process explained.',
+        category: 'Building Approvals & CC-OC',
+        author: 'PropertyPass Legal Desk',
+        published_at: '2026-09-08T00:00:00.000Z',
+        created_at: '2026-09-08T00:00:00.000Z',
+        coverImage: '/images/blog/vda-completion-certificate.png',
+        imageAlt: 'How to Get Completion Certificate / Occupancy Certificate from VDA Varanasi',
+        tags: ['how to get completion certificate from VDA', 'VDA occupancy certificate online apply', 'Varanasi Development Authority CC OC process', 'UPOBPAS completion certificate', 'Nivesh Mitra completion certificate', 'VDA occupancy certificate documents'],
+        faqs: [
+            {
+                q: "Are the Completion Certificate and Occupancy Certificate issued separately by VDA?",
+                a: "No, currently in Uttar Pradesh both are combined and issued as a single 'Completion cum Occupancy Certificate (CC-cum-OC)'."
+            },
+            {
+                q: "Can I apply for a CC/OC from VDA offline?",
+                a: "The primary process is now fully online through niveshmitra.up.nic.in or upobpas.in. If you face issues, you can visit the VDA office for guidance, but the application itself goes through the portal."
+            },
+            {
+                q: "Can I get a CC/OC for a house built without an approved map?",
+                a: "The standard process requires a sanctioned building plan. For construction without an approved map, you may need to go through a separate compounding/regularization process — check with the VDA office for the correct procedure in your case."
+            },
+            {
+                q: "How long does it take to get the CC/OC?",
+                a: "Generally within about 25 days of application; Low and Medium Risk cases are often processed faster (around 8 days)."
+            },
+            {
+                q: "Is there a fee for the CC/OC application?",
+                a: "The Completion cum Occupancy Certificate service on the Single Window Portal usually doesn't have a separate application fee, but it's best to confirm this for your specific project category on the portal before applying."
+            }
+        ],
+        content: `
+            <div className="mb-6 p-4 bg-gray-50 border border-gray-200 rounded-2xl text-xs text-gray-500 font-semibold flex items-center justify-between">
+                <span>📅 <strong>Last updated:</strong> September 2026</span>
+                <span>🛡️ <strong>Reviewed by:</strong> PropertyPass Legal Desk</span>
+            </div>
+
+            <p className="lead text-lg text-gray-800 font-medium leading-relaxed mb-6">
+                If you've built a house, shop, or any structure in Varanasi with a building plan approved by <strong>VDA (Varanasi Development Authority)</strong>, and construction is now complete, the next crucial step is obtaining your <strong>Completion Certificate (CC)</strong> and <strong>Occupancy Certificate (OC)</strong>.
+            </p>
+
+            <p className="text-gray-700 leading-relaxed mb-6">
+                Many property owners skip this step after construction, which later creates serious problems with electricity/water connections, home loans, property registration, and resale. This guide walks you through exactly how to apply for a Completion cum Occupancy Certificate from VDA online, what documents you need, the applicable fees, and how long the process takes.
+            </p>
+
+            <img src="/images/blog/vda-completion-certificate.png" alt="How to Get Completion Certificate / Occupancy Certificate from VDA Varanasi" className="w-full h-auto rounded-3xl border border-gray-200 shadow-xl my-8" />
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">What's the Difference Between a Completion Certificate and an Occupancy Certificate?</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                The two terms are often used interchangeably, but technically they mean different things:
+            </p>
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+                <div className="p-5 bg-blue-50/80 border border-blue-200 rounded-2xl">
+                    <h4 className="font-bold text-blue-950 text-base mb-1">📜 Completion Certificate (CC)</h4>
+                    <p className="text-xs text-blue-900 leading-relaxed">Certifies that the building has been constructed strictly as per the plan sanctioned by VDA and applicable building bye-laws.</p>
+                </div>
+                <div className="p-5 bg-emerald-50/80 border border-emerald-200 rounded-2xl">
+                    <h4 className="font-bold text-emerald-950 text-base mb-1">🏡 Occupancy Certificate (OC)</h4>
+                    <p className="text-xs text-emerald-900 leading-relaxed">Certifies that the building is structurally safe and fit for use — meaning you can legally start living in or using the property.</p>
+                </div>
+            </div>
+
+            <div className="p-4 bg-gray-50 border border-gray-200 rounded-2xl text-sm text-gray-700 mb-6">
+                💡 <strong>Merged UP Standard:</strong> In Uttar Pradesh, both certificates have now been merged into a single unified document called the <strong>"Completion cum Occupancy Certificate (CC-cum-OC)"</strong>. VDA, along with other UP development authorities (LDA, GDA, KDA, PDA, etc.), issues this certificate through a unified online process.
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Why Getting a CC/OC from VDA Is Important</h2>
+            <div className="space-y-3 mb-6">
+                <div className="flex items-start gap-3 p-4 bg-gray-50 rounded-2xl border border-gray-200">
+                    <span className="text-red-500 font-bold text-lg">⚠️</span>
+                    <div className="text-sm text-gray-700">
+                        <strong className="text-gray-900">Utility Disconnections:</strong> Delays or refusal in getting permanent electricity, water, and sewer connections without OC.
+                    </div>
+                </div>
+                <div className="flex items-start gap-3 p-4 bg-gray-50 rounded-2xl border border-gray-200">
+                    <span className="text-red-500 font-bold text-lg">⚠️</span>
+                    <div className="text-sm text-gray-700">
+                        <strong className="text-gray-900">Loan & Registration Obstacles:</strong> Banks reject home loan disbursements or buyer property registrations if OC is absent.
+                    </div>
+                </div>
+                <div className="flex items-start gap-3 p-4 bg-gray-50 rounded-2xl border border-gray-200">
+                    <span className="text-red-500 font-bold text-lg">⚠️</span>
+                    <div className="text-sm text-gray-700">
+                        <strong className="text-gray-900">RERA Compliance:</strong> Under UP RERA guidelines, builders handing over possession without OC face heavy penalties.
+                    </div>
+                </div>
+                <div className="flex items-start gap-3 p-4 bg-gray-50 rounded-2xl border border-gray-200">
+                    <span className="text-red-500 font-bold text-lg">⚠️</span>
+                    <div className="text-sm text-gray-700">
+                        <strong className="text-gray-900">Enforcement Action Risk:</strong> VDA may treat un-certified occupancy as "unauthorized construction," leading to compounding fines or sealing notices.
+                    </div>
+                </div>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Eligibility Checklist Before You Apply</h2>
+            <div className="p-6 bg-green-50/80 border border-green-200 rounded-3xl my-6">
+                <ul className="space-y-2.5 text-sm text-green-900 font-medium">
+                    <li className="flex items-center gap-2">✓ You have a VDA-sanctioned building plan (Naksha) for the property.</li>
+                    <li className="flex items-center gap-2">✓ Construction was carried out under the same Unit ID / Application ID generated during map approval.</li>
+                    <li className="flex items-center gap-2">✓ Actual physical construction matches the sanctioned map (no un-compoundable deviation).</li>
+                    <li className="flex items-center gap-2">✓ Mandatory NOCs (Fire NOC & Electrical Safety NOC where applicable) are already obtained.</li>
+                </ul>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">How VDA Classifies Buildings by Risk Category</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                Under UP building bye-laws, all constructions are classified into <strong>Low Risk, Medium Risk, and High Risk</strong> categories based on size and height, which determines your online portal:
+            </p>
+
+            <div className="overflow-x-auto my-6 border border-gray-200 rounded-2xl shadow-sm bg-white">
+                <table className="w-full text-left text-sm text-gray-700 border-collapse">
+                    <thead className="bg-slate-900 text-white font-bold text-xs uppercase">
+                        <tr>
+                            <th className="p-3.5">Category</th>
+                            <th className="p-3.5">Typical Criteria</th>
+                            <th className="p-3.5">Application Portal</th>
+                        </tr>
+                    </thead>
+                    <tbody className="divide-y divide-gray-100 font-medium">
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Low / Medium Risk</td>
+                            <td className="p-3.5">Smaller residential plots (e.g. up to 100 sq. m), limited height residential buildings</td>
+                            <td className="p-3.5"><a href="https://upobpas.in" target="_blank" rel="noopener noreferrer" className="text-green-700 underline font-bold">upobpas.in</a></td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">High Risk</td>
+                            <td className="p-3.5">Larger plots, multi-storey / group housing, commercial high-rise projects</td>
+                            <td className="p-3.5"><a href="https://niveshmitra.up.nic.in" target="_blank" rel="noopener noreferrer" className="text-green-700 underline font-bold">niveshmitra.up.nic.in</a></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div className="p-4 bg-emerald-50 border border-emerald-200 rounded-2xl text-xs text-emerald-950 font-medium mb-6">
+                ⚡ <strong>Self-Certification Facility:</strong> For residential plots up to 100 sq. m and commercial plots up to 30 sq. m, VDA offers a streamlined self-certification path by registered architects to expedite CC/OC clearance.
+            </div>
+
+            <!-- Mid-Article Legal Desk CTA -->
+            <div className="my-8 p-6 md:p-8 bg-slate-900 text-white rounded-3xl shadow-xl border border-slate-800 relative overflow-hidden">
+                <div className="relative z-10 space-y-4">
+                    <div className="inline-flex items-center gap-2 px-3 py-1 bg-green-500/20 border border-green-500/30 text-green-400 text-xs font-bold rounded-full uppercase tracking-wider">
+                        🛡️ PropertyPass Legal & Building Desk
+                    </div>
+                    <h3 className="text-2xl font-bold text-white tracking-tight">VDA Map Approval Ya Completion Certificate Application Mein Assistance Chahiye?</h3>
+                    <p className="text-sm text-gray-300 leading-relaxed max-w-2xl">
+                        VDA building clearance, architect completion certificates, as-built map compliance, aur Nivesh Mitra/UPOBPAS application tracking ke liye hamare local Varanasi legal experts se WhatsApp par baat karein.
+                    </p>
+                    <div className="pt-2 flex flex-col sm:flex-row items-center gap-4">
+                        <a href="https://wa.me/918400565666?text=Hi%20PropertyPass%20Team,%20I%20need%20help%20with%20VDA%20Completion%20Certificate%20application." target="_blank" rel="noopener noreferrer" className="w-full sm:w-auto bg-green-600 hover:bg-green-700 text-white font-bold text-sm px-6 py-3.5 rounded-xl flex items-center justify-center gap-2 transition-all shadow-lg shadow-green-900/30">
+                            📱 Connect with Legal Desk on WhatsApp (+91 8400565666) →
+                        </a>
+                        <a href="/tools/document-checklist" className="w-full sm:w-auto bg-gray-800 hover:bg-gray-700 text-gray-200 border border-gray-700 font-bold text-sm px-6 py-3.5 rounded-xl flex items-center justify-center transition-all">
+                            Use Document Checklist Tool
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Documents Required for VDA Completion cum Occupancy Certificate</h2>
+            <div className="p-6 bg-gray-50 border border-gray-200 rounded-3xl my-6">
+                <ul className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs font-semibold text-gray-800">
+                    <li className="flex items-center gap-2">📄 Sanctioned Building Map / Plan (PDF format)</li>
+                    <li className="flex items-center gap-2">🆔 Unit ID / Application ID from map approval</li>
+                    <li className="flex items-center gap-2">📐 Architect/Engineer's Completion Certificate</li>
+                    <li className="flex items-center gap-2">✏️ As-built drawing (if minor deviations occurred)</li>
+                    <li className="flex items-center gap-2">🧾 Fee payment receipts of sanctioned map</li>
+                    <li className="flex items-center gap-2">🔥 Fire NOC (mandatory for high-rise/commercial)</li>
+                    <li className="flex items-center gap-2">⚡ Electrical Safety NOC (where applicable)</li>
+                    <li className="flex items-center gap-2">📜 Ownership documents (Sale Deed/Registry)</li>
+                    <li className="flex items-center gap-2">📝 Affidavit on ₹10 stamp paper (notarized)</li>
+                    <li className="flex items-center gap-2">📅 Declared Occupancy Date</li>
+                </ul>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-6">Step-by-Step Process to Apply for CC/OC from VDA Online</h2>
+            <div className="space-y-6 my-8">
+                <div className="p-6 bg-gray-50 border border-gray-200 rounded-3xl flex items-start gap-4">
+                    <span className="w-10 h-10 rounded-full bg-green-600 text-white flex items-center justify-center font-black text-sm shrink-0">1</span>
+                    <div>
+                        <h3 className="text-lg font-bold text-gray-900 mb-1">Open the Correct Portal</h3>
+                        <p className="text-sm text-gray-700 leading-relaxed">
+                            For High Risk buildings, visit <a href="https://niveshmitra.up.nic.in" target="_blank" rel="noopener noreferrer" className="text-green-700 font-bold underline">niveshmitra.up.nic.in</a>.<br/>
+                            For Low/Medium Risk buildings, visit <a href="https://upobpas.in" target="_blank" rel="noopener noreferrer" className="text-green-700 font-bold underline">upobpas.in</a>.
+                        </p>
+                    </div>
+                </div>
+                <div className="p-6 bg-gray-50 border border-gray-200 rounded-3xl flex items-start gap-4">
+                    <span className="w-10 h-10 rounded-full bg-green-600 text-white flex items-center justify-center font-black text-sm shrink-0">2</span>
+                    <div>
+                        <h3 className="text-lg font-bold text-gray-900 mb-1">Log in to Your Account</h3>
+                        <p className="text-sm text-gray-700 leading-relaxed">Use the credentials (User ID and password) created when your building map was originally sanctioned.</p>
+                    </div>
+                </div>
+                <div className="p-6 bg-gray-50 border border-gray-200 rounded-3xl flex items-start gap-4">
+                    <span className="w-10 h-10 rounded-full bg-green-600 text-white flex items-center justify-center font-black text-sm shrink-0">3</span>
+                    <div>
+                        <h3 className="text-lg font-bold text-gray-900 mb-1">Select Existing Unit ID</h3>
+                        <p className="text-sm text-gray-700 leading-relaxed">Go to "Apply for Permission" and pick the same Unit ID associated with your sanctioned plan.</p>
+                    </div>
+                </div>
+                <div className="p-6 bg-gray-50 border border-gray-200 rounded-3xl flex items-start gap-4">
+                    <span className="w-10 h-10 rounded-full bg-green-600 text-white flex items-center justify-center font-black text-sm shrink-0">4</span>
+                    <div>
+                        <h3 className="text-lg font-bold text-gray-900 mb-1">Select Service</h3>
+                        <p className="text-sm text-gray-700 leading-relaxed">Choose "Housing Department" and select <strong>"Completion cum Occupancy Certificate"</strong> service, then click Proceed.</p>
+                    </div>
+                </div>
+                <div className="p-6 bg-gray-50 border border-gray-200 rounded-3xl flex items-start gap-4">
+                    <span className="w-10 h-10 rounded-full bg-green-600 text-white flex items-center justify-center font-black text-sm shrink-0">5</span>
+                    <div>
+                        <h3 className="text-lg font-bold text-gray-900 mb-1">Fill Form & Upload PDFs</h3>
+                        <p className="text-sm text-gray-700 leading-relaxed">Enter occupancy date, upload required PDF documents (Completion cert, map, affidavit), review and submit.</p>
+                    </div>
+                </div>
+                <div className="p-6 bg-gray-50 border border-gray-200 rounded-3xl flex items-start gap-4">
+                    <span className="w-10 h-10 rounded-full bg-green-600 text-white flex items-center justify-center font-black text-sm shrink-0">6</span>
+                    <div>
+                        <h3 className="text-lg font-bold text-gray-900 mb-1">Departmental Review & Site Inspection</h3>
+                        <p className="text-sm text-gray-700 leading-relaxed">Application is scrutinized by VDA Junior Engineer (JE). A physical site verification checks if construction matches the sanctioned map before senior approval.</p>
+                    </div>
+                </div>
+                <div className="p-6 bg-gray-50 border border-gray-200 rounded-3xl flex items-start gap-4">
+                    <span className="w-10 h-10 rounded-full bg-green-600 text-white flex items-center justify-center font-black text-sm shrink-0">7</span>
+                    <div>
+                        <h3 className="text-lg font-bold text-gray-900 mb-1">Download Approved CC-cum-OC</h3>
+                        <p className="text-sm text-gray-700 leading-relaxed">Once approved, your digitally signed Completion cum Occupancy Certificate is uploaded to your portal dashboard for instant download.</p>
+                    </div>
+                </div>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Fees and Processing Timeline</h2>
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 my-6">
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">💳 Application Fees</h4>
+                    <p className="text-xs text-gray-600 leading-relaxed">Applying for CC-cum-OC on Single Window Portal typically does not attract a separate application fee (though category-specific inspection charges may apply).</p>
+                </div>
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">⏱️ Timeline & Deemed Approval</h4>
+                    <p className="text-xs text-gray-600 leading-relaxed">Standard SLA is within ~25 days. Low/Medium risk cases process in ~8 days. Includes "Deemed Approval" if authority fails to act within SLA.</p>
+                </div>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Common Reasons Applications Get Rejected</h2>
+            <div className="space-y-3 mb-6">
+                <div className="p-4 bg-red-50 border border-red-200 rounded-2xl text-xs text-red-950">
+                    • Significant deviation between sanctioned plan and actual building on ground.
+                </div>
+                <div className="p-4 bg-red-50 border border-red-200 rounded-2xl text-xs text-red-950">
+                    • Missing mandatory Fire NOC or Electrical Safety clearances.
+                </div>
+                <div className="p-4 bg-red-50 border border-red-200 rounded-2xl text-xs text-red-950">
+                    • Incorrect Unit ID or applying on wrong portal (e.g. Low Risk portal for High Risk project).
+                </div>
+                <div className="p-4 bg-red-50 border border-red-200 rounded-2xl text-xs text-red-950">
+                    • Violation of FAR, setback, or parking requirements.
+                </div>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">What to Do After You Receive Your CC/OC</h2>
+            <ul className="list-disc list-inside space-y-2 mb-6 text-gray-700 font-medium">
+                <li>Apply for permanent municipal electricity, water, and sewer connections.</li>
+                <li>Update property tax records with Varanasi Nagar Nigam / VDA.</li>
+                <li>Update possession & completion status on UP RERA portal (for commercial/townships).</li>
+                <li>Keep digital and physical copies safe for home loan disbursement, property resale, and legal title checks.</li>
+            </ul>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">VDA Contact Details</h2>
+            <div className="p-6 bg-gray-50 border border-gray-200 rounded-3xl my-6">
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs font-semibold text-gray-800">
+                    <div className="p-3 bg-white border border-gray-200 rounded-xl">🏢 <strong>Address:</strong> Raja Udai Pratap Marg, Panna Lal Park, Varanasi</div>
+                    <div className="p-3 bg-white border border-gray-200 rounded-xl">📞 <strong>VDA Helpline:</strong> 0542-2283305</div>
+                    <div className="p-3 bg-white border border-gray-200 rounded-xl">☎️ <strong>VC Office:</strong> 0542-2282455 | Secretary: 0542-2280326</div>
+                    <div className="p-3 bg-white border border-gray-200 rounded-xl">✉️ <strong>Email:</strong> vda-varanasi@nic.in | Website: vdavns.com</div>
+                </div>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Frequently Asked Questions (FAQs)</h2>
+            <div className="space-y-4 my-6">
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">Are the Completion Certificate and Occupancy Certificate issued separately by VDA?</h4>
+                    <p className="text-sm text-gray-600">No, currently in Uttar Pradesh both are combined and issued as a single "Completion cum Occupancy Certificate (CC-cum-OC)".</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">Can I apply for a CC/OC from VDA offline?</h4>
+                    <p className="text-sm text-gray-600">The primary process is now fully online through niveshmitra.up.nic.in or upobpas.in. If you face issues, you can visit the VDA office for guidance, but the application itself goes through the portal.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">Can I get a CC/OC for a house built without an approved map?</h4>
+                    <p className="text-sm text-gray-600">The standard process requires a sanctioned building plan. For construction without an approved map, you may need to go through a separate compounding/regularization process — check with the VDA office for the correct procedure in your case.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">How long does it take to get the CC/OC?</h4>
+                    <p className="text-sm text-gray-600">Generally within about 25 days of application; Low and Medium Risk cases are often processed faster (around 8 days).</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">Is there a fee for the CC/OC application?</h4>
+                    <p className="text-sm text-gray-600">The Completion cum Occupancy Certificate service on the Single Window Portal usually doesn't have a separate application fee, but it's best to confirm this for your specific project category on the portal before applying.</p>
+                </div>
+            </div>
+
+            <!-- End-Article Legal Desk CTA -->
+            <div className="my-12 p-8 md:p-10 bg-gradient-to-br from-green-900 via-emerald-950 to-slate-900 text-white rounded-3xl shadow-2xl border border-green-800/40 relative overflow-hidden text-center md:text-left">
+                <div className="flex flex-col md:flex-row items-center justify-between gap-8">
+                    <div className="space-y-3 max-w-2xl">
+                        <span className="inline-block bg-green-500/20 text-green-300 border border-green-500/30 text-xs font-bold px-3.5 py-1 rounded-full uppercase tracking-wider">100% Legal Property Verification</span>
+                        <h3 className="text-2xl md:text-3xl font-extrabold text-white">VDA Map Approval & CC-OC Legal Verification Desk</h3>
+                        <p className="text-sm text-gray-300 leading-relaxed">
+                            VDA completion certificate guidance, map verification, or occupancy status check ke liye PropertyPass legal team se direct connect karein.
+                        </p>
+                    </div>
+                    <div className="shrink-0 flex flex-col gap-3 w-full md:w-auto">
+                        <a href="https://wa.me/918400565666?text=Hi%20Legal%20Desk,%20please%20help%20me%20with%20VDA%20Completion%20Certificate." target="_blank" rel="noopener noreferrer" className="bg-green-500 hover:bg-green-600 text-gray-950 font-black text-base px-8 py-4 rounded-2xl flex items-center justify-center gap-2 transition-all shadow-xl shadow-green-500/20">
+                            💬 WhatsApp Legal Desk (+91 8400565666)
+                        </a>
+                        <p className="text-[11px] text-gray-400 text-center">Fast response within 30 mins • Confidential & Official Audit</p>
+                    </div>
+                </div>
+            </div>
+        `
+    },
+    {
+        id: 'blog-vda-compounding-guide',
+        slug: 'vda-compounding-illegal-construction-kaise-karaye',
+        title: 'VDA Compounding Kya Hai? Illegal Construction Ko Compound Kaise Karayein (2026 Guide)',
+        excerpt: 'VDA compounding kya hota hai, illegal construction ko compound kaise karayein, kaun se violation compoundable hain, fee kaise calculate hoti hai — poori jankari step-by-step Hindi mein.',
+        category: 'Property Law & Compounding',
+        author: 'PropertyPass Legal Desk',
+        published_at: '2026-09-08T00:00:00.000Z',
+        created_at: '2026-09-08T00:00:00.000Z',
+        coverImage: '/images/blog/vda-compounding-guide.png',
+        imageAlt: 'VDA Compounding Kya Hai — Illegal Construction Regularization Guide UP',
+        tags: ['vda compounding', 'illegal construction compounding up', 'vikas pradhikaran compounding', 'vda compounding fee', 'unauthorized construction regularize up', 'upmbbl 2025 compounding', 'lda gda compounding'],
+        faqs: [
+            {
+                q: "VDA compounding kya hota hai?",
+                a: "VDA compounding ek legal process hai jisme Varanasi Development Authority, minor unauthorized/deviated construction ko — kuch conditions ke saath — fee lekar regularize karti hai, jisse criminal prosecution aur demolition action ruk jata hai."
+            },
+            {
+                q: "Kya compounding se meri illegal construction pura legal ho jayegi?",
+                a: "Sirf agar wo violation genuinely 'compoundable' category mein aata hai. Master Plan ke against, public land par, ya road/park/setback jaisi 'incurable' categories ki construction compounding se legal nahi hoti — usse demolish hi karna padta hai."
+            },
+            {
+                q: "VDA compounding fee kitni hoti hai?",
+                a: "Fee, deviated area, land-use (residential/commercial), aur current circle rate par depend karti hai. Exact amount VDA ke revenue/building section se confirm karayein — yeh Government Orders se samay-samay par revise hoti rehti hai."
+            },
+            {
+                q: "Compounding application online kar sakte hain?",
+                a: "Haan, UPOBPAS (UP Online Building Plan Approval System) ke through online application aur tracking possible hai; kuch documents/inspection ke liye office visit bhi lag sakta hai."
+            },
+            {
+                q: "Compounding mein kitna time lagta hai?",
+                a: "Simple residential cases mein typically kuch weeks se 2-3 mahine; complex ya disputed cases mein zyada time lag sakta hai."
+            },
+            {
+                q: "Agar main compounding nahi karwaun to kya hoga?",
+                a: "Authority notice bhej sakti hai aur non-compliance par demolition action le sakti hai; demolition kharcha bhi aapse recover kiya jayega."
+            },
+            {
+                q: "Kya yehi process LDA, GDA, PDA jaise dusre Development Authorities mein bhi lagu hoti hai?",
+                a: "Haan, kyunki sab UP Urban Planning and Development Act, 1973 aur ab UPMBBL 2025 ke under aate hain — process aur legal framework broadly same hai, sirf local office/portal ke details alag ho sakte hain."
+            },
+            {
+                q: "Basement ka commercial use compoundable hai kya?",
+                a: "Kuch cases mein, agar wo use byelaws mein permitted category se match karta ho aur parking requirement fulfil hoti ho, to compoundable ho sakta hai — lekin yeh site-specific hota hai, isliye architect/Authority se confirm karayein."
+            }
+        ],
+        content: `
+            <div className="mb-6 p-4 bg-gray-50 border border-gray-200 rounded-2xl text-xs text-gray-500 font-semibold flex items-center justify-between">
+                <span>📅 <strong>Last updated:</strong> September 2026</span>
+                <span>🛡️ <strong>Reviewed by:</strong> PropertyPass Legal Desk</span>
+            </div>
+
+            <p className="lead text-lg text-gray-800 font-medium leading-relaxed mb-6">
+                Agar aapke ghar ya commercial building mein map se hatkar (deviation) kuch construction ho gaya hai — jaise extra room, setback mein thoda encroachment, ya basement ka use badal gaya hai — to sabse pehla sawaal yahi aata hai: <strong>"Kya isse legal banaya ja sakta hai?"</strong> Iska jawab hai <strong>Compounding</strong>.
+            </p>
+
+            <p className="text-gray-700 leading-relaxed mb-6">
+                Is article mein hum <strong>VDA (Varanasi Development Authority)</strong> ke reference se poori compounding process ko step-by-step samjhenge — lekin yeh jaan lijiye ki yahi law aur process Uttar Pradesh ke baaki sabhi Vikas Pradhikaran (LDA Lucknow, GDA Ghaziabad, PDA Prayagraj, KDA Kanpur aadi) par bhi lagu hota hai, kyunki sab <strong>UP Urban Planning and Development Act, 1973</strong> ke andar aate hain.
+            </p>
+
+            <img src="/images/blog/vda-compounding-guide.png" alt="VDA Compounding Kya Hai — Illegal Construction Regularization Guide UP" className="w-full h-auto rounded-3xl border border-gray-200 shadow-xl my-8" />
+
+            <!-- Quick Summary Box -->
+            <div className="my-8 p-6 md:p-8 bg-green-50/90 border border-green-300 rounded-3xl shadow-sm">
+                <h3 className="text-xl font-bold text-green-950 mb-3 flex items-center gap-2">
+                    <span>💡</span> Quick Summary: Compounding Kya Hai?
+                </h3>
+                <p className="text-sm text-green-900 leading-relaxed">
+                    Compounding ek legal process hai jisme Development Authority, kuch minor building-law violations ko fine/fee lekar <strong>"regularize"</strong> karti hai taaki demolition na ho aur criminal offence khatam ho jaaye. Lekin har violation compoundable nahi hota — aur yeh samajhna bahut zaroori hai ki compounding ka matlab hamesha "poori building 100% legal ho gayi" nahi hota.
+                </p>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">1. VDA (Vikas Pradhikaran) Kya Hai?</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                Varanasi Development Authority (VDA) ki sthapna 19 August 1974 ko hui thi, aur yeh Varanasi Municipal Area, Ramnagar, Mughalsarai aur aas-paas ke 800+ gaon milakar karib <strong>1,073 sq km area</strong> ko planned tarike se develop karne ka kaam dekhti hai — master plan banana, land-use regulate karna, aur building construction ko control karna.
+            </p>
+            <p className="text-gray-700 leading-relaxed mb-6">
+                Isi tarah UP ke har major shehar mein ek Development Authority hai — Lucknow (LDA), Ghaziabad (GDA), Kanpur (KDA), Prayagraj (PDA), Noida/Greater Noida (alag Industrial Development Act ke under) waghaira. Sabki building permission aur compounding process almost same hai kyunki sab ek hi state-level Act aur ab ek hi Model Building Byelaws (<strong>UPMBBL 2025</strong>) follow karte hain.
+            </p>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">2. Compounding Ka Kanooni Matlab (Section 32 Explained)</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                Compounding ka legal base hai <strong>UP Urban Planning and Development Act, 1973</strong>:
+            </p>
+            <ul className="list-disc list-inside space-y-2 mb-6 text-gray-700 font-medium">
+                <li><strong>Section 26:</strong> Sanctioned plan se hatkar construction karna ek <em>"offence"</em> maana jata hai.</li>
+                <li><strong>Section 31:</strong> Is offence par fine/prosecution ka provision hai.</li>
+                <li><strong>Section 32:</strong> Authority ko power deta hai ki wo is offence ko <em>"compound"</em> kar sake, yaani prosecution/criminal liability ke badle fee lekar case close kar de.</li>
+                <li><strong>Section 40:</strong> Compounding fee aur demolition kharcha realize karne ka legal aadhar deta hai.</li>
+            </ul>
+
+            <!-- Crucial High Court Ruling Alert -->
+            <div className="my-8 p-6 md:p-8 bg-amber-50/90 border border-amber-300 rounded-3xl shadow-sm">
+                <h3 className="text-xl font-bold text-amber-950 mb-3 flex items-center gap-2">
+                    <span>⚠️</span> Sabse Zaroori Baat: Compounding = Automatic "100% Legal" Nahi!
+                </h3>
+                <p className="text-sm text-amber-900 leading-relaxed mb-4">
+                    Yahan par 90% log confuse ho jate hain. <strong>Allahabad High Court</strong> ne apne orders (jinme 2023 ka ek important judgment bhi shamil hai) mein spasht kiya hai:
+                </p>
+                <ul className="list-disc list-inside space-y-2 text-xs text-amber-950 font-medium mb-4">
+                    <li>1973 Act ka Section 32 sirf <em>"offence"</em> ko compound karta hai — yaani prosecution/fine wala criminal hissa khatam hota hai.</li>
+                    <li>Ismein kahin bhi yeh nahi likha ki compounding hone ke baad construction khud-ba-khud Master Plan ke violation se bhi mukt ho jayegi ya use 100% valid declare kar diya jayega.</li>
+                    <li>Courts ne yeh bhi kaha hai ki Development Authorities ko is process ka use sirf fee kamane (profiteering) ke liye nahi karna chahiye — agar koi violation genuinely compoundable category mein aata hai, tabhi use compound kiya ja sakta hai.</li>
+                </ul>
+                <div className="p-4 bg-amber-100/80 rounded-2xl text-xs text-amber-950">
+                    <strong>Takeaway:</strong> Jo deviation genuinely minor hai (extra FAR, minor setback encroachment limit ke andar) — wo compounding se sahi tarike se regularize ho jata hai. Lekin agar construction Master Plan land-use ke against hai, public land/park/road/green belt par hai, ya disputed title wali zameen par hai — to fee jama karne se bhi wo legal nahi banta. Aise violations ko courts ne <strong>"incurable" (theek na hone wala)</strong> bataya hai.
+                </div>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">4. Kaun Sa Construction Compoundable Hai, Kaun Sa Nahi?</h2>
+            <div className="overflow-x-auto my-6 border border-gray-200 rounded-2xl shadow-sm bg-white">
+                <table className="w-full text-left text-sm text-gray-700 border-collapse">
+                    <thead className="bg-slate-900 text-white font-bold text-xs uppercase">
+                        <tr>
+                            <th className="p-3.5">Category</th>
+                            <th className="p-3.5 text-emerald-400">Compoundable (Fee Deke Regularize Ho Sakta Hai)</th>
+                            <th className="p-3.5 text-red-400">Non-Compoundable (Demolish Hi Karna Padega)</th>
+                        </tr>
+                    </thead>
+                    <tbody className="divide-y divide-gray-100 font-medium">
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Setback</td>
+                            <td className="p-3.5 text-emerald-800">Front setback mein tay limit tak encroachment, rear/side setback mein chhoti deviation.</td>
+                            <td className="p-3.5 text-red-800 font-semibold">Setback jo park, road, ya emergency-access ke liye zaroori khula hissa cover karta ho.</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">FAR / Ground Coverage</td>
+                            <td className="p-3.5 text-emerald-800">Permissible se thoda extra covered area jo Purchasable/Compoundable FAR se cover ho sake.</td>
+                            <td className="p-3.5 text-red-800 font-semibold">Master Plan ke maximum FAR se kaafi zyada, ya land-use mismatch.</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Use of Space</td>
+                            <td className="p-3.5 text-emerald-800">Basement ka use jo byelaws mein permitted category (parking, storage, machine room) se match kare.</td>
+                            <td className="p-3.5 text-red-800 font-semibold">Basement ka commercial/residential use jahan strictly mana ho ya parking khatam kar di ho.</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Projections</td>
+                            <td className="p-3.5 text-emerald-800">Balcony, chhajja, canopy jo compoundable limit ke andar setback mein aaye.</td>
+                            <td className="p-3.5 text-red-800 font-semibold">Aisi projection jo public road / right-of-way mein encroach kare.</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Land Type</td>
+                            <td className="p-3.5 text-emerald-800">Apni khud ki, clear-title, non-disputed zameen par minor deviation.</td>
+                            <td className="p-3.5 text-red-800 font-semibold">Sarkari/public land, encroached land, ya court disputed title land.</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Master Plan</td>
+                            <td className="p-3.5 text-emerald-800">Zoning ke andar rehte hue minor structural deviation.</td>
+                            <td className="p-3.5 text-red-800 font-semibold">Agricultural/green-belt/riverbank zone mein bina land-use conversion ka construction.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">5. Legal Framework: 1997 → 2009 → UPMBBL 2025</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                Compounding ka rule structure UP mein time ke saath evolve hua hai:
+            </p>
+            <div className="space-y-4 mb-6">
+                <div className="p-4 bg-gray-50 border border-gray-200 rounded-2xl">
+                    <strong className="text-gray-900">1997 Framework:</strong> Development Authority Compounding of Offences Bye-laws, 1997 — UP ka pehla organized framework.
+                </div>
+                <div className="p-4 bg-gray-50 border border-gray-200 rounded-2xl">
+                    <strong className="text-gray-900">2009 Bye-laws (14 Jan 2010 effective):</strong> 1997 rules ko supersede kiya, detailed compounding process, FAR calculation, aur demolition-affidavit system laya.
+                </div>
+                <div className="p-4 bg-emerald-50 border border-emerald-200 rounded-2xl">
+                    <strong className="text-emerald-950">UPMBBL 2025 (Latest UP Model Bye-laws):</strong> UP government dwara sabhi 29 Development Authorities (VDA, LDA, GDA, KDA, PDA) ke liye rolled out uniform building byelaws. Iska <strong>Chapter-16 ("Compounding of Building Construction and Development")</strong> poori compounding process ko legal clarity deta hai.
+                </div>
+            </div>
+
+            <!-- Mid-Article Legal Desk CTA -->
+            <div className="my-8 p-6 md:p-8 bg-slate-900 text-white rounded-3xl shadow-xl border border-slate-800 relative overflow-hidden">
+                <div className="relative z-10 space-y-4">
+                    <div className="inline-flex items-center gap-2 px-3 py-1 bg-green-500/20 border border-green-500/30 text-green-400 text-xs font-bold rounded-full uppercase tracking-wider">
+                        🛡️ PropertyPass Legal Desk Support
+                    </div>
+                    <h3 className="text-2xl font-bold text-white tracking-tight">VDA Notice Ya Compounding Application Mein Help Chahiye?</h3>
+                    <p className="text-sm text-gray-300 leading-relaxed max-w-2xl">
+                        Apne building plan deviation check karwayein. Hamari expert legal team VDA UPMBBL 2025 norms ke acccording compoundability report aur legal guidance provide karti hai.
+                    </p>
+                    <div className="pt-2 flex flex-col sm:flex-row items-center gap-4">
+                        <a href="https://wa.me/918400565666?text=Hi%20PropertyPass%20Team,%20I%20need%20help%20with%20VDA%20compounding%20and%20notice." target="_blank" rel="noopener noreferrer" className="w-full sm:w-auto bg-green-600 hover:bg-green-700 text-white font-bold text-sm px-6 py-3.5 rounded-xl flex items-center justify-center gap-2 transition-all shadow-lg shadow-green-900/30">
+                            📱 Connect with Legal Desk on WhatsApp (+91 8400565666) →
+                        </a>
+                        <a href="/tools/document-checklist" className="w-full sm:w-auto bg-gray-800 hover:bg-gray-700 text-gray-200 border border-gray-700 font-bold text-sm px-6 py-3.5 rounded-xl flex items-center justify-center transition-all">
+                            Use Document Checklist Tool
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-6">6. Step-by-Step VDA Compounding Application Process</h2>
+            <div className="space-y-6 my-8">
+                <div className="p-6 bg-gray-50 border border-gray-200 rounded-3xl flex items-start gap-4">
+                    <span className="w-10 h-10 rounded-full bg-green-600 text-white flex items-center justify-center font-black text-sm shrink-0">1</span>
+                    <div>
+                        <h3 className="text-lg font-bold text-gray-900 mb-1">As-Built Survey Karwayein</h3>
+                        <p className="text-sm text-gray-700 leading-relaxed">Apne licensed Architect / Structural Engineer se current building ka exact as-built plan banwayein aur sanctioned map se compare karke deviation list nikaalein.</p>
+                    </div>
+                </div>
+                <div className="p-6 bg-gray-50 border border-gray-200 rounded-3xl flex items-start gap-4">
+                    <span className="w-10 h-10 rounded-full bg-green-600 text-white flex items-center justify-center font-black text-sm shrink-0">2</span>
+                    <div>
+                        <h3 className="text-lg font-bold text-gray-900 mb-1">Compounding Map & Application Submit Karein</h3>
+                        <p className="text-sm text-gray-700 leading-relaxed">VDA office ya <strong>UPOBPAS</strong> (UP Online Building Plan Approval System) portal ke through deviation drawings aur necessary documents digitally submit karein.</p>
+                    </div>
+                </div>
+                <div className="p-6 bg-gray-50 border border-gray-200 rounded-3xl flex items-start gap-4">
+                    <span className="w-10 h-10 rounded-full bg-green-600 text-white flex items-center justify-center font-black text-sm shrink-0">3</span>
+                    <div>
+                        <h3 className="text-lg font-bold text-gray-900 mb-1">VDA Site Inspection</h3>
+                        <p className="text-sm text-gray-700 leading-relaxed">VDA ke Zonal Officer / Junior Engineer (JE) site inspection karke official report banayenge ki kaunsa portion compoundable hai aur kaunsa non-compoundable.</p>
+                    </div>
+                </div>
+                <div className="p-6 bg-gray-50 border border-gray-200 rounded-3xl flex items-start gap-4">
+                    <span className="w-10 h-10 rounded-full bg-green-600 text-white flex items-center justify-center font-black text-sm shrink-0">4</span>
+                    <div>
+                        <h3 className="text-lg font-bold text-gray-900 mb-1">Compounding Fee Assessment</h3>
+                        <p className="text-sm text-gray-700 leading-relaxed">Inspection report aur UPMBBL 2025 rates ke basis par VDA fee calculate karke applicant ko official demand notice degi.</p>
+                    </div>
+                </div>
+                <div className="p-6 bg-gray-50 border border-gray-200 rounded-3xl flex items-start gap-4">
+                    <span className="w-10 h-10 rounded-full bg-green-600 text-white flex items-center justify-center font-black text-sm shrink-0">5</span>
+                    <div>
+                        <h3 className="text-lg font-bold text-gray-900 mb-1">Demolition Affidavit Submission</h3>
+                        <p className="text-sm text-gray-700 leading-relaxed">Jo portion non-compoundable report ho, use khud demolish karne ka notarized affidavit Dijiye.</p>
+                    </div>
+                </div>
+                <div className="p-6 bg-gray-50 border border-gray-200 rounded-3xl flex items-start gap-4">
+                    <span className="w-10 h-10 rounded-full bg-green-600 text-white flex items-center justify-center font-black text-sm shrink-0">6</span>
+                    <div>
+                        <h3 className="text-lg font-bold text-gray-900 mb-1">Fee Jama Karein & Get Official Compounding Order</h3>
+                        <p className="text-sm text-gray-700 leading-relaxed">Assessed fee (chalan/online) jama karein. Fee confirmation ke baad VDA official Compounding Order issue karti hai, jisse criminal proceeding & demolition notice terminate ho jata hai.</p>
+                    </div>
+                </div>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">7. Compounding Ke Liye Zaroori Documents Checklist</h2>
+            <div className="p-6 bg-gray-50 border border-gray-200 rounded-3xl mb-8">
+                <ul className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs font-semibold text-gray-800">
+                    <li className="flex items-center gap-2">📄 Property Ownership Documents (Registry/Deed)</li>
+                    <li className="flex items-center gap-2">📐 Sanctioned Building Plan (if existing)</li>
+                    <li className="flex items-center gap-2">✏️ As-Built / Deviation Plan (Architect Signed)</li>
+                    <li className="flex items-center gap-2">🧾 Latest House Tax / Municipal Receipt</li>
+                    <li className="flex items-center gap-2">🆔 Owner Aadhaar & PAN Card Proof</li>
+                    <li className="flex items-center gap-2">📜 Demolition Affidavit for Non-compoundable portion</li>
+                    <li className="flex items-center gap-2">🏢 Structural Stability Certificate</li>
+                    <li className="flex items-center gap-2">🔥 Fire NOC (commercial / high-rise cases)</li>
+                </ul>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">8. Compounding Fee Kaise Calculate Hoti Hai?</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                General calculation principle yeh hota hai:
+            </p>
+            <div className="p-4 bg-slate-900 text-green-400 font-mono text-center rounded-2xl text-sm font-bold my-4">
+                Compounding Fee ≈ (Deviated Covered Area in sq.m) × (Circle Rate Factor × Land Use Multiplier)
+            </div>
+            <p className="text-gray-700 leading-relaxed mb-6">
+                Commercial properties par residential se zyada rate lagta hai. Bina kisi approved map ke seedhe banaye gaye constructions par deviation rate penalty multiplier ke saath lagta hai.
+            </p>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">9. Compounding Na Karwane Par Kya Danger Hai?</h2>
+            <div className="p-5 bg-red-50 border border-red-200 rounded-2xl space-y-2 text-sm text-red-950 mb-6">
+                <p>• VDA enforcement squad demolition notice bhejati hai aur non-compliance par building sealed ya demolish ki ja sakti hai.</p>
+                <p>• Demolition action ka kharcha owner se Land-Revenue Arrears ke roop mein recover hota hai.</p>
+                <p>• Bank home loan, property resale, aur mutation mein regularized plan ke bina rejection ho jata hai.</p>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">10. VDA Official Contact & Portal Details</h2>
+            <div className="p-6 bg-gray-50 border border-gray-200 rounded-3xl my-6">
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs font-semibold text-gray-800">
+                    <div className="p-3 bg-white border border-gray-200 rounded-xl">🌐 <strong>Website:</strong> vdavns.com</div>
+                    <div className="p-3 bg-white border border-gray-200 rounded-xl">💻 <strong>Portal:</strong> UPOBPAS Online Approval</div>
+                    <div className="p-3 bg-white border border-gray-200 rounded-xl">📞 <strong>VDA Helpline:</strong> 0542-2283305</div>
+                    <div className="p-3 bg-white border border-gray-200 rounded-xl">✉️ <strong>Email:</strong> vda-varanasi@nic.in</div>
+                </div>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Frequently Asked Questions (FAQs)</h2>
+            <div className="space-y-4 my-6">
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">VDA compounding kya hota hai?</h4>
+                    <p className="text-sm text-gray-600">VDA compounding ek legal process hai jisme Varanasi Development Authority, minor unauthorized/deviated construction ko — kuch conditions ke saath — fee lekar regularize karti hai, jisse criminal prosecution aur demolition action ruk jata hai.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">Kya compounding se meri illegal construction pura legal ho jayegi?</h4>
+                    <p className="text-sm text-gray-600">Sirf agar wo violation genuinely 'compoundable' category mein aata hai. Master Plan ke against, public land par, ya road/park/setback jaisi 'incurable' categories ki construction compounding se legal nahi hoti — usse demolish hi karna padta hai.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">VDA compounding fee kitni hoti hai?</h4>
+                    <p className="text-sm text-gray-600">Fee, deviated area, land-use (residential/commercial), aur current circle rate par depend karti hai. Exact amount VDA ke revenue/building section se confirm karayein — yeh Government Orders se samay-samay par revise hoti rehti hai.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">Compounding application online kar sakte hain?</h4>
+                    <p className="text-sm text-gray-600">Haan, UPOBPAS (UP Online Building Plan Approval System) ke through online application aur tracking possible hai; kuch documents/inspection ke liye office visit bhi lag sakta hai.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">Compounding mein kitna time lagta hai?</h4>
+                    <p className="text-sm text-gray-600">Simple residential cases mein typically kuch weeks se 2-3 mahine; complex ya disputed cases mein zyada time lag sakta hai.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">Agar main compounding nahi karwaun to kya hoga?</h4>
+                    <p className="text-sm text-gray-600">Authority notice bhej sakti hai aur non-compliance par demolition action le sakti hai; demolition kharcha bhi aapse recover kiya jayega.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">Kya yehi process LDA, GDA, PDA jaise dusre Development Authorities mein bhi lagu hoti hai?</h4>
+                    <p className="text-sm text-gray-600">Haan, kyunki sab UP Urban Planning and Development Act, 1973 aur ab UPMBBL 2025 ke under aate hain — process aur legal framework broadly same hai, sirf local office/portal ke details alag ho sakte hain.</p>
+                </div>
+            </div>
+
+            <!-- End-Article Legal Desk CTA -->
+            <div className="my-12 p-8 md:p-10 bg-gradient-to-br from-green-900 via-emerald-950 to-slate-900 text-white rounded-3xl shadow-2xl border border-green-800/40 relative overflow-hidden text-center md:text-left">
+                <div className="flex flex-col md:flex-row items-center justify-between gap-8">
+                    <div className="space-y-3 max-w-2xl">
+                        <span className="inline-block bg-green-500/20 text-green-300 border border-green-500/30 text-xs font-bold px-3.5 py-1 rounded-full uppercase tracking-wider">100% Legal Property Audit</span>
+                        <h3 className="text-2xl md:text-3xl font-extrabold text-white">VDA Maps & Building Regularization Assistance</h3>
+                        <p className="text-sm text-gray-300 leading-relaxed">
+                            VDA compounding, map sanction guidance ya legal document verification ke liye PropertyPass legal experts se direct connect karein.
+                        </p>
+                    </div>
+                    <div className="shrink-0 flex flex-col gap-3 w-full md:w-auto">
+                        <a href="https://wa.me/918400565666?text=Hi%20Legal%20Desk,%20please%20help%20me%20with%20VDA%20compounding." target="_blank" rel="noopener noreferrer" className="bg-green-500 hover:bg-green-600 text-gray-950 font-black text-base px-8 py-4 rounded-2xl flex items-center justify-center gap-2 transition-all shadow-xl shadow-green-500/20">
+                            💬 WhatsApp Legal Desk (+91 8400565666)
+                        </a>
+                        <p className="text-[11px] text-gray-400 text-center">Fast response within 30 mins • Expert Legal Opinion</p>
+                    </div>
+                </div>
+            </div>
+        `
+    },
+    {
+        id: 'blog-vda-property-tax-icms',
+        slug: 'vda-property-tax-online-kaise-jama-kare-icms-portal-guide',
+        title: 'VDA Property Tax Online Kaise Jama Kare? ICMS Portal Se Payment Karne Ki Complete Guide (2026)',
+        excerpt: 'Varanasi Development Authority (VDA) ke official ICMS portal (vdaincome.daerp.in) se property dues, map fees, aur e-challan online jama karne ki complete step-by-step guide.',
+        category: 'VDA Payment Guide',
+        author: 'PropertyPass Legal Desk',
+        published_at: '2026-09-08T00:00:00.000Z',
+        created_at: '2026-09-08T00:00:00.000Z',
+        coverImage: '/images/blog/vda-icms-payment-guide.png',
+        imageAlt: 'VDA Property Tax Online Payment ICMS Portal Guide Varanasi — Challan Generation & Gateway Steps',
+        tags: ['vda property tax online', 'icms portal varanasi', 'vda payment online', 'vda challan generate', 'varanasi development authority dues', 'vdaincome daerp in'],
+        faqs: [
+            {
+                q: "VDA property tax aur Nagar Nigam house tax mein kya farak hai?",
+                a: "VDA ke ICMS portal se aap VDA-allotted property ki dues, installments, aur VDA-related charges (map, engineering, mutation, freehold conversion) pay karte hain. Har property par lagne wala annual municipal house tax Nagar Nigam apne alag portal se collect karta hai — VDA se nahi."
+            },
+            {
+                q: "ICMS portal ka official website kya hai?",
+                a: "vdaincome.daerp.in — VDA ka public payment portal, jahan se Map, Engineering, Property, aur Other heads ke e-challan generate kiye ja sakte hain."
+            },
+            {
+                q: "Mujhe apna Property Code nahi pata, kya karein?",
+                a: "fa.vdapms.in par 'Know Your Property Code' option se apni allotment details ke through property code nikal sakte hain."
+            },
+            {
+                q: "Kya ICMS se payment karne par koi discount milta hai?",
+                a: "Haan — agar due amount ek lump sum mein ek specific date se pehle jama karte hain, to portal discount amount show karta hai. Ye date aur discount, property-specific hoti hai."
+            },
+            {
+                q: "Online payment fail ho jaye lekin paisa kat jaye to kya karein?",
+                a: "Transaction ID/UTR number save kar lein, kuch samay wait karein, aur agar issue continue rahe to VDA helpline (7518102822) par contact karein."
+            },
+            {
+                q: "Kya main offline (cash/DD/cheque) se bhi pay kar sakta hoon?",
+                a: "Haan, ICMS portal par Cash, DD, aur RTGS/NEFT jaise offline modes bhi available hain, jisme payment ke baad transaction details portal par khud update karni hoti hain."
+            },
+            {
+                q: "VDA allottee ke roop mein apni dues ka poora ledger kahan dekh sakte hain?",
+                a: "fa.vdapms.in/auth/allottee par login karke allottees apna poora payment ledger, due installments, aur final account dekh sakte hain."
+            }
+        ],
+        content: `
+            <div className="mb-6 p-4 bg-gray-50 border border-gray-200 rounded-2xl text-xs text-gray-500 font-semibold flex items-center justify-between">
+                <span>📅 <strong>Last updated:</strong> September 2026</span>
+                <span>🛡️ <strong>Reviewed by:</strong> PropertyPass Legal Desk</span>
+            </div>
+
+            <p className="lead text-lg text-gray-800 font-medium leading-relaxed mb-6">
+                Agar aap <strong>"VDA property tax online kaise jama kare"</strong> search karke yahan pahunche hain, to sabse pehle ek zaroori confusion clear kar lete hain — kyunki yahi confusion 90% logo ko galat portal par le jaata hai aur unka time waste karta hai.
+            </p>
+
+            <p className="text-gray-700 leading-relaxed mb-6">
+                Is guide mein hum step-by-step dekhenge ki <strong>Varanasi Development Authority (VDA)</strong> ke official <strong>ICMS (Income Challan Management System)</strong> portal se apna payment kaise karein — bilkul sahi steps, sahi links, aur bina office ka chakkar lagaye.
+            </p>
+
+            <img src="/images/blog/vda-icms-payment-guide.png" alt="VDA Property Tax Online Payment ICMS Portal Guide Varanasi — Challan Generation & Gateway Steps" className="w-full h-auto rounded-3xl border border-gray-200 shadow-xl my-8" />
+
+            <!-- Highlight Clarification Box -->
+            <div className="my-8 p-6 md:p-8 bg-amber-50/90 border border-amber-300 rounded-3xl shadow-sm">
+                <h3 className="text-xl font-bold text-amber-950 mb-3 flex items-center gap-2">
+                    <span>⚠️</span> Sabse Pehle: VDA Dues vs Nagar Nigam House Tax (Zyada Tar Log Yahan Galti Karte Hain!)
+                </h3>
+                <div className="space-y-4 text-sm text-amber-900 leading-relaxed">
+                    <p>
+                        <strong>1. Nagar Nigam (Varanasi Municipal Corporation):</strong> Aapki property chahe kisi bhi scheme mein ho, agar aapko har saal municipal <em>"House Tax"</em> ya <em>"Grih Kar"</em> jama karna padta hai, to ye tax Nagar Nigam apne alag Property Tax Management System (<a href="https://nnvns.org.in" target="_blank" rel="noopener noreferrer" className="underline font-bold text-amber-950">nnvns.org.in</a>) se collect karta hai. VDA ke ICMS portal se ye annual house tax jama nahi hota.
+                    </p>
+                    <p>
+                        <strong>2. Varanasi Development Authority (VDA):</strong> VDA "property tax" ke naam se koi annual tax collect nahi karta jaise Nagar Nigam karta hai. VDA ke through jo online payments hoti hain, wo asal mein hain:
+                    </p>
+                    <ul className="list-disc list-inside space-y-1 pl-2 font-medium">
+                        <li>VDA plot ya flat allotment ki installment / property dues</li>
+                        <li>Map (naksha) sanction se related engineering fees</li>
+                        <li>Lease se freehold conversion charges</li>
+                        <li>Property registration, mutation, refund se judi fees</li>
+                        <li>Other VDA-related miscellaneous charges</li>
+                    </ul>
+                </div>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Ye Guide Kin Logo Ke Liye Hai?</h2>
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-4 my-6">
+                <div className="p-5 bg-green-50/80 border border-green-200 rounded-2xl">
+                    <div className="text-2xl mb-2">🏠</div>
+                    <h4 className="font-bold text-green-950 text-base mb-1">VDA Allottees</h4>
+                    <p className="text-xs text-green-800 leading-relaxed">Lalpur, Ashok Vihar, Gandhi Nagar, Ramnagar, Shivpur, PMAY, Sigra ya kisi bhi VDA colony ke allottee hain aur property dues/installment pay karni hai.</p>
+                </div>
+                <div className="p-5 bg-blue-50/80 border border-blue-200 rounded-2xl">
+                    <div className="text-2xl mb-2">📐</div>
+                    <h4 className="font-bold text-blue-950 text-base mb-1">Map & Mutation Dues</h4>
+                    <p className="text-xs text-blue-800 leading-relaxed">Naksha sanction, engineering charges, mutation fee, ya lease-to-freehold conversion fees ka official e-challan VDA ko dena hai.</p>
+                </div>
+                <div className="p-5 bg-purple-50/80 border border-purple-200 rounded-2xl">
+                    <div className="text-2xl mb-2">💳</div>
+                    <h4 className="font-bold text-purple-950 text-base mb-1">Online VDA Payments</h4>
+                    <p className="text-xs text-purple-800 leading-relaxed">VDA se related koi bhi payment ghar baithe 24x7 online pay karna chahte hain, bina VDA office ke chakkar kaate.</p>
+                </div>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">ICMS Portal Kya Hai?</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                <strong>ICMS</strong> ka full form hai <strong>Income Challan Management System</strong>. Ye VDA ka official, direct public-accessible online payment portal hai jahan se aap Varanasi Development Authority ko due kisi bhi amount ka e-challan generate karke online ya offline pay kar sakte hain.
+            </p>
+
+            <div className="p-5 bg-slate-900 text-white rounded-2xl my-6 flex flex-col md:flex-row items-center justify-between gap-4">
+                <div>
+                    <span className="text-xs text-green-400 font-bold uppercase tracking-wider">Official Portal URL</span>
+                    <h4 className="text-xl font-extrabold text-white font-mono">vdaincome.daerp.in</h4>
+                </div>
+                <a href="https://vdaincome.daerp.in" target="_blank" rel="noopener noreferrer" className="bg-green-600 hover:bg-green-700 text-white font-bold text-sm px-6 py-3 rounded-xl transition-all shrink-0">
+                    Visit Official ICMS Portal ↗
+                </a>
+            </div>
+
+            <p className="text-gray-700 leading-relaxed mb-4">
+                Is portal par 4 main payment <strong>"Heads" (Categories)</strong> available hain:
+            </p>
+
+            <ul className="list-disc list-inside space-y-2 mb-6 text-gray-700 font-medium">
+                <li><strong>Map:</strong> Naksha / building plan approval se related all charges.</li>
+                <li><strong>Engineering:</strong> Engineering department ki fees aur site verification charges.</li>
+                <li><strong>Property:</strong> Property allotment dues, installment, aur freehold conversion fees.</li>
+                <li><strong>Other:</strong> Baaki miscellaneous VDA services aur administrative charges.</li>
+            </ul>
+
+            <div className="p-4 bg-emerald-50 border border-emerald-200 rounded-2xl text-sm text-emerald-900 mb-6">
+                💡 <strong>Timely Payment Advantage:</strong> VDA ka Property Management System allottees ko dues due-period ke andar pay karne ki facility deta hai taaki <strong>penal levies (late payment penalty/interest)</strong> se bacha ja sake. Isliye due date nikalne se pehle payment kar dena hamesha economical rehta hai.
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">ICMS Se Online Payment Karne Ke Fayde</h2>
+            <div className="space-y-3 mb-6">
+                <div className="flex items-start gap-3 p-4 bg-gray-50 rounded-2xl border border-gray-200">
+                    <span className="text-green-600 font-bold text-lg">✓</span>
+                    <div>
+                        <strong className="text-gray-900">24x7 Available:</strong> Office timings (10 AM to 5 PM) ka wait nahi karna padta. Kabhi bhi ghar ya office se payment generate aur pay kar sakte hain.
+                    </div>
+                </div>
+                <div className="flex items-start gap-3 p-4 bg-gray-50 rounded-2xl border border-gray-200">
+                    <span className="text-green-600 font-bold text-lg">✓</span>
+                    <div>
+                        <strong className="text-gray-900">No Long Queues:</strong> VDA office (Raja Bazar, Cantt) ke chakkar aur lambi lines se azadi.
+                    </div>
+                </div>
+                <div className="flex items-start gap-3 p-4 bg-gray-50 rounded-2xl border border-gray-200">
+                    <span className="text-green-600 font-bold text-lg">✓</span>
+                    <div>
+                        <strong className="text-gray-900">Instant Digital Receipt:</strong> Transaction complete hote hi e-challan receipt mil jaati hai, jo future mein mutation, property resale, ya home loan documentation mein legally valid proof hoti hai.
+                    </div>
+                </div>
+                <div className="flex items-start gap-3 p-4 bg-gray-50 rounded-2xl border border-gray-200">
+                    <span className="text-green-600 font-bold text-lg">✓</span>
+                    <div>
+                        <strong className="text-gray-900">Multiple Payment Gateways:</strong> UPI, Credit/Debit Card, Net Banking (via HDFC CCAvenue, ICICI EazyPay, Axis RazorPay, Canara SubPaisa) ya offline DD/RTGS modes.
+                    </div>
+                </div>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Payment Karne Se Pehle Ye Details Ready Rakhein</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                Form smoothly bharne ke liye in details ko pehle se notebook ya phone mein save karke rakhein:
+            </p>
+
+            <div className="overflow-x-auto my-6 border border-gray-200 rounded-2xl shadow-sm bg-white">
+                <table className="w-full text-left text-sm text-gray-700 border-collapse">
+                    <thead className="bg-slate-900 text-white font-bold text-xs uppercase">
+                        <tr>
+                            <th className="p-3.5">Detail Required</th>
+                            <th className="p-3.5">Description / Examples</th>
+                            <th className="p-3.5">Status</th>
+                        </tr>
+                    </thead>
+                    <tbody className="divide-y divide-gray-100 font-medium">
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Property Code</td>
+                            <td className="p-3.5">VDA Allotment letter par printed code. (Nahi pata to fa.vdapms.in se nikalein)</td>
+                            <td className="p-3.5 text-emerald-700 font-bold">Mandatory</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Property Type</td>
+                            <td className="p-3.5">Commercial ya Residential</td>
+                            <td className="p-3.5 text-emerald-700 font-bold">Mandatory</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Property Category</td>
+                            <td className="p-3.5">Building ya Plot</td>
+                            <td className="p-3.5 text-emerald-700 font-bold">Mandatory</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Scheme / Colony Name</td>
+                            <td className="p-3.5">Dropdown mein 50+ VDA schemes (Lalpur, Ashok Vihar, Gandhi Nagar, Shivpur, Ramnagar, Sigra, etc.)</td>
+                            <td className="p-3.5 text-emerald-700 font-bold">Mandatory</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Property No / House No</td>
+                            <td className="p-3.5">Allotted plot/house/flat number</td>
+                            <td className="p-3.5 text-emerald-700 font-bold">Mandatory</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Mobile Number & Full Name</td>
+                            <td className="p-3.5">Allottee ka valid phone & official name</td>
+                            <td className="p-3.5 text-emerald-700 font-bold">Mandatory</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Father / Husband Name & Address</td>
+                            <td className="p-3.5">Personal identification & postal address</td>
+                            <td className="p-3.5 text-gray-500">Recommended</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">PAN & GSTIN</td>
+                            <td className="p-3.5">PAN Card number; GSTIN (only for commercial property owners)</td>
+                            <td className="p-3.5 text-gray-500">If Applicable</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Property Code Lookup Box -->
+            <div className="p-6 bg-blue-50/90 border border-blue-200 rounded-3xl my-8">
+                <h3 className="text-lg font-bold text-blue-950 mb-2 flex items-center gap-2">
+                    🔍 Property Code Nahi Pata? Aise Nikalein!
+                </h3>
+                <p className="text-sm text-blue-900 leading-relaxed mb-4">
+                    ICMS form mein <strong>"Know Your Property Code"</strong> ka direct link diya hota hai, jo aapko VDA ke Property Management System portal (<a href="https://fa.vdapms.in" target="_blank" rel="noopener noreferrer" className="underline font-bold text-blue-950">fa.vdapms.in</a>) par le jaata hai. Wahan apni allotment details / scheme / plot number ke through property code verify karke nikal sakte hain. Ye step form bharne se pehle kar lena better rehta hai.
+                </p>
+            </div>
+
+            <!-- Mid-Article Legal Desk CTA -->
+            <div className="my-8 p-6 md:p-8 bg-slate-900 text-white rounded-3xl shadow-xl border border-slate-800 relative overflow-hidden">
+                <div className="relative z-10 space-y-4">
+                    <div className="inline-flex items-center gap-2 px-3 py-1 bg-green-500/20 border border-green-500/30 text-green-400 text-xs font-bold rounded-full uppercase tracking-wider">
+                        🛡️ PropertyPass Legal & Dues Assistance Desk
+                    </div>
+                    <h3 className="text-2xl font-bold text-white tracking-tight">VDA Property Dues, Allotment Ledger ya Mutation Mein Help Chahiye?</h3>
+                    <p className="text-sm text-gray-300 leading-relaxed max-w-2xl">
+                        VDA property dues verification, lease-to-freehold conversion documents check, ya plot registry verification ke liye hamare local Varanasi real estate legal experts se direct WhatsApp par connect karein.
+                    </p>
+                    <div className="pt-2 flex flex-col sm:flex-row items-center gap-4">
+                        <a href="https://wa.me/918400565666?text=Hi%20PropertyPass%20Team,%20I%20need%20help%20with%20VDA%20property%20dues%20and%20verification." target="_blank" rel="noopener noreferrer" className="w-full sm:w-auto bg-green-600 hover:bg-green-700 text-white font-bold text-sm px-6 py-3.5 rounded-xl flex items-center justify-center gap-2 transition-all shadow-lg shadow-green-900/30">
+                            📱 Connect with Legal Desk on WhatsApp (+91 8400565666) →
+                        </a>
+                        <a href="/tools/document-checklist" className="w-full sm:w-auto bg-gray-800 hover:bg-gray-700 text-gray-200 border border-gray-700 font-bold text-sm px-6 py-3.5 rounded-xl flex items-center justify-center transition-all">
+                            Check Document Checklist
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-6">Step-by-Step: ICMS Portal Se VDA Dues Online Kaise Jama Karein</h2>
+
+            <div className="space-y-6 my-8">
+                {/* Step 1 */}
+                <div className="p-6 bg-gray-50 border border-gray-200 rounded-3xl">
+                    <div className="flex items-center gap-3 mb-3">
+                        <span className="w-9 h-9 rounded-full bg-green-600 text-white flex items-center justify-center font-black text-sm shrink-0">1</span>
+                        <h3 className="text-xl font-bold text-gray-900">Official ICMS Portal Open Karein</h3>
+                    </div>
+                    <p className="text-gray-700 leading-relaxed text-sm">
+                        Apne browser mein <a href="https://vdaincome.daerp.in" target="_blank" rel="noopener noreferrer" className="text-green-700 font-bold underline">vdaincome.daerp.in</a> open karein — ye VDA ka official e-challan generation portal hai. Home page par hi aapko <strong>"Full & Final Payment"</strong> / Property Payment ka option dikhega.
+                    </p>
+                </div>
+
+                {/* Step 2 */}
+                <div className="p-6 bg-gray-50 border border-gray-200 rounded-3xl">
+                    <div className="flex items-center gap-3 mb-3">
+                        <span className="w-9 h-9 rounded-full bg-green-600 text-white flex items-center justify-center font-black text-sm shrink-0">2</span>
+                        <h3 className="text-xl font-bold text-gray-900">Property Type Aur Category Select Karein</h3>
+                    </div>
+                    <ul className="list-disc list-inside space-y-1.5 text-sm text-gray-700 font-medium">
+                        <li><strong>Property Type:</strong> Commercial ya Residential choose karein.</li>
+                        <li><strong>Property Category:</strong> Building ya Plot choose karein.</li>
+                    </ul>
+                </div>
+
+                {/* Step 3 */}
+                <div className="p-6 bg-gray-50 border border-gray-200 rounded-3xl">
+                    <div className="flex items-center gap-3 mb-3">
+                        <span className="w-9 h-9 rounded-full bg-green-600 text-white flex items-center justify-center font-black text-sm shrink-0">3</span>
+                        <h3 className="text-xl font-bold text-gray-900">Scheme Aur Property Details Bharein</h3>
+                    </div>
+                    <p className="text-gray-700 leading-relaxed text-sm">
+                        Dropdown se apni VDA Scheme select karein (jaise <em>"Lalpur-2"</em>, <em>"Ashok Vihar Phase-1"</em>, <em>"Shivpur"</em>, etc.), phir <strong>Property No / House No</strong> aur <strong>Scheme / Mohalla / Bazar</strong> field bharein — ye dono mandatory fields hain.
+                    </p>
+                </div>
+
+                {/* Step 4 */}
+                <div className="p-6 bg-gray-50 border border-gray-200 rounded-3xl">
+                    <div className="flex items-center gap-3 mb-3">
+                        <span className="w-9 h-9 rounded-full bg-green-600 text-white flex items-center justify-center font-black text-sm shrink-0">4</span>
+                        <h3 className="text-xl font-bold text-gray-900">Personal Details Enter Karein</h3>
+                    </div>
+                    <p className="text-gray-700 leading-relaxed text-sm">
+                        Mobile Number aur Full Name enter karna zaroori hai. Agar available ho to Father's/Husband's Name, PAN, e-File Number, aur (commercial property owners ke liye) GSTIN bhi bhar dein — isse official record aur accurate ban jaata hai.
+                    </p>
+                </div>
+
+                {/* Step 5 */}
+                <div className="p-6 bg-gray-50 border border-gray-200 rounded-3xl">
+                    <div className="flex items-center gap-3 mb-3">
+                        <span className="w-9 h-9 rounded-full bg-green-600 text-white flex items-center justify-center font-black text-sm shrink-0">5</span>
+                        <h3 className="text-xl font-bold text-gray-900">Total Payable Amount Check Karein</h3>
+                    </div>
+                    <p className="text-gray-700 leading-relaxed text-sm mb-3">
+                        Details bharne ke baad, system aapki scheme aur property number ke basis par <strong>Total Payable Amount</strong> auto-calculate karke dikhata hai.
+                    </p>
+                    <div className="p-4 bg-amber-50 border border-amber-200 rounded-2xl text-xs text-amber-950 font-medium">
+                        💡 <strong>Pro Tip — Lump Sum Discount:</strong> Portal par ye bhi dikhaya jaata hai ki agar aap poora due amount ek saath (one-time/lump sum) ek specific date se pehle jama kar dete hain, to aapko discount milta hai — us date ke baad discount valid nahi rehta. Challan generate karte waqt ye discount date zaroor check kar lein, kyunki ye achha paisa bacha sakta hai.
+                    </div>
+                </div>
+
+                {/* Step 6 */}
+                <div className="p-6 bg-gray-50 border border-gray-200 rounded-3xl">
+                    <div className="flex items-center gap-3 mb-3">
+                        <span className="w-9 h-9 rounded-full bg-green-600 text-white flex items-center justify-center font-black text-sm shrink-0">6</span>
+                        <h3 className="text-xl font-bold text-gray-900">Captcha Verify Karke Challan Generate Karein</h3>
+                    </div>
+                    <p className="text-gray-700 leading-relaxed text-sm">
+                        Screen par diya gaya security captcha code carefully enter karein, phir <strong>"Print E-Challan"</strong> par click karein. Aapka official e-challan screen par generate ho jayega.
+                    </p>
+                </div>
+
+                {/* Step 7 */}
+                <div className="p-6 bg-gray-50 border border-gray-200 rounded-3xl">
+                    <div className="flex items-center gap-3 mb-3">
+                        <span className="w-9 h-9 rounded-full bg-green-600 text-white flex items-center justify-center font-black text-sm shrink-0">7</span>
+                        <h3 className="text-xl font-bold text-gray-900">Payment Mode Select Karein</h3>
+                    </div>
+                    <p className="text-gray-700 leading-relaxed text-sm mb-4">
+                        Portal par 4 payment modes / gateways option milenge:
+                    </p>
+                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-4">
+                        <div className="p-4 bg-white border border-gray-200 rounded-2xl">
+                            <h4 className="font-bold text-gray-900 text-sm mb-2 text-emerald-700">🌐 Online Gateways (Instant & Convenient)</h4>
+                            <ul className="text-xs text-gray-700 space-y-1">
+                                <li>• <strong>CCAvenue</strong> — HDFC Bank Gateway</li>
+                                <li>• <strong>EazyPay</strong> — ICICI Bank Gateway</li>
+                                <li>• <strong>RazorPay</strong> — Axis Bank Gateway</li>
+                                <li>• <strong>Sub Paisa</strong> — Canara Bank Gateway</li>
+                            </ul>
+                            <p className="text-[11px] text-gray-500 mt-2">Inme se koi ek gateway select karke "Pay Now" par click karein; UPI, Debit/Credit Card, ya Netbanking se instant payment karein.</p>
+                        </div>
+                        <div className="p-4 bg-white border border-gray-200 rounded-2xl">
+                            <h4 className="font-bold text-gray-900 text-sm mb-2 text-indigo-700">🏦 Offline Branch Payment</h4>
+                            <ul className="text-xs text-gray-700 space-y-1">
+                                <li>• <strong>Cash</strong> Bank Deposit</li>
+                                <li>• <strong>DD</strong> (Demand Draft)</li>
+                                <li>• <strong>RTGS / NEFT</strong> Bank Transfer</li>
+                            </ul>
+                            <p className="text-[11px] text-gray-500 mt-2">Offline mode choose karne par pay karne ke baad portal par details update karni hoti hain (Challan No, Deposit Date, Branch, UTR No).</p>
+                        </div>
+                    </div>
+                </div>
+
+                {/* Step 8 */}
+                <div className="p-6 bg-gray-50 border border-gray-200 rounded-3xl">
+                    <div className="flex items-center gap-3 mb-3">
+                        <span className="w-9 h-9 rounded-full bg-green-600 text-white flex items-center justify-center font-black text-sm shrink-0">8</span>
+                        <h3 className="text-xl font-bold text-gray-900">Payment Confirm Karein Aur Receipt Save Karein</h3>
+                    </div>
+                    <p className="text-gray-700 leading-relaxed text-sm">
+                        Payment successful hone ke baad apna e-Challan / payment receipt download karke PDF ya print format mein safe rakhein — ye future reference aur allotment records ke liye mandatory document hai.
+                    </p>
+                    <p className="text-xs text-gray-500 mt-2">
+                        Payment ka status kabhi bhi check karna ho to portal top menu mein <strong>"Track Your Payments"</strong> option use karein.
+                    </p>
+                </div>
+            </div>
+
+            <div className="p-5 bg-indigo-50 border border-indigo-200 rounded-2xl my-8">
+                <h4 className="font-bold text-indigo-950 text-base mb-1">🏡 Real Estate Advisory Tip</h4>
+                <p className="text-sm text-indigo-900 leading-relaxed">
+                    Agar aap ye property future mein resale karne, mutation (dakhil-kharij) karwane, ya leasehold se freehold conversion apply karne ki soch rahe hain, to VDA dues ki ye payment receipts digital Google Drive & physical file mein sambhal kar rakhein — buyers aur VDA officials dono hi <strong>"No Dues Clearance Proof"</strong> ke roop mein ye documents maangte hain.
+                </p>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">VDA Allottee Ledger & Account Statement Tracking</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                ICMS ke alawa, agar aap VDA ke kisi colony scheme ke allottee hain, to aapke liye dedicated VDA Property Management System portal available hai:
+            </p>
+
+            <div className="p-5 bg-slate-100 rounded-2xl my-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+                <div>
+                    <span className="text-xs text-gray-500 font-bold uppercase tracking-wider">Allottee Ledger Portal</span>
+                    <h4 className="text-lg font-extrabold text-gray-900 font-mono">fa.vdapms.in/auth/allottee</h4>
+                </div>
+                <a href="https://fa.vdapms.in/auth/allottee" target="_blank" rel="noopener noreferrer" className="bg-slate-900 hover:bg-black text-white font-bold text-xs px-5 py-2.5 rounded-xl transition-all shrink-0">
+                    Open Allottee Portal ↗
+                </a>
+            </div>
+
+            <p className="text-gray-700 leading-relaxed mb-4">
+                Yahan login karke aap:
+            </p>
+            <ul className="list-disc list-inside space-y-2 mb-6 text-gray-700 font-medium">
+                <li>Apna complete allotment ledger / statement of account dekh sakte hain.</li>
+                <li>Due installments aur interest calculations track kar sakte hain.</li>
+                <li>Apni property ka final account statement generate kar sakte hain.</li>
+            </ul>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Payment Fail Ho Jaaye To Kya Karein?</h2>
+            <div className="space-y-4 my-6">
+                <div className="p-5 bg-red-50 border border-red-200 rounded-2xl">
+                    <h4 className="font-bold text-red-950 text-base mb-1">1. Paisa Deduct Ho Gaya Lekin Receipt Nahi Mili</h4>
+                    <p className="text-sm text-red-900 leading-relaxed">Panic na karein. Aksar ye payment gateway sync delay ke kaaran hota hai. Apna Transaction ID / UTR / Reference Number ka screenshot save karke rakhein aur 2-4 ghante wait karein. Portal ke "Track Your Payments" tab mein status update ho jaata hai. Agar phir bhi pending rahe to VDA helpline par mail/call karein.</p>
+                </div>
+                <div className="p-5 bg-red-50 border border-red-200 rounded-2xl">
+                    <h4 className="font-bold text-red-950 text-base mb-1">2. Property Code Match Nahi Ho Raha</h4>
+                    <p className="text-sm text-red-900 leading-relaxed"><a href="https://fa.vdapms.in" target="_blank" rel="noopener noreferrer" className="underline font-bold text-red-950">fa.vdapms.in</a> par apni allotment details dobara verify karein, ya VDA office helpdesk se apna exact Property Code confirm karein.</p>
+                </div>
+                <div className="p-5 bg-red-50 border border-red-200 rounded-2xl">
+                    <h4 className="font-bold text-red-950 text-base mb-1">3. Captcha ya Page Load Error</h4>
+                    <p className="text-sm text-red-900 leading-relaxed">Browser history & cache clear karein ya Google Chrome / Firefox incognito mode mein try karein.</p>
+                </div>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">VDA Official Helpline & Contact Details</h2>
+            <div className="p-6 bg-gray-50 border border-gray-200 rounded-3xl my-6">
+                <p className="text-sm text-gray-700 leading-relaxed mb-4">
+                    Online payment process mein koi dikkat aaye to in official VDA contact numbers par directly query raise kar sakte hain:
+                </p>
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs font-semibold text-gray-800">
+                    <div className="p-3 bg-white border border-gray-200 rounded-xl">
+                        📞 <strong>Helpline / Control Room:</strong> <a href="tel:7518102822" className="text-green-700 font-bold">7518102822</a>
+                    </div>
+                    <div className="p-3 bg-white border border-gray-200 rounded-xl">
+                        ☎️ <strong>Secretary Office:</strong> <a href="tel:05422280326" className="text-green-700 font-bold">0542-2280326</a>
+                    </div>
+                    <div className="p-3 bg-white border border-gray-200 rounded-xl">
+                        🏢 <strong>Vice-Chairman Office:</strong> <a href="tel:05422282455" className="text-green-700 font-bold">0542-2282455</a>
+                    </div>
+                    <div className="p-3 bg-white border border-gray-200 rounded-xl">
+                        ✉️ <strong>Official Email:</strong> vda-varanasi@nic.in / vcvda.vns@nic.in
+                    </div>
+                </div>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Frequently Asked Questions (FAQs)</h2>
+            <div className="space-y-4 my-6">
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">VDA property tax aur Nagar Nigam house tax mein kya farak hai?</h4>
+                    <p className="text-sm text-gray-600">VDA ke ICMS portal se aap VDA-allotted property ki dues, installments, aur VDA-related charges (map, engineering, mutation, freehold conversion) pay karte hain. Har property par lagne wala annual municipal house tax Nagar Nigam apne alag portal se collect karta hai — VDA se nahi.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">ICMS portal ka official website kya hai?</h4>
+                    <p className="text-sm text-gray-600">vdaincome.daerp.in — VDA ka public payment portal, jahan se Map, Engineering, Property, aur Other heads ke e-challan generate kiye ja sakte hain.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">Mujhe apna Property Code nahi pata, kya karein?</h4>
+                    <p className="text-sm text-gray-600">fa.vdapms.in par "Know Your Property Code" option se apni allotment details ke through property code nikal sakte hain.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">Kya ICMS se payment karne par koi discount milta hai?</h4>
+                    <p className="text-sm text-gray-600">Haan — agar due amount ek lump sum mein ek specific date se pehle jama karte hain, to portal discount amount show karta hai. Ye date aur discount, property-specific hoti hai.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">Online payment fail ho jaye lekin paisa kat jaye to kya karein?</h4>
+                    <p className="text-sm text-gray-600">Transaction ID/UTR number save kar lein, kuch samay wait karein, aur agar issue continue rahe to VDA helpline (7518102822) par contact karein.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">Kya main offline (cash/DD/cheque) se bhi pay kar sakta hoon?</h4>
+                    <p className="text-sm text-gray-600">Haan, ICMS portal par Cash, DD, aur RTGS/NEFT jaise offline modes bhi available hain, jisme payment ke baad transaction details portal par khud update karni hoti hain.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">VDA allottee ke roop mein apni dues ka poora ledger kahan dekh sakte hain?</h4>
+                    <p className="text-sm text-gray-600">fa.vdapms.in/auth/allottee par login karke allottees apna poora payment ledger, due installments, aur final account dekh sakte hain.</p>
+                </div>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Conclusion</h2>
+            <p className="text-gray-700 leading-relaxed mb-6">
+                VDA se related dues ya charges online jama karna ab kaafi seedha process hai — bas aapko sahi portal (ICMS: <a href="https://vdaincome.daerp.in" target="_blank" rel="noopener noreferrer" className="text-green-700 font-bold underline">vdaincome.daerp.in</a>) aur apni property/scheme details pata honi chahiye. Agar aap VDA allottee hain to <a href="https://fa.vdapms.in/auth/allottee" target="_blank" rel="noopener noreferrer" className="text-green-700 font-bold underline">fa.vdapms.in</a> par apna ledger bhi regularly check karte rahein, taaki koi due miss na ho aur late penalty se bach sakein.
+            </p>
+
+            <!-- End-Article Legal Desk CTA -->
+            <div className="my-12 p-8 md:p-10 bg-gradient-to-br from-green-900 via-emerald-950 to-slate-900 text-white rounded-3xl shadow-2xl border border-green-800/40 relative overflow-hidden text-center md:text-left">
+                <div className="flex flex-col md:flex-row items-center justify-between gap-8">
+                    <div className="space-y-3 max-w-2xl">
+                        <span className="inline-block bg-green-500/20 text-green-300 border border-green-500/30 text-xs font-bold px-3.5 py-1 rounded-full uppercase tracking-wider">100% Verified VDA Real Estate Guidance</span>
+                        <h3 className="text-2xl md:text-3xl font-extrabold text-white">Varanasi Mein Verified VDA Plots & Legal Advice</h3>
+                        <p className="text-sm text-gray-300 leading-relaxed">
+                            Property Pass par Varanasi ki 100% VDA-approved & legally verified properties exploration karein. Document check ya legal query ke liye hamare experts se whatsapp par baat karein.
+                        </p>
+                    </div>
+                    <div className="shrink-0 flex flex-col gap-3 w-full md:w-auto">
+                        <a href="https://wa.me/918400565666?text=Hi%20Legal%20Desk,%20please%20help%20me%20with%20VDA%20property%20verification." target="_blank" rel="noopener noreferrer" className="bg-green-500 hover:bg-green-600 text-gray-950 font-black text-base px-8 py-4 rounded-2xl flex items-center justify-center gap-2 transition-all shadow-xl shadow-green-500/20">
+                            💬 WhatsApp Legal Desk (+91 8400565666)
+                        </a>
+                        <p className="text-[11px] text-gray-400 text-center">Fast response within 30 mins • Official Verification</p>
+                    </div>
+                </div>
+            </div>
+        `
+    },
+    {
         id: 'blog-verify-property-docs',
         slug: 'how-to-verify-property-documents-varanasi',
         title: 'How to Verify Property Documents in Varanasi (2026 Guide)',
