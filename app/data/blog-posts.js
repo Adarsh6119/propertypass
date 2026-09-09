@@ -1,5 +1,1255 @@
 export const staticBlogPosts = [
     {
+        id: 'blog-vda-mutation-guide',
+        slug: 'vda-mutation-name-transfer-process',
+        title: 'VDA Mutation (Naam Transfer) Process 2026: Complete Step-by-Step Guide',
+        excerpt: 'Learn how to complete VDA (Varanasi Development Authority) mutation / property name transfer — required documents, fees, online application steps, status check, and FAQs.',
+        category: 'Property Law & Mutation',
+        author: 'PropertyPass Legal Desk',
+        published_at: '2026-09-09T00:00:00.000Z',
+        created_at: '2026-09-09T00:00:00.000Z',
+        coverImage: '/images/blog/vda-mutation-guide.png',
+        imageAlt: 'VDA Mutation Name Transfer Guide Varanasi',
+        tags: [
+            'VDA mutation process',
+            'VDA name transfer',
+            'Varanasi Development Authority mutation',
+            'VDA mutation online apply',
+            'VDA mutation documents',
+            'VDA property mutation fees',
+            'Janhit UPDA mutation'
+        ],
+        faqs: [
+            {
+                q: "What's the difference between VDA mutation and property registry?",
+                a: "The registry (sale deed) proves that a property transaction was legally executed, while mutation is the process of updating the new owner's name in VDA's own records. Both are separate processes, and both are necessary."
+            },
+            {
+                q: "Can VDA mutation be applied for offline?",
+                a: "The primary process for VDA mutation is now online through the Janhit UPDA portal. If you face difficulties, you can contact the VDA office for guidance."
+            },
+            {
+                q: "What is the fee for mutation?",
+                a: "As per the official order, the mutation application fee is ₹50, though it's best to check the latest fee schedule on the portal for any applicable additional charges."
+            },
+            {
+                q: "What documents are needed to transfer a property after the owner's death?",
+                a: "Primarily the death certificate, succession certificate, and a registered will if available — along with the applicant's photo, ID proof, and affidavit."
+            },
+            {
+                q: "How do I check my application status after submitting?",
+                a: "Use the 'Check Application Status' option on the Janhit UPDA portal and enter your application/acknowledgment number to view the live status at any time."
+            },
+            {
+                q: "What can I do if my mutation application isn't processed within the stipulated time?",
+                a: "Since this service falls under the Uttar Pradesh Janhit Guarantee Act, you can file an appeal with the designated appellate officer if there's a delay. Check the portal for the notified time limit and appeal process."
+            },
+            {
+                q: "Can a property be resold without completing mutation?",
+                a: "Legally, a resale can happen based on the registry, but without mutation, ownership isn't clearly reflected in the authority's records, which can create complications later. It's best to complete mutation promptly after every transfer."
+            }
+        ],
+        content: `
+            <div className="mb-6 p-4 bg-gray-50 border border-gray-200 rounded-2xl text-xs text-gray-500 font-semibold flex items-center justify-between">
+                <span>📅 <strong>Last updated:</strong> September 2026</span>
+                <span>🛡️ <strong>Reviewed by:</strong> PropertyPass Legal Desk</span>
+            </div>
+
+            <p className="lead text-lg text-gray-800 font-medium leading-relaxed mb-6">
+                If you've bought a plot, house, or flat from the <strong>Varanasi Development Authority (VDA)</strong>, inherited one, or received one through a gift or will, the single most important step you shouldn't skip is getting the ownership officially updated in your name in VDA's records. This process is called <strong>"Mutation"</strong> — commonly referred to in Hindi as <em>"naam transfer"</em> or <em>"naam antaran."</em>
+            </p>
+
+            <p className="text-gray-700 leading-relaxed mb-6">
+                Many people assume that once the sale deed is registered, the property is fully theirs. In reality, until mutation is completed in VDA's records, your name isn't officially recognized as the owner by the authority. In this guide, we'll walk through the entire VDA mutation process from start to finish — documents, fees, the online application procedure, status tracking, and common mistakes to avoid.
+            </p>
+
+            <img src="/images/blog/vda-mutation-guide.png" alt="VDA Mutation Name Transfer Guide Varanasi" className="w-full h-auto rounded-3xl border border-gray-200 shadow-xl my-8" />
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">1. What Is VDA (Varanasi Development Authority)?</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                The <strong>Varanasi Development Authority (VDA)</strong> was established on August 19, 1974, and is responsible for the planned development of an area spanning roughly <strong>793 square kilometres</strong>, covering Varanasi city as well as Mughalsarai and about 601 surrounding villages. VDA handles plot allotments, housing schemes, freehold conversion, mutation, refunds, and several other property-related services.
+            </p>
+            <p className="text-gray-700 leading-relaxed mb-6">
+                If your property falls under any VDA scheme, colony, or layout, any change in ownership (name transfer) for that property must be updated in VDA's own records — this is exactly what mutation does.
+            </p>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">2. What Does Property Mutation (Name Transfer) Mean?</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                In simple terms, <strong>mutation = updating the ownership record of a property</strong>. When a property is sold, inherited, gifted, or transferred through a will, the development authority updates its records to replace the previous owner's name with the new owner's name.
+            </p>
+            <div className="p-4 bg-emerald-50 border border-emerald-200 rounded-2xl text-xs text-emerald-950 font-medium mb-6">
+                💡 <strong>Registry vs. Mutation:</strong> The sale deed/registry proves that a property transaction was legally executed between seller and buyer, while mutation ensures the development authority's own records officially recognize who the current rightful owner is. Both processes are separate, and both are necessary.
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">3. Why Is VDA Mutation Important?</h2>
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 my-6">
+                <div className="p-4 bg-gray-50 border border-gray-200 rounded-2xl text-xs font-medium text-gray-800">
+                    🏛️ <strong>Confirms Legal Ownership:</strong> You're only officially recognized as the owner once your name is updated in VDA's records.
+                </div>
+                <div className="p-4 bg-gray-50 border border-gray-200 rounded-2xl text-xs font-medium text-gray-800">
+                    🔑 <strong>Makes Future Resale Easier:</strong> Whenever you sell, mortgage, or transfer the property later, the mutation record is typically required.
+                </div>
+                <div className="p-4 bg-gray-50 border border-gray-200 rounded-2xl text-xs font-medium text-gray-800">
+                    📜 <strong>Needed for Other VDA Services:</strong> Services like freehold conversion and building plan approval require proof of mutation.
+                </div>
+                <div className="p-4 bg-gray-50 border border-gray-200 rounded-2xl text-xs font-medium text-gray-800">
+                    🏦 <strong>Required for Bank Loans:</strong> Banks check VDA mutation records before approving a home loan or property-backed loan.
+                </div>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">4. Types of VDA Mutation</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                Under VDA's Online Mutation Management System (OMMS), mutation is generally processed under these categories:
+            </p>
+
+            <div className="overflow-x-auto my-6 border border-gray-200 rounded-2xl shadow-sm bg-white">
+                <table className="w-full text-left text-sm text-gray-700 border-collapse">
+                    <thead className="bg-slate-900 text-white font-bold text-xs uppercase">
+                        <tr>
+                            <th className="p-3.5">Type</th>
+                            <th className="p-3.5">When It Applies</th>
+                        </tr>
+                    </thead>
+                    <tbody className="divide-y divide-gray-100 font-medium text-xs">
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Sale / Purchase</td>
+                            <td className="p-3.5">When the property was bought/sold through a registered sale deed</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Death / Inheritance</td>
+                            <td className="p-3.5">When the property needs to be transferred to legal heirs after the original owner's death</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Will</td>
+                            <td className="p-3.5">When the owner transferred the property through a registered will</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Gift</td>
+                            <td className="p-3.5">When the property was transferred to a relative/person via a registered gift deed</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Power of Attorney</td>
+                            <td className="p-3.5">When the transaction was carried out via an authorized Power of Attorney holder</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Mid-Article Legal Desk CTA -->
+            <div className="my-8 p-6 md:p-8 bg-slate-900 text-white rounded-3xl shadow-xl border border-slate-800 relative overflow-hidden">
+                <div className="relative z-10 space-y-4">
+                    <div className="inline-flex items-center gap-2 px-3 py-1 bg-green-500/20 border border-green-500/30 text-green-400 text-xs font-bold rounded-full uppercase tracking-wider">
+                        🛡️ PropertyPass Legal Desk Assistance
+                    </div>
+                    <h3 className="text-2xl font-bold text-white tracking-tight">VDA Mutation Application Ya Document Audit Mein Support Chahiye?</h3>
+                    <p className="text-sm text-gray-300 leading-relaxed max-w-2xl">
+                        Succession certificates, affidavit drafting, sale deed verification, aur Janhit UPDA portal tracking ke liye hamare local Varanasi legal experts se WhatsApp par connect karein.
+                    </p>
+                    <div className="pt-2 flex flex-col sm:flex-row items-center gap-4">
+                        <a href="https://wa.me/918400565666?text=Hi%20PropertyPass%20Team,%20I%20need%20help%20with%20VDA%20Mutation%20application." target="_blank" rel="noopener noreferrer" className="w-full sm:w-auto bg-green-600 hover:bg-green-700 text-white font-bold text-sm px-6 py-3.5 rounded-xl flex items-center justify-center gap-2 transition-all shadow-lg shadow-green-900/30">
+                            📱 Connect with Legal Desk on WhatsApp (+91 8400565666) →
+                        </a>
+                        <a href="/tools/document-checklist" className="w-full sm:w-auto bg-gray-800 hover:bg-gray-700 text-gray-200 border border-gray-700 font-bold text-sm px-6 py-3.5 rounded-xl flex items-center justify-center transition-all">
+                            Use Document Checklist Tool
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">5. Documents Required for VDA Mutation</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                According to the official document checklist on the <strong>Janhit UPDA – Online Mutation Management System (OMMS)</strong> portal, the following documents are needed:
+            </p>
+
+            <div className="p-6 bg-gray-50 border border-gray-200 rounded-3xl my-6">
+                <h3 className="text-sm font-bold text-gray-900 mb-3">📄 Mandatory for All Applications:</h3>
+                <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-xs font-semibold text-gray-800 mb-4">
+                    <li className="flex items-center gap-2">🖼️ Applicant's photograph (JPG format)</li>
+                    <li className="flex items-center gap-2">🪪 Applicant's ID proof (Aadhaar/PAN/Voter ID in JPG)</li>
+                    <li className="flex items-center gap-2">📝 Notarized Affidavit (PDF format)</li>
+                    <li className="flex items-center gap-2">📜 Registered Sale Deed / Document (PDF format)</li>
+                </ul>
+
+                <h3 className="text-sm font-bold text-gray-900 mb-3 pt-3 border-t border-gray-200">📂 Category-Specific Additions:</h3>
+                <ul className="space-y-2 text-xs font-medium text-gray-700">
+                    <li><strong>For Sale/Purchase:</strong> Registered sale deed copy & previous allotment/possession letter.</li>
+                    <li><strong>For Death/Inheritance:</strong> Mandatory Death Certificate, mandatory Succession Certificate & Registered Will (if available).</li>
+                    <li><strong>For Gift:</strong> Mandatory Registered Gift Deed.</li>
+                </ul>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">6. VDA Mutation Fees</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                As per government order (G.O. No. 1829/8-3-18-187, dated November 6, 2018), the standard online application fee for mutation on the Janhit UPDA portal is <strong>₹50</strong>, paid online through net banking, UPI, or cards.
+            </p>
+            <p className="text-gray-700 leading-relaxed mb-6">
+                <em>Note: Depending on the property category, type of transfer, or specific scheme rules, VDA may levy additional processing or transfer charges in certain cases. Always check the current fee schedule on the portal before submitting.</em>
+            </p>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-6">7. How to Apply for VDA Mutation Online (Step-by-Step)</h2>
+            <div className="space-y-6 my-8">
+                <div className="p-6 bg-gray-50 border border-gray-200 rounded-3xl flex items-start gap-4">
+                    <span className="w-10 h-10 rounded-full bg-green-600 text-white flex items-center justify-center font-black text-sm shrink-0">1</span>
+                    <div>
+                        <h3 className="text-lg font-bold text-gray-900 mb-1">Visit the Portal</h3>
+                        <p className="text-sm text-gray-700 leading-relaxed">Go to <a href="https://janhit.upda.in" target="_blank" rel="noopener noreferrer" className="text-green-700 font-bold underline">janhit.upda.in</a> (also linked from <a href="https://vdavns.com" target="_blank" rel="noopener noreferrer" className="text-green-700 font-bold underline">vdavns.com</a> under Mutation Services).</p>
+                    </div>
+                </div>
+                <div className="p-6 bg-gray-50 border border-gray-200 rounded-3xl flex items-start gap-4">
+                    <span className="w-10 h-10 rounded-full bg-green-600 text-white flex items-center justify-center font-black text-sm shrink-0">2</span>
+                    <div>
+                        <h3 className="text-lg font-bold text-gray-900 mb-1">Create Account / Log In</h3>
+                        <p className="text-sm text-gray-700 leading-relaxed">Register using your mobile number and email ID, then sign in.</p>
+                    </div>
+                </div>
+                <div className="p-6 bg-gray-50 border border-gray-200 rounded-3xl flex items-start gap-4">
+                    <span className="w-10 h-10 rounded-full bg-green-600 text-white flex items-center justify-center font-black text-sm shrink-0">3</span>
+                    <div>
+                        <h3 className="text-lg font-bold text-gray-900 mb-1">Select OMMS (Mutation Management)</h3>
+                        <p className="text-sm text-gray-700 leading-relaxed">Click the <strong>"Mutation Management System (OMMS)"</strong> tile and hit Proceed.</p>
+                    </div>
+                </div>
+                <div className="p-6 bg-gray-50 border border-gray-200 rounded-3xl flex items-start gap-4">
+                    <span className="w-10 h-10 rounded-full bg-green-600 text-white flex items-center justify-center font-black text-sm shrink-0">4</span>
+                    <div>
+                        <h3 className="text-lg font-bold text-gray-900 mb-1">Select Varanasi Development Authority (VDA)</h3>
+                        <p className="text-sm text-gray-700 leading-relaxed">From the list of authorities, choose <strong>VDA</strong>.</p>
+                    </div>
+                </div>
+                <div className="p-6 bg-gray-50 border border-gray-200 rounded-3xl flex items-start gap-4">
+                    <span className="w-10 h-10 rounded-full bg-green-600 text-white flex items-center justify-center font-black text-sm shrink-0">5</span>
+                    <div>
+                        <h3 className="text-lg font-bold text-gray-900 mb-1">Fill Property & Applicant Details</h3>
+                        <p className="text-sm text-gray-700 leading-relaxed">Enter plot/house number, scheme name, previous owner details, new applicant details, and transfer reason (Sale/Death/Gift/Will).</p>
+                    </div>
+                </div>
+                <div className="p-6 bg-gray-50 border border-gray-200 rounded-3xl flex items-start gap-4">
+                    <span className="w-10 h-10 rounded-full bg-green-600 text-white flex items-center justify-center font-black text-sm shrink-0">6</span>
+                    <div>
+                        <h3 className="text-lg font-bold text-gray-900 mb-1">Upload Scanned Documents</h3>
+                        <p className="text-sm text-gray-700 leading-relaxed">Upload required files (photo, ID proof, affidavit, sale deed/succession certificate) in JPG/PDF format.</p>
+                    </div>
+                </div>
+                <div className="p-6 bg-gray-50 border border-gray-200 rounded-3xl flex items-start gap-4">
+                    <span className="w-10 h-10 rounded-full bg-green-600 text-white flex items-center justify-center font-black text-sm shrink-0">7</span>
+                    <div>
+                        <h3 className="text-lg font-bold text-gray-900 mb-1">Pay Application Fee & Save Receipt</h3>
+                        <p className="text-sm text-gray-700 leading-relaxed">Pay the ₹50 fee online, submit the form, and save your application acknowledgment number for tracking.</p>
+                    </div>
+                </div>
+                <div className="p-6 bg-gray-50 border border-gray-200 rounded-3xl flex items-start gap-4">
+                    <span className="w-10 h-10 rounded-full bg-green-600 text-white flex items-center justify-center font-black text-sm shrink-0">8</span>
+                    <div>
+                        <h3 className="text-lg font-bold text-gray-900 mb-1">VDA Verification & Order Issuance</h3>
+                        <p className="text-sm text-gray-700 leading-relaxed">VDA officials verify documents. Upon approval, VDA issues the official Mutation Order/Certificate and updates ownership in property records.</p>
+                    </div>
+                </div>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">8. How to Check Application Status & Processing Time</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                Go to <strong>"Check Application Status"</strong> on <a href="https://janhit.upda.in" target="_blank" rel="noopener noreferrer" className="text-green-700 font-bold underline">janhit.upda.in</a> and enter your application acknowledgment number to track real-time progress.
+            </p>
+            <div className="p-4 bg-emerald-50 border border-emerald-200 rounded-2xl text-xs text-emerald-950 font-medium mb-6">
+                ⏱️ <strong>UP Janhit Guarantee Act, 2011:</strong> VDA mutation is covered under the state's Right to Public Services Act. Standard SLA is a few weeks. If an application is delayed beyond the stipulated period, applicants have the right to file an appeal with the designated appellate authority.
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">9. Common Mistakes to Avoid</h2>
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+                <div className="p-4 bg-red-50/80 border border-red-200 rounded-2xl text-xs text-red-950 font-medium">
+                    ❌ Uploading low-resolution or blurry document scans.
+                </div>
+                <div className="p-4 bg-red-50/80 border border-red-200 rounded-2xl text-xs text-red-950 font-medium">
+                    ❌ Format mismatch (e.g. uploading PDF where JPG is required or vice-versa).
+                </div>
+                <div className="p-4 bg-red-50/80 border border-red-200 rounded-2xl text-xs text-red-950 font-medium">
+                    ❌ Selecting wrong category (e.g. Gift instead of Sale).
+                </div>
+                <div className="p-4 bg-red-50/80 border border-red-200 rounded-2xl text-xs text-red-950 font-medium">
+                    ❌ Omitting legal heir NOCs/succession certificate in inheritance cases.
+                </div>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">10. VDA Office Contact Details</h2>
+            <div className="p-6 bg-slate-900 text-white rounded-3xl shadow-lg border border-slate-800 my-6 space-y-3">
+                <div className="flex flex-col sm:flex-row sm:justify-between text-sm border-b border-slate-800 pb-2">
+                    <span className="text-slate-400">Official Portal:</span>
+                    <a href="https://janhit.upda.in" target="_blank" rel="noopener noreferrer" className="text-green-400 underline font-bold">janhit.upda.in / vdavns.com</a>
+                </div>
+                <div className="flex flex-col sm:flex-row sm:justify-between text-sm border-b border-slate-800 pb-2">
+                    <span className="text-slate-400">VDA Office Address:</span>
+                    <span className="font-bold text-white">Raja Udai Pratap Marg, Panna Lal Park, Varanasi – 221002</span>
+                </div>
+                <div className="flex flex-col sm:flex-row sm:justify-between text-sm border-b border-slate-800 pb-2">
+                    <span className="text-slate-400">VDA Helpline:</span>
+                    <span className="font-bold text-white">0542-2283305 / Secretary: 0542-2280326</span>
+                </div>
+                <div className="flex flex-col sm:flex-row sm:justify-between text-sm">
+                    <span className="text-slate-400">Official Email:</span>
+                    <span className="font-bold text-white">vda-varanasi@nic.in</span>
+                </div>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Frequently Asked Questions (FAQs)</h2>
+            <div className="space-y-4 my-6">
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">1. What's the difference between VDA mutation and property registry?</h4>
+                    <p className="text-sm text-gray-600">The registry (sale deed) proves that a property transaction was legally executed, while mutation is the process of updating the new owner's name in VDA's own records. Both are separate processes, and both are necessary.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">2. Can VDA mutation be applied for offline?</h4>
+                    <p className="text-sm text-gray-600">The primary process for VDA mutation is now online through the Janhit UPDA portal. If you face difficulties, you can contact the VDA office for guidance.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">3. What is the fee for mutation?</h4>
+                    <p className="text-sm text-gray-600">As per the official order, the mutation application fee is ₹50, though it's best to check the latest fee schedule on the portal for any applicable additional charges.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">4. What documents are needed to transfer a property after the owner's death?</h4>
+                    <p className="text-sm text-gray-600">Primarily the death certificate, succession certificate, and a registered will if available — along with the applicant's photo, ID proof, and affidavit.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">5. How do I check my application status after submitting?</h4>
+                    <p className="text-sm text-gray-600">Use the "Check Application Status" option on the Janhit UPDA portal and enter your application/acknowledgment number to view the live status at any time.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">6. What can I do if my mutation application isn't processed within the stipulated time?</h4>
+                    <p className="text-sm text-gray-600">Since this service falls under the Uttar Pradesh Janhit Guarantee Act, you can file an appeal with the designated appellate officer if there's a delay. Check the portal for the notified time limit and appeal process.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">7. Can a property be resold without completing mutation?</h4>
+                    <p className="text-sm text-gray-600">Legally, a resale can happen based on the registry, but without mutation, ownership isn't clearly reflected in the authority's records, which can create complications later. It's best to complete mutation promptly after every transfer.</p>
+                </div>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Conclusion</h2>
+            <p className="text-gray-700 leading-relaxed mb-6">
+                After buying, inheriting, or receiving a property as a gift from VDA, completing mutation (name transfer) is a necessary and legally important step. With the right documents in hand, applying online through the Janhit UPDA portal makes this process relatively straightforward.
+            </p>
+            <p className="text-xs text-gray-500 italic mb-8">
+                *Disclaimer: This blog is for general informational purposes. For the most accurate and up-to-date information, always verify details with VDA's official website (vdavns.com), the Janhit UPDA portal (janhit.upda.in), or the VDA office.*
+            </p>
+
+            <!-- End-Article Legal Desk CTA -->
+            <div className="my-12 p-8 md:p-10 bg-gradient-to-br from-green-900 via-emerald-950 to-slate-900 text-white rounded-3xl shadow-2xl border border-green-800/40 relative overflow-hidden text-center md:text-left">
+                <div className="flex flex-col md:flex-row items-center justify-between gap-8">
+                    <div className="space-y-3 max-w-2xl">
+                        <span className="inline-block bg-green-500/20 text-green-300 border border-green-500/30 text-xs font-bold px-3.5 py-1 rounded-full uppercase tracking-wider">VDA Property Name Transfer Desk</span>
+                        <h3 className="text-2xl md:text-3xl font-extrabold text-white">Need Assistance with VDA Mutation or Title Check?</h3>
+                        <p className="text-sm text-gray-300 leading-relaxed">
+                            Connect directly with PropertyPass Legal Team in Varanasi for online Janhit portal mutation filing, affidavit drafting, succession document verification, and VDA office liaison.
+                        </p>
+                    </div>
+                    <div className="shrink-0 flex flex-col gap-3 w-full md:w-auto">
+                        <a href="https://wa.me/918400565666?text=Hi%20Legal%20Desk,%20please%20help%20me%20with%20VDA%20mutation%20name%20transfer." target="_blank" rel="noopener noreferrer" className="bg-green-500 hover:bg-green-600 text-gray-950 font-black text-base px-8 py-4 rounded-2xl flex items-center justify-center gap-2 transition-all shadow-xl shadow-green-500/20">
+                            💬 WhatsApp Legal Desk (+91 8400565666)
+                        </a>
+                        <p className="text-[11px] text-gray-400 text-center">Fast response within 30 mins • Confidential & Official Audit</p>
+                    </div>
+                </div>
+            </div>
+        `
+    },
+    {
+        id: 'blog-vda-e-auction-guide',
+        slug: 'vda-e-auction-registration-bidding-payment-guide',
+        title: 'VDA e-Auction Me Bid Kaise Kare: Registration Se Payment Tak Full Guide (2026)',
+        excerpt: 'VDA e-Auction me registration kaise karein, EMD amount, bidding process aur payment schedule — Varanasi me VDA plots, flats aur shops ke liye full guide.',
+        category: 'VDA Approvals & Auctions',
+        author: 'PropertyPass Legal Desk',
+        published_at: '2026-09-09T00:00:00.000Z',
+        created_at: '2026-09-09T00:00:00.000Z',
+        coverImage: '/images/blog/vda-e-auction-guide.png',
+        imageAlt: 'VDA e-Auction Registration and Bidding Guide Varanasi',
+        tags: [
+            'VDA e-Auction',
+            'VDA e auction registration',
+            'VDA plot auction Varanasi',
+            'eauction vdavns com',
+            'EMD refund VDA',
+            'Varanasi Development Authority auction'
+        ],
+        faqs: [
+            {
+                q: "EMD kya hota hai aur kitna dena padta hai?",
+                a: "EMD ek security deposit hai jo aapki bidding participation confirm karta hai. Amount property ke reserve price ka aam taur par 10% ke aas-paas hota hai, aur agar aap auction nahi jeette to yeh wapas mil jaata hai."
+            },
+            {
+                q: "Kya VDA e-auction sirf Varanasi ke residents ke liye hai?",
+                a: "Nahi, koi bhi eligible Indian citizen (18+ age) India ke kisi bhi state se VDA e-auction me participate kar sakta hai, jab tak notice me alag se restriction na ho."
+            },
+            {
+                q: "Agar main bid jeetne ke baad payment nahi karta to kya hoga?",
+                a: "Aapka allotment cancel ho jaayega aur jama ki gayi EMD/deposit amount forfeit (zabt) ho sakti hai. Isliye jeetne se pehle apni payment capacity confirm kar lein."
+            },
+            {
+                q: "Registration fee refundable hai ya nahi?",
+                a: "EMD/security deposit refundable hota hai agar aap auction nahi jeette. Lekin kuch cases me processing/application fee non-refundable bhi ho sakti hai — isliye har notice me diya gaya refund clause zaroor padhein."
+            },
+            {
+                q: "Allotment ke baad kitne time me payment karna hota hai?",
+                a: "Zyaadatar schemes me allotment letter milne ke ek mahine ke andar property value ka 25% jama karna hota hai, aur baaki amount VDA dwara di gayi installment schedule ke hisaab se."
+            },
+            {
+                q: "Auto-extension rule kya hai?",
+                a: "Agar auction band hone se 10 minute pehle koi naya bid aata hai, to auction automatically 10 minute ke liye extend ho jaata hai — taaki last-second 'sniping' se bacha ja sake."
+            },
+            {
+                q: "Kya main bina site visit kiye bid laga sakta hoon?",
+                a: "Technically haan, lekin property 'as-is-where-is' basis par bechi jaati hai, isliye site visit karke hi bid lagana samajhdari hai."
+            }
+        ],
+        content: `
+            <div className="mb-6 p-4 bg-gray-50 border border-gray-200 rounded-2xl text-xs text-gray-500 font-semibold flex items-center justify-between">
+                <span>📅 <strong>Last updated:</strong> September 2026</span>
+                <span>🛡️ <strong>Reviewed by:</strong> PropertyPass Legal Desk</span>
+            </div>
+
+            <p className="lead text-lg text-gray-800 font-medium leading-relaxed mb-6">
+                Varanasi me ghar, plot ya dukaan lena chahte hain aur market rate se kam keemat par property dhundh rahe hain? <strong>VDA e-Auction (Varanasi Development Authority)</strong> aapke liye ek bahut acha option hai. VDA समय-समय पर Lalpur, Pandeypur, Konia, Ramnagar, Ashok Vihar aur Dashashwamedh Ghat jaisi prime locations me residential plots, flats aur commercial shops ka online e-auction karti hai.
+            </p>
+
+            <p className="text-gray-700 leading-relaxed mb-6">
+                Is guide me hum step-by-step samjhayenge ki registration kaise karein, EMD aur registration fee kya hoti hai, bid kaise lagayein, aur jeetne ke baad payment process kya hai — taaki aap bina kisi confusion ke poore confidence ke saath bid kar sakein.
+            </p>
+
+            <div className="p-4 bg-amber-50 border border-amber-200 rounded-2xl text-xs text-amber-950 font-medium mb-6">
+                ⚠️ <strong>Disclaimer:</strong> VDA har naye scheme/auction ke liye alag notice jaari karta hai, jisme reserve price, EMD amount, auction dates aur payment schedule alag-alag ho sakte hain. Bid lagane se pehle hamesha official VDA e-auction portal aur us property ke auction notice (PDF) ko dhyan se padhein. Yeh article sirf jaankari ke liye hai, VDA ka official document nahi hai.
+            </div>
+
+            <img src="/images/blog/vda-e-auction-guide.png" alt="VDA e-Auction Registration and Bidding Guide Varanasi" className="w-full h-auto rounded-3xl border border-gray-200 shadow-xl my-8" />
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">VDA e-Auction Kya Hai?</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                VDA e-Auction, Varanasi Development Authority ka ek online platform hai jahan authority apni khaali padi properties — plots, flats, dukaanein, godown, basement units aadi — ko transparent digital bidding process ke through bechti hai. Isse do mukhya fayde hote hain:
+            </p>
+
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+                <div className="p-5 bg-blue-50/80 border border-blue-200 rounded-2xl">
+                    <h4 className="font-bold text-blue-950 text-base mb-1">🏷️ Fair Price for Buyers</h4>
+                    <p className="text-xs text-blue-900 leading-relaxed">Buyers ko fair market price par verified property milti hai, bina kisi middleman ya broker commission ke.</p>
+                </div>
+                <div className="p-5 bg-emerald-50/80 border border-emerald-200 rounded-2xl">
+                    <h4 className="font-bold text-emerald-950 text-base mb-1">⚡ Fast & Transparent Disposal</h4>
+                    <p className="text-xs text-emerald-900 leading-relaxed">VDA ko purani aur vacant properties ka fast aur transparent digital disposal mil jata hai.</p>
+                </div>
+            </div>
+
+            <p className="text-gray-700 leading-relaxed mb-6">
+                Poori process online hoti hai — registration se lekar bidding aur payment tak — isliye aapko baar-baar VDA office ke chakkar lagane ki zaroorat nahi padti.
+            </p>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">VDA e-Auction Me Kaun-Kaun Si Properties Aati Hain?</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                VDA ke auctions me aam taur par ye categories dekhne ko milti hain:
+            </p>
+
+            <div className="p-6 bg-gray-50 border border-gray-200 rounded-3xl my-6">
+                <ul className="space-y-3 text-xs font-semibold text-gray-800">
+                    <li className="flex items-center gap-2">🏡 <strong>Residential Plots:</strong> Lalpur, Bari Gaibi, Pandeypur (Sector 1-3), Konia, Ramnagar</li>
+                    <li className="flex items-center gap-2">🏢 <strong>Ready-to-move Flats (2BHK/3BHK):</strong> Lalpur Landmark Tower, Badi Gaibi, Koniya (Namo Ghat ke paas), Pandeypur</li>
+                    <li className="flex items-center gap-2">🛍️ <strong>Commercial Shops:</strong> Dashashwamedh Ghat Redevelopment Project, Aakash Deep Basement, Ashok Vihar</li>
+                    <li className="flex items-center gap-2">🏭 <strong>Commercial/Industrial Land:</strong> Godown, Agency, Warehouse aur Service Centre Plots in Transport Nagar Scheme</li>
+                    <li className="flex items-center gap-2">🔑 <strong>FCFS Schemes:</strong> First-Come-First-Serve buildings in Ramnagar & Landmark Tower blocks</li>
+                </ul>
+            </div>
+
+            <p className="text-gray-700 leading-relaxed mb-6">
+                Reserve price range bahut wide hoti hai — chhote flats ₹9-25 lakh se shuru hokar bade 3BHK premium units ₹90 lakh tak ja sakte hain, aur commercial units ke reserve price bhi property ki location aur size par depend karte hain.
+            </p>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">VDA e-Auction Ka Official Portal</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                VDA apne e-auction ke liye jis portal ka use karti hai uska official web address hai:
+            </p>
+            <div className="p-4 bg-slate-900 text-white rounded-2xl text-center font-bold text-lg mb-6">
+                🔗 <a href="https://eauction.vdavns.com" target="_blank" rel="noopener noreferrer" className="text-green-400 underline hover:text-green-300">eauction.vdavns.com</a>
+            </div>
+            <p className="text-gray-700 leading-relaxed mb-6">
+                Isi portal par aapko <strong>"Live e-Auction," "Upcoming e-Auction"</strong> aur <strong>"Document"</strong> jaise sections milte hain jahan se aap current aur aane wale auctions dekh sakte hain.
+            </p>
+
+            <div className="p-6 bg-red-50 border border-red-200 rounded-3xl my-6">
+                <h3 className="text-base font-bold text-red-950 mb-2 flex items-center gap-2">
+                    <span>⚠️</span> Critical Safety Tip: Beware of Fake Auction Schemes!
+                </h3>
+                <p className="text-xs text-red-900 leading-relaxed">
+                    Government e-auction ke naam par fake websites aur WhatsApp/Telegram groups bhi active rehte hain jo "guaranteed plot" ya "discount" ka jhaansa dekar paise maangte hain. Hamesha URL carefully check karein, sirf official VDA portal ya VDA ke helpline number se confirm karke hi koi payment karein. <strong>Kisi bhi individual ke personal bank account me kabhi payment na karein</strong> — payment sirf official payment gateway ya bank challan ke through hi hona chahiye.
+                </p>
+            </div>
+
+            <!-- Mid-Article Legal Desk CTA -->
+            <div className="my-8 p-6 md:p-8 bg-slate-900 text-white rounded-3xl shadow-xl border border-slate-800 relative overflow-hidden">
+                <div className="relative z-10 space-y-4">
+                    <div className="inline-flex items-center gap-2 px-3 py-1 bg-green-500/20 border border-green-500/30 text-green-400 text-xs font-bold rounded-full uppercase tracking-wider">
+                        🛡️ PropertyPass Legal & Auction Desk
+                    </div>
+                    <h3 className="text-2xl font-bold text-white tracking-tight">VDA e-Auction Property Audit & Legal Due Diligence Chahiye?</h3>
+                    <p className="text-sm text-gray-300 leading-relaxed max-w-2xl">
+                        Bid lagane se pehle VDA plot layout approval, title clarity, corner/leasehold charges, aur allotment agreement review ke liye PropertyPass Legal Desk se direct consult karein.
+                    </p>
+                    <div className="pt-2 flex flex-col sm:flex-row items-center gap-4">
+                        <a href="https://wa.me/918400565666?text=Hi%20PropertyPass%20Team,%20I%20need%20help%20with%20VDA%20e-Auction%20property%20verification." target="_blank" rel="noopener noreferrer" className="w-full sm:w-auto bg-green-600 hover:bg-green-700 text-white font-bold text-sm px-6 py-3.5 rounded-xl flex items-center justify-center gap-2 transition-all shadow-lg shadow-green-900/30">
+                            📱 Connect with Legal Desk on WhatsApp (+91 8400565666) →
+                        </a>
+                        <a href="/tools/document-checklist" className="w-full sm:w-auto bg-gray-800 hover:bg-gray-700 text-gray-200 border border-gray-700 font-bold text-sm px-6 py-3.5 rounded-xl flex items-center justify-center transition-all">
+                            Use Document Checklist Tool
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Eligibility — Kaun Bid Kar Sakta Hai?</h2>
+            <ul className="list-disc list-inside space-y-2 mb-6 text-gray-700 font-medium">
+                <li>Koi bhi Indian citizen jiski age <strong>18 saal ya usse zyada</strong> ho, VDA e-auction me bid kar sakta hai.</li>
+                <li>Aap Varanasi ke resident hon ya na hon — <strong>India ke kisi bhi state ka buyer participate kar sakta hai</strong>, jab tak notice me specify na kiya gaya ho.</li>
+                <li>Companies, partnership firms aur institutions bhi eligibility criteria poora karke bid kar sakti hain (iske liye business registration documents lagte hain).</li>
+            </ul>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Registration Ke Liye Documents Kaunse Chahiye</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                Bid lagane se pehle aapko apni KYC complete karni hoti hai. Normal individual bidding ke liye ye documents ready rakhein:
+            </p>
+
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs font-semibold text-gray-800 my-6">
+                <div className="p-3 bg-gray-50 border border-gray-200 rounded-xl">🪪 <strong>PAN Card:</strong> Mandatory for high-value property transactions</div>
+                <div className="p-3 bg-gray-50 border border-gray-200 rounded-xl">🆔 <strong>Aadhaar Card:</strong> Identity & address verification</div>
+                <div className="p-3 bg-gray-50 border border-gray-200 rounded-xl">📸 <strong>Passport Photo:</strong> Recent scanned photo</div>
+                <div className="p-3 bg-gray-50 border border-gray-200 rounded-xl">📱 <strong>Mobile & Email:</strong> OTP verification & alerts</div>
+                <div className="p-3 bg-gray-50 border border-gray-200 rounded-xl">🏦 <strong>Bank Details:</strong> Account details / cancelled cheque for EMD refund</div>
+                <div className="p-3 bg-gray-50 border border-gray-200 rounded-xl">⚡ <strong>Address Proof:</strong> Electricity bill / Bank statement (if required)</div>
+            </div>
+
+            <div className="p-4 bg-emerald-50 border border-emerald-200 rounded-2xl text-xs text-emerald-950 font-medium mb-6">
+                💡 <strong>Pro Tip:</strong> Scanned copies ko PDF ya JPEG format me, 500KB se kam size me prepare karke rakhein taaki registration form upload karte waqt koi technical error na aaye.
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-6">VDA e-Auction Me Registration Kaise Kare — Step-by-Step</h2>
+            <div className="space-y-6 my-8">
+                <div className="p-6 bg-gray-50 border border-gray-200 rounded-3xl flex items-start gap-4">
+                    <span className="w-10 h-10 rounded-full bg-green-600 text-white flex items-center justify-center font-black text-sm shrink-0">1</span>
+                    <div>
+                        <h3 className="text-lg font-bold text-gray-900 mb-1">Portal Par Jaayein</h3>
+                        <p className="text-sm text-gray-700 leading-relaxed">Apne desktop ya mobile browser me <a href="https://eauction.vdavns.com" target="_blank" rel="noopener noreferrer" className="text-green-700 font-bold underline">eauction.vdavns.com</a> open karein.</p>
+                    </div>
+                </div>
+                <div className="p-6 bg-gray-50 border border-gray-200 rounded-3xl flex items-start gap-4">
+                    <span className="w-10 h-10 rounded-full bg-green-600 text-white flex items-center justify-center font-black text-sm shrink-0">2</span>
+                    <div>
+                        <h3 className="text-lg font-bold text-gray-900 mb-1">New User Registration Karein</h3>
+                        <p className="text-sm text-gray-700 leading-relaxed">"Register" ya "New User" link par click karke apna naam, mobile number, email ID enter karein aur password set karein.</p>
+                    </div>
+                </div>
+                <div className="p-6 bg-gray-50 border border-gray-200 rounded-3xl flex items-start gap-4">
+                    <span className="w-10 h-10 rounded-full bg-green-600 text-white flex items-center justify-center font-black text-sm shrink-0">3</span>
+                    <div>
+                        <h3 className="text-lg font-bold text-gray-900 mb-1">OTP Se Verify Karein</h3>
+                        <p className="text-sm text-gray-700 leading-relaxed">Mobile aur email par aaye OTP ko submit karke account active karein.</p>
+                    </div>
+                </div>
+                <div className="p-6 bg-gray-50 border border-gray-200 rounded-3xl flex items-start gap-4">
+                    <span className="w-10 h-10 rounded-full bg-green-600 text-white flex items-center justify-center font-black text-sm shrink-0">4</span>
+                    <div>
+                        <h3 className="text-lg font-bold text-gray-900 mb-1">Profile & KYC Documents Upload Karein</h3>
+                        <p className="text-sm text-gray-700 leading-relaxed">Login karne ke baad profile section me personal details, bank account details aur scanned KYC documents upload karein.</p>
+                    </div>
+                </div>
+                <div className="p-6 bg-gray-50 border border-gray-200 rounded-3xl flex items-start gap-4">
+                    <span className="w-10 h-10 rounded-full bg-green-600 text-white flex items-center justify-center font-black text-sm shrink-0">5</span>
+                    <div>
+                        <h3 className="text-lg font-bold text-gray-900 mb-1">Live / Upcoming Auction Select Karein</h3>
+                        <p className="text-sm text-gray-700 leading-relaxed">Dashboard par active auction schemes me se apni pasandida plot, flat ya commercial shop select karein.</p>
+                    </div>
+                </div>
+                <div className="p-6 bg-gray-50 border border-gray-200 rounded-3xl flex items-start gap-4">
+                    <span className="w-10 h-10 rounded-full bg-green-600 text-white flex items-center justify-center font-black text-sm shrink-0">6</span>
+                    <div>
+                        <h3 className="text-lg font-bold text-gray-900 mb-1">Official Auction Notice PDF Padhein</h3>
+                        <p className="text-sm text-gray-700 leading-relaxed">Property document link se PDF notice download karke reserve price, EMD deadline, bidding increment aur payment terms carefully check karein.</p>
+                    </div>
+                </div>
+                <div className="p-6 bg-gray-50 border border-gray-200 rounded-3xl flex items-start gap-4">
+                    <span className="w-10 h-10 rounded-full bg-green-600 text-white flex items-center justify-center font-black text-sm shrink-0">7</span>
+                    <div>
+                        <h3 className="text-lg font-bold text-gray-900 mb-1">Registration Fee / EMD Pay Karein</h3>
+                        <p className="text-sm text-gray-700 leading-relaxed">Portal par Net Banking, UPI, Debit Card ya NEFT/RTGS challan dwara EMD amount deposit karein.</p>
+                    </div>
+                </div>
+                <div className="p-6 bg-gray-50 border border-gray-200 rounded-3xl flex items-start gap-4">
+                    <span className="w-10 h-10 rounded-full bg-green-600 text-white flex items-center justify-center font-black text-sm shrink-0">8</span>
+                    <div>
+                        <h3 className="text-lg font-bold text-gray-900 mb-1">Bidder ID Generate Hoga</h3>
+                        <p className="text-sm text-gray-700 leading-relaxed">Payment verification completed dikhate hi aapka Bidder Approval Confirm ho jaata hai aur aap bidding date par participate kar sakte hain.</p>
+                    </div>
+                </div>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">EMD Aur Registration Fee Kya Hoti Hai?</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                <strong>EMD (Earnest Money Deposit)</strong> ek tarah ki security deposit hai jo yeh prove karti hai ki aap serious bidder hain. Yeh amount <strong>fully refundable</strong> hota hai agar aap auction jeet nahi paate.
+            </p>
+
+            <p className="text-gray-700 leading-relaxed mb-4">
+                VDA ke recent auctions me dekha gaya EMD/registration fee pattern (reference values):
+            </p>
+
+            <div className="overflow-x-auto my-6 border border-gray-200 rounded-2xl shadow-sm bg-white">
+                <table className="w-full text-left text-sm text-gray-700 border-collapse">
+                    <thead className="bg-slate-900 text-white font-bold text-xs uppercase">
+                        <tr>
+                            <th className="p-3.5">Property Type & Location</th>
+                            <th className="p-3.5">Approx. Reserve Price</th>
+                            <th className="p-3.5">Approx. EMD / Registration Fee</th>
+                        </tr>
+                    </thead>
+                    <tbody className="divide-y divide-gray-100 font-medium text-xs">
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Commercial Shop, Landmark Tower</td>
+                            <td className="p-3.5">₹69.05 Lakh</td>
+                            <td className="p-3.5 font-bold text-green-700">₹7,09,000</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Basement Shop, Aakash Deep</td>
+                            <td className="p-3.5">₹12.00 – ₹25.74 Lakh</td>
+                            <td className="p-3.5 font-bold text-green-700">₹1,09,200 – ₹3,57,400</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Commercial Shop, Ashok Vihar</td>
+                            <td className="p-3.5">₹30.86 – ₹35.80 Lakh</td>
+                            <td className="p-3.5 font-bold text-green-700">₹3,00,000 – ₹3,10,000</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">2BHK Flat, Lalpur Phase-3</td>
+                            <td className="p-3.5">₹72.89 Lakh</td>
+                            <td className="p-3.5 font-bold text-green-700">₹7,30,000</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">3BHK Flat, Lalpur Phase-2</td>
+                            <td className="p-3.5">₹78.75 – ₹79.32 Lakh</td>
+                            <td className="p-3.5 font-bold text-green-700">₹7,85,000 – ₹7,90,000</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Dashashwamedh Ghat Shop (FCFS)</td>
+                            <td className="p-3.5">₹13.10 – ₹35.07 Lakh</td>
+                            <td className="p-3.5 font-bold text-green-700">Reserve Price ka ~10%</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">EMD Refund Rules</h2>
+            <div className="space-y-3 mb-6">
+                <div className="p-4 bg-green-50 border border-green-200 rounded-2xl text-xs text-green-950">
+                    ✅ <strong>Unsuccessful Bidders:</strong> Agar aap bid nahi jeette, to aapki EMD 7–15 working days me aapke registered bank account me auto-refund ho jaati hai.
+                </div>
+                <div className="p-4 bg-red-50 border border-red-200 rounded-2xl text-xs text-red-950">
+                    ❌ <strong>EMD Forfeiture Risk:</strong> Agar aap highest bidder banne ke baad allotment letter ke mutabiq 25% payment deposit nahi karte, to aapki EMD forfeit (zabt) kar li jaati hai.
+                </div>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Auction Wale Din Bid Kaise Lagayein</h2>
+            <div className="space-y-4 my-6">
+                <div className="p-4 bg-gray-50 border border-gray-200 rounded-2xl text-sm text-gray-700">
+                    <strong>1. Early Login:</strong> Auction start hone se 15-20 minute pehle portal par login kar lein.
+                </div>
+                <div className="p-4 bg-gray-50 border border-gray-200 rounded-2xl text-sm text-gray-700">
+                    <strong>2. Auction Dashboard View:</strong> Live screen par Current Highest Bid, Time Remaining aur Minimum Increment Value visible hogi.
+                </div>
+                <div className="p-4 bg-gray-50 border border-gray-200 rounded-2xl text-sm text-gray-700">
+                    <strong>3. Bid Amount Submit:</strong> Current highest bid me minimum increment (jaise ₹10,000 ya ₹50,000) add karke custom higher bid submit karein.
+                </div>
+                <div className="p-4 bg-amber-50 border border-amber-200 rounded-2xl text-xs text-amber-950">
+                    ⏰ <strong>Auto-Extension Rule (Anti-Sniping):</strong> Agar auction band hone se last 10 minutes ke andar koi naya bid aata hai, to timer automatically 10 minute ke liye extend ho jaata hai. Yeh extension tab tak continue hota hai jab tak aakhri 10 min me koi naya bid na aaye.
+                </div>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Bid Jeetne Ke Baad Payment Process</h2>
+            <div className="space-y-4 my-6">
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">1. Allotment Letter Issue</h4>
+                    <p className="text-xs text-gray-600">VDA highest bidder ko official allotment letter aur demand notice jaari karti hai.</p>
+                </div>
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">2. 25% Payment Within 30 Days</h4>
+                    <p className="text-xs text-gray-600">Allotment letter milne ke 30 days ke andar total bid value ka 25% (minus EMD) deposit karna mandatory hai.</p>
+                </div>
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">3. Balance 75% Payment</h4>
+                    <p className="text-xs text-gray-600">Remaining 75% amount VDA scheme terms ke according lump-sum ya scheduled quarterly/monthly installments me pay karna hota hai.</p>
+                </div>
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">4. Sub-Registrar Office Registry</h4>
+                    <p className="text-xs text-gray-600">Complete payment ke baad VDA Allotment / Possession Certificate ke basis par Sub-Registrar office me Stamp Duty pay karke registry execute hoti hai.</p>
+                </div>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Zaroori Terms & Conditions</h2>
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 my-6">
+                <div className="p-4 bg-gray-50 border border-gray-200 rounded-2xl text-xs text-gray-800">
+                    📍 <strong>"As-Is-Where-Is" Basis:</strong> Property physical position me jaisi hai waisi bechi jaati hai. Pre-bid site visit mandatory samjhein.
+                </div>
+                <div className="p-4 bg-gray-50 border border-gray-200 rounded-2xl text-xs text-gray-800">
+                    📐 <strong>Corner Charge (+10%):</strong> Corner plots ya premium facing units par 10% additional corner charge apply hota hai.
+                </div>
+                <div className="p-4 bg-gray-50 border border-gray-200 rounded-2xl text-xs text-gray-800">
+                    📜 <strong>Lease Rent Charges:</strong> Leasehold properties par 10% extra prepaid lease rent chargeable ho sakta hai.
+                </div>
+                <div className="p-4 bg-gray-50 border border-gray-200 rounded-2xl text-xs text-gray-800">
+                    💸 <strong>TDS under Sec 194-IA:</strong> Agar total property value ₹50 Lakh se zyada hai to buyer ko 1% TDS deduct karke Form 26QB file karna padta hai.
+                </div>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">VDA Helpline & Official Contacts</h2>
+            <div className="p-6 bg-slate-900 text-white rounded-3xl shadow-lg border border-slate-800 my-6 space-y-3">
+                <div className="flex flex-col sm:flex-row sm:justify-between text-sm border-b border-slate-800 pb-2">
+                    <span className="text-slate-400">Official Portal:</span>
+                    <a href="https://eauction.vdavns.com" target="_blank" rel="noopener noreferrer" className="text-green-400 underline font-bold">eauction.vdavns.com</a>
+                </div>
+                <div className="flex flex-col sm:flex-row sm:justify-between text-sm border-b border-slate-800 pb-2">
+                    <span className="text-slate-400">Property Helpline Numbers:</span>
+                    <span className="font-bold text-white">9616536355 / 9580956031</span>
+                </div>
+                <div className="flex flex-col sm:flex-row sm:justify-between text-sm border-b border-slate-800 pb-2">
+                    <span className="text-slate-400">VDA Control Room:</span>
+                    <span className="font-bold text-white">0542-2283305 / 0542-2280326</span>
+                </div>
+                <div className="flex flex-col sm:flex-row sm:justify-between text-sm">
+                    <span className="text-slate-400">Official Email:</span>
+                    <span className="font-bold text-white">vdavaranasi@gmail.com / vda-varanasi@nic.in</span>
+                </div>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Frequently Asked Questions (FAQs)</h2>
+            <div className="space-y-4 my-6">
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">1. EMD kya hota hai aur kitna dena padta hai?</h4>
+                    <p className="text-sm text-gray-600">EMD ek security deposit hai jo aapki bidding participation confirm karta hai. Amount property ke reserve price ka aam taur par 10% ke aas-paas hota hai, aur agar aap auction nahi jeette to yeh wapas mil jaata hai.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">2. Kya VDA e-auction sirf Varanasi ke residents ke liye hai?</h4>
+                    <p className="text-sm text-gray-600">Nahi, koi bhi eligible Indian citizen (18+ age) India ke kisi bhi state se VDA e-auction me participate kar sakta hai, jab tak notice me alag se restriction na ho.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">3. Agar main bid jeetne ke baad payment nahi karta to kya hoga?</h4>
+                    <p className="text-sm text-gray-600">Aapka allotment cancel ho jaayega aur jama ki gayi EMD/deposit amount forfeit (zabt) ho sakti hai. Isliye jeetne se pehle apni payment capacity confirm kar lein.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">4. Registration fee refundable hai ya nahi?</h4>
+                    <p className="text-sm text-gray-600">EMD/security deposit refundable hota hai agar aap auction nahi jeette. Lekin kuch cases me processing/application fee non-refundable bhi ho sakti hai — isliye har notice me diya gaya refund clause zaroor padhein.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">5. Allotment ke baad kitne time me payment karna hota hai?</h4>
+                    <p className="text-sm text-gray-600">Zyaadatar schemes me allotment letter milne ke ek mahine ke andar property value ka 25% jama karna hota hai, aur baaki amount VDA dwara di gayi installment schedule ke hisaab se.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">6. Auto-extension rule kya hai?</h4>
+                    <p className="text-sm text-gray-600">Agar auction band hone se 10 minute pehle koi naya bid aata hai, to auction automatically 10 minute ke liye extend ho jaata hai — taaki last-second "sniping" se bacha ja sake.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">7. Kya main bina site visit kiye bid laga sakta hoon?</h4>
+                    <p className="text-sm text-gray-600">Technically haan, lekin property "as-is-where-is" basis par bechi jaati hai, isliye site visit karke hi bid lagana samajhdari hai.</p>
+                </div>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Conclusion</h2>
+            <p className="text-gray-700 leading-relaxed mb-6">
+                VDA e-Auction ek transparent aur online tareeka hai Varanasi me affordable price par plot, flat ya dukaan lene ka. Success ka mantra simple hai — time par registration karein, auction notice dhyan se padhein, EMD deadline miss na karein, aur bid jeetne ke baad payment schedule strictly follow karein. Isse na sirf aapki bidding smooth rahegi, balki aap kisi bhi last-minute pareshani se bhi bach jaayenge.
+            </p>
+            <p className="text-xs text-gray-500 italic mb-8">
+                *Disclaimer: Yeh article general information ke liye hai aur VDA ka official document nahi hai. Final decision lene se pehle hamesha official VDA e-auction portal (eauction.vdavns.com) ya VDA office se latest details confirm karein.*
+            </p>
+
+            <!-- End-Article Legal Desk CTA -->
+            <div className="my-12 p-8 md:p-10 bg-gradient-to-br from-green-900 via-emerald-950 to-slate-900 text-white rounded-3xl shadow-2xl border border-green-800/40 relative overflow-hidden text-center md:text-left">
+                <div className="flex flex-col md:flex-row items-center justify-between gap-8">
+                    <div className="space-y-3 max-w-2xl">
+                        <span className="inline-block bg-green-500/20 text-green-300 border border-green-500/30 text-xs font-bold px-3.5 py-1 rounded-full uppercase tracking-wider">VDA e-Auction Advisory Desk</span>
+                        <h3 className="text-2xl md:text-3xl font-extrabold text-white">Need Legal Audit for VDA e-Auction Plots or Flats?</h3>
+                        <p className="text-sm text-gray-300 leading-relaxed">
+                            PropertyPass Legal Desk helps you audit VDA auction documents, check physical plot boundaries, verify corner/leasehold charges, and verify allotment terms in Varanasi.
+                        </p>
+                    </div>
+                    <div className="shrink-0 flex flex-col gap-3 w-full md:w-auto">
+                        <a href="https://wa.me/918400565666?text=Hi%20Legal%20Desk,%20please%20help%20me%20with%20VDA%20e-auction%20property%20verification." target="_blank" rel="noopener noreferrer" className="bg-green-500 hover:bg-green-600 text-gray-950 font-black text-base px-8 py-4 rounded-2xl flex items-center justify-center gap-2 transition-all shadow-xl shadow-green-500/20">
+                            💬 WhatsApp Legal Desk (+91 8400565666)
+                        </a>
+                        <p className="text-[11px] text-gray-400 text-center">Fast response within 30 mins • Confidential & Official Audit</p>
+                    </div>
+                </div>
+            </div>
+        `
+    },
+    {
+        id: 'blog-vda-khatauni-naksha-verification-guide',
+        slug: 'vda-khatauni-naksha-verification-fake-layout-guide',
+        title: 'How to Verify VDA Khatauni & Naksha? Complete Guide to Avoiding Fake VDA Layouts (2026)',
+        excerpt: 'Learn how to verify VDA khatauni and naksha online step by step. Check the VDA approved colony list, spot fake layout red flags, and avoid land fraud in Varanasi.',
+        category: 'Land & Layout Verification',
+        author: 'PropertyPass Legal Desk',
+        published_at: '2026-09-09T00:00:00.000Z',
+        created_at: '2026-09-09T00:00:00.000Z',
+        coverImage: '/images/blog/vda-khatauni-naksha-verification.png',
+        imageAlt: 'How to verify VDA khatauni naksha online Varanasi',
+        tags: [
+            'how to verify VDA khatauni and naksha',
+            'VDA naksha verification',
+            'fake VDA layout',
+            'VDA approved colony list',
+            'VDA illegal colony list',
+            'Varanasi land verification before buying',
+            'UP Bhulekh khatauni',
+            'UP Bhu Naksha'
+        ],
+        faqs: [
+            {
+                q: "How long does it take to verify VDA khatauni and naksha?",
+                a: "Checking khatauni and bhu naksha online usually takes 10–15 minutes. Searching VDA's approved colony/map list takes just a few minutes too. Getting full written confirmation (via RTI or email) can take anywhere from a few days to about a week."
+            },
+            {
+                q: "Do I need to verify the naksha separately even if the colony is VDA-approved?",
+                a: "Yes. A colony having an approved layout doesn't mean every later change inside it — like re-dividing a plot or extra construction — is automatically approved. For large transactions, cross-check the map for that specific plot as well."
+            },
+            {
+                q: "If the seller has a registry, is the land automatically safe to buy?",
+                a: "Not necessarily. Verify the registry on IGRSUP to confirm the seller is the current owner, that the name matches the khatauni, that there's no recorded loan or mortgage, and that the layout/naksha is VDA-approved. A registry alone doesn't guarantee the plotting itself is legal."
+            },
+            {
+                q: "What if the name on the khatauni looks old or doesn't match?",
+                a: "This usually means the mutation (namantaran) hasn't been updated. Check the 'Real Time Khatauni' option, and ask the seller for proof of mutation. Don't move forward without an updated mutation record."
+            },
+            {
+                q: "Is RERA registration always required for plots in VDA's jurisdiction?",
+                a: "Generally, yes for larger plotting schemes, group housing, or apartment projects (above a minimum area/unit threshold set by law). It may not apply to very small, individual land transactions. Confirm the exact applicability by searching the project on up-rera.in or asking a lawyer."
+            },
+            {
+                q: "Does VDA approval apply to land in villages too, not just Varanasi city?",
+                a: "Yes. VDA's jurisdiction now includes roughly 850 surrounding villages in addition to Varanasi city. If a village falls within VDA's expanded boundary (Seema Vistar), any colony or plotting scheme there also needs VDA's layout approval. Check whether a village is on VDA's list via vdavns.com."
+            },
+            {
+                q: "If money is already stuck in a fake layout, what are the chances of getting it back?",
+                a: "It varies case by case — it depends on the evidence available, whether the seller (and their assets) can be traced, and how quickly a complaint is filed. The sooner you file with VDA, RERA, and the police, the better your chances of recovery. Delays weaken the case."
+            }
+        ],
+        content: `
+            <div className="mb-6 p-4 bg-gray-50 border border-gray-200 rounded-2xl text-xs text-gray-500 font-semibold flex items-center justify-between">
+                <span>📅 <strong>Last updated:</strong> September 2026</span>
+                <span>🛡️ <strong>Reviewed by:</strong> PropertyPass Legal Desk</span>
+            </div>
+
+            <p className="lead text-lg text-gray-800 font-medium leading-relaxed mb-6">
+                Land and plot prices in Varanasi have climbed sharply over the past few years. As demand has grown around the Ring Road, the corridor area, and new highway stretches, so has something else — <strong>fake and unauthorised plotting</strong>. Cutting farmland into plots without proper land-use conversion, or selling a scheme as "VDA-approved" when it isn't, has become one of the most common frauds buyers face in the city.
+            </p>
+
+            <p className="text-gray-700 leading-relaxed mb-6">
+                VDA's own enforcement teams have spent recent months bulldozing plotting schemes across several villages that went up without an approved layout or naksha — and every time, the message from the authority is the same: <strong>check the land use and approval status before you buy</strong>, don't just take the broker's word for it. The problem is that most buyers simply don't know where to check a khatauni or naksha, which portals to use, or what a fake layout actually looks like on paper.
+            </p>
+
+            <p className="text-gray-700 leading-relaxed mb-6">
+                This guide walks through the exact steps, with links to the official portals, so your hard-earned savings don't end up locked into an illegal plotting scheme.
+            </p>
+
+            <img src="/images/blog/vda-khatauni-naksha-verification.png" alt="How to verify VDA khatauni naksha online Varanasi" className="w-full h-auto rounded-3xl border border-gray-200 shadow-xl my-8" />
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">What Is VDA, and Why Does It Matter?</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                The <strong>Varanasi Development Authority (VDA)</strong> was established on 19 August 1974. It's responsible for preparing the master plan, approving building and layout maps, deciding land use, and taking action against unauthorised construction across Varanasi city, Mughalsarai, Ramnagar, and roughly 850 surrounding villages — a jurisdiction of about <strong>1,073 square kilometres</strong> in total. VDA's official website is <a href="https://vdavns.com" target="_blank" rel="noopener noreferrer" className="text-green-700 font-bold underline">vdavns.com</a>.
+            </p>
+            <div className="p-4 bg-red-50 border border-red-200 rounded-2xl text-sm text-red-950 font-medium mb-6">
+                🚨 <strong>The Bottom Line:</strong> Any colony, plotting scheme, or building coming up within VDA's jurisdiction needs an approved layout and map from VDA. If it doesn't have one, it's illegal under the law regardless of what a broker or seller claims — and it can be sealed or demolished at any time.
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Key Terms You Need to Know First</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                A lot of confusion in this process comes from mixing up terms that sound similar but mean different things. Here's a quick reference:
+            </p>
+
+            <div className="overflow-x-auto my-6 border border-gray-200 rounded-2xl shadow-sm bg-white">
+                <table className="w-full text-left text-sm text-gray-700 border-collapse">
+                    <thead className="bg-slate-900 text-white font-bold text-xs uppercase">
+                        <tr>
+                            <th className="p-3.5">Term</th>
+                            <th className="p-3.5">What it means</th>
+                        </tr>
+                    </thead>
+                    <tbody className="divide-y divide-gray-100 font-medium">
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Khatauni</td>
+                            <td className="p-3.5">The official Record of Rights (RoR) for a piece of land — shows the owner's (khatedar's) name, the area (rakba), and the khasra number</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Khasra / Gata number</td>
+                            <td className="p-3.5">The identification number of a specific field or plot, used to pull up its survey record</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Bhu Naksha</td>
+                            <td className="p-3.5">The land map showing a plot's boundaries by khasra number — tells you where the plot is and what shape/size it is</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Layout / Building Map (Naksha)</td>
+                            <td className="p-3.5">The official map VDA approves for a colony, plotting scheme, or building — this is different from the bhu naksha</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Araji number</td>
+                            <td className="p-3.5">The older revenue identification number for a parcel of land within a mauja</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Mauja</td>
+                            <td className="p-3.5">The village-level revenue unit in land records</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Pargana</td>
+                            <td className="p-3.5">A revenue sub-division made up of several maujas</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Land Use</td>
+                            <td className="p-3.5">The category assigned to land in the master plan — residential, agricultural, commercial, etc.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div className="p-4 bg-amber-50 border border-amber-200 rounded-2xl text-xs text-amber-950 font-medium mb-6">
+                ⚠️ <strong>Crucial Distinction:</strong> Many buyers assume "naksha" only means the bhu naksha (land boundary map). But when you're buying into a colony or plotting scheme, the real question is whether VDA's layout/building map is approved — that's a separate check from the land boundary map, and you need both.
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">How to Verify VDA Khatauni Online</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                Khatauni verification happens through UP's official land records portal, not through the VDA website directly — khatauni is handled by the Revenue Department.
+            </p>
+
+            <div className="space-y-4 my-6">
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl flex items-start gap-4">
+                    <span className="w-8 h-8 rounded-full bg-green-600 text-white flex items-center justify-center font-black text-sm shrink-0">1</span>
+                    <div className="text-sm text-gray-700">
+                        Open <a href="https://upbhulekh.gov.in" target="_blank" rel="noopener noreferrer" className="text-green-700 font-bold underline">upbhulekh.gov.in</a>.
+                    </div>
+                </div>
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl flex items-start gap-4">
+                    <span className="w-8 h-8 rounded-full bg-green-600 text-white flex items-center justify-center font-black text-sm shrink-0">2</span>
+                    <div className="text-sm text-gray-700">
+                        On the homepage, click the option for <strong>"View copy of Khatauni (Record of Rights)"</strong>.
+                    </div>
+                </div>
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl flex items-start gap-4">
+                    <span className="w-8 h-8 rounded-full bg-green-600 text-white flex items-center justify-center font-black text-sm shrink-0">3</span>
+                    <div className="text-sm text-gray-700">
+                        Select <strong>District → Tehsil → Village</strong> (for a Varanasi plot, pick Varanasi district and the correct tehsil/village — ask the seller for the mauja and tehsil name upfront).
+                    </div>
+                </div>
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl flex items-start gap-4">
+                    <span className="w-8 h-8 rounded-full bg-green-600 text-white flex items-center justify-center font-black text-sm shrink-0">4</span>
+                    <div className="text-sm text-gray-700">
+                        You'll get four search options — by Khasra/Gata number, by account (Khata) number, by owner's name, or by mutation date. Search using whatever detail the seller has given you.
+                    </div>
+                </div>
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl flex items-start gap-4">
+                    <span className="w-8 h-8 rounded-full bg-green-600 text-white flex items-center justify-center font-black text-sm shrink-0">5</span>
+                    <div className="text-sm text-gray-700">
+                        Enter the captcha and submit.
+                    </div>
+                </div>
+            </div>
+
+            <div className="p-6 bg-green-50/80 border border-green-200 rounded-3xl my-6">
+                <h3 className="text-base font-bold text-green-950 mb-3">🔍 3 Critical Things to Check on Khatauni:</h3>
+                <ul className="space-y-2 text-xs font-semibold text-green-900">
+                    <li className="flex items-center gap-2">✓ <strong>Owner's name</strong> — does it match the person selling you the land (or the seller named in the draft sale deed)?</li>
+                    <li className="flex items-center gap-2">✓ <strong>Area (rakba)</strong> — does it match the area mentioned in the agreement?</li>
+                    <li className="flex items-center gap-2">✓ <strong>Land category</strong> — is it still listed as "agricultural," or has it been converted to residential?</li>
+                </ul>
+            </div>
+
+            <p className="text-gray-700 leading-relaxed mb-4">
+                If needed, also check the <strong>"Real Time Khatauni" (RTK)</strong> option — it reflects the most recent mutation status. On the same portal, use <strong>"Vaad Status"</strong> (dispute status) to check whether any court case or dispute is pending on the land.
+            </p>
+
+            <p className="text-gray-700 leading-relaxed mb-6">
+                To cross-check the land boundary map (bhu naksha), use the same khasra number on <a href="https://upbhunaksha.gov.in" target="_blank" rel="noopener noreferrer" className="text-green-700 font-bold underline">upbhunaksha.gov.in</a> and match the plot's shape and size.
+            </p>
+
+            <!-- Mid-Article Legal Desk CTA -->
+            <div className="my-8 p-6 md:p-8 bg-slate-900 text-white rounded-3xl shadow-xl border border-slate-800 relative overflow-hidden">
+                <div className="relative z-10 space-y-4">
+                    <div className="inline-flex items-center gap-2 px-3 py-1 bg-green-500/20 border border-green-500/30 text-green-400 text-xs font-bold rounded-full uppercase tracking-wider">
+                        🛡️ PropertyPass Legal & Land Verification Desk
+                    </div>
+                    <h3 className="text-2xl font-bold text-white tracking-tight">VDA Approved Colony Ya Khatauni Verification Mein Help Chahiye?</h3>
+                    <p className="text-sm text-gray-300 leading-relaxed max-w-2xl">
+                        Token money dene se pehle land title, Khatauni, VDA illegal colony list audit, aur 30-year deed chain report ke liye hamare local Varanasi legal experts se WhatsApp par baat karein.
+                    </p>
+                    <div className="pt-2 flex flex-col sm:flex-row items-center gap-4">
+                        <a href="https://wa.me/918400565666?text=Hi%20PropertyPass%20Team,%20I%20need%20help%20verifying%20VDA%20Khatauni%20and%20Naksha." target="_blank" rel="noopener noreferrer" className="w-full sm:w-auto bg-green-600 hover:bg-green-700 text-white font-bold text-sm px-6 py-3.5 rounded-xl flex items-center justify-center gap-2 transition-all shadow-lg shadow-green-900/30">
+                            📱 Connect with Legal Desk on WhatsApp (+91 8400565666) →
+                        </a>
+                        <a href="/tools/document-checklist" className="w-full sm:w-auto bg-gray-800 hover:bg-gray-700 text-gray-200 border border-gray-700 font-bold text-sm px-6 py-3.5 rounded-xl flex items-center justify-center transition-all">
+                            Use Document Checklist Tool
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">How to Verify VDA Naksha/Layout (4 Methods)</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                This is where most of the fraud happens, so it's worth cross-checking through more than one source.
+            </p>
+
+            <div className="space-y-6 my-8">
+                <div className="p-6 bg-gray-50 border border-gray-200 rounded-3xl">
+                    <h3 className="text-lg font-bold text-gray-900 mb-2 flex items-center gap-2">
+                        <span>📌</span> Method 1: Check VDA's Approved/Illegal Colony List
+                    </h3>
+                    <p className="text-sm text-gray-700 leading-relaxed mb-3">
+                        VDA publishes a public list of every authorised and unauthorised colony in Varanasi — this is the best first step.
+                    </p>
+                    <ul className="space-y-1.5 text-xs text-gray-700 font-medium list-disc list-inside">
+                        <li>Go to <a href="https://vdavns.com/colony" target="_blank" rel="noopener noreferrer" className="text-green-700 font-bold underline">vdavns.com/colony</a>.</li>
+                        <li>You'll find three tabs — <strong>Approved, Illegal, and Developed Colonies</strong>.</li>
+                        <li>Match the colony name, araji number, mauja, and pargana against what's written in your sale deed or agreement.</li>
+                        <li>If the colony's name shows up under the "Illegal" tab, <strong>don't buy there</strong> — no matter how genuine the naksha looks.</li>
+                        <li>If the colony doesn't appear on either list (neither approved nor illegal), treat that as a warning sign in itself — contact VDA's Manchitra Suvidha Cell or helpline directly to ask.</li>
+                    </ul>
+                </div>
+
+                <div className="p-6 bg-gray-50 border border-gray-200 rounded-3xl">
+                    <h3 className="text-lg font-bold text-gray-900 mb-2 flex items-center gap-2">
+                        <span>🏢</span> Method 2: Check the Individual Map Approval Database
+                    </h3>
+                    <p className="text-sm text-gray-700 leading-relaxed mb-3">
+                        If you want to verify the naksha for a specific apartment, group housing project, commercial building, or plot (not just a colony as a whole):
+                    </p>
+                    <ul className="space-y-1.5 text-xs text-gray-700 font-medium list-disc list-inside">
+                        <li>Go to <a href="https://vdavns.com/approved-maps" target="_blank" rel="noopener noreferrer" className="text-green-700 font-bold underline">vdavns.com/approved-maps</a>.</li>
+                        <li>Filter by Financial Year and Plot Sub Use (Residential Apartment, Group Housing, Commercial Building, etc.).</li>
+                        <li>Each entry shows the owner's name, plot area, floors, araji/mauja/pargana, and approval date — match this against the map the builder or seller has shown you. If the name or araji number doesn't match, be cautious.</li>
+                    </ul>
+                </div>
+
+                <div className="p-6 bg-gray-50 border border-gray-200 rounded-3xl">
+                    <h3 className="text-lg font-bold text-gray-900 mb-2 flex items-center gap-2">
+                        <span>💻</span> Method 3: Check Map Status on UPOBPAS
+                    </h3>
+                    <p className="text-sm text-gray-700 leading-relaxed">
+                        Uttar Pradesh's statewide online building permission system, <strong>UPOBPAS</strong>, also shows the status of a map application — submitted, approved, or rejected. VDA's own website links to this via "ONLINE UPOBPAS MAP STATUS." Ask the builder for the map application/approval number and confirm the status there.
+                    </p>
+                </div>
+
+                <div className="p-6 bg-gray-50 border border-gray-200 rounded-3xl">
+                    <h3 className="text-lg font-bold text-gray-900 mb-2 flex items-center gap-2">
+                        <span>🏛️</span> Method 4: Get Written Confirmation Directly From VDA
+                    </h3>
+                    <p className="text-sm text-gray-700 leading-relaxed mb-3">
+                        For anything involving a large amount of money (which land usually is), don't rely on the website alone:
+                    </p>
+                    <ul className="space-y-1.5 text-xs text-gray-700 font-medium list-disc list-inside">
+                        <li>Visit VDA's Manchitra Suvidha Cell (Map Facilitation Cell) in person, or call the helpline <strong>7518102822</strong>, to verify the map number.</li>
+                        <li>Ask for written confirmation by email: <strong>vda-varanasi@nic.in</strong> or <strong>vcvda.vns@nic.in</strong>.</li>
+                        <li>If needed, file an application under the RTI Act for a formal response — VDA's website has an RTI section.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div className="p-6 bg-amber-50 border border-amber-300 rounded-3xl my-6">
+                <h3 className="text-base font-bold text-amber-950 mb-2 flex items-center gap-2">
+                    <span>⚠️</span> Watch Out for the "Compounding" (Shaman) Trap!
+                </h3>
+                <p className="text-xs text-amber-900 leading-relaxed">
+                    Sellers or brokers sometimes say, <em>"There's no naksha right now, but it'll get compounded (shaman) later."</em> Compounding is a fee-based process meant for minor construction deviations — it is <strong>not a guaranteed amnesty</strong> for any kind of unauthorised plotting. Don't rely on a promise that everything will "become legal later" for a scheme with no approved layout at all.
+                </p>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">11 Red Flags of a Fake VDA Layout</h2>
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+                <div className="p-4 bg-red-50/80 border border-red-200 rounded-2xl text-xs text-red-950 font-medium">
+                    🚩 1. The colony doesn't appear on VDA's "Approved" list, or it shows up directly under "Illegal Colonies."
+                </div>
+                <div className="p-4 bg-red-50/80 border border-red-200 rounded-2xl text-xs text-red-950 font-medium">
+                    🚩 2. The land is still recorded as "agricultural" in the khatauni — no conversion to residential land use has happened.
+                </div>
+                <div className="p-4 bg-red-50/80 border border-red-200 rounded-2xl text-xs text-red-950 font-medium">
+                    🚩 3. Large plotting scheme or group housing project with no UP RERA registration (mandatory for &gt;500 sq m or &gt;8 units).
+                </div>
+                <div className="p-4 bg-red-50/80 border border-red-200 rounded-2xl text-xs text-red-950 font-medium">
+                    🚩 4. The sale is only through a Power of Attorney (POA) or "Agreement to Sell," with full registry being avoided or delayed.
+                </div>
+                <div className="p-4 bg-red-50/80 border border-red-200 rounded-2xl text-xs text-red-950 font-medium">
+                    🚩 5. Even when a registry is shown, the seller doesn't appear as the recorded owner on IGRSUP.
+                </div>
+                <div className="p-4 bg-red-50/80 border border-red-200 rounded-2xl text-xs text-red-950 font-medium">
+                    🚩 6. The price is significantly below market rate — an unusually cheap plot is often the biggest tell of all.
+                </div>
+                <div className="p-4 bg-red-50/80 border border-red-200 rounded-2xl text-xs text-red-950 font-medium">
+                    🚩 7. Basic infrastructure — roads, sewage, electricity — isn't in the approved layout plan, only a rough kutcha road on-site.
+                </div>
+                <div className="p-4 bg-red-50/80 border border-red-200 rounded-2xl text-xs text-red-950 font-medium">
+                    🚩 8. Offered "membership" in a society or cooperative instead of a direct, immediate plot registry.
+                </div>
+                <div className="p-4 bg-red-50/80 border border-red-200 rounded-2xl text-xs text-red-950 font-medium">
+                    🚩 9. Pending court case or family dispute on the land (visible via "Vaad Status" on upbhulekh.gov.in).
+                </div>
+                <div className="p-4 bg-red-50/80 border border-red-200 rounded-2xl text-xs text-red-950 font-medium">
+                    🚩 10. The same plot has reportedly been sold to more than one buyer before — ask neighbours and locals.
+                </div>
+                <div className="p-4 bg-red-50/80 border border-red-200 rounded-2xl text-xs text-red-950 font-medium md:col-span-2">
+                    🚩 11. The broker keeps pushing you to decide fast — "book today, the rate goes up tomorrow" is a classic pressure tactic to stop you from doing actual checks.
+                </div>
+            </div>
+
+            <div className="p-6 bg-gray-50 border border-gray-200 rounded-3xl my-6">
+                <p className="text-sm text-gray-700 leading-relaxed">
+                    Over recent months, VDA's enforcement teams have bulldozed several unauthorised plotting schemes spread across dozens of bighas in villages that went up without an approved layout or map. VDA's consistent message has been that buyers shouldn't rely on a broker's word alone and should verify land use and approval status themselves before purchasing. Cases of fraud through fabricated documents — where a genuine owner's identity is manipulated — also keep surfacing, which is why checking the seller's identity and the registry chain (via IGRSUP) matters just as much as checking the naksha.
+                </p>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Complete Checklist Before Buying Land</h2>
+            <div className="p-6 bg-green-50/80 border border-green-200 rounded-3xl my-6">
+                <ul className="space-y-2.5 text-xs text-green-900 font-medium">
+                    <li className="flex items-center gap-2">✓ Khatauni verified on upbhulekh.gov.in — name, area, and land category all match</li>
+                    <li className="flex items-center gap-2">✓ Vaad Status checked — no pending court case</li>
+                    <li className="flex items-center gap-2">✓ Bhu naksha on upbhunaksha.gov.in matches the plot's boundary and size</li>
+                    <li className="flex items-center gap-2">✓ Colony/layout found on VDA's Approved list at vdavns.com/colony</li>
+                    <li className="flex items-center gap-2">✓ Individual map approval confirmed at vdavns.com/approved-maps (where applicable)</li>
+                    <li className="flex items-center gap-2">✓ RERA registration checked on up-rera.in (for larger schemes/apartments)</li>
+                    <li className="flex items-center gap-2">✓ Registry and Encumbrance Certificate (EC) verified on igrsup.gov.in — seller is the actual owner, no loan/mortgage recorded</li>
+                    <li className="flex items-center gap-2">✓ Property tax receipt obtained from municipal corporation/VDA and matched to owner's name</li>
+                    <li className="flex items-center gap-2">✓ Visited the plot in person and spoken to neighbours/locals about it</li>
+                    <li className="flex items-center gap-2">✓ A property lawyer has reviewed all documents for large transactions</li>
+                </ul>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">If You've Already Been Defrauded</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                If you've already put money into a fake layout, don't wait — use these channels without delay:
+            </p>
+
+            <div className="space-y-3 mb-6">
+                <div className="p-4 bg-gray-50 border border-gray-200 rounded-2xl text-xs text-gray-800">
+                    <strong>1. File a complaint directly with VDA:</strong> Call helpline <strong>7518102822</strong> or email <strong>vda-varanasi@nic.in</strong> with a written complaint. Report the unauthorised plotting to VDA's enforcement team so action can be taken.
+                </div>
+                <div className="p-4 bg-gray-50 border border-gray-200 rounded-2xl text-xs text-gray-800">
+                    <strong>2. Complain to UP RERA:</strong> If the matter involves a project that is (or should be) registered, file an online complaint through the "Complaints" section at <a href="https://up-rera.in" target="_blank" rel="noopener noreferrer" className="text-green-700 font-bold underline">up-rera.in</a>.
+                </div>
+                <div className="p-4 bg-gray-50 border border-gray-200 rounded-2xl text-xs text-gray-800">
+                    <strong>3. Use IGRSUP / Jansunwai:</strong> File a land-fraud complaint through IGRSUP's grievance section, or through the state's general grievance portal <a href="https://jansunwai.up.nic.in" target="_blank" rel="noopener noreferrer" className="text-green-700 font-bold underline">jansunwai.up.nic.in</a> (CM Helpline 1076).
+                </div>
+                <div className="p-4 bg-gray-50 border border-gray-200 rounded-2xl text-xs text-gray-800">
+                    <strong>4. File an FIR with the police/cyber cell:</strong> Bring documentary evidence (agreement, payment receipts, correspondence) to your nearest police station. Cheating-related cases are now registered under <strong>Section 318 of the Bharatiya Nyaya Sanhita (BNS)</strong>, which has replaced the old IPC Section 420.
+                </div>
+                <div className="p-4 bg-gray-50 border border-gray-200 rounded-2xl text-xs text-gray-800">
+                    <strong>5. Consult a property lawyer:</strong> The right path to cancel a registry, recover money, or file a civil suit varies case by case, so get local legal advice.
+                </div>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Important Government Portals — Quick Reference</h2>
+            <div className="overflow-x-auto my-6 border border-gray-200 rounded-2xl shadow-sm bg-white">
+                <table className="w-full text-left text-sm text-gray-700 border-collapse">
+                    <thead className="bg-slate-900 text-white font-bold text-xs uppercase">
+                        <tr>
+                            <th className="p-3.5">Task</th>
+                            <th className="p-3.5">Portal / Link</th>
+                        </tr>
+                    </thead>
+                    <tbody className="divide-y divide-gray-100 font-medium text-xs">
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Verify khatauni / khasra</td>
+                            <td className="p-3.5"><a href="https://upbhulekh.gov.in" target="_blank" rel="noopener noreferrer" className="text-green-700 underline font-bold">upbhulekh.gov.in</a></td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Bhu naksha (plot boundary map)</td>
+                            <td className="p-3.5"><a href="https://upbhunaksha.gov.in" target="_blank" rel="noopener noreferrer" className="text-green-700 underline font-bold">upbhunaksha.gov.in</a></td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">VDA approved / illegal colony list</td>
+                            <td className="p-3.5"><a href="https://vdavns.com/colony" target="_blank" rel="noopener noreferrer" className="text-green-700 underline font-bold">vdavns.com/colony</a></td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">VDA individual map approvals</td>
+                            <td className="p-3.5"><a href="https://vdavns.com/approved-maps" target="_blank" rel="noopener noreferrer" className="text-green-700 underline font-bold">vdavns.com/approved-maps</a></td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">VDA Master Plan 2031</td>
+                            <td className="p-3.5"><a href="https://vdavns.com/master-plan/varanasi-master-plan" target="_blank" rel="noopener noreferrer" className="text-green-700 underline font-bold">vdavns.com/master-plan</a></td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Verify registry / stamp / EC</td>
+                            <td className="p-3.5"><a href="https://igrsup.gov.in" target="_blank" rel="noopener noreferrer" className="text-green-700 underline font-bold">igrsup.gov.in</a></td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Verify RERA project / promoter</td>
+                            <td className="p-3.5"><a href="https://up-rera.in" target="_blank" rel="noopener noreferrer" className="text-green-700 underline font-bold">up-rera.in</a></td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">General grievance (CM Helpline 1076)</td>
+                            <td className="p-3.5"><a href="https://jansunwai.up.nic.in" target="_blank" rel="noopener noreferrer" className="text-green-700 underline font-bold">jansunwai.up.nic.in</a></td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">VDA helpline & email</td>
+                            <td className="p-3.5 font-semibold text-gray-800">7518102822 · vda-varanasi@nic.in</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Frequently Asked Questions (FAQs)</h2>
+            <div className="space-y-4 my-6">
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">1. How long does it take to verify VDA khatauni and naksha?</h4>
+                    <p className="text-sm text-gray-600">Checking khatauni and bhu naksha online usually takes 10–15 minutes. Searching VDA's approved colony/map list takes just a few minutes too. Getting full written confirmation (via RTI or email) can take anywhere from a few days to about a week.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">2. Do I need to verify the naksha separately even if the colony is VDA-approved?</h4>
+                    <p className="text-sm text-gray-600">Yes. A colony having an approved layout doesn't mean every later change inside it — like re-dividing a plot or extra construction — is automatically approved. For large transactions, cross-check the map for that specific plot as well.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">3. If the seller has a registry, is the land automatically safe to buy?</h4>
+                    <p className="text-sm text-gray-600">Not necessarily. Verify the registry on IGRSUP to confirm the seller is the current owner, that the name matches the khatauni, that there's no recorded loan or mortgage, and that the layout/naksha is VDA-approved. A registry alone doesn't guarantee the plotting itself is legal.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">4. What if the name on the khatauni looks old or doesn't match?</h4>
+                    <p className="text-sm text-gray-600">This usually means the mutation (namantaran) hasn't been updated. Check the "Real Time Khatauni" option, and ask the seller for proof of mutation. Don't move forward without an updated mutation record.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">5. Is RERA registration always required for plots in VDA's jurisdiction?</h4>
+                    <p className="text-sm text-gray-600">Generally, yes for larger plotting schemes, group housing, or apartment projects (above a minimum area/unit threshold set by law). It may not apply to very small, individual land transactions. Confirm the exact applicability by searching the project on up-rera.in or asking a lawyer.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">6. Does VDA approval apply to land in villages too, not just Varanasi city?</h4>
+                    <p className="text-sm text-gray-600">Yes. VDA's jurisdiction now includes roughly 850 surrounding villages in addition to Varanasi city. If a village falls within VDA's expanded boundary (Seema Vistar), any colony or plotting scheme there also needs VDA's layout approval. Check whether a village is on VDA's list via vdavns.com.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">7. If money is already stuck in a fake layout, what are the chances of getting it back?</h4>
+                    <p className="text-sm text-gray-600">It varies case by case — it depends on the evidence available, whether the seller (and their assets) can be traced, and how quickly a complaint is filed. The sooner you file with VDA, RERA, and the police, the better your chances of recovery. Delays weaken the case.</p>
+                </div>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Conclusion</h2>
+            <p className="text-gray-700 leading-relaxed mb-6">
+                Verifying VDA khatauni and naksha isn't complicated — you just need to know the right portals: <a href="https://upbhulekh.gov.in" target="_blank" rel="noopener noreferrer" className="text-green-700 font-bold underline">upbhulekh.gov.in</a> (khatauni), <a href="https://upbhunaksha.gov.in" target="_blank" rel="noopener noreferrer" className="text-green-700 font-bold underline">upbhunaksha.gov.in</a> (bhu naksha), <a href="https://vdavns.com" target="_blank" rel="noopener noreferrer" className="text-green-700 font-bold underline">vdavns.com</a> (layout/naksha approval), <a href="https://igrsup.gov.in" target="_blank" rel="noopener noreferrer" className="text-green-700 font-bold underline">igrsup.gov.in</a> (registry), and <a href="https://up-rera.in" target="_blank" rel="noopener noreferrer" className="text-green-700 font-bold underline">up-rera.in</a> (RERA). Don't rely on any single one of these — cross-checking across multiple sources is what actually protects you. The money that goes into land is usually someone's life savings, so a few hours of due diligence is never wasted time — it's the most important investment you'll make in the whole transaction.
+            </p>
+            <p className="text-xs text-gray-500 italic mb-8">
+                *Disclaimer: This article is for general informational purposes only and is not legal advice. Processes and rules on government portals can change over time, so confirm the latest details directly on the relevant portals before finalising any deal, and consult a property lawyer.*
+            </p>
+
+            <!-- End-Article Legal Desk CTA -->
+            <div className="my-12 p-8 md:p-10 bg-gradient-to-br from-green-900 via-emerald-950 to-slate-900 text-white rounded-3xl shadow-2xl border border-green-800/40 relative overflow-hidden text-center md:text-left">
+                <div className="flex flex-col md:flex-row items-center justify-between gap-8">
+                    <div className="space-y-3 max-w-2xl">
+                        <span className="inline-block bg-green-500/20 text-green-300 border border-green-500/30 text-xs font-bold px-3.5 py-1 rounded-full uppercase tracking-wider">100% Legal Property & Naksha Verification</span>
+                        <h3 className="text-2xl md:text-3xl font-extrabold text-white">VDA Khatauni & Naksha Legal Verification Desk</h3>
+                        <p className="text-sm text-gray-300 leading-relaxed">
+                            VDA layout approval check, khatauni verification, illegal colony list cross-checking, ya RERA compliance status ke liye PropertyPass legal desk se direct connect karein.
+                        </p>
+                    </div>
+                    <div className="shrink-0 flex flex-col gap-3 w-full md:w-auto">
+                        <a href="https://wa.me/918400565666?text=Hi%20Legal%20Desk,%20please%20help%20me%20verify%20VDA%20Khatauni%20and%20Naksha." target="_blank" rel="noopener noreferrer" className="bg-green-500 hover:bg-green-600 text-gray-950 font-black text-base px-8 py-4 rounded-2xl flex items-center justify-center gap-2 transition-all shadow-xl shadow-green-500/20">
+                            💬 WhatsApp Legal Desk (+91 8400565666)
+                        </a>
+                        <p className="text-[11px] text-gray-400 text-center">Fast response within 30 mins • Confidential & Official Audit</p>
+                    </div>
+                </div>
+            </div>
+        `
+    },
+    {
         id: 'blog-vda-completion-certificate-guide',
         slug: 'how-to-get-completion-certificate-occupancy-certificate-from-vda',
         title: 'How to Get Completion Certificate / Occupancy Certificate from VDA (2026 Guide)',
