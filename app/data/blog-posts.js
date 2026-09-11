@@ -1,5 +1,1296 @@
 export const staticBlogPosts = [
     {
+        id: 'blog-vda-kallipur-residential-plot-scheme-guide',
+        slug: 'vda-kallipur-residential-plot-scheme-varanasi-eligibility-price-guide',
+        title: "VDA Kallipur Residential Plot Scheme, Varanasi: Eligibility, Price List & Complete Guide (2026)",
+        excerpt: "Everything about the VDA Kallipur Residential Plot Scheme (Anand Kashi Township Kallipur): 1,004 Phase 1 plots (72 to 288 sq m), eligibility criteria, price estimates, lottery allotment, document checklist, and launch timeline.",
+        category: 'VDA Approvals & Townships',
+        author: 'PropertyPass Legal Desk',
+        published_at: '2026-09-11T00:00:00.000Z',
+        created_at: '2026-09-11T00:00:00.000Z',
+        coverImage: '/images/blog/vda-kallipur-residential-plot-scheme-guide.png',
+        imageAlt: 'VDA Kallipur Residential Plot Scheme Anand Kashi Township Varanasi 2026',
+        tags: [
+            'VDA Kallipur Residential Plot Scheme',
+            'VDA Kallipur plot scheme Varanasi',
+            'Anand Kashi Township Kallipur',
+            'VDA plot price Kallipur',
+            'VDA plot eligibility criteria',
+            'VDA plot allotment lottery',
+            'VDA new scheme 2026'
+        ],
+        faqs: [
+            {
+                q: "Is 'VDA Kallipur Residential Plot Scheme' the official name of this project?",
+                a: "Not exactly. VDA's official name for the project is Anand Kashi Township, Kallipur (also referred to as the Anand Kashi Housing Scheme/Awasiya Yojana). 'VDA Kallipur Residential Plot Scheme' is a descriptive name used by property portals and scheme trackers."
+            },
+            {
+                q: "How many plots are available in the Kallipur scheme?",
+                a: "Phase 1 is reported to include 1,004 residential plots according to VDA-sourced news coverage, though some independent trackers cite 1,135. The final, authoritative number will be confirmed in VDA's official brochure."
+            },
+            {
+                q: "What is the price of plots in this scheme?",
+                a: "VDA has not released an official price list yet. An unofficial estimate puts plots in the ₹20 lakh–₹58 lakh range, but this is not confirmed and should not be treated as VDA's official rate."
+            },
+            {
+                q: "How will plots be allotted?",
+                a: "Through a transparent, computerised lottery system, with successful applicants getting plots at VDA's base rate."
+            },
+            {
+                q: "Where can I check official updates?",
+                a: "Directly on VDA's official website, vdavns.com, under the Projects section, or through VDA's press releases and official social media handles."
+            },
+            {
+                q: "Has registration opened yet?",
+                a: "As of this writing, VDA's own project page still lists the start date as 'to be announced.' Always confirm directly with VDA before assuming registrations are live."
+            }
+        ],
+        content: `
+            <div className="mb-6 p-4 bg-gray-50 border border-gray-200 rounded-2xl text-xs text-gray-500 font-semibold flex items-center justify-between">
+                <span>📅 <strong>Last updated:</strong> September 11, 2026</span>
+                <span>🛡️ <strong>Reviewed by:</strong> PropertyPass Legal Desk</span>
+            </div>
+
+            <p className="lead text-lg text-gray-800 font-medium leading-relaxed mb-6">
+                Varanasi is finally getting its first mega township in three decades — and it's coming up in Kallipur, on the Prayagraj–Varanasi Road. Officially named the <strong>Anand Kashi Township (Kallipur)</strong> by the Varanasi Development Authority (VDA), this project is also being tracked online under the informal name <strong>"VDA Kallipur Residential Plot Scheme."</strong>
+            </p>
+
+            <p className="text-gray-700 leading-relaxed mb-6">
+                If you've been searching for the eligibility criteria, plot sizes, price list, or application process for this scheme, this guide brings together everything currently known — straight from VDA's official project page, government-sourced news reports, and independent scheme trackers — clearly separating confirmed facts from estimates that are still awaiting official confirmation.
+            </p>
+
+            <div className="p-5 bg-amber-50 border border-amber-200 rounded-2xl mb-6 space-y-2">
+                <h4 className="font-bold text-amber-950 text-sm">⚠️ Pre-Launch Status Caution</h4>
+                <p className="text-xs text-amber-900 leading-relaxed">
+                    This project is currently in the infrastructure development and RERA approval stage. There is <strong>no official price list or live plot booking open yet</strong>. Always verify details through VDA's official portal (<a href="http://vdavns.com" target="_blank" rel="noopener noreferrer" className="text-amber-950 font-bold underline">vdavns.com</a>) before making any payment. Avoid third-party brokers offering guaranteed allotments.
+                </p>
+            </div>
+
+            <img src="/images/blog/vda-kallipur-residential-plot-scheme-guide.png" alt="VDA Kallipur Residential Plot Scheme Anand Kashi Township Varanasi 2026" className="w-full h-auto rounded-3xl border border-gray-200 shadow-xl my-8" />
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Quick Facts: VDA Kallipur Plot Scheme at a Glance</h2>
+            <div className="overflow-x-auto my-6 border border-gray-200 rounded-2xl shadow-sm bg-white">
+                <table className="w-full text-left text-sm text-gray-700 border-collapse">
+                    <thead className="bg-slate-900 text-white font-bold text-xs uppercase">
+                        <tr>
+                            <th className="p-3.5">Detail</th>
+                            <th className="p-3.5">Information</th>
+                        </tr>
+                    </thead>
+                    <tbody className="divide-y divide-gray-100 font-medium text-xs">
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Official Project Name</td>
+                            <td className="p-3.5 font-bold text-green-700">Anand Kashi Township, Kallipur (Anand Kashi Housing Scheme / Awasiya Yojana)</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Developing Authority</td>
+                            <td className="p-3.5">Varanasi Development Authority (VDA) — Government Statutory Body</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Location</td>
+                            <td className="p-3.5">Kallipur, Gaur Madhukar & Shahpur villages, along Prayagraj–Varanasi Road (NH-19)</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Total Township Area</td>
+                            <td className="p-3.5">~250 acres (VDA project page lists 180 acres gross area; Phase 1 spans ~456,398 sq m / ~113 acres)</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Phase 1 Residential Plots</td>
+                            <td className="p-3.5 font-bold text-green-700">1,004 plots (per VDA/ANI); independent trackers cite 1,135 plots</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Plot Sizes (Phase 1)</td>
+                            <td className="p-3.5 font-bold text-gray-900">Four categories: 72 sq. m, 162 sq. m, 200 sq. m, 288 sq. m</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Indicative Price Range</td>
+                            <td className="p-3.5 text-amber-700 font-bold">₹20 lakh – ₹58 lakh (Unofficial tracker estimate — unconfirmed by VDA)</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Allotment Method</td>
+                            <td className="p-3.5 font-bold text-blue-700">Transparent computerised lottery system at VDA base rate</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Total Project Cost</td>
+                            <td className="p-3.5">Approx. ₹1,110 crore (reported), with ₹200+ crore earmarked for infrastructure</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">State Seed Funding</td>
+                            <td className="p-3.5">₹400 crore from the Uttar Pradesh state government</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">RERA Status</td>
+                            <td className="p-3.5">Registration process in final stages (expected mid-to-late 2026)</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Current Project Status</td>
+                            <td className="p-3.5 font-bold text-amber-700">Infrastructure work in progress; plot booking dates to be announced</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">What Is the VDA Kallipur Residential Plot Scheme?</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                The name <strong>"VDA Kallipur Residential Plot Scheme"</strong> is mainly used by property portals and scheme-tracking websites to describe VDA's flagship <strong>Anand Kashi Township</strong> coming up at Kallipur. This is VDA's first large, integrated "gated city" development since the <strong>Lalpur Awas Yojana of 1994</strong> — a 32-year gap — making it one of the most significant residential launches in Varanasi's recent history.
+            </p>
+
+            <p className="text-gray-700 leading-relaxed mb-4">
+                The township is being built using a <strong>land-pooling model</strong> instead of standard compulsory land acquisition. Farmers in Kallipur, Gaur Madhukar, and Shahpur villages are contributing their land as development partners; in return, they receive a share of developed, serviced plots once the township is ready. VDA has already reported disbursing close to <strong>₹950 crore to landowners</strong> across its three upcoming townships (Kallipur, Madhni, and Ganjari) under this arrangement.
+            </p>
+
+            <p className="text-gray-700 leading-relaxed mb-6">
+                Anand Kashi is envisioned as a theme-based gated township, drawing design inspiration from Kashi's cultural and spiritual heritage, while incorporating modern town-planning principles: wide arterial roads, dedicated green belts, and a strong emphasis on environmental sustainability.
+            </p>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Location and Connectivity</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                The township sits on the <strong>Prayagraj–Varanasi Road (NH-19)</strong>, on the city's southern periphery, spanning the villages of Kallipur, Gaur Madhukar, and Shahpur. Key distance references:
+            </p>
+            <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 my-6">
+                <div className="p-4 bg-gray-50 border border-gray-200 rounded-2xl text-xs font-medium text-gray-800">
+                    🚆 <strong>Varanasi Cantt Station / Bus Stand:</strong> ~22.2 km
+                </div>
+                <div className="p-4 bg-gray-50 border border-gray-200 rounded-2xl text-xs font-medium text-gray-800">
+                    ✈️ <strong>Babatpur International Airport:</strong> ~29.5 km
+                </div>
+                <div className="p-4 bg-gray-50 border border-gray-200 rounded-2xl text-xs font-medium text-gray-800">
+                    🛕 <strong>Kashi Vishwanath / Ganga Ghats:</strong> ~27–30 km
+                </div>
+            </div>
+
+            <p className="text-gray-700 leading-relaxed mb-6">
+                Internally, the township is being laid out with a graded road network — <strong>24-metre-wide arterial roads</strong>, down to 18 m, 12 m, and 9 m internal/service lanes — designed to keep traffic organised as the area develops.
+            </p>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Township Layout: What's Coming Up in Phase 1</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                According to VDA's official statements (via ANI and established media outlets), Phase 1 of the township — spread over approximately <strong>456,398.69 sq. m (~112.8 acres)</strong> — will include:
+            </p>
+
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 my-6">
+                <div className="p-4 bg-emerald-50 border border-emerald-200 rounded-2xl text-xs font-bold text-emerald-950">
+                    🏡 1,004 Residential Plots
+                </div>
+                <div className="p-4 bg-blue-50 border border-blue-200 rounded-2xl text-xs font-bold text-blue-950">
+                    🏢 3 Group Housing Plots
+                </div>
+                <div className="p-4 bg-amber-50 border border-amber-200 rounded-2xl text-xs font-bold text-amber-950">
+                    🛍️ 108 Commercial Plots
+                </div>
+                <div className="p-4 bg-purple-50 border border-purple-200 rounded-2xl text-xs font-bold text-purple-950">
+                    🎓 1 Educational Plot
+                </div>
+                <div className="p-4 bg-rose-50 border border-rose-200 rounded-2xl text-xs font-bold text-rose-950">
+                    🏥 1 Healthcare Plot
+                </div>
+                <div className="p-4 bg-indigo-50 border border-indigo-200 rounded-2xl text-xs font-bold text-indigo-950">
+                    🏛️ 1 Community Centre
+                </div>
+                <div className="p-4 bg-slate-100 border border-slate-300 rounded-2xl text-xs font-bold text-slate-900">
+                    ⚡ 2 Utility Plots
+                </div>
+                <div className="p-4 bg-teal-50 border border-teal-200 rounded-2xl text-xs font-bold text-teal-950">
+                    🌿 18 Green Patches
+                </div>
+            </div>
+
+            <h3 className="text-xl font-bold text-gray-900 mt-8 mb-4">Green and Recreational Spaces</h3>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                A central park spanning roughly <strong>2 hectares (~4.94 acres)</strong> will anchor the township, featuring:
+            </p>
+            <ul className="list-disc list-inside space-y-2 mb-6 text-gray-700 text-sm font-medium">
+                <li>A central plaza with a Nataraja statue and interactive water fountains</li>
+                <li>Open lawns, an amphitheatre, and a dedicated children's play zone</li>
+                <li>A meditation garden, senior-citizen relaxation zone, and flower gardens</li>
+                <li>Paved jogging tracks and walking paths</li>
+                <li>A pedestrian-friendly market plaza with four major entry points into the township</li>
+            </ul>
+
+            <p className="text-gray-700 leading-relaxed mb-6">
+                VDA has committed that at least <strong>15% of the total project area</strong> will be maintained as green space, including a <strong>Miyawaki forest planned over roughly 3.71 acres</strong> near the project boundary — a dense afforestation technique for rapid native green cover.
+            </p>
+
+            <!-- Mid-Article Legal Desk CTA -->
+            <div className="my-8 p-6 md:p-8 bg-slate-900 text-white rounded-3xl shadow-xl border border-slate-800 relative overflow-hidden">
+                <div className="relative z-10 space-y-4">
+                    <div className="inline-flex items-center gap-2 px-3 py-1 bg-green-500/20 border border-green-500/30 text-green-400 text-xs font-bold rounded-full uppercase tracking-wider">
+                        🛡️ PropertyPass Legal Desk Support
+                    </div>
+                    <h3 className="text-2xl font-bold text-white tracking-tight">VDA Kallipur Scheme Plot Verification & RERA Status Audit</h3>
+                    <p className="text-sm text-gray-300 leading-relaxed max-w-2xl">
+                        Verify VDA layout approvals, Khatauni land records, and UP-RERA registration status before participating in plot schemes. Connect directly with our local legal experts in Varanasi.
+                    </p>
+                    <div className="pt-2 flex flex-col sm:flex-row items-center gap-4">
+                        <a href="https://wa.me/918400565666?text=Hi%20PropertyPass%20Team,%20I%20need%20help%20verifying%20VDA%20Kallipur%20Plot%20Scheme%20details." target="_blank" rel="noopener noreferrer" className="w-full sm:w-auto bg-green-600 hover:bg-green-700 text-white font-bold text-sm px-6 py-3.5 rounded-xl flex items-center justify-center gap-2 transition-all shadow-lg shadow-green-900/30">
+                            📱 Connect with Legal Desk on WhatsApp (+91 8400565666) →
+                        </a>
+                        <a href="/guides/circle-rate-varanasi-2026" className="w-full sm:w-auto bg-gray-800 hover:bg-gray-700 text-gray-200 border border-gray-700 font-bold text-sm px-6 py-3.5 rounded-xl flex items-center justify-center transition-all">
+                            View Varanasi Circle Rate 2026 Guide
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Plot Sizes and Categories</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                Phase 1 residential plots are being developed in four size categories:
+            </p>
+
+            <div className="overflow-x-auto my-6 border border-gray-200 rounded-2xl shadow-sm bg-white">
+                <table className="w-full text-left text-sm text-gray-700 border-collapse">
+                    <thead className="bg-slate-900 text-white font-bold text-xs uppercase">
+                        <tr>
+                            <th className="p-3.5">Category</th>
+                            <th className="p-3.5">Plot Size (Sq. Metre)</th>
+                            <th className="p-3.5">Approx Sq. Feet</th>
+                        </tr>
+                    </thead>
+                    <tbody className="divide-y divide-gray-100 font-medium text-xs">
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Category 1</td>
+                            <td className="p-3.5 font-bold text-green-700">72 sq. m</td>
+                            <td className="p-3.5">~775 sq. ft</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Category 2</td>
+                            <td className="p-3.5 font-bold text-green-700">162 sq. m</td>
+                            <td className="p-3.5">~1,744 sq. ft</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Category 3</td>
+                            <td className="p-3.5 font-bold text-green-700">200 sq. m</td>
+                            <td className="p-3.5">~2,153 sq. ft</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Category 4</td>
+                            <td className="p-3.5 font-bold text-green-700">288 sq. m</td>
+                            <td className="p-3.5">~3,100 sq. ft</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <p className="text-gray-700 leading-relaxed mb-6">
+                Some independent listings describe a broader eventual range across the township's full build-out — from 72 sq. m up to 450 sq. m — but the four categories above are the ones referenced directly in VDA-sourced reporting for Phase 1.
+            </p>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">VDA Kallipur Plot Scheme: Price List</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                This is the section everyone searches for — and it's also the one where the most caution is needed.
+            </p>
+
+            <p className="text-gray-700 leading-relaxed mb-4">
+                As of now, VDA has not published an official price list, base rate, or rate card for the Anand Kashi Township/Kallipur scheme. What is available:
+            </p>
+
+            <ul className="list-disc list-inside space-y-2 mb-6 text-gray-700 text-sm font-medium">
+                <li><strong>Third-Party Tracker Estimates:</strong> An independent scheme portal lists an indicative price band of <strong>₹20 lakh to ₹58 lakh</strong> across plot sizes of roughly 900–2,700 sq. ft. This is a third-party estimate, not an official VDA figure.</li>
+                <li><strong>Base Rate Allotment:</strong> News reports citing VDA officials confirm that allotment will happen through a transparent lottery, and that successful applicants will get plots at the base rate set by the authority.</li>
+                <li><strong>Infrastructure Impact:</strong> The total project cost is reported at around ₹1,110 crore, with over ₹200 crore going specifically into infrastructure, which factors into how VDA prices its plots relative to private colonies.</li>
+            </ul>
+
+            <div className="p-4 bg-amber-50 border border-amber-200 rounded-2xl text-xs text-amber-950 font-medium mb-6">
+                💡 <strong>Bottom line:</strong> Until VDA releases its official brochure and rate list on vdavns.com, any price figure you see online — including the ₹20L–₹58L range mentioned above — should be treated as an estimate, not a confirmed booking price.
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Eligibility Criteria</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                VDA has not yet released the final eligibility criteria specific to this scheme; these will be published in the official brochure at the time of launch. Based on standard UP development authority norms, applicants can reasonably expect:
+            </p>
+
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 my-6">
+                <div className="p-4 bg-gray-50 border border-gray-200 rounded-2xl text-xs font-medium text-gray-800">
+                    👤 <strong>Age Limit:</strong> Applicant must generally be at least 18 years old.
+                </div>
+                <div className="p-4 bg-gray-50 border border-gray-200 rounded-2xl text-xs font-medium text-gray-800">
+                    🇮🇳 <strong>Citizenship:</strong> Indian citizenship is required; quotas/preference may exist for UP domiciles.
+                </div>
+                <div className="p-4 bg-gray-50 border border-gray-200 rounded-2xl text-xs font-medium text-gray-800">
+                    🏠 <strong>No Prior Property:</strong> Applicants (and immediate family) should not own authority-allotted residential property in VDA area.
+                </div>
+                <div className="p-4 bg-gray-50 border border-gray-200 rounded-2xl text-xs font-medium text-gray-800">
+                    👨‍👩‍👧 <strong>One Application Per Family:</strong> Only one member of a family/household is permitted to apply for a single scheme.
+                </div>
+                <div className="p-4 bg-gray-50 border border-gray-200 rounded-2xl text-xs font-medium text-gray-800">
+                    🎖️ <strong>Reservations:</strong> Standard categories (SC/ST, women, PwD, ex-servicemen) as per UP state policy.
+                </div>
+                <div className="p-4 bg-gray-50 border border-gray-200 rounded-2xl text-xs font-medium text-gray-800">
+                    💰 <strong>Earnest Money Deposit (EMD):</strong> Registration fee/EMD required at application, refundable if unallotted.
+                </div>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Documents You're Likely to Need</h2>
+            <div className="p-6 bg-gray-50 border border-gray-200 rounded-3xl my-6">
+                <ul className="space-y-2 text-xs font-semibold text-gray-800 list-disc list-inside">
+                    <li>Aadhaar Card and/or Voter ID (Identity Proof)</li>
+                    <li>PAN Card</li>
+                    <li>Recent passport-size photographs</li>
+                    <li>Residence / Domicile proof (Electricity bill, Ration card, or Domicile Certificate)</li>
+                    <li>Bank account details and recent bank statements (for refunds and payment processing)</li>
+                    <li>Income certificate (if applying under income-restricted quotas like EWS/LIG)</li>
+                    <li>Caste certificate (if applying under reserved category)</li>
+                </ul>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">How VDA Plot Allotments Typically Work</h2>
+            <div className="space-y-4 my-6">
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl flex items-start gap-4">
+                    <span className="w-8 h-8 rounded-full bg-green-600 text-white flex items-center justify-center font-bold text-xs shrink-0">1</span>
+                    <p className="text-sm text-gray-700 leading-relaxed"><strong>Registration Window Opens:</strong> VDA notifies the scheme, publishes official brochure with pricing and layout maps on <a href="http://vdavns.com" target="_blank" rel="noopener noreferrer" className="text-green-700 font-bold underline">vdavns.com</a>.</p>
+                </div>
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl flex items-start gap-4">
+                    <span className="w-8 h-8 rounded-full bg-green-600 text-white flex items-center justify-center font-bold text-xs shrink-0">2</span>
+                    <p className="text-sm text-gray-700 leading-relaxed"><strong>Application & EMD Deposit:</strong> Applicants submit online form, choose plot category preferences, and pay Earnest Money Deposit.</p>
+                </div>
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl flex items-start gap-4">
+                    <span className="w-8 h-8 rounded-full bg-green-600 text-white flex items-center justify-center font-bold text-xs shrink-0">3</span>
+                    <p className="text-sm text-gray-700 leading-relaxed"><strong>Document Scrutiny:</strong> VDA verifies applicant documents and eligibility criteria.</p>
+                </div>
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl flex items-start gap-4">
+                    <span className="w-8 h-8 rounded-full bg-green-600 text-white flex items-center justify-center font-bold text-xs shrink-0">4</span>
+                    <p className="text-sm text-gray-700 leading-relaxed"><strong>Computerised Lottery Draw:</strong> Transparent public lottery draw determines successful plot allottees.</p>
+                </div>
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl flex items-start gap-4">
+                    <span className="w-8 h-8 rounded-full bg-green-600 text-white flex items-center justify-center font-bold text-xs shrink-0">5</span>
+                    <p className="text-sm text-gray-700 leading-relaxed"><strong>Allotment Letter & Payment:</strong> Winners receive official allotment letters and pay balance dues per schedule.</p>
+                </div>
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl flex items-start gap-4">
+                    <span className="w-8 h-8 rounded-full bg-green-600 text-white flex items-center justify-center font-bold text-xs shrink-0">6</span>
+                    <p className="text-sm text-gray-700 leading-relaxed"><strong>Registration & Physical Possession:</strong> Title deed registration is executed and physical plot possession handed over.</p>
+                </div>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Timeline: Where the Project Stands</h2>
+            <div className="overflow-x-auto my-6 border border-gray-200 rounded-2xl shadow-sm bg-white">
+                <table className="w-full text-left text-sm text-gray-700 border-collapse">
+                    <thead className="bg-slate-900 text-white font-bold text-xs uppercase">
+                        <tr>
+                            <th className="p-3.5">Milestone</th>
+                            <th className="p-3.5">Current Status</th>
+                        </tr>
+                    </thead>
+                    <tbody className="divide-y divide-gray-100 font-medium text-xs">
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Project Announcement</td>
+                            <td className="p-3.5 font-bold text-green-700">Released mid-2026</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Land Pooling from Farmers</td>
+                            <td className="p-3.5">Ongoing (~45 acres contributed in Kallipur & Madhni)</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">RERA Registration</td>
+                            <td className="p-3.5 font-bold text-blue-700">In final stages of approval</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Infrastructure / Road Development</td>
+                            <td className="p-3.5">Actively underway (boundary wall & gate construction confirmed)</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Plot Booking / Registration Window</td>
+                            <td className="p-3.5 font-bold text-amber-700">To be announced officially on vdavns.com</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Why This Scheme Is Generating So Much Interest</h2>
+            <ul className="list-disc list-inside space-y-2 mb-6 text-gray-700 text-sm font-medium">
+                <li><strong>First major township in 32 years:</strong> The last comparable VDA project was Lalpur Awas Yojana in 1994.</li>
+                <li><strong>Government-backed land title:</strong> VDA ownership eliminates private coloniser title fraud.</li>
+                <li><strong>Integrated township design:</strong> Schools, healthcare, markets, and Miyawaki forests built in.</li>
+                <li><strong>Strategic highway axis:</strong> Located directly on the Prayagraj–Varanasi NH-19 corridor.</li>
+                <li><strong>Transparent lottery allotment:</strong> Computerised draw ensures equal opportunity.</li>
+            </ul>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Things to Verify Before You Apply</h2>
+            <div className="p-5 bg-amber-50 border border-amber-200 rounded-2xl mb-6 space-y-2">
+                <ul className="text-xs text-amber-900 space-y-2 list-disc list-inside font-medium">
+                    <li>Confirm pricing directly with VDA — don't rely solely on third-party price estimates.</li>
+                    <li>Check RERA registration status for the specific phase before paying earnest money.</li>
+                    <li>Read the final brochure carefully for category reservations and refund terms.</li>
+                    <li>Verify plot location on the layout map (corner vs park-facing pricing differentials).</li>
+                    <li>Watch out for scams — VDA only communicates registration through vdavns.com and official gazettes.</li>
+                </ul>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Frequently Asked Questions (FAQs)</h2>
+            <div className="space-y-4 my-6">
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">1. Is "VDA Kallipur Residential Plot Scheme" the official name of this project?</h4>
+                    <p className="text-sm text-gray-600">Not exactly. VDA's official name for the project is Anand Kashi Township, Kallipur (also referred to as the Anand Kashi Housing Scheme/Awasiya Yojana). "VDA Kallipur Residential Plot Scheme" is a descriptive name used by property portals and scheme trackers.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">2. How many plots are available in the Kallipur scheme?</h4>
+                    <p className="text-sm text-gray-600">Phase 1 is reported to include 1,004 residential plots according to VDA-sourced news coverage, though some independent trackers cite 1,135. The final, authoritative number will be confirmed in VDA's official brochure.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">3. What is the price of plots in this scheme?</h4>
+                    <p className="text-sm text-gray-600">VDA has not released an official price list yet. An unofficial estimate puts plots in the ₹20 lakh–₹58 lakh range, but this is not confirmed and should not be treated as VDA's official rate.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">4. How will plots be allotted?</h4>
+                    <p className="text-sm text-gray-600">Through a transparent, computerised lottery system, with successful applicants getting plots at VDA's base rate.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">5. Where can I check official updates?</h4>
+                    <p className="text-sm text-gray-600">Directly on VDA's official website, vdavns.com, under the Projects section, or through VDA's press releases and official social media handles.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">6. Has registration opened yet?</h4>
+                    <p className="text-sm text-gray-600">As of this writing, VDA's own project page still lists the start date as "to be announced." Always confirm directly with VDA before assuming registrations are live.</p>
+                </div>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Conclusion & Final Advice</h2>
+            <p className="text-gray-700 leading-relaxed mb-6">
+                The Anand Kashi Township at Kallipur — widely searched as the "VDA Kallipur Residential Plot Scheme" — is shaping up to be one of Varanasi's most significant residential developments in decades. The broad strokes are clear: roughly 250 acres of integrated township, 1,004+ plots in Phase 1 across four size categories, government-backed land title, and a lottery-based allotment process. What's still missing is the official price list, the finalised eligibility criteria, and a confirmed registration date — all of which VDA is expected to release once RERA formalities and infrastructure milestones are complete.
+            </p>
+            <p className="text-gray-700 leading-relaxed mb-6">
+                Until then, the smartest move is to bookmark VDA's official project page, follow their press releases, and treat any price or date you see elsewhere as indicative rather than final.
+            </p>
+            <p className="text-xs text-gray-500 italic mb-8">
+                *Disclaimer: This article is compiled from VDA's official website, government-sourced news reports (ANI, Asianet Newsable, Times of India via NoBroker), and independent real estate/scheme-tracking portals, current as of September 2026. Project details, plot counts, pricing, and timelines are subject to change at VDA's discretion. Readers are strongly advised to verify all information — especially pricing, eligibility, and registration dates — directly on vdavns.com before making any financial commitment.*
+            </p>
+
+            <!-- End-Article Legal Desk CTA -->
+            <div className="my-12 p-8 md:p-10 bg-gradient-to-br from-green-900 via-emerald-950 to-slate-900 text-white rounded-3xl shadow-2xl border border-green-800/40 relative overflow-hidden text-center md:text-left">
+                <div className="flex flex-col md:flex-row items-center justify-between gap-8">
+                    <div className="space-y-3 max-w-2xl">
+                        <span className="inline-block bg-green-500/20 text-green-300 border border-green-500/30 text-xs font-bold px-3.5 py-1 rounded-full uppercase tracking-wider">PropertyPass Legal Verification Desk</span>
+                        <h3 className="text-2xl md:text-3xl font-extrabold text-white">Need Official Verification for VDA Kallipur Plots?</h3>
+                        <p className="text-sm text-gray-300 leading-relaxed">
+                            Connect directly with PropertyPass Legal Team in Varanasi to verify VDA layout approvals, Khatauni land records, and RERA registration status before investing in Kallipur.
+                        </p>
+                    </div>
+                    <div className="shrink-0 flex flex-col gap-3 w-full md:w-auto">
+                        <a href="https://wa.me/918400565666?text=Hi%20Legal%20Desk,%20please%20verify%20VDA%20Kallipur%20Plot%20Scheme%20details." target="_blank" rel="noopener noreferrer" className="bg-green-500 hover:bg-green-600 text-gray-950 font-black text-base px-8 py-4 rounded-2xl flex items-center justify-center gap-2 transition-all shadow-xl shadow-green-500/20">
+                            💬 WhatsApp Legal Desk (+91 8400565666)
+                        </a>
+                        <p className="text-[11px] text-gray-400 text-center">Fast response within 30 mins • Official Verification</p>
+                    </div>
+                </div>
+            </div>
+        `
+    },
+    {
+        id: 'blog-rudra-vihar-township-madhni-guide',
+        slug: 'rudra-vihar-township-madhni-varanasi-vda-plot-price-scheme-guide',
+        title: "Rudra Vihar Township, Madhni Varanasi: Complete Guide to VDA's New Housing Project (2026)",
+        excerpt: "Complete 2026 guide to VDA Rudra Vihar Township at Madhni Varanasi: 165-acre residential plotted development, land pooling model, location, expected amenities, comparison with Anand Kashi & Sports City, and investment safety advice.",
+        category: 'VDA Approvals & Townships',
+        author: 'PropertyPass Legal Desk',
+        published_at: '2026-09-11T00:00:00.000Z',
+        created_at: '2026-09-11T00:00:00.000Z',
+        coverImage: '/images/blog/rudra-vihar-township-guide.png',
+        imageAlt: 'Rudra Vihar Township VDA Madhni Varanasi Housing Scheme 2026',
+        tags: [
+            'Rudra Vihar Township Madhni Varanasi',
+            'VDA Rudra Vihar housing scheme',
+            'VDA Madhni plot scheme',
+            'VDA land pooling model',
+            'VDA 3 mega townships Varanasi',
+            'VDA plot allotment Varanasi 2026',
+            'Madhni real estate investment'
+        ],
+        faqs: [
+            {
+                q: "Where is Rudra Vihar Township located?",
+                a: "It is located at Madhni, on the outskirts of Varanasi, and is one of three new mega townships approved by the Varanasi Development Authority."
+            },
+            {
+                q: "How big is Rudra Vihar Township?",
+                a: "It spans 165 acres."
+            },
+            {
+                q: "Is registration open for Rudra Vihar Township?",
+                a: "No. As of now, there is no official registration window, price list, or RERA number. Check VDA's official website for updates before proceeding with anyone claiming otherwise."
+            },
+            {
+                q: "What is the Land Pooling Policy, and why does it matter here?",
+                a: "Under this policy, landowners voluntarily give their land to VDA and receive a developed plot in return, without forced acquisition or development charges. It reduces the risk of future legal disputes, which is a common problem in older government housing schemes."
+            },
+            {
+                q: "When will Rudra Vihar Township be ready?",
+                a: "No official completion date has been announced. The project is currently in the land-pooling and planning stage."
+            },
+            {
+                q: "Is this a private builder project?",
+                a: "No. Rudra Vihar Township is a fully government-led project developed by the Varanasi Development Authority (VDA), a statutory public body — not a private real estate developer."
+            },
+            {
+                q: "Is it safe to invest in Rudra Vihar Township right now?",
+                a: "It's too early to 'invest' in the traditional sense since no plots are officially for sale yet. The right move currently is to track VDA's official announcements and avoid any unofficial bookings, advances, or broker deals."
+            }
+        ],
+        content: `
+            <div className="mb-6 p-4 bg-gray-50 border border-gray-200 rounded-2xl text-xs text-gray-500 font-semibold flex items-center justify-between">
+                <span>📅 <strong>Last updated:</strong> September 11, 2026</span>
+                <span>🛡️ <strong>Reviewed by:</strong> PropertyPass Legal Desk</span>
+            </div>
+
+            <p className="lead text-lg text-gray-800 font-medium leading-relaxed mb-6">
+                Varanasi's real estate market is about to get a major boost. After a gap of more than three decades since the <strong>1994 Lalpur Awas Yojana</strong>, the Varanasi Development Authority (VDA) is rolling out its biggest township push yet — three mega residential projects, and one of the most talked-about among them is the <strong>Rudra Vihar Township at Madhni</strong>.
+            </p>
+
+            <p className="text-gray-700 leading-relaxed mb-6">
+                If you're searching for information on plot prices, launch dates, location, land pooling, or whether this project is safe to invest in, this guide covers everything currently known about Rudra Vihar Township, based on official VDA statements and verified news reports.
+            </p>
+
+            <div className="p-5 bg-amber-50 border border-amber-200 rounded-2xl mb-6 space-y-2">
+                <h4 className="font-bold text-amber-950 text-sm">⚠️ Important Buyer Caution</h4>
+                <p className="text-xs text-amber-900 leading-relaxed">
+                    This project is currently in the approval and land-pooling stage. There is <strong>no official price list, registration window, or RERA number live yet</strong>. Always verify any information directly through VDA's official website (<a href="http://vdavns.com" target="_blank" rel="noopener noreferrer" className="text-amber-950 font-bold underline">vdavns.com</a>) before making a payment or booking. Treat any broker offering "advance booking" today with extreme caution.
+                </p>
+            </div>
+
+            <img src="/images/blog/rudra-vihar-township-guide.png" alt="Rudra Vihar Township VDA Madhni Varanasi Housing Scheme 2026" className="w-full h-auto rounded-3xl border border-gray-200 shadow-xl my-8" />
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Quick Facts — Rudra Vihar Township</h2>
+            <div className="overflow-x-auto my-6 border border-gray-200 rounded-2xl shadow-sm bg-white">
+                <table className="w-full text-left text-sm text-gray-700 border-collapse">
+                    <thead className="bg-slate-900 text-white font-bold text-xs uppercase">
+                        <tr>
+                            <th className="p-3.5">Detail</th>
+                            <th className="p-3.5">Information</th>
+                        </tr>
+                    </thead>
+                    <tbody className="divide-y divide-gray-100 font-medium text-xs">
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Developer / Authority</td>
+                            <td className="p-3.5">Varanasi Development Authority (VDA) — Government Statutory Body</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Township Name</td>
+                            <td className="p-3.5 font-bold text-green-700">Rudra Vihar Township</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Location</td>
+                            <td className="p-3.5">Madhni (Outskirts of Varanasi, peripheral expansion corridor)</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Project Area</td>
+                            <td className="p-3.5 font-bold text-gray-900">165 Acres</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Project Focus</td>
+                            <td className="p-3.5">General residential township with modern planned plotted development</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Land Acquisition Model</td>
+                            <td className="p-3.5 font-bold text-blue-700">VDA Land Pooling Policy (Voluntary farmer participation)</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Infrastructure Commitment</td>
+                            <td className="p-3.5">Over ₹200 crore planned VDA infrastructure spend for the township</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Current Status</td>
+                            <td className="p-3.5 font-bold text-amber-700">Approval & Active Land-Pooling Stage (Sept 2026)</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">What Is Rudra Vihar Township?</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                <strong>Rudra Vihar Township</strong> is a 165-acre residential development planned by the Varanasi Development Authority at Madhni, on the outskirts of Varanasi. It's one of three integrated townships VDA has approved as part of its first major township initiative in over 30 years.
+            </p>
+
+            <p className="text-gray-700 leading-relaxed mb-4">
+                Here's how the three flagship VDA projects compare at a glance:
+            </p>
+
+            <div className="overflow-x-auto my-6 border border-gray-200 rounded-2xl shadow-sm bg-white">
+                <table className="w-full text-left text-sm text-gray-700 border-collapse">
+                    <thead className="bg-slate-900 text-white font-bold text-xs uppercase">
+                        <tr>
+                            <th className="p-3.5">Township</th>
+                            <th className="p-3.5">Location</th>
+                            <th className="p-3.5">Area</th>
+                            <th className="p-3.5">Theme / Focus</th>
+                        </tr>
+                    </thead>
+                    <tbody className="divide-y divide-gray-100 font-medium text-xs">
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Anand Kashi Township</td>
+                            <td className="p-3.5">Kallipur</td>
+                            <td className="p-3.5">250 acres</td>
+                            <td className="p-3.5">Heritage-themed, Varanasi's first gated city inspired by Kashi's cultural identity</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50 bg-green-50/40">
+                            <td className="p-3.5 font-bold text-green-900">Rudra Vihar Township</td>
+                            <td className="p-3.5 font-bold text-green-900">Madhni</td>
+                            <td className="p-3.5 font-bold text-green-900">165 acres</td>
+                            <td className="p-3.5 font-bold text-green-900">General residential township with modern plotted development</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Sports City</td>
+                            <td className="p-3.5">Ganjari</td>
+                            <td className="p-3.5">160 acres</td>
+                            <td className="p-3.5">Located near the under-construction international cricket stadium</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <p className="text-gray-700 leading-relaxed mb-6">
+                Together, these three townships span more than 500 acres, backed by roughly <strong>₹400 crore in seed funding</strong> from the Uttar Pradesh state government.
+            </p>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Why Is VDA Launching Rudra Vihar Township?</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                Varanasi has become one of the costlier cities in Uttar Pradesh for home buyers, with limited land available in the city core and rising congestion. To address this, VDA is pursuing a strategy of <strong>decentralised growth centres</strong> — planned townships on the city's periphery — with four core goals in mind:
+            </p>
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 my-6">
+                <div className="p-4 bg-gray-50 border border-gray-200 rounded-2xl text-xs font-medium text-gray-800">
+                    🚦 <strong>Ease Core City Congestion:</strong> Divert urban population density away from the narrow, overcrowded lanes of Varanasi city core.
+                </div>
+                <div className="p-4 bg-gray-50 border border-gray-200 rounded-2xl text-xs font-medium text-gray-800">
+                    📄 <strong>Legally Clean Land at Scale:</strong> Supply planned, government-backed, 100% dispute-free residential plots for homebuyers.
+                </div>
+                <div className="p-4 bg-gray-50 border border-gray-200 rounded-2xl text-xs font-medium text-gray-800">
+                    🏡 <strong>Housing For All Alignment:</strong> Support the Pradhan Mantri Awas Yojana (PMAY) vision by offering affordable housing allocations.
+                </div>
+                <div className="p-4 bg-gray-50 border border-gray-200 rounded-2xl text-xs font-medium text-gray-800">
+                    🌱 <strong>Sustainable Urban Expansion:</strong> Enable structured, eco-friendly urban growth around new outer highway corridors.
+                </div>
+            </div>
+
+            <p className="text-gray-700 leading-relaxed mb-6">
+                Alongside the townships, VDA is also preparing a detailed project report for over 1,000 flats aimed at economically weaker (EWS) and lower-income (LIG) sections, and has approved a redevelopment policy to unlock additional housing stock within the existing city through higher Floor Area Ratios (FAR).
+            </p>
+
+            <!-- Mid-Article Legal Desk CTA -->
+            <div className="my-8 p-6 md:p-8 bg-slate-900 text-white rounded-3xl shadow-xl border border-slate-800 relative overflow-hidden">
+                <div className="relative z-10 space-y-4">
+                    <div className="inline-flex items-center gap-2 px-3 py-1 bg-green-500/20 border border-green-500/30 text-green-400 text-xs font-bold rounded-full uppercase tracking-wider">
+                        🛡️ PropertyPass Legal Desk Support
+                    </div>
+                    <h3 className="text-2xl font-bold text-white tracking-tight">VDA Rudra Vihar Township Verification & Land Record Audit</h3>
+                    <p className="text-sm text-gray-300 leading-relaxed max-w-2xl">
+                        Avoiding fake pre-booking claims by unverified local brokers. Connect directly with our Varanasi legal desk to verify VDA Madhni land pooling status and layout approvals before giving any deposit.
+                    </p>
+                    <div className="pt-2 flex flex-col sm:flex-row items-center gap-4">
+                        <a href="https://wa.me/918400565666?text=Hi%20PropertyPass%20Team,%20I%20need%20help%20verifying%20Rudra%20Vihar%20Township%20Madhni%20details." target="_blank" rel="noopener noreferrer" className="w-full sm:w-auto bg-green-600 hover:bg-green-700 text-white font-bold text-sm px-6 py-3.5 rounded-xl flex items-center justify-center gap-2 transition-all shadow-lg shadow-green-900/30">
+                            📱 Connect with Legal Desk on WhatsApp (+91 8400565666) →
+                        </a>
+                        <a href="/guides/circle-rate-varanasi-2026" className="w-full sm:w-auto bg-gray-800 hover:bg-gray-700 text-gray-200 border border-gray-700 font-bold text-sm px-6 py-3.5 rounded-xl flex items-center justify-center transition-all">
+                            View Varanasi Circle Rate 2026 Guide
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">The Land Pooling Policy: What Makes Rudra Vihar Different</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                The single biggest thing to understand about Rudra Vihar Township is that it's being built using <strong>land pooling</strong> — the first time VDA has used this model for a township project.
+            </p>
+
+            <p className="text-gray-700 leading-relaxed mb-4">
+                VDA's board formally approved this Land Pooling Policy at its 134th board meeting on June 29, 2026, aligned with the <strong>Uttar Pradesh Land Pooling Policy, 2021</strong>.
+            </p>
+
+            <div className="p-6 bg-slate-900 text-white rounded-3xl shadow-xl border border-slate-800 my-6 space-y-3">
+                <h3 className="text-lg font-bold text-green-400 mb-2">🔄 How VDA Land Pooling Works in Simple Terms</h3>
+                <ul className="space-y-2 text-xs text-gray-300 font-medium list-disc list-inside">
+                    <li><strong>Voluntary Handover:</strong> Landowners (mostly farmers) voluntarily hand over their agricultural land to VDA instead of having it compulsorily acquired.</li>
+                    <li><strong>Developed Plot Allocation:</strong> In return, they receive a developed plot within the same township — complete with roads, drainage, and electricity networks already built.</li>
+                    <li><strong>Zero Development Charge:</strong> Participating farmers do not have to pay any development charges to VDA for their returned developed plots.</li>
+                    <li><strong>Minimal Title Disputes:</strong> Because participation is voluntary, the risk of future court litigation or land title disputes is significantly lower.</li>
+                </ul>
+            </div>
+
+            <p className="text-gray-700 leading-relaxed mb-6">
+                So far, landowners in Madhni and Kallipur have contributed around <strong>45 acres</strong> under this scheme, and VDA has already disbursed close to <strong>₹950 crore to farmers</strong> participating across these township projects. Initial resistance from landowners has reportedly eased as awareness campaigns highlighted the benefits of the model. VDA also plans to invest over <strong>₹200 crore in infrastructure</strong> for each township.
+            </p>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Planned Features and Amenities</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                Based on VDA's public statements, all three townships — including Rudra Vihar — are being designed with modern urban standards:
+            </p>
+            <div className="p-6 bg-gray-50 border border-gray-200 rounded-3xl my-6 space-y-3">
+                <p className="text-xs text-gray-800 font-semibold">🛣️ <strong>Road Network:</strong> Wide, modern internal road networks with dedicated pedestrian footpaths.</p>
+                <p className="text-xs text-gray-800 font-semibold">🚰 <strong>Water & Sewerage:</strong> Organised water supply grids and underground sewerage treatment systems.</p>
+                <p className="text-xs text-gray-800 font-semibold">⚡ <strong>Power Distribution:</strong> Modern underground electrical cabling network to prevent open overhead wiring.</p>
+                <p className="text-xs text-gray-800 font-semibold">🌳 <strong>Green Cover:</strong> Dedicated green spaces, landscaped parks, and central open gardens.</p>
+                <p className="text-xs text-gray-800 font-semibold">🏫 <strong>Civic Amenities:</strong> Reserved land for schools, healthcare centers, community centers, and local commercial shops.</p>
+                <p className="text-xs text-gray-800 font-semibold">🏡 <strong>Diverse Housing Types:</strong> A balanced mix of plot categories (small, medium, large), ensuring it remains accessible beyond high-budget buyers.</p>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Location and Connectivity</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                Madhni falls within the belt of areas VDA is developing as decentralised growth centres to reduce pressure on Varanasi's congested core. Several large infrastructure upgrades already underway in the city are expected to improve access to this belt over time:
+            </p>
+            <ul className="list-disc list-inside space-y-2 mb-6 text-gray-700 text-sm font-medium">
+                <li><strong>Ring Road Highways:</strong> Two new national highway projects (over ₹24,000 crore combined) connecting Varanasi's Ring Road to NH-31 and NH-19.</li>
+                <li><strong>Namo Ghat Railway Bridge:</strong> A new railway bridge under construction near Namo Ghat, parallel to the old Malviya Bridge.</li>
+                <li><strong>Road Widening:</strong> Widening of the Varanasi–Azamgarh road to improve regional connectivity.</li>
+                <li><strong>Rail Connectivity:</strong> New Amrit Bharat Express trains connecting Varanasi directly to major hubs like Pune and Mumbai.</li>
+                <li><strong>Sports Hub Proximity:</strong> Located in the same growth corridor as the under-construction International Cricket Stadium at Ganjari.</li>
+            </ul>
+
+            <p className="text-gray-700 leading-relaxed mb-6">
+                These upgrades, combined with the broader <strong>₹6,350 crore worth of development projects</strong> inaugurated in Varanasi in 2026, are expected to gradually push up property values in outer growth corridors, including Madhni.
+            </p>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Current Status of Rudra Vihar Township (as of September 2026)</h2>
+            <div className="space-y-4 my-6">
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl flex items-start gap-4">
+                    <span className="w-8 h-8 rounded-full bg-green-600 text-white flex items-center justify-center font-bold text-xs shrink-0">1</span>
+                    <p className="text-sm text-gray-700 leading-relaxed"><strong>VDA Board Approval:</strong> VDA has formally approved the Rudra Vihar Township at Madhni.</p>
+                </div>
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl flex items-start gap-4">
+                    <span className="w-8 h-8 rounded-full bg-green-600 text-white flex items-center justify-center font-bold text-xs shrink-0">2</span>
+                    <p className="text-sm text-gray-700 leading-relaxed"><strong>Land Pooling in Progress:</strong> Land pooling from local landowners in Madhni is actively underway.</p>
+                </div>
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl flex items-start gap-4">
+                    <span className="w-8 h-8 rounded-full bg-green-600 text-white flex items-center justify-center font-bold text-xs shrink-0">3</span>
+                    <p className="text-sm text-gray-700 leading-relaxed"><strong>Sister Project Progress:</strong> Anand Kashi Township (Kallipur) is furthest along, with boundary wall, entry gate, and internal road construction underway, and RERA registration in process — signaling the broader VDA initiative is moving forward.</p>
+                </div>
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl flex items-start gap-4">
+                    <span className="w-8 h-8 rounded-full bg-green-600 text-white flex items-center justify-center font-bold text-xs shrink-0">4</span>
+                    <p className="text-sm text-gray-700 leading-relaxed"><strong>Master Planning:</strong> Detailed layout and sector master planning for both Madhni and Ganjari townships are progressing in parallel.</p>
+                </div>
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl flex items-start gap-4">
+                    <span className="w-8 h-8 rounded-full bg-green-600 text-white flex items-center justify-center font-bold text-xs shrink-0">5</span>
+                    <p className="text-sm text-gray-700 leading-relaxed"><strong>Budget Allocation:</strong> VDA approved a <strong>₹2,866.20 crore budget for FY 2026–27</strong>, which includes specific financial provisions for land acquisition, pooling, and compensation for Madhni, Ganjari, and Kallipur schemes.</p>
+                </div>
+            </div>
+
+            <p className="text-gray-700 leading-relaxed mb-6">
+                In short, Rudra Vihar Township is currently between the <strong>pre-launch and early-launch stage</strong>. There is no confirmed launch date, no official plot price list, and no RERA registration number for Rudra Vihar specifically as of now.
+            </p>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Rudra Vihar Township Plot Price: What You Need to Know</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                There is currently <strong>no official pricing announced for Rudra Vihar Township</strong>. Any price figures circulating on broker websites or social media should be treated as unverified estimates, not confirmed rates.
+            </p>
+
+            <p className="text-gray-700 leading-relaxed mb-4">
+                Based on how similar government land-pooling and plotted development schemes in Uttar Pradesh typically roll out, expect this general sequence:
+            </p>
+            <ol className="list-decimal list-inside space-y-2 mb-6 text-gray-700 text-sm font-medium">
+                <li>VDA releases an official sector layout and plot-size breakdown brochure.</li>
+                <li>An official online registration/application window opens on the VDA portal.</li>
+                <li>Plot allotment is done via a transparent lottery system, consistent with VDA guidelines.</li>
+                <li>Final pricing is notified only through official VDA notifications.</li>
+            </ol>
+
+            <div className="p-4 bg-amber-50 border border-amber-200 rounded-2xl text-xs text-amber-950 font-medium mb-6">
+                ⛔ <strong>Do Not Pay Advance Money:</strong> Do not pay any advance, token, or booking amount to anyone claiming to sell Rudra Vihar plots right now. Until VDA makes an official announcement, no legitimate booking process exists.
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Pros & Cons of Investing in Rudra Vihar Township</h2>
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+                <div className="p-5 bg-emerald-50/80 border border-emerald-200 rounded-2xl">
+                    <h4 className="font-bold text-emerald-950 text-base mb-2">✅ Advantages</h4>
+                    <ul className="text-xs text-emerald-900 space-y-2 list-disc list-inside font-medium">
+                        <li><strong>Clean, dispute-resistant titles:</strong> Land obtained through voluntary pooling rather than contested compulsory acquisition.</li>
+                        <li><strong>Planned upfront infrastructure:</strong> Roads, water, sewerage, and power designed prior to plot handover.</li>
+                        <li><strong>Macro infrastructure boost:</strong> Direct benefit from Varanasi's highway, ring road, and railway upgrades.</li>
+                        <li><strong>500+ acre corridor effect:</strong> Part of a major development belt (alongside Anand Kashi & Sports City).</li>
+                        <li><strong>Government backing:</strong> Early entry into VDA scheme offers strong long-term appreciation potential.</li>
+                    </ul>
+                </div>
+                <div className="p-5 bg-amber-50/80 border border-amber-200 rounded-2xl">
+                    <h4 className="font-bold text-amber-950 text-base mb-2">⚠️ Risks and Things to Watch Out For</h4>
+                    <ul className="text-xs text-amber-900 space-y-2 list-disc list-inside font-medium">
+                        <li><strong>Early project stage:</strong> Complete township development will take several years to mature.</li>
+                        <li><strong>No current pricing / RERA:</strong> Official price list, plot sizes, and RERA number are not available yet.</li>
+                        <li><strong>Timeline slippage:</strong> Large government infrastructure projects can experience timeline delays.</li>
+                        <li><strong>Maturation period:</strong> Nearby schools, hospitals, and markets will develop over time as occupancy grows.</li>
+                        <li><strong>Broker fraud risk:</strong> Be vigilant against informal "advance booking" scams before official VDA launch.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Rudra Vihar vs Anand Kashi vs Sports City: Which One Fits You?</h2>
+            <div className="overflow-x-auto my-6 border border-gray-200 rounded-2xl shadow-sm bg-white">
+                <table className="w-full text-left text-sm text-gray-700 border-collapse">
+                    <thead className="bg-slate-900 text-white font-bold text-xs uppercase">
+                        <tr>
+                            <th className="p-3.5">Parameter</th>
+                            <th className="p-3.5">Rudra Vihar (Madhni)</th>
+                            <th className="p-3.5">Anand Kashi (Kallipur)</th>
+                            <th className="p-3.5">Sports City (Ganjari)</th>
+                        </tr>
+                    </thead>
+                    <tbody className="divide-y divide-gray-100 font-medium text-xs">
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Total Area</td>
+                            <td className="p-3.5 font-bold text-green-700">165 acres</td>
+                            <td className="p-3.5">250 acres</td>
+                            <td className="p-3.5">160 acres</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Theme</td>
+                            <td className="p-3.5">General residential, mixed housing</td>
+                            <td className="p-3.5">Heritage / culture-themed gated city</td>
+                            <td className="p-3.5">Sports-centric development</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Launch Status</td>
+                            <td className="p-3.5 font-bold text-amber-700">Approval / planning stage</td>
+                            <td className="p-3.5 font-bold text-green-700">Closest to launch (RERA in process)</td>
+                            <td className="p-3.5 font-bold text-amber-700">Late pre-launch stage</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Best Suited For</td>
+                            <td className="p-3.5">Buyers wanting standard, well-planned residential land</td>
+                            <td className="p-3.5">Buyers seeking a premium, heritage-inspired lifestyle</td>
+                            <td className="p-3.5">Investors betting on stadium-driven local appreciation</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">How to Stay Updated</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                Since this project is still evolving, track these primary sources for verified updates:
+            </p>
+            <div className="p-6 bg-gray-50 border border-gray-200 rounded-3xl my-6 space-y-3">
+                <p className="text-xs text-gray-800 font-semibold">🌐 <strong>VDA Official Portal:</strong> Check <a href="http://vdavns.com" target="_blank" rel="noopener noreferrer" className="text-green-700 font-bold underline">vdavns.com</a> press releases and notification sections.</p>
+                <p className="text-xs text-gray-800 font-semibold">📰 <strong>Established Newspapers:</strong> Read local Varanasi editions of Times of India, Amar Ujala, and Dainik Jagran.</p>
+                <p className="text-xs text-gray-800 font-semibold">📜 <strong>VDA Board Minutes:</strong> Monitor official VDA board meeting minutes and UP state government gazette notifications.</p>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Frequently Asked Questions (FAQs)</h2>
+            <div className="space-y-4 my-6">
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">1. Where is Rudra Vihar Township located?</h4>
+                    <p className="text-sm text-gray-600">It is located at Madhni, on the outskirts of Varanasi, and is one of three new mega townships approved by the Varanasi Development Authority.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">2. How big is Rudra Vihar Township?</h4>
+                    <p className="text-sm text-gray-600">It spans 165 acres.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">3. Is registration open for Rudra Vihar Township?</h4>
+                    <p className="text-sm text-gray-600">No. As of now, there is no official registration window, price list, or RERA number. Check VDA's official website for updates before proceeding with anyone claiming otherwise.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">4. What is the Land Pooling Policy, and why does it matter here?</h4>
+                    <p className="text-sm text-gray-600">Under this policy, landowners voluntarily give their land to VDA and receive a developed plot in return, without forced acquisition or development charges. It reduces the risk of future legal disputes, which is a common problem in older government housing schemes.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">5. When will Rudra Vihar Township be ready?</h4>
+                    <p className="text-sm text-gray-600">No official completion date has been announced. The project is currently in the land-pooling and planning stage.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">6. Is this a private builder project?</h4>
+                    <p className="text-sm text-gray-600">No. Rudra Vihar Township is a fully government-led project developed by the Varanasi Development Authority (VDA), a statutory public body — not a private real estate developer.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">7. Is it safe to invest in Rudra Vihar Township right now?</h4>
+                    <p className="text-sm text-gray-600">It's too early to "invest" in the traditional sense since no plots are officially for sale yet. The right move currently is to track VDA's official announcements and avoid any unofficial bookings, advances, or broker deals.</p>
+                </div>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Conclusion & Final Advice</h2>
+            <p className="text-gray-700 leading-relaxed mb-6">
+                Rudra Vihar Township at Madhni is a meaningful part of VDA's broader plan to decentralise Varanasi's growth and offer planned, title-clean residential land outside the congested city core. The land pooling model behind it is a genuine step forward compared to older, dispute-prone acquisition methods, which makes it an interesting option to watch for both homebuyers and long-term investors.
+            </p>
+            <p className="text-gray-700 leading-relaxed mb-6">
+                That said, because the project is still in its early stages, patience is key. Rely only on VDA's official communications for pricing, registration, and timelines — not on unverified broker claims. If you're evaluating Varanasi real estate for the next few years, Rudra Vihar Township is well worth keeping on your radar.
+            </p>
+            <p className="text-xs text-gray-500 italic mb-8">
+                *This article is based on publicly available news reports and VDA press releases (last updated: September 2026). Always verify details through VDA's official sources before making any investment decision. This is not financial or legal advice.*
+            </p>
+
+            <!-- End-Article Legal Desk CTA -->
+            <div className="my-12 p-8 md:p-10 bg-gradient-to-br from-green-900 via-emerald-950 to-slate-900 text-white rounded-3xl shadow-2xl border border-green-800/40 relative overflow-hidden text-center md:text-left">
+                <div className="flex flex-col md:flex-row items-center justify-between gap-8">
+                    <div className="space-y-3 max-w-2xl">
+                        <span className="inline-block bg-green-500/20 text-green-300 border border-green-500/30 text-xs font-bold px-3.5 py-1 rounded-full uppercase tracking-wider">PropertyPass Legal Verification Desk</span>
+                        <h3 className="text-2xl md:text-3xl font-extrabold text-white">Evaluating Land Investments in Madhni & Varanasi Outskirts?</h3>
+                        <p className="text-sm text-gray-300 leading-relaxed">
+                            Connect directly with PropertyPass Legal Team in Varanasi to verify VDA masterplan land classification, Khatauni ownership records, and Section 143 conversion before buying land in Madhni.
+                        </p>
+                    </div>
+                    <div className="shrink-0 flex flex-col gap-3 w-full md:w-auto">
+                        <a href="https://wa.me/918400565666?text=Hi%20Legal%20Desk,%20please%20verify%20Rudra%20Vihar%20Township%20Madhni%20land%20details." target="_blank" rel="noopener noreferrer" className="bg-green-500 hover:bg-green-600 text-gray-950 font-black text-base px-8 py-4 rounded-2xl flex items-center justify-center gap-2 transition-all shadow-xl shadow-green-500/20">
+                            💬 WhatsApp Legal Desk (+91 8400565666)
+                        </a>
+                        <p className="text-[11px] text-gray-400 text-center">Fast response within 30 mins • Official Verification</p>
+                    </div>
+                </div>
+            </div>
+        `
+    },
+    {
+        id: 'blog-sports-city-ganjari-varanasi-guide',
+        slug: 'sports-city-ganjari-varanasi-vda-township-cricket-stadium-guide',
+        title: "Sports City Ganjari, Varanasi: Complete Guide to VDA's New Township Near the International Cricket Stadium (2026)",
+        excerpt: "Everything about Sports City Ganjari, VDA's 160-acre township near the Varanasi International Cricket Stadium — location, land pooling, connectivity, investment potential, and FAQs.",
+        category: 'VDA Approvals & Townships',
+        author: 'PropertyPass Legal Desk',
+        published_at: '2026-09-11T00:00:00.000Z',
+        created_at: '2026-09-11T00:00:00.000Z',
+        coverImage: '/images/blog/sports-city-ganjari-guide.png',
+        imageAlt: 'Sports City Ganjari Varanasi VDA Township Cricket Stadium 2026',
+        tags: [
+            'Sports City Ganjari Varanasi',
+            'VDA Sports City Ganjari',
+            'Varanasi International Cricket Stadium township',
+            'VDA land pooling Ganjari',
+            'Rajatalab township plots',
+            'VDA new housing schemes 2026',
+            'VDA Anand Kashi Rudra Vihar Ganjari'
+        ],
+        faqs: [
+            {
+                q: "Is Sports City Ganjari open for plot booking?",
+                a: "As of the latest available information, Sports City is in the pre-launch/final planning stage. No official VDA plot booking or price list has been publicly confirmed yet."
+            },
+            {
+                q: "How big is the Sports City township?",
+                a: "VDA has most consistently described it as a 160-acre project, though an earlier, broader proposal for the Ganjari area was discussed at 347 acres. Always confirm the current approved size with VDA directly."
+            },
+            {
+                q: "How far is Sports City from the Varanasi Cricket Stadium?",
+                a: "It is being developed adjacent to the stadium itself, in Ganjari village, Rajatalab tehsil — that proximity is the core concept of the township."
+            },
+            {
+                q: "When will the Varanasi International Cricket Stadium be completed?",
+                a: "It was originally expected by May 2026, but construction has faced delays; as of mid-2025 reporting, it was over 70% complete. Check current news for the latest completion estimate."
+            },
+            {
+                q: "Is buying land near Ganjari a safe investment right now?",
+                a: "It can be a reasonable long-term bet given the infrastructure push, but because the township itself hasn't been formally launched with VDA-approved plots, any purchase should be limited to independently verified, clear-title land — not informal 'near Sports City' marketing claims."
+            }
+        ],
+        content: `
+            <div className="mb-6 p-4 bg-gray-50 border border-gray-200 rounded-2xl text-xs text-gray-500 font-semibold flex items-center justify-between">
+                <span>📅 <strong>Last updated:</strong> September 11, 2026</span>
+                <span>🛡️ <strong>Reviewed by:</strong> PropertyPass Legal Desk</span>
+            </div>
+
+            <p className="lead text-lg text-gray-800 font-medium leading-relaxed mb-6">
+                Varanasi is no longer just the spiritual capital of India — it is quickly becoming one of Uttar Pradesh's most closely watched real estate destinations. At the centre of this transformation is <strong>Sports City, Ganjari</strong> — a 160-acre planned township being developed by the Varanasi Development Authority (VDA) right next to the upcoming Varanasi International Cricket Stadium.
+            </p>
+
+            <p className="text-gray-700 leading-relaxed mb-6">
+                If you're researching this project for investment, a future home, or simply to understand what's happening in this corner of Kashi, this guide covers everything currently known about location, land pooling, connectivity, timeline, and investment potential.
+            </p>
+
+            <img src="/images/blog/sports-city-ganjari-guide.png" alt="Sports City Ganjari Varanasi VDA Township Cricket Stadium 2026" className="w-full h-auto rounded-3xl border border-gray-200 shadow-xl my-8" />
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Quick Overview — Sports City Ganjari & Stadium</h2>
+            <div className="overflow-x-auto my-6 border border-gray-200 rounded-2xl shadow-sm bg-white">
+                <table className="w-full text-left text-sm text-gray-700 border-collapse">
+                    <thead className="bg-slate-900 text-white font-bold text-xs uppercase">
+                        <tr>
+                            <th className="p-3.5">Key Metric</th>
+                            <th className="p-3.5">Official Information / Status</th>
+                        </tr>
+                    </thead>
+                    <tbody className="divide-y divide-gray-100 font-medium text-xs">
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Developer / Authority</td>
+                            <td className="p-3.5">Varanasi Development Authority (VDA) — Government Body</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Township Name</td>
+                            <td className="p-3.5 font-bold text-green-700">Sports City Ganjari (Kashi Sports City)</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Location</td>
+                            <td className="p-3.5">Ganjari village, Rajatalab Tehsil (Varanasi–Jaunpur Road, ~22 km from city centre)</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Township Area</td>
+                            <td className="p-3.5">~160 Acres (VDA official size; earlier broader proposal covers ~347 acres)</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Anchor Infrastructure</td>
+                            <td className="p-3.5">Varanasi International Cricket Stadium (~30,000–40,000 capacity, ₹450 Cr)</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Land Acquisition Model</td>
+                            <td className="p-3.5 font-bold text-blue-700">VDA Land Pooling Policy (Voluntary farmer participation + developed plots)</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">State Seed Funding</td>
+                            <td className="p-3.5">~₹400 Crore pooled seed funding across VDA's 3 flagship townships</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Current Stage</td>
+                            <td className="p-3.5 font-bold text-amber-700">Pre-Launch / SIA & Pre-Launch Procedures (as of 2026)</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Official Allotment Status</td>
+                            <td className="p-3.5">No public plot booking or price list released yet by VDA</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">What Is Sports City Ganjari?</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                Sports City is one of three mega townships approved by the VDA as part of its first major township push since the <strong>Lalpur Awas Yojana of 1994</strong> — a gap of more than three decades. The three flagship projects are:
+            </p>
+
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-4 my-6">
+                <div className="p-5 bg-emerald-50/80 border border-emerald-200 rounded-2xl">
+                    <h4 className="font-bold text-emerald-950 text-base mb-1">🏛️ Anand Kashi Township</h4>
+                    <p className="text-xs text-emerald-900 leading-relaxed"><strong>250 acres at Kallipur</strong>, themed around Kashi's heritage and Vedic culture.</p>
+                </div>
+                <div className="p-5 bg-blue-50/80 border border-blue-200 rounded-2xl">
+                    <h4 className="font-bold text-blue-950 text-base mb-1">🏡 Rudra Vihar Township</h4>
+                    <p className="text-xs text-blue-900 leading-relaxed"><strong>165 acres at Madhni</strong>, aimed at modern residential needs and urban expansion.</p>
+                </div>
+                <div className="p-5 bg-amber-50/80 border border-amber-200 rounded-2xl">
+                    <h4 className="font-bold text-amber-950 text-base mb-1">🏏 Sports City Ganjari</h4>
+                    <p className="text-xs text-amber-900 leading-relaxed"><strong>Roughly 160 acres at Ganjari</strong>, built around the new international cricket stadium.</p>
+                </div>
+            </div>
+
+            <p className="text-gray-700 leading-relaxed mb-4">
+                Together these townships span more than 500 acres and are backed by around <strong>₹400 crore in state seed funding</strong>, with VDA officials describing them as decentralised growth centres meant to ease pressure on Varanasi's congested core.
+            </p>
+
+            <div className="p-4 bg-gray-50 border border-gray-200 rounded-2xl text-xs text-gray-700 font-medium mb-6">
+                ℹ️ <strong>Boundary Clarification:</strong> Reported figures for the Ganjari project have varied across VDA announcements — some reports describe it as a 160-acre Sports City, while an earlier, broader proposal covering Ganjari, Harsosh, and Harpur villages was discussed as a 347-acre urban township and sports complex. Because the plan has evolved through multiple board approvals, prospective buyers should always verify the current sanctioned boundary and phase directly with VDA before making any decision.
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Why Ganjari? The Cricket Stadium Connection</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                The township's location is not a coincidence. It sits beside the <strong>Varanasi International Cricket Stadium</strong>, currently under construction in Ganjari village, Rajatalab tehsil, about 22 km from the city centre along the Varanasi–Jaunpur road.
+            </p>
+
+            <div className="p-6 bg-slate-900 text-white rounded-3xl shadow-xl border border-slate-800 my-6 space-y-3">
+                <h3 className="text-lg font-bold text-green-400 mb-2">🏟️ Key Facts About the Varanasi International Cricket Stadium</h3>
+                <ul className="space-y-2 text-xs text-gray-300 font-medium list-disc list-inside">
+                    <li><strong>Developer & Operator:</strong> Being built by Larsen & Toubro (L&T) under a Public-Private Partnership (PPP), with L&T operating it for 30 years.</li>
+                    <li><strong>Seating Capacity:</strong> Planned capacity of 30,000, expandable up to 40,000 spectators.</li>
+                    <li><strong>Foundation Stone:</strong> Laid by Prime Minister Narendra Modi on 23 September 2024.</li>
+                    <li><strong>Estimated Project Cost:</strong> Around ₹450 crore.</li>
+                    <li><strong>Architectural Design:</strong> Designed by Mumbai-based PLAN Architects, drawing inspiration from Kashi Vishwanath temple motifs (Trishul floodlights, Bel Patra roof covers, and Damru-shaped structural features).</li>
+                    <li><strong>State Status:</strong> Once complete, it will be Uttar Pradesh's 5th international cricket venue, after Kanpur, Lucknow, Greater Noida, and Saifai (Etawah).</li>
+                    <li><strong>Home Team & Events:</strong> It will be home to the Kashi Rudras and is intended to host India national team matches, Ranji Trophy games, and major domestic fixtures.</li>
+                </ul>
+            </div>
+
+            <p className="text-gray-700 leading-relaxed mb-6">
+                The stadium is meant to give young cricketers from Purvanchal and neighbouring states (Bihar, Madhya Pradesh, Jharkhand, Chhattisgarh) access to a world-class facility — and it's this anchor infrastructure that VDA is building Sports City around, betting on the same pattern seen at <strong>Lucknow's Ekana Sportz City</strong>, where a stadium catalysed a full township.
+            </p>
+
+            <!-- Mid-Article Legal Desk CTA -->
+            <div className="my-8 p-6 md:p-8 bg-slate-900 text-white rounded-3xl shadow-xl border border-slate-800 relative overflow-hidden">
+                <div className="relative z-10 space-y-4">
+                    <div className="inline-flex items-center gap-2 px-3 py-1 bg-green-500/20 border border-green-500/30 text-green-400 text-xs font-bold rounded-full uppercase tracking-wider">
+                        🛡️ PropertyPass Legal Desk Support
+                    </div>
+                    <h3 className="text-2xl font-bold text-white tracking-tight">VDA Sports City Ganjari Plot & Land Title Verification</h3>
+                    <p className="text-sm text-gray-300 leading-relaxed max-w-2xl">
+                        Beware of unverified private broker claims selling "Plots near Sports City". Get official layout check, Khatauni audit, and VDA approval status from our local Varanasi legal experts before paying token money.
+                    </p>
+                    <div className="pt-2 flex flex-col sm:flex-row items-center gap-4">
+                        <a href="https://wa.me/918400565666?text=Hi%20PropertyPass%20Team,%20I%20need%20help%20verifying%20Sports%20City%20Ganjari%20VDA%20details." target="_blank" rel="noopener noreferrer" className="w-full sm:w-auto bg-green-600 hover:bg-green-700 text-white font-bold text-sm px-6 py-3.5 rounded-xl flex items-center justify-center gap-2 transition-all shadow-lg shadow-green-900/30">
+                            📱 Connect with Legal Desk on WhatsApp (+91 8400565666) →
+                        </a>
+                        <a href="/guides/circle-rate-varanasi-2026" className="w-full sm:w-auto bg-gray-800 hover:bg-gray-700 text-gray-200 border border-gray-700 font-bold text-sm px-6 py-3.5 rounded-xl flex items-center justify-center transition-all">
+                            View Varanasi Circle Rate 2026 Guide
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">How VDA Is Acquiring Land: The Land Pooling Model</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                Rather than relying purely on compulsory acquisition, VDA has introduced a <strong>Land Pooling Policy</strong> — its first of this kind for the city — under which farmers voluntarily contribute land and, in exchange, receive developed plots once the township is built.
+            </p>
+
+            <p className="text-gray-700 leading-relaxed mb-4">
+                According to VDA Vice-Chairman Purna Bora, this model has already pooled over 45 acres across the Kallipur and Madhni townships, and VDA has disbursed close to <strong>₹950 crore to participating landowners</strong> across its projects.
+            </p>
+
+            <div className="p-5 bg-amber-50 border border-amber-200 rounded-2xl mb-6 space-y-2">
+                <h4 className="font-bold text-amber-950 text-sm">⚠️ Ground Reality & Farmer Protests</h4>
+                <p className="text-xs text-amber-900 leading-relaxed">
+                    This process hasn't been entirely conflict-free. Farmers in the Rajatalab tehsil have protested against the proposed acquisition of land for the broader "Kashi Sports City" plan, citing concerns over losing fertile agricultural land and livelihoods, and alleging pressure from local authorities. A <strong>Social Impact Assessment (SIA)</strong> notification was issued by the District Magistrate in early 2026 as part of the process.
+                </p>
+                <p className="text-xs text-amber-950 font-semibold">
+                    This is a normal — if sometimes contentious — part of how large Indian township projects move from proposal to ground reality, and it's a strong reason for buyers to track official VDA scheme notifications rather than relying solely on broker promises.
+                </p>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Project Status and Timeline</h2>
+            <div className="space-y-4 my-6">
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl flex items-start gap-4">
+                    <span className="w-12 h-12 rounded-2xl bg-green-600 text-white flex items-center justify-center font-bold text-sm shrink-0">2023</span>
+                    <div>
+                        <h4 className="font-bold text-gray-900 text-base">Stadium Land Identification</h4>
+                        <p className="text-xs text-gray-600 leading-relaxed">Land identified near Ganjari village for the cricket stadium; compensation of roughly ₹121 crore paid to original landowners for the stadium plot itself.</p>
+                    </div>
+                </div>
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl flex items-start gap-4">
+                    <span className="w-12 h-12 rounded-2xl bg-green-600 text-white flex items-center justify-center font-bold text-sm shrink-0">Sept 2024</span>
+                    <div>
+                        <h4 className="font-bold text-gray-900 text-base">Foundation Stone Laid</h4>
+                        <p className="text-xs text-gray-600 leading-relaxed">Prime Minister Narendra Modi laid the foundation stone for the Varanasi International Cricket Stadium.</p>
+                    </div>
+                </div>
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl flex items-start gap-4">
+                    <span className="w-12 h-12 rounded-2xl bg-green-600 text-white flex items-center justify-center font-bold text-sm shrink-0">Jan 2026</span>
+                    <div>
+                        <h4 className="font-bold text-gray-900 text-base">VDA Board Formal Proposal</h4>
+                        <p className="text-xs text-gray-600 leading-relaxed">Broader Ganjari township/sports complex proposal formally taken up by VDA, covering Ganjari, Harsosh, and Harpur villages.</p>
+                    </div>
+                </div>
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl flex items-start gap-4">
+                    <span className="w-12 h-12 rounded-2xl bg-amber-600 text-white flex items-center justify-center font-bold text-sm shrink-0">Early 2026</span>
+                    <div>
+                        <h4 className="font-bold text-gray-900 text-base">SIA Process & Farmer Negotiations</h4>
+                        <p className="text-xs text-gray-600 leading-relaxed">District Magistrate issued Social Impact Assessment (SIA) notification; local farmer dialogues and land pooling negotiations underway.</p>
+                    </div>
+                </div>
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl flex items-start gap-4">
+                    <span className="w-12 h-12 rounded-2xl bg-green-600 text-white flex items-center justify-center font-bold text-sm shrink-0">Mid 2026</span>
+                    <div>
+                        <h4 className="font-bold text-gray-900 text-base">Pre-Launch Final Stage Confirmation</h4>
+                        <p className="text-xs text-gray-600 leading-relaxed">VDA confirms Sports City (160 acres) is in the final stages of pre-launch procedures alongside Anand Kashi and Rudra Vihar townships.</p>
+                    </div>
+                </div>
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl flex items-start gap-4">
+                    <span className="w-12 h-12 rounded-2xl bg-blue-600 text-white flex items-center justify-center font-bold text-sm shrink-0">Stadium</span>
+                    <div>
+                        <h4 className="font-bold text-gray-900 text-base">Cricket Stadium Construction Progress</h4>
+                        <p className="text-xs text-gray-600 leading-relaxed">Reported to be over 70% complete as of mid-2025 reporting, though overall completion has faced delays beyond the originally expected May 2026 target.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div className="p-4 bg-amber-50 border border-amber-200 rounded-2xl text-xs text-amber-950 font-medium mb-6">
+                ⛔ <strong>Pre-Launch Buyer Alert:</strong> Because this project is still moving through approvals, land pooling, and infrastructure work, there is no confirmed public plot booking, brochure, or official price list from VDA yet. Any agent or website claiming to sell "VDA Sports City plots" at a fixed rate should be treated with caution until VDA issues an official scheme notification.
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">What the Township Is Expected to Offer</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                Based on VDA's public statements about its township model (echoed across Anand Kashi and Rudra Vihar as well), Sports City is expected to include:
+            </p>
+
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 my-6">
+                <div className="p-4 bg-gray-50 border border-gray-200 rounded-2xl text-xs font-medium text-gray-800">
+                    🏘️ <strong>Mixed Residential Housing:</strong> A mix of residential plots and housing types, not limited to the premium segment alone.
+                </div>
+                <div className="p-4 bg-gray-50 border border-gray-200 rounded-2xl text-xs font-medium text-gray-800">
+                    🏨 <strong>Commercial & Hospitality Hub:</strong> Commercial spaces, including budget and luxury hotels, supermarkets, and shopping facilities to serve stadium visitors.
+                </div>
+                <div className="p-4 bg-gray-50 border border-gray-200 rounded-2xl text-xs font-medium text-gray-800">
+                    🛣️ <strong>Planned Civic Infrastructure:</strong> Wide internal arterial roads, underground drainage, water supply systems, and modern electrical grids.
+                </div>
+                <div className="p-4 bg-gray-50 border border-gray-200 rounded-2xl text-xs font-medium text-gray-800">
+                    🌿 <strong>Green & Landscaped Zones:</strong> Expert landscape planners engaged by VDA to design parks, buffer zones, and open spaces.
+                </div>
+                <div className="p-4 bg-gray-50 border border-gray-200 rounded-2xl text-xs font-medium text-gray-800">
+                    🏆 <strong>Sports-and-Tourism Anchor:</strong> Direct proximity to a 30,000-seat sports venue, positioning the area as a major regional sports hub.
+                </div>
+                <div className="p-4 bg-gray-50 border border-gray-200 rounded-2xl text-xs font-medium text-gray-800">
+                    🏢 <strong>EWS & LIG Affordable Housing:</strong> Dedicated allocations for Economically Weaker Section (EWS) and Lower Income Group (LIG) units to control overall city housing inflation.
+                </div>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Connectivity and Location Advantages</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                Ganjari's appeal isn't just the stadium — it benefits from Varanasi's broader infrastructure momentum:
+            </p>
+            <ul className="list-disc list-inside space-y-2 mb-6 text-gray-700 text-sm font-medium">
+                <li><strong>Highway Axis:</strong> Located along the Varanasi–Jaunpur road, roughly 22 km from the city centre in Rajatalab tehsil.</li>
+                <li><strong>Rail & Air Hubs:</strong> Varanasi sits on the Delhi–Howrah mainline railway and is served by Lal Bahadur Shastri International Airport at Babatpur.</li>
+                <li><strong>Tourism Surge:</strong> The city has seen a sharp rise in religious and cultural tourism since the 2021 redevelopment of the Kashi Vishwanath Corridor.</li>
+                <li><strong>Major Regional Infrastructure:</strong> Ongoing infrastructure works nearby include a new railway bridge near Namo Ghat (parallel to the old Malviya Bridge) and multiple projects announced under the PM's April 2026 visit, worth over <strong>₹6,350 crore</strong> across rail, road, water, healthcare, and tourism sectors.</li>
+                <li><strong>Private Market Activity:</strong> Several private residential plot projects have already sprung up in and around Rajatalab, marketing themselves on proximity to the "proposed Sports City & VDA township".</li>
+            </ul>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Investment Potential: What to Weigh</h2>
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+                <div className="p-5 bg-emerald-50/80 border border-emerald-200 rounded-2xl">
+                    <h4 className="font-bold text-emerald-950 text-base mb-2">✅ Upsides</h4>
+                    <ul className="text-xs text-emerald-900 space-y-2 list-disc list-inside font-medium">
+                        <li><strong>First-mover infrastructure advantage:</strong> Stadium-anchored townships (like Ekana in Lucknow) have historically driven long-term land appreciation.</li>
+                        <li><strong>Strong state backing:</strong> Dedicated seed capital (~₹400 Cr) and Chief Minister-level oversight push.</li>
+                        <li><strong>Title security:</strong> Planned, VDA-approved development is significantly more secure than unauthorised coloniser projects once notified.</li>
+                        <li><strong>Macro Connectivity:</strong> Massive ongoing city-wide infrastructure spend expanding ring roads and highways.</li>
+                    </ul>
+                </div>
+                <div className="p-5 bg-amber-50/80 border border-amber-200 rounded-2xl">
+                    <h4 className="font-bold text-amber-950 text-base mb-2">⚠️ Risks and Open Questions</h4>
+                    <ul className="text-xs text-amber-900 space-y-2 list-disc list-inside font-medium">
+                        <li><strong>Pre-launch status:</strong> Exact plot sizes, pricing, and allotment process are not yet public.</li>
+                        <li><strong>Land acquisition disputes:</strong> Land pooling negotiations with local farmers remain unresolved in parts of the project area.</li>
+                        <li><strong>Construction delays:</strong> Stadium construction — the core anchor — has faced delays beyond its original target date.</li>
+                        <li><strong>Private broker risk:</strong> Private sellers marketing "plots near Sports City" are NOT the same as VDA-allotted plots. Always verify land titles independently.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">How to Track Official Updates</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                Given how much of this project is still evolving, rely on primary sources rather than third-party property listings:
+            </p>
+            <div className="p-6 bg-gray-50 border border-gray-200 rounded-3xl my-6 space-y-3">
+                <p className="text-xs text-gray-800 font-semibold">🌐 <strong>VDA Official Website:</strong> Check <a href="http://vdavns.com" target="_blank" rel="noopener noreferrer" className="text-green-700 font-bold underline">vdavns.com</a> for official land-use maps, board resolutions, and scheme notifications.</p>
+                <p className="text-xs text-gray-800 font-semibold">🏛️ <strong>VDA Helpdesk:</strong> Visit the VDA office at Raja Udai Pratap Marg for verifying land status and master layout plans.</p>
+                <p className="text-xs text-gray-800 font-semibold">📰 <strong>Local Verified Newspapers:</strong> Follow local Varanasi editions of established newspapers for ground reports on land pooling and SIA hearings.</p>
+                <p className="text-xs text-gray-800 font-semibold">📢 <strong>Government Press Releases:</strong> Track official UP government press releases for stadium construction milestones.</p>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Frequently Asked Questions (FAQs)</h2>
+            <div className="space-y-4 my-6">
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">1. Is Sports City Ganjari open for plot booking?</h4>
+                    <p className="text-sm text-gray-600">As of the latest available information, Sports City is in the pre-launch/final planning stage. No official VDA plot booking or price list has been publicly confirmed yet.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">2. How big is the Sports City township?</h4>
+                    <p className="text-sm text-gray-600">VDA has most consistently described it as a 160-acre project, though an earlier, broader proposal for the Ganjari area was discussed at 347 acres. Always confirm the current approved size with VDA directly.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">3. How far is Sports City from the Varanasi Cricket Stadium?</h4>
+                    <p className="text-sm text-gray-600">It is being developed adjacent to the stadium itself, in Ganjari village, Rajatalab tehsil — that proximity is the core concept of the township.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">4. When will the Varanasi International Cricket Stadium be completed?</h4>
+                    <p className="text-sm text-gray-600">It was originally expected by May 2026, but construction has faced delays; as of mid-2025 reporting, it was over 70% complete. Check current news for the latest completion estimate.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">5. Is buying land near Ganjari a safe investment right now?</h4>
+                    <p className="text-sm text-gray-600">It can be a reasonable long-term bet given the infrastructure push, but because the township itself hasn't been formally launched with VDA-approved plots, any purchase should be limited to independently verified, clear-title land — not informal "near Sports City" marketing claims.</p>
+                </div>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Conclusion & Final Thoughts</h2>
+            <p className="text-gray-700 leading-relaxed mb-6">
+                Sports City Ganjari represents one of Varanasi's most ambitious planned urban developments in three decades, riding on the momentum of a new international cricket stadium and the state government's broader push for organised township development. For investors and homebuyers, the opportunity is real — but so is the need for patience and due diligence. Until VDA issues an official scheme with confirmed plot sizes and pricing, the smartest move is to track official updates closely and avoid rushing into informal bookings.
+            </p>
+            <p className="text-xs text-gray-500 italic mb-8">
+                *This article reflects publicly available information as of September 2026. Township approvals, land pooling status, and stadium completion timelines are subject to change — always verify current details with the Varanasi Development Authority before making any investment decision.*
+            </p>
+
+            <!-- End-Article Legal Desk CTA -->
+            <div className="my-12 p-8 md:p-10 bg-gradient-to-br from-green-900 via-emerald-950 to-slate-900 text-white rounded-3xl shadow-2xl border border-green-800/40 relative overflow-hidden text-center md:text-left">
+                <div className="flex flex-col md:flex-row items-center justify-between gap-8">
+                    <div className="space-y-3 max-w-2xl">
+                        <span className="inline-block bg-green-500/20 text-green-300 border border-green-500/30 text-xs font-bold px-3.5 py-1 rounded-full uppercase tracking-wider">PropertyPass Legal Verification Desk</span>
+                        <h3 className="text-2xl md:text-3xl font-extrabold text-white">Need Official Verification for Land Near Ganjari & Sports City?</h3>
+                        <p className="text-sm text-gray-300 leading-relaxed">
+                            Connect directly with PropertyPass Legal Team in Varanasi to verify VDA masterplan status, Khatauni land records, and Section 143 conversion before buying land in Rajatalab & Ganjari.
+                        </p>
+                    </div>
+                    <div className="shrink-0 flex flex-col gap-3 w-full md:w-auto">
+                        <a href="https://wa.me/918400565666?text=Hi%20Legal%20Desk,%20please%20verify%20Sports%20City%20Ganjari%20land%20details." target="_blank" rel="noopener noreferrer" className="bg-green-500 hover:bg-green-600 text-gray-950 font-black text-base px-8 py-4 rounded-2xl flex items-center justify-center gap-2 transition-all shadow-xl shadow-green-500/20">
+                            💬 WhatsApp Legal Desk (+91 8400565666)
+                        </a>
+                        <p className="text-[11px] text-gray-400 text-center">Fast response within 30 mins • Official Verification</p>
+                    </div>
+                </div>
+            </div>
+        `
+    },
+    {
         id: 'blog-anand-kashi-township-guide',
         slug: 'anand-kashi-township-varanasi-plot-price-size-location',
         title: 'Anand Kashi Township Varanasi — Plot Price, Size, Location Full Details (2026 Update)',
