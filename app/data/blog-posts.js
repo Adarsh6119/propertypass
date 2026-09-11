@@ -1,5 +1,803 @@
 export const staticBlogPosts = [
     {
+        id: 'blog-anand-kashi-township-guide',
+        slug: 'anand-kashi-township-varanasi-plot-price-size-location',
+        title: 'Anand Kashi Township Varanasi — Plot Price, Size, Location Full Details (2026 Update)',
+        excerpt: 'Complete 2026 guide to VDA Anand Kashi Township Kallipur Varanasi: 1,004 residential plots (72 to 288 sq m), location map, RERA status, land-pooling model & price updates.',
+        category: 'VDA Approvals & Auctions',
+        author: 'PropertyPass Legal Desk',
+        published_at: '2026-09-10T00:00:00.000Z',
+        created_at: '2026-09-10T00:00:00.000Z',
+        coverImage: '/images/blog/anand-kashi-township-guide.png',
+        imageAlt: 'Anand Kashi Township VDA Kallipur Varanasi Plot Scheme 2026',
+        tags: [
+            'Anand Kashi Township Varanasi',
+            'VDA Anand Kashi housing scheme',
+            'VDA Kallipur plot price',
+            'VDA plot allotment Varanasi',
+            'VDA land pooling township',
+            'Anand Kashi RERA status'
+        ],
+        faqs: [
+            {
+                q: "Anand Kashi Township Varanasi kahan hai?",
+                a: "Kallipur village mein (Gaur Madhukar aur Shahpur ke saath), Prayagraj–Varanasi Road par. Airport se ~29.5 km aur Varanasi Cantt Railway Station se ~22.2 km door hai."
+            },
+            {
+                q: "Anand Kashi Township mein plots ki price kya hai?",
+                a: "Abhi tak official price announce nahi hui hai (September 10, 2026 tak). RERA approval final stage mein hai, aur price registration ke saath hi announce hone ki ummeed hai."
+            },
+            {
+                q: "Konse plot sizes available honge?",
+                a: "Residential plots 4 categories mein: 72 sq m, 162 sq m, 200 sq m, aur 288 sq m."
+            },
+            {
+                q: "Kya Anand Kashi Township RERA registered hai?",
+                a: "RERA approval process September 2026 tak final stage mein thi, poori tarah complete nahi hui thi. Payment karne se pehle up-rera.in par project-specific registration number verify karein."
+            },
+            {
+                q: "Registration kab open hoga?",
+                a: "VDA ne September 4, 2026 ke update mein bataya ki registration agle hafte (yani jald hi) shuru ho sakta hai. Pehle bhi end of August ka target diya gaya tha jo slip ho gaya, isliye official confirmation ka wait karein."
+            },
+            {
+                q: "Phase 1 mein kitne plots hain?",
+                a: "1,004 residential plots, plus 3 group housing, 108 commercial, 1 educational, 1 healthcare, 1 community centre, 2 utility plots, aur 18 green-area patches."
+            },
+            {
+                q: "Kya VDA jaisi government township scheme mein invest karna safe hai?",
+                a: "Generally private unauthorized township schemes ke comparison mein government (VDA) schemes ka legal/title risk kam hota hai. Lekin har investment ki tarah, apni due diligence khud karein aur RERA registration number verify kiye bina koi payment na karein."
+            }
+        ],
+        content: `
+            <div className="mb-6 p-4 bg-gray-50 border border-gray-200 rounded-2xl text-xs text-gray-500 font-semibold flex items-center justify-between">
+                <span>📅 <strong>Last updated:</strong> September 10, 2026</span>
+                <span>🛡️ <strong>Reviewed by:</strong> PropertyPass Legal Desk</span>
+            </div>
+
+            <p className="lead text-lg text-gray-800 font-medium leading-relaxed mb-6">
+                Varanasi Development Authority (VDA) ka <strong>Anand Kashi Township</strong>, Kallipur mein, VDA ki pehli fully-gated, theme-based integrated township hai — 30 saal (1994 ki Lalpur Yojana ke baad) mein pehli baar VDA itna bada plotted township scheme la raha hai.
+            </p>
+
+            <p className="text-gray-700 leading-relaxed mb-6">
+                Phase 1 mein <strong>1,004 residential plots</strong> honge, 72, 162, 200 aur 288 sq metre ki 4 categories mein. Lekin abhi tak official plot price announce nahi hua hai — kyunki September 2026 tak RERA approval hi final stage mein thi. Is guide mein VDA ki official site aur latest verified media reports (ANI, Amar Ujala, Business Standard) ke basis par poori details di gayi hain — jo bhi confirm hai wo clearly bataya gaya hai, aur jo abhi tak announce nahi hua, wo bhi honestly bataya gaya hai.
+            </p>
+
+            <img src="/images/blog/anand-kashi-township-guide.png" alt="Anand Kashi Township VDA Kallipur Varanasi Plot Scheme 2026" className="w-full h-auto rounded-3xl border border-gray-200 shadow-xl my-8" />
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Quick Facts — Anand Kashi Township</h2>
+            <div className="overflow-x-auto my-6 border border-gray-200 rounded-2xl shadow-sm bg-white">
+                <table className="w-full text-left text-sm text-gray-700 border-collapse">
+                    <thead className="bg-slate-900 text-white font-bold text-xs uppercase">
+                        <tr>
+                            <th className="p-3.5">Detail</th>
+                            <th className="p-3.5">Information</th>
+                        </tr>
+                    </thead>
+                    <tbody className="divide-y divide-gray-100 font-medium text-xs">
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Developer / Authority</td>
+                            <td className="p-3.5">Varanasi Development Authority (VDA) — Government Body</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Official Scheme Name</td>
+                            <td className="p-3.5">Anand Kashi Housing Scheme (Phase 1) / Anand Kashi Township</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Location</td>
+                            <td className="p-3.5">Kallipur village (plus Gaur Madhukar & Shahpur), on Prayagraj–Varanasi Road (NH-19)</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Phase 1 Area</td>
+                            <td className="p-3.5">~4,56,398.69 sq m (~112.8 acres / ~45.6 hectares)</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Full Masterplan Area</td>
+                            <td className="p-3.5">180 acres per VDA official site; ~250 acres per 2026 media reports</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Residential Plots (Phase 1)</td>
+                            <td className="p-3.5 font-bold text-green-700">1,004 Plots</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Plot Size Categories</td>
+                            <td className="p-3.5">72 sq m, 162 sq m, 200 sq m, 288 sq m</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Other Plots (Phase 1)</td>
+                            <td className="p-3.5">3 group housing, 108 commercial, 1 educational, 1 healthcare, 1 community centre, 2 utility, 18 green patches</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Plot Price</td>
+                            <td className="p-3.5 font-bold text-amber-700">Not officially announced yet (as of Sept 10, 2026)</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">RERA Status</td>
+                            <td className="p-3.5 text-blue-700 font-bold">Approval process in final stage (per Sept 4, 2026 update)</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Expected Registration</td>
+                            <td className="p-3.5">VDA indicated registration "could start soon" as of Sept 4 update</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Allotment Method</td>
+                            <td className="p-3.5">Lottery system under a Land-Pooling model</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Green Cover</td>
+                            <td className="p-3.5">15%+ of project area (~4.94-acre Central Park + 3.71-acre Miyawaki forest)</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Distance from Airport</td>
+                            <td className="p-3.5">~29.5 km (Babatpur Airport)</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Distance from Railway/Bus Stand</td>
+                            <td className="p-3.5">~22.2 km (Varanasi Cantt)</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Distance from Kashi Vishwanath/Ghats</td>
+                            <td className="p-3.5">~27–30 km</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Anand Kashi Township Kya Hai?</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                Anand Kashi, VDA ka sabse ambitious project hai — Kashi ki cultural aur Vedic heritage ko modern urban planning ke saath combine karne wala Varanasi ka pehla theme-based gated city. Yeh NITI Aayog ke Kashi-Vindhya regional development plan ka hissa hai, jisme is region ke liye 10 alag-alag theme wali townships suggest ki gayi thi — sabhi Kashi-themed, sectors ke naam Vedic naamon par based.
+            </p>
+
+            <p className="text-gray-700 leading-relaxed mb-6">
+                Sabse interesting baat yeh hai ki VDA ne is baar <strong>land-pooling model</strong> use kiya hai — pehli baar zameen zabardasti acquire karne ke bajaye. Iska matlab: jin kisano ki zameen li ja rahi hai, unhe cash compensation ke saath-saath developed plot bhi wapas milta hai, taaki woh is development ke direct partner banein. VDA ke mutabik ab tak ₹550 crore se zyada compensation kisano ko distribute kiya ja chuka hai.
+            </p>
+
+            <div className="p-4 bg-emerald-50 border border-emerald-200 rounded-2xl text-xs text-emerald-950 font-medium mb-6">
+                🏛️ <strong>VDA VC Statement:</strong> VDA Vice Chairman Purna Bora ke anusar, Anand Kashi Housing Scheme (Phase 1) ka maksad hai modern urban amenities dena, environmental balance maintain karte hue systematic residential development ke saath.
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Location aur Connectivity</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                Anand Kashi Township Kallipur gram mein located hai, jisme aas-paas ke Gaur Madhukar aur Shahpur villages bhi shamil hain — yeh sab Prayagraj–Varanasi Road (NH-19 corridor) par strategically situated hai.
+            </p>
+            <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 my-6">
+                <div className="p-4 bg-gray-50 border border-gray-200 rounded-2xl text-xs font-medium text-gray-800">
+                    ✈️ <strong>Airport (Babatpur):</strong> ~29.5 km
+                </div>
+                <div className="p-4 bg-gray-50 border border-gray-200 rounded-2xl text-xs font-medium text-gray-800">
+                    🚆 <strong>Varanasi Cantt Station:</strong> ~22.2 km
+                </div>
+                <div className="p-4 bg-gray-50 border border-gray-200 rounded-2xl text-xs font-medium text-gray-800">
+                    🛕 <strong>Kashi Vishwanath / Ghats:</strong> ~27–30 km
+                </div>
+            </div>
+            <p className="text-gray-700 leading-relaxed mb-6">
+                Yeh location city centre se thoda door zaroor hai, lekin yeh ek deliberate choice hai — VDA is corridor ko Varanasi ke future planned expansion ke liye develop kar raha hai.
+            </p>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Project Size: Poora Masterplan vs Phase 1</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                Yahan ek cheez clear karna zaroori hai kyunki online kaafi confusing numbers mil jayenge:
+            </p>
+            <ul className="list-disc list-inside space-y-2 mb-6 text-gray-700 text-sm font-medium">
+                <li><strong>VDA Official Website (vdavns.com):</strong> Gross area 180 acres batati hai, covering Kallipur, Gaur Madhukar aur Shahpur.</li>
+                <li><strong>2026 News Reports:</strong> Multiple reports is project ko ~250 acres ka batate hain.</li>
+                <li><strong>Phase 1 Exact Area (Confirmed):</strong> Current Phase 1 ka area exact <strong>4,56,398.69 sq m (~112.8 acres / ~45.6 hectares)</strong> hai (ANI aur Amar Ujala independently confirmed).</li>
+            </ul>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Plot Sizes aur Categories</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                Phase 1 ke residential plots 4 size categories mein available honge:
+            </p>
+            <div className="overflow-x-auto my-6 border border-gray-200 rounded-2xl shadow-sm bg-white">
+                <table className="w-full text-left text-sm text-gray-700 border-collapse">
+                    <thead className="bg-slate-900 text-white font-bold text-xs uppercase">
+                        <tr>
+                            <th className="p-3.5">Sq Metre (Official)</th>
+                            <th className="p-3.5">Approx Sq Ft</th>
+                        </tr>
+                    </thead>
+                    <tbody className="divide-y divide-gray-100 font-medium text-xs">
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">72 sq m</td>
+                            <td className="p-3.5">~775 sq ft</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">162 sq m</td>
+                            <td className="p-3.5">~1,744 sq ft</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">200 sq m</td>
+                            <td className="p-3.5">~2,153 sq ft</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">288 sq m</td>
+                            <td className="p-3.5">~3,100 sq ft</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Mid-Article Legal Desk CTA -->
+            <div className="my-8 p-6 md:p-8 bg-slate-900 text-white rounded-3xl shadow-xl border border-slate-800 relative overflow-hidden">
+                <div className="relative z-10 space-y-4">
+                    <div className="inline-flex items-center gap-2 px-3 py-1 bg-green-500/20 border border-green-500/30 text-green-400 text-xs font-bold rounded-full uppercase tracking-wider">
+                        🛡️ PropertyPass Legal Desk Support
+                    </div>
+                    <h3 className="text-2xl font-bold text-white tracking-tight">VDA Anand Kashi Township Plot Verification & RERA Status Help</h3>
+                    <p className="text-sm text-gray-300 leading-relaxed max-w-2xl">
+                        Unverified broker price claims se bachein. VDA layout approval, RERA registration status, aur plot land records audit ke liye hamare local Varanasi legal experts se connect karein.
+                    </p>
+                    <div className="pt-2 flex flex-col sm:flex-row items-center gap-4">
+                        <a href="https://wa.me/918400565666?text=Hi%20PropertyPass%20Team,%20I%20need%20help%20verifying%20VDA%20Anand%20Kashi%20Township%20details." target="_blank" rel="noopener noreferrer" className="w-full sm:w-auto bg-green-600 hover:bg-green-700 text-white font-bold text-sm px-6 py-3.5 rounded-xl flex items-center justify-center gap-2 transition-all shadow-lg shadow-green-900/30">
+                            📱 Connect with Legal Desk on WhatsApp (+91 8400565666) →
+                        </a>
+                        <a href="/guides/circle-rate-varanasi-2026" className="w-full sm:w-auto bg-gray-800 hover:bg-gray-700 text-gray-200 border border-gray-700 font-bold text-sm px-6 py-3.5 rounded-xl flex items-center justify-center transition-all">
+                            View Varanasi Circle Rate 2026 Guide
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Plot Price: Abhi Tak Kya Confirm Hai</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                Anand Kashi Township ka official plot price abhi tak (September 10, 2026 tak) announce nahi hua hai. Koi bhi website jo aapko exact per-sq-metre rate bata rahi hai, uska VDA se koi official confirmation nahi hai.
+            </p>
+            <div className="p-4 bg-amber-50 border border-amber-200 rounded-2xl text-xs text-amber-950 font-medium mb-6">
+                ⚠️ <strong>Safety Warning:</strong> Random price ranges aur registration dates se saavdhan rahein. Advance payment ya booking bilkul na karein jab tak official VDA notification nahi aata.
+            </div>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                Reference points for realistic expectations:
+            </p>
+            <ul className="list-disc list-inside space-y-2 mb-6 text-gray-700 text-sm font-medium">
+                <li><strong>Circle Rate Floor:</strong> Government plot schemes circle rate ke aas-paas ya usse thoda upar price karti hain, plus infrastructure premium. Check our <a href="/guides/circle-rate-varanasi-2026" className="text-green-700 font-bold underline">Varanasi Circle Rate 2026 Guide</a>.</li>
+                <li><strong>Stamp Duty & Registration:</strong> UP stamp duty is 7% (male) / 6% (female) for properties up to ₹1 crore, plus 1% registration fee.</li>
+            </ul>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">RERA Registration Status & Timeline</h2>
+            <div className="space-y-4 my-6">
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">📅 Aug 22, 2026 (ANI report)</h4>
+                    <p className="text-xs text-gray-700">RERA registration "final stages" mein thi, VDA target was end of August.</p>
+                </div>
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">📅 Sept 4, 2026 (Amar Ujala report)</h4>
+                    <p className="text-xs text-gray-700">VDA VC Purna Bora confirmed RERA approval in final stage, registration expected soon.</p>
+                </div>
+            </div>
+            <p className="text-gray-700 leading-relaxed mb-6">
+                Always verify on <a href="https://up-rera.in" target="_blank" rel="noopener noreferrer" className="text-green-700 font-bold underline">up-rera.in</a> for active RERA registration number before making any commitments.
+            </p>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Amenities aur Infrastructure</h2>
+            <div className="p-6 bg-gray-50 border border-gray-200 rounded-3xl my-6 space-y-3">
+                <p className="text-xs text-gray-800 font-semibold">🌳 <strong>Central Park (~4.94 Acres):</strong> Central Nataraja plaza with fountains, open lawns, amphitheatre, meditation garden, jogging track.</p>
+                <p className="text-xs text-gray-800 font-semibold">🌲 <strong>Miyawaki Forest (~3.71 Acres):</strong> Dense native afforestation zone for environmental balance.</p>
+                <p className="text-xs text-gray-800 font-semibold">🛣️ <strong>Road Network:</strong> 24m arterial roads, 18m secondary roads, 12m internal streets, 9m service lanes.</p>
+                <p className="text-xs text-gray-800 font-semibold">🔒 <strong>Gated Security:</strong> Complete boundary wall with controlled entry-exit points.</p>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Allotment Process & Eligibility</h2>
+            <p className="text-gray-700 leading-relaxed mb-6">
+                Allotment will be done via a transparent <strong>lottery system</strong> under the land-pooling model. Online registration will open in a fixed window once official RERA approval is granted.
+            </p>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Kya Yeh Investment Sahi Hai? Pros aur Cons</h2>
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+                <div className="p-5 bg-emerald-50/80 border border-emerald-200 rounded-2xl">
+                    <h4 className="font-bold text-emerald-950 text-base mb-2">✅ Pros</h4>
+                    <ul className="text-xs text-emerald-900 space-y-1.5 list-disc list-inside">
+                        <li>Government (VDA) backed — title risk is minimal.</li>
+                        <li>30 saal mein VDA ki pehli integrated township.</li>
+                        <li>Land pooling eliminates land dispute issues.</li>
+                        <li>High long-term appreciation potential.</li>
+                    </ul>
+                </div>
+                <div className="p-5 bg-amber-50/80 border border-amber-200 rounded-2xl">
+                    <h4 className="font-bold text-amber-950 text-base mb-2">⚠️ Cons & Risks</h4>
+                    <ul className="text-xs text-amber-900 space-y-1.5 list-disc list-inside">
+                        <li>Pre-launch stage — final price unconfirmed.</li>
+                        <li>Timelines can shift (August target slipped).</li>
+                        <li>Location is ~22-30 km from city core (long-term play).</li>
+                    </ul>
+                </div>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Frequently Asked Questions (FAQs)</h2>
+            <div className="space-y-4 my-6">
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">1. Anand Kashi Township Varanasi kahan hai?</h4>
+                    <p className="text-sm text-gray-600">Kallipur village mein (Gaur Madhukar aur Shahpur ke saath), Prayagraj–Varanasi Road par. Airport se ~29.5 km aur Varanasi Cantt Railway Station se ~22.2 km door hai.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">2. Anand Kashi Township mein plots ki price kya hai?</h4>
+                    <p className="text-sm text-gray-600">Abhi tak official price announce nahi hui hai (September 10, 2026 tak). RERA approval final stage mein hai, aur price registration ke saath hi announce hone ki ummeed hai.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">3. Konse plot sizes available honge?</h4>
+                    <p className="text-sm text-gray-600">Residential plots 4 categories mein: 72 sq m, 162 sq m, 200 sq m, aur 288 sq m.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">4. Kya Anand Kashi Township RERA registered hai?</h4>
+                    <p className="text-sm text-gray-600">RERA approval process September 2026 tak final stage mein thi, poori tarah complete nahi hui thi. Payment karne se pehle up-rera.in par project-specific registration number verify karein.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">5. Registration kab open hoga?</h4>
+                    <p className="text-sm text-gray-600">VDA ne September 4, 2026 ke update mein bataya ki registration agle hafte (yani jald hi) shuru ho sakta hai. Pehle bhi end of August ka target diya gaya tha jo slip ho gaya, isliye official confirmation ka wait karein.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">6. Phase 1 mein kitne plots hain?</h4>
+                    <p className="text-sm text-gray-600">1,004 residential plots, plus 3 group housing, 108 commercial, 1 educational, 1 healthcare, 1 community centre, 2 utility plots, aur 18 green-area patches.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">7. Kya VDA jaisi government township scheme mein invest karna safe hai?</h4>
+                    <p className="text-sm text-gray-600">Generally private unauthorized township schemes ke comparison mein government (VDA) schemes ka legal/title risk kam hota hai. Lekin har investment ki tarah, apni due diligence khud karein aur RERA registration number verify kiye bina koi payment na karein.</p>
+                </div>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Conclusion</h2>
+            <p className="text-gray-700 leading-relaxed mb-6">
+                VDA's Anand Kashi Township is set to be one of Varanasi's premier planned real estate developments. Stay tuned to PropertyPass for real-time updates as soon as VDA releases official plot pricing and registration dates.
+            </p>
+            <p className="text-xs text-gray-500 italic mb-8">
+                *Sources: VDA official project page (vdavns.com), ANI News (Aug 22, 2026), Amar Ujala Varanasi (Sept 4, 2026 & June 9, 2026), Business Standard Hindi (July 20, 2026), UP-RERA (up-rera.in).*
+            </p>
+
+            <!-- End-Article Legal Desk CTA -->
+            <div className="my-12 p-8 md:p-10 bg-gradient-to-br from-green-900 via-emerald-950 to-slate-900 text-white rounded-3xl shadow-2xl border border-green-800/40 relative overflow-hidden text-center md:text-left">
+                <div className="flex flex-col md:flex-row items-center justify-between gap-8">
+                    <div className="space-y-3 max-w-2xl">
+                        <span className="inline-block bg-green-500/20 text-green-300 border border-green-500/30 text-xs font-bold px-3.5 py-1 rounded-full uppercase tracking-wider">PropertyPass Legal Verification Desk</span>
+                        <h3 className="text-2xl md:text-3xl font-extrabold text-white">Need Official Verification for VDA Plots in Varanasi?</h3>
+                        <p className="text-sm text-gray-300 leading-relaxed">
+                            Connect directly with PropertyPass Legal Team in Varanasi to verify VDA layout approvals, Khatauni land records, and RERA registration status before investing.
+                        </p>
+                    </div>
+                    <div className="shrink-0 flex flex-col gap-3 w-full md:w-auto">
+                        <a href="https://wa.me/918400565666?text=Hi%20Legal%20Desk,%20please%20verify%20Anand%20Kashi%20Township%20VDA%20details." target="_blank" rel="noopener noreferrer" className="bg-green-500 hover:bg-green-600 text-gray-950 font-black text-base px-8 py-4 rounded-2xl flex items-center justify-center gap-2 transition-all shadow-xl shadow-green-500/20">
+                            💬 WhatsApp Legal Desk (+91 8400565666)
+                        </a>
+                        <p className="text-[11px] text-gray-400 text-center">Fast response within 30 mins • Official Verification</p>
+                    </div>
+                </div>
+            </div>
+        `
+    },
+    {
+        id: 'blog-vda-rti-complaint-guide',
+        slug: 'how-to-file-rti-vda-register-complaint-guide',
+        title: 'How to File an RTI with VDA and Register a Complaint (Complete 2026 Guide)',
+        excerpt: 'Step-by-step 2026 guide on filing an RTI with Varanasi Development Authority (VDA) online & offline, RTI fees, appeal process, registering complaints via Jansunwai (IGRS) & VDA PMS portal.',
+        category: 'VDA Approvals & Legal',
+        author: 'PropertyPass Legal Desk',
+        published_at: '2026-09-10T00:00:00.000Z',
+        created_at: '2026-09-10T00:00:00.000Z',
+        coverImage: '/images/blog/vda-rti-complaint-guide.png',
+        imageAlt: 'How to File RTI with VDA and Register Complaint Varanasi',
+        tags: [
+            'VDA RTI process',
+            'file RTI VDA online',
+            'rtionline up gov in',
+            'VDA complaint registration',
+            'Jansunwai IGRS VDA',
+            'Varanasi Development Authority RTI',
+            'VDA PMS portal complaint'
+        ],
+        faqs: [
+            {
+                q: "Can I file an RTI for VDA on the central rtionline.gov.in portal?",
+                a: "No. Since VDA falls under the Uttar Pradesh state government, RTI applications must be filed through rtionline.up.gov.in. Applications submitted on the central portal are returned without a fee refund."
+            },
+            {
+                q: "Is there a penalty if I don't get a reply on time?",
+                a: "If the PIO delays without valid reason or provides incorrect information deliberately, the Information Commission can impose a penalty of up to ₹250 per day (capped at ₹25,000) — but this is decided during the appeal process."
+            },
+            {
+                q: "Can someone from another state file an RTI with VDA?",
+                a: "Yes, any Indian citizen, from any state, can file an RTI with VDA — you don't need to be a resident of Varanasi."
+            },
+            {
+                q: "Is there a fee for registering a complaint?",
+                a: "No, registering a complaint through the Jansunwai portal or VDA's helpline is completely free."
+            },
+            {
+                q: "How do I check the status of my complaint?",
+                a: "You can check status on the Jansunwai portal using your complaint number, or by calling the VDA helpline (0542-2283305)."
+            }
+        ],
+        content: `
+            <div className="mb-6 p-4 bg-gray-50 border border-gray-200 rounded-2xl text-xs text-gray-500 font-semibold flex items-center justify-between">
+                <span>📅 <strong>Last updated:</strong> September 2026</span>
+                <span>🛡️ <strong>Reviewed by:</strong> PropertyPass Legal Desk</span>
+            </div>
+
+            <p className="lead text-lg text-gray-800 font-medium leading-relaxed mb-6">
+                If you've applied for a plot, map approval, house, or any scheme with the <strong>Varanasi Development Authority (VDA)</strong> and you're not getting clear information, or your work is stuck without reason — <strong>RTI (Right to Information)</strong> and <strong>Complaint registration</strong> are your two most effective tools.
+            </p>
+
+            <p className="text-gray-700 leading-relaxed mb-6">
+                Most people treat RTI and a complaint as the same thing, but they serve very different purposes and follow different processes. In this comprehensive guide, we'll cover step by step how VDA functions, how to file an RTI online and offline, fees, response timelines, the appeal process, how to register a complaint on the Jansunwai portal, and key differences between RTI and complaints.
+            </p>
+
+            <img src="/images/blog/vda-rti-complaint-guide.png" alt="How to File RTI with VDA and Register Complaint Guide Varanasi" className="w-full h-auto rounded-3xl border border-gray-200 shadow-xl my-8" />
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">1. What is VDA (Varanasi Development Authority)?</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                VDA, or the <strong>Varanasi Development Authority (Varanasi Vikas Pradhikaran)</strong>, is a Uttar Pradesh government body responsible for urban development, master planning, map/building approvals, plot allotment, layout approvals, and action against illegal construction in Varanasi city and its surrounding areas (including Ramnagar and the extended Sima Vistar zone).
+            </p>
+            <p className="text-gray-700 leading-relaxed mb-6">
+                If your question relates to any VDA scheme, the status of a map approval, land records, tender details, or any official decision, RTI is the right route to take.
+            </p>
+
+            <div className="p-6 bg-slate-900 text-white rounded-3xl shadow-lg border border-slate-800 my-6 space-y-3">
+                <h3 className="text-lg font-bold text-green-400 mb-2">📞 Official VDA Contact Details</h3>
+                <div className="flex flex-col sm:flex-row sm:justify-between text-sm border-b border-slate-800 pb-2">
+                    <span className="text-slate-400">Office Address:</span>
+                    <span className="font-bold text-white">Raja Udai Pratap Marg, Panna Lal Park, Varanasi – 221002</span>
+                </div>
+                <div className="flex flex-col sm:flex-row sm:justify-between text-sm border-b border-slate-800 pb-2">
+                    <span className="text-slate-400">VDA Helpline:</span>
+                    <span className="font-bold text-white">0542-2283305</span>
+                </div>
+                <div className="flex flex-col sm:flex-row sm:justify-between text-sm border-b border-slate-800 pb-2">
+                    <span className="text-slate-400">Control Room:</span>
+                    <span className="font-bold text-white">7518102822</span>
+                </div>
+                <div className="flex flex-col sm:flex-row sm:justify-between text-sm border-b border-slate-800 pb-2">
+                    <span className="text-slate-400">Vice-Chairman Office:</span>
+                    <span className="font-bold text-white">0542-2282455</span>
+                </div>
+                <div className="flex flex-col sm:flex-row sm:justify-between text-sm border-b border-slate-800 pb-2">
+                    <span className="text-slate-400">Secretary Office:</span>
+                    <span className="font-bold text-white">0542-2280326</span>
+                </div>
+                <div className="flex flex-col sm:flex-row sm:justify-between text-sm">
+                    <span className="text-slate-400">Official Email:</span>
+                    <span className="font-bold text-white">vdavaranasi@gmail.com / vda-varanasi@nic.in</span>
+                </div>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">2. A Quick Overview of the RTI Act, 2005</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                The Right to Information Act, 2005 gives every Indian citizen the right to request information from any government department or authority. Key rules to remember:
+            </p>
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 my-6">
+                <div className="p-4 bg-gray-50 border border-gray-200 rounded-2xl text-xs font-medium text-gray-800">
+                    📜 <strong>No Reason Required:</strong> You don't need to explain why you want the information.
+                </div>
+                <div className="p-4 bg-gray-50 border border-gray-200 rounded-2xl text-xs font-medium text-gray-800">
+                    📂 <strong>Existing Records Only:</strong> You can only request information that already exists on record with the department.
+                </div>
+                <div className="p-4 bg-gray-50 border border-gray-200 rounded-2xl text-xs font-medium text-gray-800">
+                    ❓ <strong>No "Why" Questions:</strong> You cannot ask "why" a decision was made — only for the documents or records related to it.
+                </div>
+                <div className="p-4 bg-gray-50 border border-gray-200 rounded-2xl text-xs font-medium text-gray-800">
+                    🏛️ <strong>UP State Portal Applies:</strong> Since VDA falls under the UP state government, RTI applications go through the UP state RTI process, not the central portal.
+                </div>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">3. How to File an RTI with VDA (Step-by-Step)</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                Because VDA operates under the Uttar Pradesh state government, its RTI applications are filed either through the <strong>Uttar Pradesh state RTI portal</strong> or by post — not through the central rtionline.gov.in portal.
+            </p>
+
+            <h3 className="text-xl font-bold text-gray-900 mt-8 mb-4">Method 1: Filing RTI Online (The Easiest Way)</h3>
+            <div className="space-y-4 my-6">
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl flex items-start gap-4">
+                    <span className="w-8 h-8 rounded-full bg-green-600 text-white flex items-center justify-center font-bold text-xs shrink-0">1</span>
+                    <p className="text-sm text-gray-700 leading-relaxed"><strong>Open the portal:</strong> Go to the official Uttar Pradesh RTI Online Portal — <a href="https://rtionline.up.gov.in" target="_blank" rel="noopener noreferrer" className="text-green-700 font-bold underline">rtionline.up.gov.in</a>.</p>
+                </div>
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl flex items-start gap-4">
+                    <span className="w-8 h-8 rounded-full bg-green-600 text-white flex items-center justify-center font-bold text-xs shrink-0">2</span>
+                    <p className="text-sm text-gray-700 leading-relaxed"><strong>Click "Submit Application":</strong> Read the guidelines and instructions carefully before proceeding.</p>
+                </div>
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl flex items-start gap-4">
+                    <span className="w-8 h-8 rounded-full bg-green-600 text-white flex items-center justify-center font-bold text-xs shrink-0">3</span>
+                    <p className="text-sm text-gray-700 leading-relaxed"><strong>Select the Public Authority:</strong> Search for and select <strong>"Varanasi Development Authority"</strong> from the list. If it doesn't appear directly, select the relevant Directorate/Commissioner-level authority and choose Varanasi district.</p>
+                </div>
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl flex items-start gap-4">
+                    <span className="w-8 h-8 rounded-full bg-green-600 text-white flex items-center justify-center font-bold text-xs shrink-0">4</span>
+                    <p className="text-sm text-gray-700 leading-relaxed"><strong>Fill in your details:</strong> Enter your full name, address, mobile number, and email correctly — this is where your reply and tracking updates will be sent.</p>
+                </div>
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl flex items-start gap-4">
+                    <span className="w-8 h-8 rounded-full bg-green-600 text-white flex items-center justify-center font-bold text-xs shrink-0">5</span>
+                    <p className="text-sm text-gray-700 leading-relaxed"><strong>Write your RTI query:</strong> Keep your question clear, specific, and to the point. Stick to one topic per application to make it easier for the department to respond.</p>
+                </div>
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl flex items-start gap-4">
+                    <span className="w-8 h-8 rounded-full bg-green-600 text-white flex items-center justify-center font-bold text-xs shrink-0">6</span>
+                    <p className="text-sm text-gray-700 leading-relaxed"><strong>Upload supporting documents:</strong> Things like your plot number, application number, or receipt copy help the Public Information Officer (PIO) locate records faster.</p>
+                </div>
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl flex items-start gap-4">
+                    <span className="w-8 h-8 rounded-full bg-green-600 text-white flex items-center justify-center font-bold text-xs shrink-0">7</span>
+                    <p className="text-sm text-gray-700 leading-relaxed"><strong>Pay the fee:</strong> Pay ₹10 online via Net Banking, Debit/Credit Card, or UPI (fee is waived for BPL applicants with valid proof).</p>
+                </div>
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl flex items-start gap-4">
+                    <span className="w-8 h-8 rounded-full bg-green-600 text-white flex items-center justify-center font-bold text-xs shrink-0">8</span>
+                    <p className="text-sm text-gray-700 leading-relaxed"><strong>Submit and save your receipt:</strong> Save your <strong>Registration/Acknowledgement Number</strong> carefully for status tracking.</p>
+                </div>
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl flex items-start gap-4">
+                    <span className="w-8 h-8 rounded-full bg-green-600 text-white flex items-center justify-center font-bold text-xs shrink-0">9</span>
+                    <p className="text-sm text-gray-700 leading-relaxed"><strong>Track status:</strong> Use the "View Status" section on the portal anytime using your registration number.</p>
+                </div>
+            </div>
+
+            <div className="p-4 bg-amber-50 border border-amber-200 rounded-2xl text-xs text-amber-950 font-medium mb-6">
+                📌 <strong>Note:</strong> The rtionline.up.gov.in portal only handles UP state departments/authorities. It cannot be used for RTI requests to the central government, UP Vidhan Sabha/Vidhan Parishad, or High Court.
+            </div>
+
+            <h3 className="text-xl font-bold text-gray-900 mt-8 mb-4">Method 2: Filing RTI Offline (By Post)</h3>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                If you'd rather not use the online portal, you can send your application by Speed Post:
+            </p>
+            <div className="p-6 bg-gray-50 border border-gray-200 rounded-3xl my-6">
+                <ol className="space-y-3 text-xs font-semibold text-gray-800 list-decimal list-inside">
+                    <li>On a plain sheet of paper, write at the top — <strong>"Application under the Right to Information Act, 2005"</strong></li>
+                    <li>Type or neatly handwrite the application in Hindi or English.</li>
+                    <li>Clearly mention your full name, address, mobile number, and email.</li>
+                    <li>List the exact information you need, numbered clearly (1, 2, 3...).</li>
+                    <li>Attach application fee of <strong>₹10</strong> via Indian Postal Order (IPO), DD, or Money Order payable to <strong>"Public Information Officer, Varanasi Development Authority."</strong></li>
+                    <li>Add a declaration that you are an Indian citizen, along with date and signature.</li>
+                    <li>Keep a photocopy of the application for your records.</li>
+                    <li>Send it by <strong>Speed Post with Acknowledgement Due</strong> to:</li>
+                </ol>
+                <div className="mt-4 p-4 bg-white border border-gray-300 rounded-xl text-xs font-bold text-gray-900">
+                    📍 Public Information Officer (PIO)<br />
+                    Varanasi Development Authority, Raja Udai Pratap Marg, Panna Lal Park, Varanasi – 221002
+                </div>
+            </div>
+
+            <!-- Mid-Article Legal Desk CTA -->
+            <div className="my-8 p-6 md:p-8 bg-slate-900 text-white rounded-3xl shadow-xl border border-slate-800 relative overflow-hidden">
+                <div className="relative z-10 space-y-4">
+                    <div className="inline-flex items-center gap-2 px-3 py-1 bg-green-500/20 border border-green-500/30 text-green-400 text-xs font-bold rounded-full uppercase tracking-wider">
+                        🛡️ PropertyPass Legal Desk Support
+                    </div>
+                    <h3 className="text-2xl font-bold text-white tracking-tight">VDA RTI Application Drafting Ya Status Check Mein Help Chahiye?</h3>
+                    <p className="text-sm text-gray-300 leading-relaxed max-w-2xl">
+                        RTI draft format, Public Information Officer address query, layout map verification, aur Jansunwai grievance tracking ke liye hamare Varanasi legal experts se WhatsApp par connect karein.
+                    </p>
+                    <div className="pt-2 flex flex-col sm:flex-row items-center gap-4">
+                        <a href="https://wa.me/918400565666?text=Hi%20PropertyPass%20Team,%20I%20need%20help%20drafting%20or%20filing%20an%20RTI%20with%20VDA." target="_blank" rel="noopener noreferrer" className="w-full sm:w-auto bg-green-600 hover:bg-green-700 text-white font-bold text-sm px-6 py-3.5 rounded-xl flex items-center justify-center gap-2 transition-all shadow-lg shadow-green-900/30">
+                            📱 Connect with Legal Desk on WhatsApp (+91 8400565666) →
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">4. What Should an RTI Application Include?</h2>
+            <div className="p-6 bg-gray-50 border border-gray-200 rounded-3xl my-6">
+                <ul className="space-y-2 text-xs font-semibold text-gray-800">
+                    <li className="flex items-center gap-2">✅ Header title: "Application under the Right to Information Act, 2005"</li>
+                    <li className="flex items-center gap-2">✅ Full name, complete address, mobile number, and email ID</li>
+                    <li className="flex items-center gap-2">✅ Clear, numbered queries (e.g. "What is the current status of map approval application no. ____?")</li>
+                    <li className="flex items-center gap-2">✅ Mention of specific documents or certified copies required</li>
+                    <li className="flex items-center gap-2">✅ Proof of fee payment (₹10 IPO/online receipt/BPL certificate)</li>
+                    <li className="flex items-center gap-2">✅ Indian citizenship declaration, date, and signature</li>
+                </ul>
+            </div>
+            <div className="p-4 bg-emerald-50 border border-emerald-200 rounded-2xl text-xs text-emerald-950 font-medium mb-6">
+                💡 <strong>Tip:</strong> The more specific your question, the faster and clearer the reply. Avoid vague, multi-topic, or overly broad queries in a single application.
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">5. RTI Fee Structure</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                Here is the applicable fee schedule for RTI applications in Uttar Pradesh:
+            </p>
+            <div className="overflow-x-auto my-6 border border-gray-200 rounded-2xl shadow-sm bg-white">
+                <table className="w-full text-left text-sm text-gray-700 border-collapse">
+                    <thead className="bg-slate-900 text-white font-bold text-xs uppercase">
+                        <tr>
+                            <th className="p-3.5">Item</th>
+                            <th className="p-3.5">Fee</th>
+                        </tr>
+                    </thead>
+                    <tbody className="divide-y divide-gray-100 font-medium text-xs">
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Application fee</td>
+                            <td className="p-3.5">₹10</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Photocopy of information (A4/A3 size)</td>
+                            <td className="p-3.5">₹2 per page</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Larger documents/maps</td>
+                            <td className="p-3.5">Actual cost</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">CD / soft copy</td>
+                            <td className="p-3.5">₹50 per CD</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Inspection of records</td>
+                            <td className="p-3.5">₹10 for 1st hour, ₹5 for every 15 minutes after</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">BPL category applicants</td>
+                            <td className="p-3.5 text-green-700 font-bold">Fully exempt (valid certificate required)</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">6. How Long Does It Take to Get a Reply? & Appeals Process</h2>
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-4 my-6">
+                <div className="p-5 bg-blue-50/80 border border-blue-200 rounded-2xl">
+                    <h4 className="font-bold text-blue-950 text-base mb-1">⏱️ Standard Cases</h4>
+                    <p className="text-xs text-blue-900 leading-relaxed">Reply must be provided within <strong>30 days</strong>.</p>
+                </div>
+                <div className="p-5 bg-red-50/80 border border-red-200 rounded-2xl">
+                    <h4 className="font-bold text-red-950 text-base mb-1">⚡ Life & Liberty</h4>
+                    <p className="text-xs text-red-900 leading-relaxed">Reply must come within <strong>48 hours</strong>.</p>
+                </div>
+                <div className="p-5 bg-amber-50/80 border border-amber-200 rounded-2xl">
+                    <h4 className="font-bold text-amber-950 text-base mb-1">🔄 Wrong Department</h4>
+                    <p className="text-xs text-amber-900 leading-relaxed">PIO must transfer it to correct authority within <strong>5 days</strong>.</p>
+                </div>
+            </div>
+
+            <h3 className="text-xl font-bold text-gray-900 mt-8 mb-4">First Appeal (If No Reply or Unsatisfied)</h3>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                If 30 days pass without a reply, or you receive an incomplete response, file a <strong>First Appeal</strong>:
+            </p>
+            <ul className="list-disc list-inside space-y-2 mb-6 text-gray-700 text-sm font-medium">
+                <li>File within <strong>30 days</strong> of receiving response (or after the 30-day deadline expires).</li>
+                <li>Address to VDA's <strong>Appellate Authority</strong>.</li>
+                <li>Attach copy of original RTI application and registration acknowledgement.</li>
+                <li>The Appellate Authority must respond within <strong>45 days</strong>.</li>
+            </ul>
+
+            <h3 className="text-xl font-bold text-gray-900 mt-8 mb-4">Second Appeal (State Information Commission)</h3>
+            <p className="text-gray-700 leading-relaxed mb-6">
+                If First Appeal doesn't resolve the issue, file a <strong>Second Appeal</strong> with the <strong>Uttar Pradesh State Information Commission</strong>. This is the final administrative level before approaching the courts.
+            </p>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">7. How to Register a Complaint with VDA</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                While RTI requests existing information/records, a <strong>complaint is for getting a problem resolved</strong> — such as delays in map approval, illegal construction, officer negligence, or plot allotment issues. Three primary methods:
+            </p>
+
+            <h3 className="text-xl font-bold text-gray-900 mt-8 mb-4">1. Jansunwai (IGRS) Portal — Most Reliable</h3>
+            <div className="p-6 bg-gray-50 border border-gray-200 rounded-3xl my-6">
+                <ol className="space-y-3 text-xs font-semibold text-gray-800 list-decimal list-inside">
+                    <li>Go to <a href="https://jansunwai.up.nic.in" target="_blank" rel="noopener noreferrer" className="text-green-700 font-bold underline">jansunwai.up.nic.in</a></li>
+                    <li>Click <strong>"Register Grievance"</strong>.</li>
+                    <li>Log in using mobile number & OTP.</li>
+                    <li>Select <strong>"Varanasi Development Authority"</strong> from department list.</li>
+                    <li>Write complaint description & upload supporting documents/photos.</li>
+                    <li>Obtain unique <strong>Complaint Reference Number</strong>.</li>
+                    <li>Track status online or via helpline.</li>
+                </ol>
+            </div>
+
+            <h3 className="text-xl font-bold text-gray-900 mt-8 mb-4">2. VDA PMS Portal (Property Management System)</h3>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                For complaints regarding VDA property, EMI payments, allotments, or map approvals, VDA's own PMS portal generates a dedicated ticket ID for progress tracking.
+            </p>
+
+            <h3 className="text-xl font-bold text-gray-900 mt-8 mb-4">3. Direct Office Visit / Helpline</h3>
+            <ul className="list-disc list-inside space-y-2 mb-6 text-gray-700 text-sm font-medium">
+                <li><strong>Control Room:</strong> 7518102822</li>
+                <li><strong>Helpline:</strong> 0542-2283305</li>
+                <li><strong>In-Person:</strong> Submit written complaint at VDA office & get receiving copy stamped and dated.</li>
+            </ul>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">8. RTI vs. Complaint: What's the Difference?</h2>
+            <div className="overflow-x-auto my-6 border border-gray-200 rounded-2xl shadow-sm bg-white">
+                <table className="w-full text-left text-sm text-gray-700 border-collapse">
+                    <thead className="bg-slate-900 text-white font-bold text-xs uppercase">
+                        <tr>
+                            <th className="p-3.5">Aspect</th>
+                            <th className="p-3.5">RTI</th>
+                            <th className="p-3.5">Complaint</th>
+                        </tr>
+                    </thead>
+                    <tbody className="divide-y divide-gray-100 font-medium text-xs">
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Purpose</td>
+                            <td className="p-3.5">Requesting information/records</td>
+                            <td className="p-3.5">Requesting resolution of a problem</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Legal basis</td>
+                            <td className="p-3.5">RTI Act, 2005</td>
+                            <td className="p-3.5">Administrative / Grievance Redressal System</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Fee</td>
+                            <td className="p-3.5">₹10 (standard)</td>
+                            <td className="p-3.5 text-green-700 font-bold">Free</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Response time</td>
+                            <td className="p-3.5 font-bold text-slate-900">30 days (mandated by law)</td>
+                            <td className="p-3.5">No fixed deadline, but monitored</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Appeal provision</td>
+                            <td className="p-3.5">Yes (First & Second Appeal)</td>
+                            <td className="p-3.5">Departmental follow-up/escalation</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">When to use</td>
+                            <td className="p-3.5">"I need information/documents"</td>
+                            <td className="p-3.5">"My work is stuck / something went wrong"</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div className="p-4 bg-emerald-50 border border-emerald-200 rounded-2xl text-xs text-emerald-950 font-medium mb-6">
+                💡 <strong>Combined Strategy:</strong> File an RTI first to obtain exact file status and officer notes, then use those official records to back up a rock-solid complaint on Jansunwai!
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">9. Common Mistakes to Avoid</h2>
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+                <div className="p-4 bg-red-50/80 border border-red-200 rounded-2xl text-xs text-red-950 font-medium">
+                    ❌ <strong>Asking vague questions:</strong> Instead of "What's happening with my file?", ask specific queries with file/application number.
+                </div>
+                <div className="p-4 bg-red-50/80 border border-red-200 rounded-2xl text-xs text-red-950 font-medium">
+                    ❌ <strong>Mixing multiple topics:</strong> File separate RTIs for unrelated issues to prevent delays.
+                </div>
+                <div className="p-4 bg-red-50/80 border border-red-200 rounded-2xl text-xs text-red-950 font-medium">
+                    ❌ <strong>Losing receipt number:</strong> Without registration ID, tracking status online is impossible.
+                </div>
+                <div className="p-4 bg-red-50/80 border border-red-200 rounded-2xl text-xs text-red-950 font-medium">
+                    ❌ <strong>Filing on wrong portal:</strong> Do not use central rtionline.gov.in for VDA state matters.
+                </div>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Frequently Asked Questions (FAQs)</h2>
+            <div className="space-y-4 my-6">
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">1. Can I file an RTI for VDA on the central rtionline.gov.in portal?</h4>
+                    <p className="text-sm text-gray-600">No. Since VDA falls under the Uttar Pradesh state government, RTI applications must be filed through <strong>rtionline.up.gov.in</strong>. Applications submitted on the central portal are returned without a fee refund.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">2. Is there a penalty if I don't get a reply on time?</h4>
+                    <p className="text-sm text-gray-600">If the PIO delays without valid reason or provides incorrect information deliberately, the Information Commission can impose a penalty of up to ₹250 per day (capped at ₹25,000) — decided during the appeal process.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">3. Can someone from another state file an RTI with VDA?</h4>
+                    <p className="text-sm text-gray-600">Yes, any Indian citizen, from any state, can file an RTI with VDA — you don't need to be a resident of Varanasi.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">4. Is there a fee for registering a complaint?</h4>
+                    <p className="text-sm text-gray-600">No, registering a complaint through the Jansunwai portal or VDA's helpline is completely free.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">5. How do I check the status of my complaint?</h4>
+                    <p className="text-sm text-gray-600">You can check status on the Jansunwai portal using your complaint number, or by calling the VDA helpline (0542-2283305).</p>
+                </div>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Conclusion</h2>
+            <p className="text-gray-700 leading-relaxed mb-6">
+                If any VDA-related work — map approval, plot allotment, or layout verification — seems stuck, don't worry. Using RTI for getting information and a complaint for resolving issues is a powerful combination to safeguard your property investment.
+            </p>
+            <p className="text-xs text-gray-500 italic mb-8">
+                *Note: This article is meant for general guidance. Always check official portals (rtionline.up.gov.in, jansunwai.up.nic.in, vdavns.com) for the latest rules.*
+            </p>
+
+            <!-- End-Article Legal Desk CTA -->
+            <div className="my-12 p-8 md:p-10 bg-gradient-to-br from-green-900 via-emerald-950 to-slate-900 text-white rounded-3xl shadow-2xl border border-green-800/40 relative overflow-hidden text-center md:text-left">
+                <div className="flex flex-col md:flex-row items-center justify-between gap-8">
+                    <div className="space-y-3 max-w-2xl">
+                        <span className="inline-block bg-green-500/20 text-green-300 border border-green-500/30 text-xs font-bold px-3.5 py-1 rounded-full uppercase tracking-wider">PropertyPass Legal Verification Desk</span>
+                        <h3 className="text-2xl md:text-3xl font-extrabold text-white">Need Assistance with VDA RTI or Property Verification?</h3>
+                        <p className="text-sm text-gray-300 leading-relaxed">
+                            Connect directly with PropertyPass Legal Team in Varanasi for online RTI drafting, Jansunwai complaint filing, VDA layout map check, and plot document verification.
+                        </p>
+                    </div>
+                    <div className="shrink-0 flex flex-col gap-3 w-full md:w-auto">
+                        <a href="https://wa.me/918400565666?text=Hi%20Legal%20Desk,%20please%20help%20me%20with%20VDA%20RTI%20or%20complaint%20filing." target="_blank" rel="noopener noreferrer" className="bg-green-500 hover:bg-green-600 text-gray-950 font-black text-base px-8 py-4 rounded-2xl flex items-center justify-center gap-2 transition-all shadow-xl shadow-green-500/20">
+                            💬 WhatsApp Legal Desk (+91 8400565666)
+                        </a>
+                        <p className="text-[11px] text-gray-400 text-center">Fast response within 30 mins • Confidential & Official Audit</p>
+                    </div>
+                </div>
+        `
+    },
+    {
         id: 'blog-vda-mutation-guide',
         slug: 'vda-mutation-name-transfer-process',
         title: 'VDA Mutation (Naam Transfer) Process 2026: Complete Step-by-Step Guide',
