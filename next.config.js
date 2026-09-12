@@ -1,8 +1,10 @@
 const nextConfig = {
   output: 'standalone',
+
   env: {
     VERCEL_BYPASS_FALLBACK_OVERSIZED_ERROR: '1',
   },
+
   images: {
     remotePatterns: [
       {
@@ -11,53 +13,59 @@ const nextConfig = {
       },
     ],
   },
+
   experimental: {
     // Remove if not using Server Components
     serverComponentsExternalPackages: ['mongodb'],
+
     serverActions: {
       bodySizeLimit: '10mb',
     },
   },
+
   webpack(config, { dev }) {
     if (dev) {
       // Reduce CPU/memory from file watching
       config.watchOptions = {
-        poll: 2000, // check every 2 seconds
-        aggregateTimeout: 300, // wait before rebuilding
+        poll: 2000,
+        aggregateTimeout: 300,
         ignored: ['**/node_modules'],
       };
     }
+
     return config;
   },
+
   onDemandEntries: {
     maxInactiveAge: 10000,
     pagesBufferLength: 2,
   },
-  async redirects() {
-    return [
-      {
-        source: '/:path*',
-        has: [
-          {
-            type: 'host',
-            value: 'www.propertypass.in',
-          },
-        ],
-        destination: 'https://propertypass.in/:path*',
-        permanent: true,
-      },
-    ];
-  },
+
   async headers() {
     return [
       {
-        source: "/(.*)",
+        source: '/(.*)',
         headers: [
-          { key: "X-Frame-Options", value: "ALLOWALL" },
-          { key: "Content-Security-Policy", value: "frame-ancestors *;" },
-          { key: "Access-Control-Allow-Origin", value: process.env.CORS_ORIGINS || "*" },
-          { key: "Access-Control-Allow-Methods", value: "GET, POST, PUT, DELETE, OPTIONS" },
-          { key: "Access-Control-Allow-Headers", value: "*" },
+          {
+            key: 'X-Frame-Options',
+            value: 'ALLOWALL',
+          },
+          {
+            key: 'Content-Security-Policy',
+            value: 'frame-ancestors *;',
+          },
+          {
+            key: 'Access-Control-Allow-Origin',
+            value: process.env.CORS_ORIGINS || '*',
+          },
+          {
+            key: 'Access-Control-Allow-Methods',
+            value: 'GET, POST, PUT, DELETE, OPTIONS',
+          },
+          {
+            key: 'Access-Control-Allow-Headers',
+            value: '*',
+          },
         ],
       },
     ];
