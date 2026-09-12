@@ -3,18 +3,5 @@
     "app/api/**/*.js": {
       "maxDuration": 30
     }
-  },
-  "redirects": [
-    {
-      "source": "/:path*",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.propertypass.in"
-        }
-      ],
-      "destination": "https://propertypass.in/:path*",
-      "permanent": true
-    }
-  ]
+  }
 }
