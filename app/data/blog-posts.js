@@ -1,5 +1,1559 @@
 export const staticBlogPosts = [
     {
+        id: 'blog-vda-lalpur-housing-scheme-flats-price-booking-process',
+        slug: 'vda-lalpur-housing-scheme-flats-price-booking-process',
+        title: "VDA Lalpur Housing Scheme: Flats, Price List & Booking Process (2026 Guide)",
+        excerpt: "Complete guide to VDA Lalpur Housing Scheme, Varanasi — flat types, latest e-auction price list, eligibility, documents and the step-by-step booking process.",
+        category: 'VDA Approvals & Townships',
+        author: 'PropertyPass Legal Desk',
+        published_at: '2026-09-13T00:00:00.000Z',
+        created_at: '2026-09-13T00:00:00.000Z',
+        coverImage: '/images/blog/vda-lalpur-housing-scheme-guide.png',
+        imageAlt: 'VDA Lalpur Housing Scheme Varanasi 2026 Guide Flats Price List Booking',
+        tags: [
+            'VDA Lalpur Housing Scheme',
+            'VDA Lalpur Awasiya Yojana',
+            'Lalpur Landmark Tower',
+            'VDA Lalpur flats price list',
+            'VDA e-auction booking process',
+            'VDA flats in Varanasi',
+            'Bada Lalpur Varanasi',
+            'VDA e-auction portal eauction.vdavns.com'
+        ],
+        faqs: [
+            {
+                q: "Is the VDA Lalpur Housing Scheme a lottery like LDA Atal Nagar?",
+                a: "No. VDA sells Lalpur flats through open online e-auction/competitive bidding on eauction.vdavns.com, not a fixed-price lottery draw."
+            },
+            {
+                q: "What is the price of a 3 BHK flat in Lalpur Landmark Tower?",
+                a: "In the most recently published round (December 2025), 3 BHK units in Landmark Tower carried a base reserve price between roughly ₹78.75 lakh and ₹90.19 lakh, depending on the block and floor area."
+            },
+            {
+                q: "Where do I register to bid for a VDA Lalpur flat?",
+                a: "On VDA's official e-auction portal, eauction.vdavns.com."
+            },
+            {
+                q: "Is the VDA Lalpur scheme open to outsiders or investors, or only Varanasi residents?",
+                a: "The published notices do not restrict eligibility to Varanasi residents or first-time buyers — any adult Indian buyer or investor with valid KYC can register and bid."
+            },
+            {
+                q: "What happens if I win the bid but can't pay on time?",
+                a: "Recent notices required the balance amount (25% of the property value) within one month of the allotment letter. Missing that deadline cancels the allotment automatically, and the Earnest Money Deposit (EMD) is typically forfeited."
+            },
+            {
+                q: "Are these flats freehold or leasehold?",
+                a: "It varies by unit — leasehold properties carry an additional 10% of land value as prepaid lease rent, so always check the specific unit's notice before bidding."
+            }
+        ],
+        content: `
+            <div className="mb-6 p-4 bg-gray-50 border border-gray-200 rounded-2xl text-xs text-gray-500 font-semibold flex items-center justify-between">
+                <span>📅 <strong>Last updated:</strong> September 2026</span>
+                <span>🛡️ <strong>Reviewed by:</strong> PropertyPass Legal Desk</span>
+            </div>
+
+            <p className="lead text-lg text-gray-800 font-medium leading-relaxed mb-6">
+                If you've been searching for <strong>VDA Lalpur Housing Scheme</strong> details — what it actually is, which flats are on offer, current prices, and how booking works — this guide puts it all in one place, sourced directly from Varanasi Development Authority (VDA) notices and official channels.
+            </p>
+
+            <div className="p-5 bg-emerald-50 border border-emerald-200 rounded-2xl mb-6 space-y-2">
+                <h4 className="font-bold text-emerald-950 text-sm">💡 Quick Overview</h4>
+                <p className="text-xs text-emerald-900 leading-relaxed">
+                    Lalpur Housing Scheme (Bada Lalpur) features ready 2 BHK & 3 BHK flats at <strong>Lalpur Landmark Tower</strong> and compact flats at <strong>Lalpur Phase-II</strong>, sold through periodic online e-auctions via <a href="https://eauction.vdavns.com" target="_blank" rel="noopener noreferrer" className="text-emerald-950 font-bold underline">eauction.vdavns.com</a>.
+                </p>
+            </div>
+
+            <img src="/images/blog/vda-lalpur-housing-scheme-guide.png" alt="VDA Lalpur Housing Scheme Varanasi 2026 Guide Flats Price List Booking" className="w-full h-auto rounded-3xl border border-gray-200 shadow-xl my-8" />
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Quick Facts: VDA Lalpur Housing Scheme</h2>
+            <div className="overflow-x-auto my-6 border border-gray-200 rounded-2xl shadow-sm bg-white">
+                <table className="w-full text-left text-sm text-gray-700 border-collapse">
+                    <thead className="bg-slate-900 text-white font-bold text-xs uppercase">
+                        <tr>
+                            <th className="p-3.5">Detail</th>
+                            <th className="p-3.5">Information</th>
+                        </tr>
+                    </thead>
+                    <tbody className="divide-y divide-gray-100 font-medium text-xs">
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Developed / Sold By</td>
+                            <td className="p-3.5 font-bold text-green-700">Varanasi Development Authority (VDA)</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Location</td>
+                            <td className="p-3.5">Bada Lalpur, Varanasi Cantt zone — near Pandeypur and Sarnath</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Property Types</td>
+                            <td className="p-3.5">Residential plots (Phase-1), compact flats (Lalpur Phase-II), 2 BHK/3 BHK flats (Lalpur Landmark Tower)</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Sale Method</td>
+                            <td className="p-3.5 font-bold text-blue-700">Online E-Auction (Competitive Bidding) — Not a fixed-price lottery</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Base Price Range (Last Published Round)</td>
+                            <td className="p-3.5 font-bold text-emerald-800">₹13 lakh – ₹90.19 lakh</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Official E-Auction Portal</td>
+                            <td className="p-3.5"><a href="https://eauction.vdavns.com" target="_blank" rel="noopener noreferrer" className="text-green-600 underline font-bold">eauction.vdavns.com</a></td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">VDA Main Website</td>
+                            <td className="p-3.5"><a href="http://vdavns.com" target="_blank" rel="noopener noreferrer" className="text-green-600 underline font-bold">vdavns.com</a></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">What Is the VDA Lalpur Housing Scheme?</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                The Varanasi Development Authority was established on 19 August 1974 and plans development across roughly 793 sq. km, covering Varanasi city, Mughalsarai, and 601 surrounding villages. The <strong>Lalpur Residential Scheme</strong> — also called <em>Lalpur Awasiya Yojana</em> or <em>Lalpur Housing Scheme</em> — is one of VDA's flagship residential colonies, located in Bada Lalpur.
+            </p>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                It started as a plotted residential colony (Phase-1), where individual allottees built their own houses. VDA later added multi-storey apartment construction on the same scheme:
+            </p>
+            <ul className="list-disc list-inside space-y-2 mb-6 text-gray-700 text-sm font-medium">
+                <li><strong>Lalpur Landmark Tower:</strong> A VDA-built multi-phase apartment complex featuring ready 2 BHK and 3 BHK flats plus ground-floor commercial shops and basement units.</li>
+                <li><strong>Lalpur Phase-II:</strong> A separate block of compact, budget residential flats.</li>
+            </ul>
+            <p className="text-gray-700 leading-relaxed mb-6">
+                Core civic infrastructure — internal asphalt roads, KC/RCC drainage network across Phase 1, Phase 2, and the "Edhe" phase — is fully completed. VDA has also added a modern community centre, public library, and medical clinic in Phase 1.
+            </p>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Important: How VDA Actually Sells These Flats (Read This First)</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                Most buyers searching for "VDA Lalpur Housing Scheme booking" picture a traditional fixed-price lottery. VDA Lalpur does not work that way:
+            </p>
+
+            <div className="p-5 bg-amber-50 border border-amber-200 rounded-2xl mb-6 space-y-2">
+                <h4 className="font-bold text-amber-950 text-sm">⚠️ Key E-Auction Buying Rules</h4>
+                <ul className="text-xs text-amber-900 space-y-2 list-disc list-inside font-medium">
+                    <li><strong>Reserve/Base Price:</strong> The price VDA publishes is a base reserve price, not a fixed booking cost. The unit goes to the highest bidder above reserve.</li>
+                    <li><strong>Periodic Auction Rounds:</strong> There is no single ongoing window. VDA opens fresh e-auction rounds every few months as inventory turns over (recent rounds opened in Jan, Jul, Sep, Dec 2025, and May 2026).</li>
+                    <li><strong>"As-Is-Where-Is" Condition:</strong> Flats are sold as-is without builder warranties or post-sale grievance claims once the auction closes.</li>
+                </ul>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Types of Properties in the Lalpur Scheme</h2>
+            <div className="overflow-x-auto my-6 border border-gray-200 rounded-2xl shadow-sm bg-white">
+                <table className="w-full text-left text-sm text-gray-700 border-collapse">
+                    <thead className="bg-slate-900 text-white font-bold text-xs uppercase">
+                        <tr>
+                            <th className="p-3.5">Sub-Scheme</th>
+                            <th className="p-3.5">Property Type</th>
+                            <th className="p-3.5">Typical Size</th>
+                            <th className="p-3.5">Status</th>
+                        </tr>
+                    </thead>
+                    <tbody className="divide-y divide-gray-100 font-medium text-xs">
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Lalpur Phase-1 (Awasiya Yojana)</td>
+                            <td className="p-3.5">Residential Plots</td>
+                            <td className="p-3.5">~600 – 1,600+ sq. ft</td>
+                            <td className="p-3.5 font-bold text-gray-600">Fully allotted; available via owner resale</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Lalpur Phase-II</td>
+                            <td className="p-3.5">Compact Flats</td>
+                            <td className="p-3.5">22, 24 & 26 sq. m (~235–280 sq. ft)</td>
+                            <td className="p-3.5 font-bold text-green-700">Sold via e-auction as vacant units arise</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Lalpur Landmark Tower – Phase 1</td>
+                            <td className="p-3.5">Shops & Basement Units</td>
+                            <td className="p-3.5">25.5 – 54.5 sq. m</td>
+                            <td className="p-3.5 text-blue-700 font-medium">23 commercial units auctioned Sept 2025</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Lalpur Landmark Tower – Phase 2</td>
+                            <td className="p-3.5 font-bold text-emerald-700">3 BHK Flats</td>
+                            <td className="p-3.5">159 – 167 sq. m</td>
+                            <td className="p-3.5 font-medium">Auctioned Dec 2025 (Blocks F4/3–F7/3)</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Lalpur Landmark Tower – Phase 3</td>
+                            <td className="p-3.5 font-bold text-emerald-700">2 BHK & 3 BHK Flats</td>
+                            <td className="p-3.5">134 sq. m (2 BHK) / 164 sq. m (3 BHK)</td>
+                            <td className="p-3.5 font-bold text-green-700">Auctioned Dec 2025, Ready-to-Move</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">VDA Lalpur Flats: Latest Price List (Base Reserve Prices)</h2>
+            <div className="overflow-x-auto my-6 border border-gray-200 rounded-2xl shadow-sm bg-white">
+                <table className="w-full text-left text-sm text-gray-700 border-collapse">
+                    <thead className="bg-slate-900 text-white font-bold text-xs uppercase">
+                        <tr>
+                            <th className="p-3.5">Unit</th>
+                            <th className="p-3.5">Configuration</th>
+                            <th className="p-3.5">Area</th>
+                            <th className="p-3.5">Base Price</th>
+                            <th className="p-3.5">Registration Fee (10%)</th>
+                        </tr>
+                    </thead>
+                    <tbody className="divide-y divide-gray-100 font-medium text-xs">
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Lalpur Landmark Tower (earlier stock)</td>
+                            <td className="p-3.5">3 BHK</td>
+                            <td className="p-3.5">—</td>
+                            <td className="p-3.5 font-bold text-green-700">~₹59 Lakh</td>
+                            <td className="p-3.5">—</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Lalpur Phase-II</td>
+                            <td className="p-3.5">Compact Flat</td>
+                            <td className="p-3.5">22–26 sq. m</td>
+                            <td className="p-3.5 font-bold text-green-700">₹13 Lakh – ₹25 Lakh</td>
+                            <td className="p-3.5">—</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Landmark Tower Phase 2 (Blocks F4/3–F7/3)</td>
+                            <td className="p-3.5 font-bold text-emerald-800">3 BHK</td>
+                            <td className="p-3.5">159–167 sq. m</td>
+                            <td className="p-3.5 font-bold text-emerald-800">₹78.75 Lakh – ₹79.32 Lakh</td>
+                            <td className="p-3.5 text-blue-700">₹7.85 Lakh – ₹7.90 Lakh</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Landmark Tower Phase 3 (Units A9/2, A9/4, B9/4)</td>
+                            <td className="p-3.5 font-bold text-emerald-800">3 BHK</td>
+                            <td className="p-3.5">164 sq. m</td>
+                            <td className="p-3.5 font-bold text-emerald-800">₹90.19 Lakh</td>
+                            <td className="p-3.5 text-blue-700">₹9.03 Lakh</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Landmark Tower Phase 3 (Units A9/5, B9/5)</td>
+                            <td className="p-3.5 font-bold text-emerald-800">2 BHK</td>
+                            <td className="p-3.5">134 sq. m</td>
+                            <td className="p-3.5 font-bold text-emerald-800">₹72.89 Lakh</td>
+                            <td className="p-3.5 text-blue-700">₹7.30 Lakh</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p className="text-xs text-gray-500 italic mb-6">
+                *Note: Registration fee/EMD works out to roughly 10% of the base reserve price in most rounds.
+            </p>
+
+            <h3 className="text-xl font-bold text-gray-900 mt-6 mb-3">Comparison: Open Resale Market Benchmarks</h3>
+            <p className="text-gray-700 leading-relaxed mb-6">
+                In the open resale market around Lalpur (August 2026 classifieds), ready 2 BHK flats from private sellers ask between <strong>₹28 lakh and ₹36 lakh</strong>, while a 1,566 sq. ft corner park-facing plot in Lalpur Phase-1 lists for around <strong>₹82 lakh</strong>. Comparing these benchmarks helps you determine a realistic ceiling when bidding in VDA e-auctions.
+            </p>
+
+            <!-- Mid-Article Legal Desk CTA -->
+            <div className="my-8 p-6 md:p-8 bg-slate-900 text-white rounded-3xl shadow-xl border border-slate-800 relative overflow-hidden">
+                <div className="relative z-10 space-y-4">
+                    <div className="inline-flex items-center gap-2 px-3 py-1 bg-green-500/20 border border-green-500/30 text-green-400 text-xs font-bold rounded-full uppercase tracking-wider">
+                        🛡️ PropertyPass Legal Desk Support
+                    </div>
+                    <h3 className="text-2xl font-bold text-white tracking-tight">VDA Lalpur Flat Title & Legal Verification Desk</h3>
+                    <p className="text-sm text-gray-300 leading-relaxed max-w-2xl">
+                        EMD deposit pay karne se pehle specific unit number ki legal title clearance, dues status, and "as-is-where-is" structural report verify karwayein.
+                    </p>
+                    <div className="pt-2 flex flex-col sm:flex-row items-center gap-4">
+                        <a href="https://wa.me/918400565666?text=Hi%20PropertyPass%20Team,%20I%20need%20legal%20verification%20for%20VDA%20Lalpur%20Housing%20Scheme%20flats." target="_blank" rel="noopener noreferrer" className="w-full sm:w-auto bg-green-600 hover:bg-green-700 text-white font-bold text-sm px-6 py-3.5 rounded-xl flex items-center justify-center gap-2 transition-all shadow-lg shadow-green-900/30">
+                            📱 Connect with Legal Desk on WhatsApp (+91 8400565666) →
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Eligibility and Documents Required</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                Unlike income-restricted EWS/LIG schemes, VDA's Lalpur e-auctions are open to <strong>any adult Indian citizen or investor</strong> without an income ceiling or first-home restriction.
+            </p>
+            <div className="p-6 bg-gray-50 border border-gray-200 rounded-3xl my-6">
+                <h4 className="font-bold text-gray-900 text-sm mb-3">📄 Documents Required for Bidder KYC</h4>
+                <ul className="space-y-2 text-xs font-semibold text-gray-800 list-disc list-inside">
+                    <li>Aadhaar Card (Identity & Address Proof)</li>
+                    <li>PAN Card</li>
+                    <li>Recent passport-size photograph</li>
+                    <li>Active bank account details (for EMD refund if unallotted)</li>
+                    <li>Working mobile number for OTP registration verification</li>
+                </ul>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Step-by-Step Booking (E-Auction) Process</h2>
+            <div className="space-y-4 my-6">
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl flex items-start gap-4">
+                    <span className="w-8 h-8 rounded-full bg-green-600 text-white flex items-center justify-center font-bold text-xs shrink-0">1</span>
+                    <div>
+                        <h4 className="font-bold text-gray-900 text-sm">Track Live Notices</h4>
+                        <p className="text-xs text-gray-700 leading-relaxed mt-1">Check <a href="https://eauction.vdavns.com" target="_blank" rel="noopener noreferrer" className="text-green-600 underline font-bold">eauction.vdavns.com</a> and the announcement section on <a href="http://vdavns.com" target="_blank" rel="noopener noreferrer" className="text-green-600 underline font-bold">vdavns.com</a> regularly.</p>
+                    </div>
+                </div>
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl flex items-start gap-4">
+                    <span className="w-8 h-8 rounded-full bg-green-600 text-white flex items-center justify-center font-bold text-xs shrink-0">2</span>
+                    <div>
+                        <h4 className="font-bold text-gray-900 text-sm">Read Auction Notice Details</h4>
+                        <p className="text-xs text-gray-700 leading-relaxed mt-1">Note exact unit/block number, floor area, base reserve price, registration fee, EMD amount, and submission deadlines.</p>
+                    </div>
+                </div>
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl flex items-start gap-4">
+                    <span className="w-8 h-8 rounded-full bg-green-600 text-white flex items-center justify-center font-bold text-xs shrink-0">3</span>
+                    <div>
+                        <h4 className="font-bold text-gray-900 text-sm">Portal Registration & KYC</h4>
+                        <p className="text-xs text-gray-700 leading-relaxed mt-1">Register as a bidder on the VDA e-auction portal and upload required KYC documents (Aadhaar, PAN, photo).</p>
+                    </div>
+                </div>
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl flex items-start gap-4">
+                    <span className="w-8 h-8 rounded-full bg-green-600 text-white flex items-center justify-center font-bold text-xs shrink-0">4</span>
+                    <div>
+                        <h4 className="font-bold text-gray-900 text-sm">Pay EMD Online</h4>
+                        <p className="text-xs text-gray-700 leading-relaxed mt-1">Deposit Earnest Money Deposit (EMD) online through portal payment gateway (10% to 25% depending on round terms).</p>
+                    </div>
+                </div>
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl flex items-start gap-4">
+                    <span className="w-8 h-8 rounded-full bg-green-600 text-white flex items-center justify-center font-bold text-xs shrink-0">5</span>
+                    <div>
+                        <h4 className="font-bold text-gray-900 text-sm">Participate in Online Bidding</h4>
+                        <p className="text-xs text-gray-700 leading-relaxed mt-1">Submit bids during the live auction window. Note that bids placed in the final 10 minutes automatically extend the auction by 10 minutes.</p>
+                    </div>
+                </div>
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl flex items-start gap-4">
+                    <span className="w-8 h-8 rounded-full bg-green-600 text-white flex items-center justify-center font-bold text-xs shrink-0">6</span>
+                    <div>
+                        <h4 className="font-bold text-gray-900 text-sm">Allotment & Balance Deposit</h4>
+                        <p className="text-xs text-gray-700 leading-relaxed mt-1">If you are the highest valid bidder, receive allotment letter and deposit the balance amount (typically 25% within 30 days).</p>
+                    </div>
+                </div>
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl flex items-start gap-4">
+                    <span className="w-8 h-8 rounded-full bg-green-600 text-white flex items-center justify-center font-bold text-xs shrink-0">7</span>
+                    <div>
+                        <h4 className="font-bold text-gray-900 text-sm">Registry & Physical Handover</h4>
+                        <p className="text-xs text-gray-700 leading-relaxed mt-1">Execute title deed registry at Sub-Registrar office and take physical possession of ready-to-move unit.</p>
+                    </div>
+                </div>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Extra Charges & Costs to Budget For</h2>
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 my-6">
+                <div className="p-4 bg-gray-50 border border-gray-200 rounded-2xl text-xs font-medium text-gray-800">
+                    📐 <strong>Corner Unit Premium:</strong> +10% on corner flats/plots
+                </div>
+                <div className="p-4 bg-gray-50 border border-gray-200 rounded-2xl text-xs font-medium text-gray-800">
+                    📜 <strong>Leasehold Rent:</strong> +10% of land value as prepaid lease rent (if leasehold unit)
+                </div>
+                <div className="p-4 bg-gray-50 border border-gray-200 rounded-2xl text-xs font-medium text-gray-800">
+                    🏛️ <strong>UP Stamp Duty (2026):</strong> 7% male / 6% female / 6.5% joint male-female
+                </div>
+                <div className="p-4 bg-gray-50 border border-gray-200 rounded-2xl text-xs font-medium text-gray-800">
+                    📑 <strong>Registration Fee:</strong> Flat 1% of property value
+                </div>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Location and Connectivity</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                Lalpur (Bada Lalpur) is located in the Varanasi Cantt zone, conveniently close to Pandeypur, Sikraul, Chandmari, and Meerapur Basahi:
+            </p>
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 my-6">
+                <div className="p-4 bg-emerald-50 border border-emerald-200 rounded-2xl text-xs font-bold text-emerald-950">
+                    🛕 Sarnath: ~5–10 km
+                </div>
+                <div className="p-4 bg-blue-50 border border-blue-200 rounded-2xl text-xs font-bold text-blue-950">
+                    🎓 Kashi Vidyapeeth: ~15 mins
+                </div>
+                <div className="p-4 bg-amber-50 border border-amber-200 rounded-2xl text-xs font-bold text-amber-950">
+                    🚆 Varanasi Cantt Station: ~10–12 km
+                </div>
+                <div className="p-4 bg-purple-50 border border-purple-200 rounded-2xl text-xs font-bold text-purple-950">
+                    ✈️ Babatpur Airport: ~20–22 km
+                </div>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Pros and Cons</h2>
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-6 my-6">
+                <div className="p-6 bg-emerald-50 border border-emerald-200 rounded-3xl space-y-3">
+                    <h3 className="text-lg font-extrabold text-emerald-950">✅ Pros</h3>
+                    <ul className="text-xs text-emerald-900 font-medium space-y-2 list-disc list-inside">
+                        <li>Ready-to-move flats (Landmark Tower) — zero construction delay</li>
+                        <li>100% government-authority backed clear title</li>
+                        <li>Affordable entry point in Phase-II compact flats (₹13L–₹25L)</li>
+                        <li>Prime civic location near Sarnath, Pandeypur market & Cantt hub</li>
+                    </ul>
+                </div>
+                <div className="p-6 bg-rose-50 border border-rose-200 rounded-3xl space-y-3">
+                    <h3 className="text-lg font-extrabold text-rose-950">❌ Cons</h3>
+                    <ul className="text-xs text-rose-900 font-medium space-y-2 list-disc list-inside">
+                        <li>Competitive e-auction bidding can drive price above base reserve rate</li>
+                        <li>"As-is-where-is" sale with no builder-style post-sale warranty</li>
+                        <li>Irregular auction timing — specific units may not reappear for months</li>
+                        <li>Tight 30-day balance payment window requires upfront home loan pre-approval</li>
+                    </ul>
+                </div>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Frequently Asked Questions (FAQs)</h2>
+            <div className="space-y-4 my-6">
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">Is the VDA Lalpur Housing Scheme a lottery like LDA Atal Nagar?</h4>
+                    <p className="text-sm text-gray-600">No. VDA sells Lalpur flats through open online e-auction/competitive bidding on eauction.vdavns.com, not a fixed-price lottery draw.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">What is the price of a 3 BHK flat in Lalpur Landmark Tower?</h4>
+                    <p className="text-sm text-gray-600">In the most recently published round (December 2025), 3 BHK units in Landmark Tower carried a base reserve price between roughly ₹78.75 lakh and ₹90.19 lakh, depending on the block and floor area.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">Where do I register to bid for a VDA Lalpur flat?</h4>
+                    <p className="text-sm text-gray-600">On VDA's official e-auction portal, eauction.vdavns.com.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">Is the VDA Lalpur scheme open to outsiders or investors, or only Varanasi residents?</h4>
+                    <p className="text-sm text-gray-600">The published notices do not restrict eligibility to Varanasi residents or first-time buyers — any adult Indian buyer or investor with valid KYC can register and bid.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">What happens if I win the bid but can't pay on time?</h4>
+                    <p className="text-sm text-gray-600">Recent notices required the balance amount (25% of the property value) within one month of the allotment letter. Missing that deadline cancels the allotment automatically, and the EMD is typically forfeited.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">Are these flats freehold or leasehold?</h4>
+                    <p className="text-sm text-gray-600">It varies by unit — leasehold properties carry an additional 10% of land value as prepaid lease rent, so check the specific unit's notice.</p>
+                </div>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Final Advice</h2>
+            <p className="text-gray-700 leading-relaxed mb-6">
+                The <strong>VDA Lalpur Housing Scheme</strong> offers ready-to-move, government-backed apartments in one of Varanasi's most established residential zones. Before depositing any EMD, verify the specific unit's ownership, title chain, and structural status on-site.
+            </p>
+
+            <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl text-xs text-gray-600 leading-relaxed my-6">
+                <p className="font-bold text-gray-900 mb-1">📜 Disclaimer & Sources</p>
+                Sources: Varanasi Development Authority (vdavns.com), VDA e-auction notices (eauction.vdavns.com), and government tender listings as of September 2026. Prices, unit counts, reserve rates, and auction dates are subject to change. Always verify details on the official portal before making any payment.
+            </div>
+
+            <!-- End-Article Legal Desk CTA -->
+            <div className="my-12 p-8 md:p-10 bg-gradient-to-br from-green-900 via-emerald-950 to-slate-900 text-white rounded-3xl shadow-2xl border border-green-800/40 relative overflow-hidden text-center md:text-left">
+                <div className="flex flex-col md:flex-row items-center justify-between gap-8">
+                    <div className="space-y-3 max-w-2xl">
+                        <span className="inline-block bg-green-500/20 text-green-300 border border-green-500/30 text-xs font-bold px-3.5 py-1 rounded-full uppercase tracking-wider">PropertyPass Legal Verification Desk</span>
+                        <h3 className="text-2xl md:text-3xl font-extrabold text-white">Need Official Verification for VDA Lalpur Flats?</h3>
+                        <p className="text-sm text-gray-300 leading-relaxed">
+                            Connect directly with PropertyPass Legal Team in Varanasi to verify VDA layout maps, e-auction terms, RERA compliance, and title documents before bidding.
+                        </p>
+                    </div>
+                    <div className="shrink-0 flex flex-col gap-3 w-full md:w-auto">
+                        <a href="https://wa.me/918400565666?text=Hi%20Legal%20Desk,%20please%20verify%20VDA%20Lalpur%20Housing%20Scheme%20flat%20details." target="_blank" rel="noopener noreferrer" className="bg-green-500 hover:bg-green-600 text-gray-950 font-black text-base px-8 py-4 rounded-2xl flex items-center justify-center gap-2 transition-all shadow-xl shadow-green-500/20">
+                            💬 WhatsApp Legal Desk (+91 8400565666)
+                        </a>
+                        <p className="text-[11px] text-gray-400 text-center">Fast response within 30 mins • Official Verification</p>
+                    </div>
+                </div>
+            </div>
+        `
+    },
+    {
+        id: 'blog-vda-vs-avas-vikas-parishad-varanasi-guide',
+        slug: 'vda-vs-avas-vikas-parishad-varanasi-housing-option-guide',
+        title: "VDA vs Avas Vikas Parishad: Which Housing Option Is Better in Varanasi? (2026 Guide)",
+        excerpt: "Complete comparison of VDA (Varanasi Development Authority) vs UP Avas Vikas Parishad (UPAVP). Compare jurisdiction, plots vs flats, allotment methods, regulatory authority, and buying tips for Varanasi home buyers.",
+        category: 'VDA Approvals & Townships',
+        author: 'PropertyPass Legal Desk',
+        published_at: '2026-09-13T00:00:00.000Z',
+        created_at: '2026-09-13T00:00:00.000Z',
+        coverImage: '/images/blog/vda-vs-avas-vikas-parishad-varanasi-guide.png',
+        imageAlt: 'VDA vs Avas Vikas Parishad Varanasi Housing Comparison 2026 Guide',
+        tags: [
+            'VDA vs Avas Vikas Parishad',
+            'VDA vs UPAVP',
+            'Varanasi Development Authority',
+            'UP Awas Evam Vikas Parishad',
+            'VDA plots Varanasi',
+            'Avas Vikas flats Varanasi',
+            'VDA approved colony list',
+            'Varanasi government housing scheme'
+        ],
+        faqs: [
+            {
+                q: "What is the main difference between VDA and Avas Vikas Parishad in Varanasi?",
+                a: "VDA is the statutory city-planning and regulatory authority for the entire Varanasi region (~793 sq. km), which also regulates private colonies. Avas Vikas Parishad (UPAVP) is a statewide housing development board that builds and allots housing colonies across UP."
+            },
+            {
+                q: "Which authority is better for buying residential land/plots in Varanasi?",
+                a: "VDA is generally better for buying residential plots in Varanasi, as it launches active plot schemes (like Kallipur, Lalpur, Pandeypur) and is the authority that approves building maps."
+            },
+            {
+                q: "Which authority is better if I want a ready-to-move apartment or flat?",
+                a: "Avas Vikas Parishad (UPAVP) often has a stronger focus on ready turnkey multi-story flats and group housing colonies across different income groups (EWS, LIG, MIG, HIG)."
+            },
+            {
+                q: "Are home loans available on both VDA and Avas Vikas properties?",
+                a: "Yes. Both VDA-allotted and UPAVP-allotted properties come with clear, unencumbered government titles and are eligible for home loans from all public and private banks as well as PMAY subsidies."
+            },
+            {
+                q: "Do I still need VDA layout approval if I buy a property from Avas Vikas Parishad?",
+                a: "No, properties directly built and allotted by UPAVP are government housing board developments. However, for any private builder project or private colony in Varanasi, VDA layout approval is mandatory."
+            }
+        ],
+        content: `
+            <div className="mb-6 p-4 bg-gray-50 border border-gray-200 rounded-2xl text-xs text-gray-500 font-semibold flex items-center justify-between">
+                <span>📅 <strong>Last updated:</strong> September 2026</span>
+                <span>🛡️ <strong>Reviewed by:</strong> PropertyPass Legal Desk</span>
+            </div>
+
+            <p className="lead text-lg text-gray-800 font-medium leading-relaxed mb-6">
+                If you're planning to buy a residential plot or flat in Varanasi, you've probably run into two government names again and again: <strong>VDA (Varanasi Development Authority)</strong> and <strong>Avas Vikas Parishad (UP Awas Evam Vikas Parishad / UPAVP)</strong>. Both are government bodies, both sell plots and flats, and both show up in the same property searches — which makes it genuinely confusing to know which one is the safer, smarter buy.
+            </p>
+
+            <p className="text-gray-700 leading-relaxed mb-6">
+                This guide breaks down exactly how the two differ, what each one is good (and not so good) at, and how to decide which fits your needs — whether you want a plot to build your own house, a ready-to-move flat, or a low-risk long-term investment in Varanasi.
+            </p>
+
+            <div className="p-6 bg-emerald-50 border border-emerald-200 rounded-3xl mb-8 space-y-3">
+                <h3 className="text-xl font-extrabold text-emerald-950">⚡ Quick Answer Summary</h3>
+                <ul className="text-xs text-emerald-900 font-medium space-y-2 list-disc list-inside">
+                    <li><strong>Choose VDA:</strong> If you want a plot or flat specifically within Varanasi city & its immediate development area (~793 sq. km), want direct access to VDA's map-approval and building-plan system, or are eyeing specific VDA schemes like Lalpur, Pandeypur, Kallipur, or Ramnagar.</li>
+                    <li><strong>Choose Avas Vikas Parishad (UPAVP):</strong> If you want a ready-built flat, prefer a statewide housing body with decades of colony-building experience across UP, or want flexibility since UPAVP occasionally has schemes and resale/auction options across multiple UP cities.</li>
+                </ul>
+            </div>
+
+            <img src="/images/blog/vda-vs-avas-vikas-parishad-varanasi-guide.png" alt="VDA vs Avas Vikas Parishad Varanasi Housing Comparison 2026 Guide" className="w-full h-auto rounded-3xl border border-gray-200 shadow-xl my-8" />
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">What Is VDA (Varanasi Development Authority)?</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                The Varanasi Development Authority was established in 1974 under the UP Urban Planning and Development Act, 1973. It is the <strong>statutory planning and regulatory authority for the entire Varanasi development region</strong> — a large area spanning roughly <strong>793 sq. km</strong>, covering the urban core of Varanasi plus Mughalsarai and 601+ surrounding villages across both banks of the Ganga.
+            </p>
+
+            <p className="text-gray-700 leading-relaxed mb-4">
+                VDA's core job isn't just selling housing — it's planning the city itself. That includes:
+            </p>
+            <ul className="list-disc list-inside space-y-2 mb-6 text-gray-700 text-sm font-medium">
+                <li>Approving building maps and layout plans for private colonies citywide</li>
+                <li>Land pooling and land acquisition for planned city expansion</li>
+                <li>Developing its own flagship residential schemes (plots and group housing)</li>
+                <li>Infrastructure execution — roads, drains, sewage treatment plants, community halls, parks</li>
+                <li>Running transparent e-auctions for vacant plots, shops, and commercial buildings</li>
+                <li>Enforcing building bylaws, issuing completion certificates, and curbing illegal colonies</li>
+            </ul>
+
+            <div className="p-5 bg-blue-50 border border-blue-200 rounded-2xl mb-6 space-y-2">
+                <h4 className="font-bold text-blue-950 text-sm">🏛️ Popular VDA Schemes in Varanasi</h4>
+                <ul className="text-xs text-blue-900 space-y-1.5 list-disc list-inside font-medium">
+                    <li><strong>Lalpur Residential Scheme</strong></li>
+                    <li><strong>Pandeypur Housing Scheme</strong></li>
+                    <li><strong>Ramnagar Housing Scheme</strong></li>
+                    <li><strong>Kallipur Residential Plot Scheme (Anand Kashi Township)</strong> — 250 acres, ₹20L to ₹58L range</li>
+                    <li><strong>Transport Nagar Scheme (Phase 1)</strong> — 48 hectares commercial hub (RERA Approved)</li>
+                </ul>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">What Is Avas Vikas Parishad (UPAVP)?</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                Uttar Pradesh Awas Evam Vikas Parishad (UPAVP), commonly called <strong>"Avas Vikas,"</strong> is a state-level housing board operating across Uttar Pradesh — not tied to one city's jurisdiction the way VDA is tied to Varanasi. Its mandate is squarely focused on building and allotting housing: flats, plots, and full residential colonies for different income groups (EWS, LIG, MIG, HIG).
+            </p>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                Where VDA is essentially a city-planning authority that also builds housing, UPAVP is a housing board first — its reputation rests on decades of building massive residential townships in cities like Lucknow (Indira Nagar, Aliganj, Vrindavan Yojna), applying that same model across UP cities, including Varanasi.
+            </p>
+            <ul className="list-disc list-inside space-y-2 mb-6 text-gray-700 text-sm font-medium">
+                <li>Offers flats and plots across income categories via an online portal (<a href="http://upavp.in" target="_blank" rel="noopener noreferrer" className="text-green-600 underline font-bold">upavp.in</a>)</li>
+                <li>Allotment via computerised lottery for new schemes or First Come First Serve (FCFS) for remaining stock</li>
+                <li>Properties come with clear government-backed titles eligible for bank home loans and PMAY subsidies</li>
+                <li>Online booking, EMI/installment payment, and e-Challan generation through its central portal</li>
+            </ul>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">VDA vs Avas Vikas Parishad: Side-by-Side Comparison</h2>
+            <div className="overflow-x-auto my-6 border border-gray-200 rounded-2xl shadow-sm bg-white">
+                <table className="w-full text-left text-sm text-gray-700 border-collapse">
+                    <thead className="bg-slate-900 text-white font-bold text-xs uppercase">
+                        <tr>
+                            <th className="p-3.5">Factor</th>
+                            <th className="p-3.5 text-green-400">VDA (Varanasi Development Authority)</th>
+                            <th className="p-3.5 text-blue-400">Avas Vikas Parishad (UPAVP)</th>
+                        </tr>
+                    </thead>
+                    <tbody className="divide-y divide-gray-100 font-medium text-xs">
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Jurisdiction</td>
+                            <td className="p-3.5 font-bold text-gray-900">Varanasi city + development region (~793 sq. km, 601+ villages)</td>
+                            <td className="p-3.5">Statewide body, operates across multiple UP cities</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Primary Role</td>
+                            <td className="p-3.5 font-bold text-green-700">City planning, map approval, land regulation + housing</td>
+                            <td className="p-3.5 font-bold text-blue-700">Housing board — building and allotting flats/plots</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Property Types</td>
+                            <td className="p-3.5">Plots, group housing flats, commercial units, auctioned land</td>
+                            <td className="p-3.5">Flats, residential plots, planned township apartments</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Allotment Method</td>
+                            <td className="p-3.5">Lottery, e-auction, FCFS depending on scheme</td>
+                            <td className="p-3.5">Lottery (new schemes), FCFS (resale/remaining stock)</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Approval Authority</td>
+                            <td className="p-3.5 font-bold text-emerald-700">Also approves & regulates private colonies citywide</td>
+                            <td className="p-3.5 text-gray-500">No regulatory role over private colonies</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Scheme Frequency</td>
+                            <td className="p-3.5 font-bold text-green-700">Regular — active/upcoming mega township launches</td>
+                            <td className="p-3.5 text-gray-600">Occasional — fewer dedicated Varanasi launches</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Best Suited For</td>
+                            <td className="p-3.5 font-bold text-gray-900">Self-building plot buyers & verifying legal colony status</td>
+                            <td className="p-3.5">Ready flat buyers or standardized statewide portal users</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Loan & PMAY Eligibility</td>
+                            <td className="p-3.5 font-bold text-green-700">100% Eligible (VDA allotted & approved)</td>
+                            <td className="p-3.5 font-bold text-blue-700">100% Eligible (UPAVP allotted)</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Resale Market Presence</td>
+                            <td className="p-3.5 font-bold text-green-700">Strong & highly liquid (Lalpur, Pandeypur, Ramnagar)</td>
+                            <td className="p-3.5">Growing, but thinner inventory in Varanasi specifically</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Mid-Article Legal Desk CTA -->
+            <div className="my-8 p-6 md:p-8 bg-slate-900 text-white rounded-3xl shadow-xl border border-slate-800 relative overflow-hidden">
+                <div className="relative z-10 space-y-4">
+                    <div className="inline-flex items-center gap-2 px-3 py-1 bg-green-500/20 border border-green-500/30 text-green-400 text-xs font-bold rounded-full uppercase tracking-wider">
+                        🛡️ PropertyPass Legal Desk Support
+                    </div>
+                    <h3 className="text-2xl font-bold text-white tracking-tight">VDA Approved Colony & Plot Status Verification</h3>
+                    <p className="text-sm text-gray-300 leading-relaxed max-w-2xl">
+                        Aap jo plot ya flat khareed rahe hain, woh VDA approved colony list mein hai ya nahi? Hamare legal desk se 30-minute mein complete layout map and Khatauni verification karwayein.
+                    </p>
+                    <div className="pt-2 flex flex-col sm:flex-row items-center gap-4">
+                        <a href="https://wa.me/918400565666?text=Hi%20PropertyPass%20Team,%20I%20want%20to%20verify%20if%20my%20property%20is%20VDA%20approved." target="_blank" rel="noopener noreferrer" className="w-full sm:w-auto bg-green-600 hover:bg-green-700 text-white font-bold text-sm px-6 py-3.5 rounded-xl flex items-center justify-center gap-2 transition-all shadow-lg shadow-green-900/30">
+                            📱 Connect with Legal Desk on WhatsApp (+91 8400565666) →
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">4 Key Differences You Should Actually Care About</h2>
+
+            <h3 className="text-xl font-bold text-gray-900 mt-6 mb-3">1. VDA Also Regulates — UPAVP Doesn't</h3>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                This is the single biggest practical difference. Even if you buy a plot from a private builder or a private colony in Varanasi, it needs <strong>VDA's layout approval</strong> to be legally safe. UPAVP has no regulatory authority over private builders — it only sells what it builds. So when doing due diligence on any property in Varanasi, checking VDA's approved colony list is a mandatory step.
+            </p>
+
+            <h3 className="text-xl font-bold text-gray-900 mt-6 mb-3">2. Local Focus vs. Statewide Scale</h3>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                VDA understands Varanasi's local topography, riverfront heritage rules, Ganga corridor restrictions, and traffic growth better than any outside authority. UPAVP applies a standardized, statewide process — which means smooth online documentation, but fewer tailored scheme launches in Varanasi city.
+            </p>
+
+            <h3 className="text-xl font-bold text-gray-900 mt-6 mb-3">3. Plot-Building vs. Ready Flats</h3>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                If your goal is to buy land and construct your own custom house, VDA's plot schemes (such as Anand Kashi Kallipur) are the primary active choice in Varanasi. If you prefer moving into a completed flat without construction hassle, UPAVP's turnkey flat inventory is worth monitoring.
+            </p>
+
+            <h3 className="text-xl font-bold text-gray-900 mt-6 mb-3">4. Online Portals and Due Diligence Tools</h3>
+            <p className="text-gray-700 leading-relaxed mb-6">
+                VDA's official website (<a href="http://vdavns.com" target="_blank" rel="noopener noreferrer" className="text-green-600 underline font-bold">vdavns.com</a>) publishes approved & unapproved colony lists, master plans, layout maps, and e-auction catalogs. UPAVP's portal (<a href="http://upavp.in" target="_blank" rel="noopener noreferrer" className="text-green-600 underline font-bold">upavp.in</a>) offers transaction utilities like online EMI calculation, e-Challan generation, and statewide lottery applications.
+            </p>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Which One Should You Choose? Decision Matrix</h2>
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 my-6">
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl">
+                    <h4 className="font-extrabold text-gray-900 text-sm mb-1">🏡 Buying Land to Build Your Own Home?</h4>
+                    <p className="text-xs text-gray-700 leading-relaxed">Lean towards VDA schemes (Kallipur, Lalpur, Pandeypur) — active plot launches, and VDA is the body that will approve your building map later.</p>
+                </div>
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl">
+                    <h4 className="font-extrabold text-gray-900 text-sm mb-1">🏢 Want a Turnkey Flat / Apartment?</h4>
+                    <p className="text-xs text-gray-700 leading-relaxed">Check UPAVP's current flat listings and FCFS inventory first, as ready flats are UPAVP's primary expertise.</p>
+                </div>
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl">
+                    <h4 className="font-extrabold text-gray-900 text-sm mb-1">🛡️ Buying From a Private Builder?</h4>
+                    <p className="text-xs text-gray-700 leading-relaxed">Always cross-check the project against VDA's approved colony list on vdavns.com — regardless of seller claims.</p>
+                </div>
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl">
+                    <h4 className="font-extrabold text-gray-900 text-sm mb-1">📈 Investing for Long-Term Value & Resale?</h4>
+                    <p className="text-xs text-gray-700 leading-relaxed">Established VDA colonies have a longer resale track record and higher buyer demand in Varanasi's secondary market.</p>
+                </div>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Practical Tips Before You Buy From Either Authority</h2>
+            <div className="p-5 bg-amber-50 border border-amber-200 rounded-2xl mb-6 space-y-2">
+                <ul className="text-xs text-amber-900 space-y-2 list-disc list-inside font-medium">
+                    <li><strong>Verify on official portals:</strong> Check <a href="http://vdavns.com" target="_blank" rel="noopener noreferrer" className="text-amber-950 font-bold underline">vdavns.com</a> for VDA and <a href="http://upavp.in" target="_blank" rel="noopener noreferrer" className="text-amber-950 font-bold underline">upavp.in</a> for UPAVP. Don't rely solely on broker portals.</li>
+                    <li><strong>Check the approved colony list:</strong> Always verify layout approval on VDA's portal even when buying from private sellers or UPAVP re-allotments.</li>
+                    <li><strong>Confirm allotment method:</strong> Distinguish between computerised lottery, FCFS, and e-auction — each has different EMD deadlines and document requirements.</li>
+                    <li><strong>Ask about PMAY subsidy eligibility:</strong> If applying under EWS/LIG/MIG categories, confirm PMAY credit-linked subsidy scheme linking.</li>
+                    <li><strong>Conduct a physical site visit:</strong> Verify physical site development (roads, drainage, power lines) on the ground rather than relying only on master plan maps.</li>
+                    <li><strong>Track OTS & E-Auctions:</strong> Watch for VDA's One Time Settlement (OTS) schemes and quarterly e-auction notices for value buys on vacant inventory.</li>
+                </ul>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Frequently Asked Questions (FAQs)</h2>
+            <div className="space-y-4 my-6">
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">What is the main difference between VDA and Avas Vikas Parishad in Varanasi?</h4>
+                    <p className="text-sm text-gray-600">VDA is the statutory city-planning and regulatory authority for the entire Varanasi region (~793 sq. km), which also regulates private colonies. Avas Vikas Parishad (UPAVP) is a statewide housing development board that builds and allots housing colonies across UP.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">Which authority is better for buying residential land/plots in Varanasi?</h4>
+                    <p className="text-sm text-gray-600">VDA is generally better for buying residential plots in Varanasi, as it launches active plot schemes (like Kallipur, Lalpur, Pandeypur) and is the authority that approves building maps.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">Which authority is better if I want a ready-to-move apartment or flat?</h4>
+                    <p className="text-sm text-gray-600">Avas Vikas Parishad (UPAVP) often has a stronger focus on ready turnkey multi-story flats and group housing colonies across different income groups (EWS, LIG, MIG, HIG).</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">Are home loans available on both VDA and Avas Vikas properties?</h4>
+                    <p className="text-sm text-gray-600">Yes. Both VDA-allotted and UPAVP-allotted properties come with clear, unencumbered government titles and are eligible for home loans from all public and private banks as well as PMAY subsidies.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">Do I still need VDA layout approval if I buy a property from Avas Vikas Parishad?</h4>
+                    <p className="text-sm text-gray-600">No, properties directly built and allotted by UPAVP are government housing board developments. However, for any private builder project or private colony in Varanasi, VDA layout approval is mandatory.</p>
+                </div>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Final Word</h2>
+            <p className="text-gray-700 leading-relaxed mb-6">
+                VDA and Avas Vikas Parishad aren't competitors — they are two different statutory tools for two different jobs. <strong>VDA</strong> is Varanasi's city-planning backbone with active, city-specific plot schemes and the regulatory authority to approve every private colony in town. <strong>UPAVP</strong> is a statewide housing board offering a standardized process, historically strong on ready flats.
+            </p>
+            <p className="text-gray-700 leading-relaxed mb-6">
+                For most Varanasi buyers, the smarter question isn't "which authority is better" — it's "which authority's current inventory matches what I actually want to buy." Check both official portals, verify VDA approval regardless of the seller, and you'll be buying on solid legal ground.
+            </p>
+
+            <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl text-xs text-gray-600 leading-relaxed my-6">
+                <p className="font-bold text-gray-900 mb-1">📜 Disclaimer</p>
+                Scheme names, prices, and allotment status change frequently. Always verify current details directly on vdavns.com and upavp.in, or at the respective offices in Varanasi, before making any payment or application.
+            </div>
+
+            <!-- End-Article Legal Desk CTA -->
+            <div className="my-12 p-8 md:p-10 bg-gradient-to-br from-green-900 via-emerald-950 to-slate-900 text-white rounded-3xl shadow-2xl border border-green-800/40 relative overflow-hidden text-center md:text-left">
+                <div className="flex flex-col md:flex-row items-center justify-between gap-8">
+                    <div className="space-y-3 max-w-2xl">
+                        <span className="inline-block bg-green-500/20 text-green-300 border border-green-500/30 text-xs font-bold px-3.5 py-1 rounded-full uppercase tracking-wider">PropertyPass Legal Verification Desk</span>
+                        <h3 className="text-2xl md:text-3xl font-extrabold text-white">Need Official Verification for VDA or Avas Vikas Plots?</h3>
+                        <p className="text-sm text-gray-300 leading-relaxed">
+                            Connect directly with PropertyPass Legal Team in Varanasi to verify VDA layout approvals, Khatauni land records, and UP-RERA registration status.
+                        </p>
+                    </div>
+                    <div className="shrink-0 flex flex-col gap-3 w-full md:w-auto">
+                        <a href="https://wa.me/918400565666?text=Hi%20Legal%20Desk,%20please%20verify%20VDA%20vs%20Avas%20Vikas%20property%20details." target="_blank" rel="noopener noreferrer" className="bg-green-500 hover:bg-green-600 text-gray-950 font-black text-base px-8 py-4 rounded-2xl flex items-center justify-center gap-2 transition-all shadow-xl shadow-green-500/20">
+                            💬 WhatsApp Legal Desk (+91 8400565666)
+                        </a>
+                        <p className="text-[11px] text-gray-400 text-center">Fast response within 30 mins • Official Verification</p>
+                    </div>
+                </div>
+            </div>
+        `
+    },
+    {
+        id: 'blog-vda-transport-nagar-scheme-varanasi-guide',
+        slug: 'vda-transport-nagar-scheme-varanasi-godown-shop-office-plots-guide',
+        title: "VDA Transport Nagar Scheme, Varanasi: Complete Guide to Godown, Shop & Office Plots (2026)",
+        excerpt: "Complete 2026 guide to VDA Transport Nagar Scheme Varanasi: 48-hectare commercial township in Karandandi, Milkichak, Sarai Mohan & Bairawan. Plots for godowns, shops, offices, e-auction process, UP-RERA registration, pricing, & buying tips.",
+        category: 'VDA Approvals & Townships',
+        author: 'PropertyPass Legal Desk',
+        published_at: '2026-09-13T00:00:00.000Z',
+        created_at: '2026-09-13T00:00:00.000Z',
+        coverImage: '/images/blog/vda-transport-nagar-scheme-guide.png',
+        imageAlt: 'VDA Transport Nagar Scheme Varanasi 2026 Guide Godown Shop Office Plots',
+        tags: [
+            'VDA Transport Nagar Scheme',
+            'VDA Transport Nagar Varanasi',
+            'VDA commercial plots Varanasi',
+            'VDA godown plot e-auction',
+            'Karandandi Milkichak Sarai Mohan Bairawan',
+            'VDA e-auction Varanasi',
+            'UP RERA UPRERAPRJ581025/04/2024',
+            'Varanasi commercial real estate'
+        ],
+        faqs: [
+            {
+                q: "Is the VDA Transport Nagar Scheme RERA registered?",
+                a: "Yes. The scheme is registered with UP-RERA under registration number UPRERAPRJ581025/04/2024, which adds a layer of transparency and buyer protection to the project."
+            },
+            {
+                q: "Can individuals as well as businesses buy plots here?",
+                a: "Yes, both individual buyers and registered firms/companies can typically participate, though document requirements differ slightly between the two."
+            },
+            {
+                q: "How are plots allotted — lottery or auction?",
+                a: "VDA has used both methods over time. Remaining/unsold plots are now commonly allotted through a transparent online e-auction process on VDA's portal."
+            },
+            {
+                q: "What if I don't win the auction?",
+                a: "Registration/earnest money deposits (EMD) for unsuccessful bidders are generally refunded as per VDA's stated refund policy directly to the registered bank account."
+            },
+            {
+                q: "Where can I check live plot availability and prices?",
+                a: "Always check VDA's official website (vdavns.com) and its dedicated e-auction portal for the latest notifications, since plot inventory and pricing change with each auction round."
+            }
+        ],
+        content: `
+            <div className="mb-6 p-4 bg-gray-50 border border-gray-200 rounded-2xl text-xs text-gray-500 font-semibold flex items-center justify-between">
+                <span>📅 <strong>Last updated:</strong> September 2026</span>
+                <span>🛡️ <strong>Reviewed by:</strong> PropertyPass Legal Desk</span>
+            </div>
+
+            <p className="lead text-lg text-gray-800 font-medium leading-relaxed mb-6">
+                Looking for a godown, shop, or office plot in Varanasi with strong long-term investment potential? The <strong>VDA Transport Nagar Scheme</strong>, launched by the Varanasi Development Authority (VDA), is one of the biggest commercial land developments in eastern Uttar Pradesh right now.
+            </p>
+
+            <p className="text-gray-700 leading-relaxed mb-6">
+                If you run a transport business, logistics company, warehousing operation, spare parts agency, or simply want to invest in Varanasi's fast-growing commercial real estate, this guide covers everything you need to know — location, plot categories, sizes, pricing trends, application process, documents, and practical buying tips.
+            </p>
+
+            <div className="p-5 bg-emerald-50 border border-emerald-200 rounded-2xl mb-6 space-y-2">
+                <h4 className="font-bold text-emerald-950 text-sm">💡 Quick Summary</h4>
+                <p className="text-xs text-emerald-900 leading-relaxed">
+                    Transport Nagar is a 48-hectare RERA-approved commercial township (RERA No. <strong>UPRERAPRJ581025/04/2024</strong>) designed specifically for warehousing, offices, garages, auto spare parts markets, and transport hub operations on the periphery of Varanasi.
+                </p>
+            </div>
+
+            <img src="/images/blog/vda-transport-nagar-scheme-guide.png" alt="VDA Transport Nagar Scheme Varanasi 2026 Guide Godown Shop Office Plots" className="w-full h-auto rounded-3xl border border-gray-200 shadow-xl my-8" />
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Quick Facts: VDA Transport Nagar Scheme at a Glance</h2>
+            <div className="overflow-x-auto my-6 border border-gray-200 rounded-2xl shadow-sm bg-white">
+                <table className="w-full text-left text-sm text-gray-700 border-collapse">
+                    <thead className="bg-slate-900 text-white font-bold text-xs uppercase">
+                        <tr>
+                            <th className="p-3.5">Detail</th>
+                            <th className="p-3.5">Information</th>
+                        </tr>
+                    </thead>
+                    <tbody className="divide-y divide-gray-100 font-medium text-xs">
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Official Project Name</td>
+                            <td className="p-3.5 font-bold text-green-700">Transport Nagar Yojana (Phase 1)</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Developing Authority</td>
+                            <td className="p-3.5">Varanasi Development Authority (VDA)</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">UP-RERA Registration No.</td>
+                            <td className="p-3.5 font-bold text-blue-700">UPRERAPRJ581025/04/2024</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Total Phase 1 Area</td>
+                            <td className="p-3.5">~48 Hectares (~118 Acres)</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Villages Covered</td>
+                            <td className="p-3.5 font-bold text-gray-900">Karandandi, Milkichak, Sarai Mohan, and Bairawan</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Expected Possession Timeline</td>
+                            <td className="p-3.5 text-amber-700 font-bold">Through November 2028 (per RERA filing)</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Allotment Method</td>
+                            <td className="p-3.5 font-bold text-emerald-700">Transparent Online E-Auction via VDA Portal (Unsold/Remaining Plots)</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Primary Commercial Use</td>
+                            <td className="p-3.5">Godowns, Warehouses, Transport Agency Offices, Auto Spare Parts Shops, Garages, Eateries, Medical & Offices</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">What Is the VDA Transport Nagar Scheme?</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                The Transport Nagar Yojana is a flagship township project developed by the Varanasi Development Authority (VDA) to create a dedicated, well-planned commercial and transport hub on the outskirts of the city. The scheme spans roughly <strong>48 hectares of land (Phase 1) across four villages — Karandandi, Milkichak, Sarai Mohan, and Bairawan</strong> — and is designed to decongest the old city by relocating transport, warehousing, and heavy commercial activity to a purpose-built zone.
+            </p>
+            <p className="text-gray-700 leading-relaxed mb-6">
+                The project is registered with UP-RERA under registration number <strong>UPRERAPRJ581025/04/2024</strong>, which means buyers get a layer of regulatory protection, transparency in construction timelines, and legal accountability from the developing authority. According to the RERA filing, the scheme's expected completion/possession timeline runs through <strong>November 2028</strong>, making it a live, actively developing commercial township.
+            </p>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Why Was Transport Nagar Planned?</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                Varanasi's old city and inner commercial hubs were never designed to handle heavy multi-axle trucks, large distribution warehouses, and heavy automotive trade. Transport Nagar solves this urban congestion challenge by consolidating essential infrastructure into one dedicated zone:
+            </p>
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 my-6">
+                <div className="p-4 bg-gray-50 border border-gray-200 rounded-2xl text-xs font-medium text-gray-800">
+                    🚚 <strong>Truck Parking & Bus Terminal:</strong> Dedicated truck parking bays & centralized bus station.
+                </div>
+                <div className="p-4 bg-gray-50 border border-gray-200 rounded-2xl text-xs font-medium text-gray-800">
+                    🏬 <strong>Godowns & Warehouses:</strong> Storage plots for logistics, FMCG stocking & cold chains.
+                </div>
+                <div className="p-4 bg-gray-50 border border-gray-200 rounded-2xl text-xs font-medium text-gray-800">
+                    🔧 <strong>Garages & Service Centers:</strong> Auto body shops, spare parts markets & mechanic bays.
+                </div>
+                <div className="p-4 bg-gray-50 border border-gray-200 rounded-2xl text-xs font-medium text-gray-800">
+                    ⚖️ <strong>Dharamkata (Weighbridge):</strong> Heavy vehicle weighing facilities for transport trade.
+                </div>
+                <div className="p-4 bg-gray-50 border border-gray-200 rounded-2xl text-xs font-medium text-gray-800">
+                    🏨 <strong>Hospitality & Dining:</strong> 3-star hotel & guesthouse, plus restaurants and dhabas.
+                </div>
+                <div className="p-4 bg-gray-50 border border-gray-200 rounded-2xl text-xs font-medium text-gray-800">
+                    🚓 <strong>Safety & Health:</strong> Police post, fire station, and medical dispensary facilities.
+                </div>
+            </div>
+            <p className="text-gray-700 leading-relaxed mb-6">
+                Additionally, <strong>10% of total land is reserved for parks and green spaces</strong>, and another <strong>10% is allocated for group housing</strong> — building a fully integrated, self-sufficient commercial ecosystem.
+            </p>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Plot Categories Available: Godown, Shop, Office & More</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                One of the biggest advantages of Transport Nagar is the variety of commercial plot categories on offer. Based on VDA's scheme documents and recent e-auction listings, plots have been made available for:
+            </p>
+            <ul className="list-disc list-inside space-y-2 mb-6 text-gray-700 text-sm font-medium">
+                <li><strong>Godowns / Warehouses:</strong> Ideal for storage, cold chain, FMCG stocking, and logistics distribution.</li>
+                <li><strong>Transport Agency Offices:</strong> Designed for fleet operators, logistics companies, and freight booking agencies.</li>
+                <li><strong>Spare Parts Shops & Service Centers:</strong> Dedicated spaces for the automotive and truck parts trade.</li>
+                <li><strong>Garages and Body Shops:</strong> Purpose-built bays for heavy vehicle repairs and maintenance.</li>
+                <li><strong>Restaurants and Dhabas:</strong> Commercial eating joints catering to transporters, drivers, and visitors.</li>
+                <li><strong>Medical / Dispensary & Utility Plots:</strong> Essential healthcare and civic infrastructure plots.</li>
+                <li><strong>General Office & Commercial Plots:</strong> Multi-purpose commercial spaces for corporate & trade offices.</li>
+            </ul>
+
+            <!-- Mid-Article Legal Desk CTA -->
+            <div className="my-8 p-6 md:p-8 bg-slate-900 text-white rounded-3xl shadow-xl border border-slate-800 relative overflow-hidden">
+                <div className="relative z-10 space-y-4">
+                    <div className="inline-flex items-center gap-2 px-3 py-1 bg-green-500/20 border border-green-500/30 text-green-400 text-xs font-bold rounded-full uppercase tracking-wider">
+                        🛡️ PropertyPass Legal Desk Support
+                    </div>
+                    <h3 className="text-2xl font-bold text-white tracking-tight">VDA Transport Nagar E-Auction Legal Verification</h3>
+                    <p className="text-sm text-gray-300 leading-relaxed max-w-2xl">
+                        E-auction bidding se pehle VDA layout plot number, base price calculation, RERA status (UPRERAPRJ581025/04/2024), and document requirements verify karwayein.
+                    </p>
+                    <div className="pt-2 flex flex-col sm:flex-row items-center gap-4">
+                        <a href="https://wa.me/918400565666?text=Hi%20PropertyPass%20Team,%20I%20need%20help%20verifying%20VDA%20Transport%20Nagar%20Plot%20details." target="_blank" rel="noopener noreferrer" className="w-full sm:w-auto bg-green-600 hover:bg-green-700 text-white font-bold text-sm px-6 py-3.5 rounded-xl flex items-center justify-center gap-2 transition-all shadow-lg shadow-green-900/30">
+                            📱 Connect with Legal Desk on WhatsApp (+91 8400565666) →
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Location & Connectivity</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                Transport Nagar's location across <strong>Karandandi, Milkichak, Sarai Mohan, and Bairawan</strong> puts it on the strategic periphery of Varanasi. This deliberate choice keeps heavy truck movement away from city bottleneck zones while offering seamless highway connectivity.
+            </p>
+            <p className="text-gray-700 leading-relaxed mb-6">
+                The scheme includes its own internal wide road network, dedicated industrial water supply, an on-site <strong>Sewage Treatment Plant (STP)</strong>, and storm-water drainage infrastructure — all planned and constructed directly by VDA as part of the sanctioned layout.
+            </p>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">How Plots Are Allotted: Lottery vs. E-Auction</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                Historically, VDA allotted plots in scheme phases through draw-of-lots. More recently, VDA has transitioned toward a <strong>transparent e-auction model</strong> for unsold and remaining plots via its dedicated e-auction portal. For instance, in one recent round, VDA opened public bidding on <strong>73 unsold plots</strong> across godowns, agencies, spare parts centers, warehouses, offices, and restaurants.
+            </p>
+
+            <h3 className="text-xl font-bold text-gray-900 mt-6 mb-4">The 6-Step E-Auction Process</h3>
+            <div className="space-y-4 my-6">
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl flex items-start gap-4">
+                    <span className="w-8 h-8 rounded-full bg-green-600 text-white flex items-center justify-center font-bold text-xs shrink-0">1</span>
+                    <div>
+                        <h4 className="font-bold text-gray-900 text-sm">Step 1: Portal Registration & EMD Deposit</h4>
+                        <p className="text-xs text-gray-700 leading-relaxed mt-1">Interested buyers register on VDA's official e-auction portal and pay the mandatory Earnest Money Deposit (EMD) before the specified registration deadline.</p>
+                    </div>
+                </div>
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl flex items-start gap-4">
+                    <span className="w-8 h-8 rounded-full bg-green-600 text-white flex items-center justify-center font-bold text-xs shrink-0">2</span>
+                    <div>
+                        <h4 className="font-bold text-gray-900 text-sm">Step 2: KYC Document Verification</h4>
+                        <p className="text-xs text-gray-700 leading-relaxed mt-1">Buyers upload mandatory KYC documents — Aadhaar/Photo ID, PAN card, address proof, and firm registration (if bidding as a business entity) — for official verification.</p>
+                    </div>
+                </div>
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl flex items-start gap-4">
+                    <span className="w-8 h-8 rounded-full bg-green-600 text-white flex items-center justify-center font-bold text-xs shrink-0">3</span>
+                    <div>
+                        <h4 className="font-bold text-gray-900 text-sm">Step 3: Online Bidding Window Opens</h4>
+                        <p className="text-xs text-gray-700 leading-relaxed mt-1">The auction operates as a forward auction, where bids move upward from VDA's base reserve price per square meter for each plot.</p>
+                    </div>
+                </div>
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl flex items-start gap-4">
+                    <span className="w-8 h-8 rounded-full bg-green-600 text-white flex items-center justify-center font-bold text-xs shrink-0">4</span>
+                    <div>
+                        <h4 className="font-bold text-gray-900 text-sm">Step 4: Auto-Extension Rule</h4>
+                        <p className="text-xs text-gray-700 leading-relaxed mt-1">If a valid higher bid is submitted during the final minutes of the auction, the bidding window automatically extends (commonly by 10 minutes) to eliminate sniping and ensure fair price discovery.</p>
+                    </div>
+                </div>
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl flex items-start gap-4">
+                    <span className="w-8 h-8 rounded-full bg-green-600 text-white flex items-center justify-center font-bold text-xs shrink-0">5</span>
+                    <div>
+                        <h4 className="font-bold text-gray-900 text-sm">Step 5: Allotment Letter Issuance</h4>
+                        <p className="text-xs text-gray-700 leading-relaxed mt-1">The highest valid bidder at the close of the auction receives a provisional allotment letter, subject to paying the balance amount per the payment schedule.</p>
+                    </div>
+                </div>
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl flex items-start gap-4">
+                    <span className="w-8 h-8 rounded-full bg-green-600 text-white flex items-center justify-center font-bold text-xs shrink-0">6</span>
+                    <div>
+                        <h4 className="font-bold text-gray-900 text-sm">Step 6: Registration & Possession</h4>
+                        <p className="text-xs text-gray-700 leading-relaxed mt-1">Upon full payment completion, VDA executes title deed registry and hands over physical plot possession.</p>
+                    </div>
+                </div>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Pricing: What Factors Influence Plot Rates?</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                Commercial plot rates under VDA e-auctions start from a base reserve rate set per square meter. Final allotment prices depend on competitive bidding and key location factors:
+            </p>
+            <ul className="list-disc list-inside space-y-2 mb-6 text-gray-700 text-sm font-medium">
+                <li><strong>Plot Category:</strong> Godown/warehouse vs. prime office or retail shop plots.</li>
+                <li><strong>Plot Frontage & Road Width:</strong> Plots facing main wide arterial roads command higher premiums.</li>
+                <li><strong>Corner Plots:</strong> Dual-road frontage plots attract competitive bidding.</li>
+                <li><strong>Auction Round Demand:</strong> Market interest during the specific e-auction cycle.</li>
+            </ul>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Documents You'll Need Before Applying</h2>
+            <div className="p-6 bg-gray-50 border border-gray-200 rounded-3xl my-6">
+                <ul className="space-y-2 text-xs font-semibold text-gray-800 list-disc list-inside">
+                    <li>Aadhaar Card / Valid Government Photo ID Proof</li>
+                    <li>PAN Card</li>
+                    <li>Recent passport-size photographs</li>
+                    <li>Address proof (Electricity bill, Ration card, or Passport)</li>
+                    <li>Bank account details with cancelled cheque (for EMD refunds)</li>
+                    <li>Business registration documents / GST / Partnership deed (if bidding as a firm)</li>
+                    <li>Proof of Earnest Money Deposit (EMD) payment receipt</li>
+                </ul>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Why Consider Investing in Transport Nagar Plots?</h2>
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 my-6">
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl">
+                    <h3 className="font-extrabold text-gray-900 text-base mb-2">1. UP-RERA Registered Project</h3>
+                    <p className="text-xs text-gray-700 leading-relaxed">Full legal accountability and buyer protection (RERA No. UPRERAPRJ581025/04/2024) that unauthorized private colonies lack.</p>
+                </div>
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl">
+                    <h3 className="font-extrabold text-gray-900 text-base mb-2">2. Purpose-Built Commercial Ecosystem</h3>
+                    <p className="text-xs text-gray-700 leading-relaxed">Clustering godowns, offices, auto spare parts markets, and eateries creates natural business synergy and footfall.</p>
+                </div>
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl">
+                    <h3 className="font-extrabold text-gray-900 text-base mb-2">3. Sanctioned VDA Civic Infrastructure</h3>
+                    <p className="text-xs text-gray-700 leading-relaxed">Wide asphalt roads, industrial water supply, STP, drainage, and 10% green park reserves are pre-planned by VDA.</p>
+                </div>
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl">
+                    <h3 className="font-extrabold text-gray-900 text-base mb-2">4. High Logistics Demand in Varanasi</h3>
+                    <p className="text-xs text-gray-700 leading-relaxed">Rapid expansion of trade, e-commerce, and logistics in Varanasi makes dedicated warehousing real estate highly valuable.</p>
+                </div>
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl">
+                    <h3 className="font-extrabold text-gray-900 text-base mb-2">5. Direct Government Authority Allotment</h3>
+                    <p className="text-xs text-gray-700 leading-relaxed">Zero risk of private coloniser fraud, illegal land title disputes, or unapproved layouts.</p>
+                </div>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Things to Check Before You Bid (Due Diligence Checklist)</h2>
+            <div className="p-5 bg-amber-50 border border-amber-200 rounded-2xl mb-6 space-y-2">
+                <ul className="text-xs text-amber-900 space-y-2 list-disc list-inside font-medium">
+                    <li>Confirm current auction notifications directly on VDA's official website (<a href="http://vdavns.com" target="_blank" rel="noopener noreferrer" className="text-amber-950 font-bold underline">vdavns.com</a>).</li>
+                    <li>Verify the plot's exact location and category on the official VDA layout map before bidding.</li>
+                    <li>Understand the payment schedule — most e-auctions require partial payment upfront and the balance within a fixed window after allotment.</li>
+                    <li>Inquire about possession timelines for your specific plot block, as infrastructure development across 48 hectares is phased.</li>
+                    <li>Contact VDA's property office for scheme-specific queries rather than relying solely on third-party property brokers.</li>
+                </ul>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Frequently Asked Questions (FAQs)</h2>
+            <div className="space-y-4 my-6">
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">Is the VDA Transport Nagar Scheme RERA registered?</h4>
+                    <p className="text-sm text-gray-600">Yes. The scheme is registered with UP-RERA under registration number UPRERAPRJ581025/04/2024, adding transparency and legal buyer protection.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">Can individuals as well as businesses buy plots here?</h4>
+                    <p className="text-sm text-gray-600">Yes, both individual buyers and registered firms/companies can participate, though documentation requirements differ slightly.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">How are plots allotted — lottery or auction?</h4>
+                    <p className="text-sm text-gray-600">VDA has used both methods over time. Remaining and unsold plots are now allotment through a transparent online e-auction process.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">What if I don't win the auction?</h4>
+                    <p className="text-sm text-gray-600">Registration/earnest money deposits (EMD) for unsuccessful bidders are refunded as per VDA's stated refund timeline into your bank account.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">Where can I check live plot availability and prices?</h4>
+                    <p className="text-sm text-gray-600">Always check VDA's official website (vdavns.com) and its dedicated e-auction portal for live notices and reserve prices.</p>
+                </div>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Final Thoughts</h2>
+            <p className="text-gray-700 leading-relaxed mb-6">
+                The <strong>VDA Transport Nagar Scheme</strong> represents one of the most significant organized commercial real estate opportunities in Varanasi today — purpose-built for godowns, offices, shops, and transport-linked businesses, and backed by RERA registration and government-authority allotment. Whether you're a transporter looking to consolidate operations, a trader wanting warehouse space, or an investor eyeing Varanasi's expanding commercial real estate market, it's worth tracking VDA's official notifications closely.
+            </p>
+
+            <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl text-xs text-gray-600 leading-relaxed my-6">
+                <p className="font-bold text-gray-900 mb-1">📜 Disclaimer</p>
+                This guide is for general informational purposes. Always verify current scheme details, plot availability, and pricing directly with the Varanasi Development Authority (VDA) or its official e-auction portal before making any investment decision.
+            </div>
+
+            <!-- End-Article Legal Desk CTA -->
+            <div className="my-12 p-8 md:p-10 bg-gradient-to-br from-green-900 via-emerald-950 to-slate-900 text-white rounded-3xl shadow-2xl border border-green-800/40 relative overflow-hidden text-center md:text-left">
+                <div className="flex flex-col md:flex-row items-center justify-between gap-8">
+                    <div className="space-y-3 max-w-2xl">
+                        <span className="inline-block bg-green-500/20 text-green-300 border border-green-500/30 text-xs font-bold px-3.5 py-1 rounded-full uppercase tracking-wider">PropertyPass Legal Verification Desk</span>
+                        <h3 className="text-2xl md:text-3xl font-extrabold text-white">Need Official Verification for VDA Transport Nagar Plots?</h3>
+                        <p className="text-sm text-gray-300 leading-relaxed">
+                            Connect directly with PropertyPass Legal Team in Varanasi to verify VDA layout maps, e-auction terms, RERA compliance, and title documents before bidding.
+                        </p>
+                    </div>
+                    <div className="shrink-0 flex flex-col gap-3 w-full md:w-auto">
+                        <a href="https://wa.me/918400565666?text=Hi%20Legal%20Desk,%20please%20verify%20VDA%20Transport%20Nagar%20Plot%20details." target="_blank" rel="noopener noreferrer" className="bg-green-500 hover:bg-green-600 text-gray-950 font-black text-base px-8 py-4 rounded-2xl flex items-center justify-center gap-2 transition-all shadow-xl shadow-green-500/20">
+                            💬 WhatsApp Legal Desk (+91 8400565666)
+                        </a>
+                        <p className="text-[11px] text-gray-400 text-center">Fast response within 30 mins • Official Verification</p>
+                    </div>
+                </div>
+            </div>
+        `
+    },
+    {
+        id: 'blog-vda-land-pooling-scheme-varanasi-guide',
+        slug: 'vda-land-pooling-scheme-varanasi-guide-process-benefits',
+        title: "VDA Land Pooling Scheme Kya Hai? Kisano Ke Liye Fayde Aur Poori Process (2026 Guide)",
+        excerpt: "Complete 2026 guide to the Varanasi Development Authority (VDA) Land Pooling Scheme in Kallipur, Madhni & Ganjari. Learn how farmers receive 30%-50% developed plots back, zero development charges, 2-tier formulas, and step-by-step process.",
+        category: 'VDA Approvals & Townships',
+        author: 'PropertyPass Legal Desk',
+        published_at: '2026-09-13T00:00:00.000Z',
+        created_at: '2026-09-13T00:00:00.000Z',
+        coverImage: '/images/blog/vda-land-pooling-scheme-guide.png',
+        imageAlt: 'VDA Land Pooling Scheme Varanasi 2026 Guide Farmers Benefits Process',
+        tags: [
+            'VDA Land Pooling Scheme',
+            'VDA land pooling Varanasi',
+            'UP Land Pooling Policy 2021',
+            'VDA Anand Kashi Kallipur',
+            'VDA Rudra Vihar Madhni',
+            'VDA Sports City Ganjari',
+            'Varanasi land pooling process',
+            'Kisan land pooling benefits'
+        ],
+        faqs: [
+            {
+                q: "Is participation in the VDA Land Pooling Scheme mandatory?",
+                a: "No. It is entirely voluntary. VDA is inviting landowners to opt in as development partners; your land is not being forcibly acquired."
+            },
+            {
+                q: "What happens if I own less than 10 acres?",
+                a: "You will get back 30% of your original land, but it will be fully developed with roads, sewage, drainage, and electricity already provided."
+            },
+            {
+                q: "What happens if I own more than 10 acres?",
+                a: "You will get back 50% of your land, though it will be semi-developed rather than fully finished."
+            },
+            {
+                q: "Will I have to pay for converting my agricultural land to residential/commercial use?",
+                a: "No, land use conversion happens automatically once your land is pooled into a notified scheme."
+            },
+            {
+                q: "Do I have to pay development charges when I later build on my returned plot?",
+                a: "No. Development charges on the returned plot are completely waived under this policy."
+            },
+            {
+                q: "Which areas in Varanasi does this scheme currently cover?",
+                a: "Currently, it applies to land within Anand Kashi City (Kallipur), Rudra Vihar (Madhni), and Sports City (Ganjari) — all part of the Varanasi Master Plan 2031 development corridors."
+            },
+            {
+                q: "Is my returned plot legally secure?",
+                a: "Yes. Returned plots come with clear title and are registered under RERA, reducing the risk of future ownership disputes."
+            },
+            {
+                q: "How do I check if my land qualifies?",
+                a: "Contact the VDA office directly or check your khasra/plot number against the notified scheme boundaries published on the official VDA website (vdavns.com) or visit the VDA office at Varanasi."
+            }
+        ],
+        content: `
+            <div className="mb-6 p-4 bg-gray-50 border border-gray-200 rounded-2xl text-xs text-gray-500 font-semibold flex items-center justify-between">
+                <span>📅 <strong>Last updated:</strong> September 2026</span>
+                <span>🛡️ <strong>Reviewed by:</strong> PropertyPass Legal Desk</span>
+            </div>
+
+            <p className="lead text-lg text-gray-800 font-medium leading-relaxed mb-6">
+                If you own agricultural land in the villages around <strong>Kallipur, Madhni, or Ganjari in Varanasi</strong>, you've probably heard the term <strong>"Land Pooling"</strong> being discussed everywhere — at the tea stall, in panchayat meetings, and now in official Varanasi Development Authority (VDA) notices. For decades, farmers dreaded the word "acquisition" because it meant losing their land for a one-time cash payment, often below market value, with years of legal disputes to follow.
+            </p>
+
+            <p className="text-gray-700 leading-relaxed mb-6">
+                The <strong>VDA Land Pooling Scheme</strong> changes that equation completely. Instead of taking your land away, the Varanasi Development Authority is inviting farmers to become <strong>development partners</strong> — you give raw agricultural land, and you get back a smaller but fully developed, high-value plot with clear title, roads, sewage, and electricity already in place.
+            </p>
+
+            <div className="p-5 bg-emerald-50 border border-emerald-200 rounded-2xl mb-6 space-y-2">
+                <h4 className="font-bold text-emerald-950 text-sm">💡 In Plain Language</h4>
+                <p className="text-xs text-emerald-900 leading-relaxed">
+                    This guide breaks down exactly what the scheme is, how it works, what farmers actually gain, and the step-by-step process to participate — so landowners can make an informed decision without legal jargon.
+                </p>
+            </div>
+
+            <img src="/images/blog/vda-land-pooling-scheme-guide.png" alt="VDA Land Pooling Scheme Varanasi 2026 Guide Farmers Benefits Process" className="w-full h-auto rounded-3xl border border-gray-200 shadow-xl my-8" />
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Quick Facts: VDA Land Pooling Scheme (2026)</h2>
+            <div className="overflow-x-auto my-6 border border-gray-200 rounded-2xl shadow-sm bg-white">
+                <table className="w-full text-left text-sm text-gray-700 border-collapse">
+                    <thead className="bg-slate-900 text-white font-bold text-xs uppercase">
+                        <tr>
+                            <th className="p-3.5">Feature</th>
+                            <th className="p-3.5">Details</th>
+                        </tr>
+                    </thead>
+                    <tbody className="divide-y divide-gray-100 font-medium text-xs">
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Official Policy Approval</td>
+                            <td className="p-3.5 font-bold text-green-700">Approved in 134th VDA Board Meeting (29 June 2026)</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Legal Foundation</td>
+                            <td className="p-3.5">UP Land Pooling Policy 2021, UP Town Planning & Dev Act 1973, Model Land Pooling Act (MoHUA) 2016</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Nature of Scheme</td>
+                            <td className="p-3.5 font-bold text-blue-700">100% Voluntary Partnership (No Compulsory Acquisition)</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Township Initiative Milestone</td>
+                            <td className="p-3.5">First major township drive in 32 years (since Lalpur Awas Yojana 1994)</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Flagship Townships Covered</td>
+                            <td className="p-3.5 font-bold text-emerald-800">1. Anand Kashi (Kallipur - 250 acres) | 2. Rudra Vihar (Madhni - 165 acres) | 3. Sports City (Ganjari - 160 acres)</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Tier 1 Return (&lt; 10 Acres)</td>
+                            <td className="p-3.5 font-bold text-green-700">30% land returned back fully developed with roads, sewage, electricity</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Tier 2 Return (&gt; 10 Acres)</td>
+                            <td className="p-3.5 font-bold text-emerald-700">50% land returned back semi-developed</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">State Seed Funding</td>
+                            <td className="p-3.5 font-bold text-gray-900">₹400 Crore sanctioned by UP Government</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Farmer Disbursement to Date</td>
+                            <td className="p-3.5">Nearly ₹950 Crore disbursed by VDA across township projects</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Infrastructure Earmark</td>
+                            <td className="p-3.5">Over ₹200 Crore earmarked for infrastructure in each township</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">What Is the VDA Land Pooling Scheme?</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                The Land Pooling Scheme is a landmark urban planning policy approved by the VDA Board in its <strong>134th board meeting held on 29 June 2026</strong>, marking the first time VDA has used land pooling (instead of forced land acquisition) for large township projects. It is modeled on the <strong>Uttar Pradesh Land Pooling Policy 2021</strong>, the <strong>UP Town Planning and Development Act, 1973</strong>, and the <strong>Model Land Pooling Act (MoHUA), 2016</strong>.
+            </p>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                <strong>In simple terms:</strong> farmers voluntarily hand over their agricultural land to VDA. VDA then develops that land — laying roads, drainage, sewer lines, and electricity infrastructure — and gives back a portion of the same land to the original owner as a ready-to-build, legally clear residential or commercial plot.
+            </p>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                This is a sharp departure from the old "Awas Yojana" (housing scheme) model, where the government acquired land outright and farmers simply received a lump-sum compensation cheque — usually followed by years of court cases over "fair" valuation.
+            </p>
+            <p className="text-gray-700 leading-relaxed mb-6">
+                Notably, this is VDA's first major township initiative in <strong>32 years</strong>, since the <strong>Lalpur Awas Yojana of 1994</strong>. The scheme is currently being implemented in three flagship VDA townships:
+            </p>
+            <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 my-6">
+                <div className="p-4 bg-emerald-50 border border-emerald-200 rounded-2xl text-xs font-bold text-emerald-950">
+                    🏞️ <strong>Anand Kashi Township</strong><br/>Kallipur (250 acres)
+                </div>
+                <div className="p-4 bg-blue-50 border border-blue-200 rounded-2xl text-xs font-bold text-blue-950">
+                    🏡 <strong>Rudra Vihar Township</strong><br/>Madhni (165 acres)
+                </div>
+                <div className="p-4 bg-amber-50 border border-amber-200 rounded-2xl text-xs font-bold text-amber-950">
+                    🏏 <strong>Sports City</strong><br/>Ganjari (160 acres, next to upcoming international cricket stadium)
+                </div>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Why Is VDA Choosing Land Pooling Over Land Acquisition?</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                Traditional land acquisition has become extremely difficult for urban development authorities across India — farmer protests, litigation, and delays often stall projects for decades. VDA officials have openly acknowledged this shift in strategy.
+            </p>
+            <blockquote className="my-6 p-5 bg-green-50 border-l-4 border-green-600 rounded-r-2xl text-gray-800 text-sm font-medium leading-relaxed">
+                "The land pooling model turns landowners into genuine development partners rather than parties being dispossessed, so that the landowner, the authority, and the city all benefit together."
+                <br/><span className="text-xs font-bold text-green-700 mt-2 block">— Purna Bora, VDA Vice-Chairman</span>
+            </blockquote>
+            <p className="text-gray-700 leading-relaxed mb-6">
+                The scheme is backed by real financial commitment: the Uttar Pradesh government has sanctioned <strong>₹400 crore in seed funding</strong>, and VDA has already disbursed nearly <strong>₹950 crore to participating farmers</strong> as part of these township projects, with <strong>more than ₹200 crore earmarked for infrastructure</strong> in each township.
+            </p>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">How the Land Pooling Formula Works: The Two-Tier Structure</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                This is the part every landowner needs to understand clearly, because the return you get depends on how much land you contribute.
+            </p>
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-6 my-6">
+                <div className="p-6 bg-emerald-50 border border-emerald-200 rounded-3xl space-y-3">
+                    <span className="px-3 py-1 bg-emerald-200 text-emerald-800 text-xs font-extrabold rounded-full uppercase">Tier 1</span>
+                    <h3 className="text-xl font-extrabold text-emerald-950">Landowners Contributing Less Than 10 Acres</h3>
+                    <ul className="text-xs text-emerald-900 font-medium space-y-2 list-disc list-inside">
+                        <li>You receive <strong>30% of your original land back</strong>.</li>
+                        <li>The returned plot is <strong>fully developed</strong> — meaning roads, sewage, drainage, and electricity connections are already in place.</li>
+                        <li>You get a plot that is immediately usable or sellable on the market.</li>
+                    </ul>
+                </div>
+                <div className="p-6 bg-blue-50 border border-blue-200 rounded-3xl space-y-3">
+                    <span className="px-3 py-1 bg-blue-200 text-blue-800 text-xs font-extrabold rounded-full uppercase">Tier 2</span>
+                    <h3 className="text-xl font-extrabold text-blue-950">Landowners Contributing More Than 10 Acres</h3>
+                    <ul className="text-xs text-blue-900 font-medium space-y-2 list-disc list-inside">
+                        <li>You receive <strong>50% of your original land back</strong>.</li>
+                        <li>The returned land is <strong>semi-developed</strong> (basic infrastructure exists, but some development work is still ongoing).</li>
+                        <li>Larger contributors get a bigger share of land, reflecting their bigger stake in the project.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div className="p-5 bg-amber-50 border border-amber-200 rounded-2xl mb-6 space-y-2">
+                <h4 className="font-bold text-amber-950 text-sm">🛡️ Two Statutory Protections Applied to Both Tiers</h4>
+                <ul className="text-xs text-amber-900 space-y-2 list-disc list-inside font-medium">
+                    <li><strong>Automatic land use conversion:</strong> Your land use classification changes automatically from agricultural to residential/commercial — no separate application, SDM conversion fees, or long bureaucratic processes required.</li>
+                    <li><strong>Clear RERA-registered title:</strong> The returned plot comes with unambiguous, legally clean ownership registered under UP RERA, removing the risk of future title disputes.</li>
+                </ul>
+            </div>
+
+            <!-- Mid-Article Legal Desk CTA -->
+            <div className="my-8 p-6 md:p-8 bg-slate-900 text-white rounded-3xl shadow-xl border border-slate-800 relative overflow-hidden">
+                <div className="relative z-10 space-y-4">
+                    <div className="inline-flex items-center gap-2 px-3 py-1 bg-green-500/20 border border-green-500/30 text-green-400 text-xs font-bold rounded-full uppercase tracking-wider">
+                        🛡️ PropertyPass Legal Desk Support
+                    </div>
+                    <h3 className="text-2xl font-bold text-white tracking-tight">Kallipur, Madhni Ya Ganjari Mein Land Verification Karwayein</h3>
+                    <p className="text-sm text-gray-300 leading-relaxed max-w-2xl">
+                        Aapki zameen VDA Land Pooling notified zone mein aati hai ya nahi? Plot documents aur Khatauni status verify karwane ke liye hamare Varanasi legal desk se connect karein.
+                    </p>
+                    <div className="pt-2 flex flex-col sm:flex-row items-center gap-4">
+                        <a href="https://wa.me/918400565666?text=Hi%20PropertyPass%20Team,%20I%20want%20to%20verify%20my%20land%20details%20under%20VDA%20Land%20Pooling%20Scheme." target="_blank" rel="noopener noreferrer" className="w-full sm:w-auto bg-green-600 hover:bg-green-700 text-white font-bold text-sm px-6 py-3.5 rounded-xl flex items-center justify-center gap-2 transition-all shadow-lg shadow-green-900/30">
+                            📱 Connect with Legal Desk on WhatsApp (+91 8400565666) →
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Top 6 Benefits for Farmers</h2>
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 my-6">
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl">
+                    <h3 className="font-extrabold text-gray-900 text-base mb-2">1. No Development Charges on Returned Plot</h3>
+                    <p className="text-xs text-gray-700 leading-relaxed">Normally, when you construct on a plot and get your building map approved, you pay a "development charge" to the authority. Under this policy, that charge is completely waived for plots returned through land pooling — a direct financial saving for every participating farmer.</p>
+                </div>
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl">
+                    <h3 className="font-extrabold text-gray-900 text-base mb-2">2. Massive Jump in Land Value</h3>
+                    <p className="text-xs text-gray-700 leading-relaxed">Raw agricultural land ("kachcha" land) sells for a fraction of what a developed residential or commercial plot commands. Once VDA lays roads, sewage lines, and electricity, and land use changes, the market value of your remaining share can be many times higher than what your entire original raw plot was worth.</p>
+                </div>
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl">
+                    <h3 className="font-extrabold text-gray-900 text-base mb-2">3. No Forced Acquisition, No Legal Battles</h3>
+                    <p className="text-xs text-gray-700 leading-relaxed">Because participation is voluntary and structured as a partnership, farmers avoid the adversarial acquisition process, drawn-out compensation disputes, and years of litigation that have plagued land acquisition cases across Uttar Pradesh and India.</p>
+                </div>
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl">
+                    <h3 className="font-extrabold text-gray-900 text-base mb-2">4. Ready Infrastructure, Zero Extra Investment</h3>
+                    <p className="text-xs text-gray-700 leading-relaxed">VDA bears the entire cost of building roads, sewer lines, drainage, and power infrastructure on the pooled land. You don't have to spend a single rupee developing your own plot before it becomes usable or sellable.</p>
+                </div>
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl">
+                    <h3 className="font-extrabold text-gray-900 text-base mb-2">5. Legally Backed, Government-Funded Project</h3>
+                    <p className="text-xs text-gray-700 leading-relaxed">This isn't a private developer scheme with uncertain follow-through. It runs under the UP Land Pooling Policy 2021 and Model Land Pooling Act, backed by UP state government seed funding of ₹400 crore.</p>
+                </div>
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl">
+                    <h3 className="font-extrabold text-gray-900 text-base mb-2">6. Long-Term Wealth Creation for Families</h3>
+                    <p className="text-xs text-gray-700 leading-relaxed">A developed plot in a planned township — complete with schools, hospitals, commercial centers, and hotels as in Anand Kashi Township — becomes a durable, appreciating family asset that supports future generations.</p>
+                </div>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">VDA Land Pooling Process: Step-by-Step Guide</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                Here's how the process typically works for a landowner in the notified project areas (Kallipur, Madhni, Ganjari, and other master-plan development corridors):
+            </p>
+            <div className="space-y-4 my-6">
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl flex items-start gap-4">
+                    <span className="w-8 h-8 rounded-full bg-green-600 text-white flex items-center justify-center font-bold text-xs shrink-0">1</span>
+                    <div>
+                        <h4 className="font-bold text-gray-900 text-sm">Step 1: Check if Your Land Falls in a Notified Zone</h4>
+                        <p className="text-xs text-gray-700 leading-relaxed mt-1">Land pooling currently applies to land within the development corridors defined by the Varanasi Master Plan 2031 — specifically Anand Kashi City (Kallipur), Rudra Vihar (Madhni), and Sports City (Ganjari). Visit the VDA office or website to confirm whether your khasra/plot number falls within a notified scheme area.</p>
+                    </div>
+                </div>
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl flex items-start gap-4">
+                    <span className="w-8 h-8 rounded-full bg-green-600 text-white flex items-center justify-center font-bold text-xs shrink-0">2</span>
+                    <div>
+                        <h4 className="font-bold text-gray-900 text-sm">Step 2: Voluntary Consent and Documentation</h4>
+                        <p className="text-xs text-gray-700 leading-relaxed mt-1">You submit your consent along with land ownership documents (khatauni, khasra, sale deed, etc.) to VDA. Because the scheme is voluntary, there is no compulsion — but participation is what allows you to benefit from the pooling formula.</p>
+                    </div>
+                </div>
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl flex items-start gap-4">
+                    <span className="w-8 h-8 rounded-full bg-green-600 text-white flex items-center justify-center font-bold text-xs shrink-0">3</span>
+                    <div>
+                        <h4 className="font-bold text-gray-900 text-sm">Step 3: Land Measurement and Categorization</h4>
+                        <p className="text-xs text-gray-700 leading-relaxed mt-1">VDA measures your contributed land and categorizes you into the applicable tier — below 10 acres or above 10 acres — which determines your return ratio (30% fully developed or 50% semi-developed).</p>
+                    </div>
+                </div>
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl flex items-start gap-4">
+                    <span className="w-8 h-8 rounded-full bg-green-600 text-white flex items-center justify-center font-bold text-xs shrink-0">4</span>
+                    <div>
+                        <h4 className="font-bold text-gray-900 text-sm">Step 4: Land Use Conversion (Automatic)</h4>
+                        <p className="text-xs text-gray-700 leading-relaxed mt-1">Once your land is pooled into the scheme, the land use classification is automatically converted from agricultural to residential/commercial as per the master plan — no separate conversion application is required.</p>
+                    </div>
+                </div>
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl flex items-start gap-4">
+                    <span className="w-8 h-8 rounded-full bg-green-600 text-white flex items-center justify-center font-bold text-xs shrink-0">5</span>
+                    <div>
+                        <h4 className="font-bold text-gray-900 text-sm">Step 5: Development Work by VDA</h4>
+                        <p className="text-xs text-gray-700 leading-relaxed mt-1">VDA carries out infrastructure development — internal roads, sewage systems, drainage networks, and electricity supply — across the pooled land parcel.</p>
+                    </div>
+                </div>
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl flex items-start gap-4">
+                    <span className="w-8 h-8 rounded-full bg-green-600 text-white flex items-center justify-center font-bold text-xs shrink-0">6</span>
+                    <div>
+                        <h4 className="font-bold text-gray-900 text-sm">Step 6: Plot Allotment and Return</h4>
+                        <p className="text-xs text-gray-700 leading-relaxed mt-1">Once development is complete (or substantially complete for the semi-developed category), your share of the land is returned to you as a demarcated, RERA-registered plot with a clear title.</p>
+                    </div>
+                </div>
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl flex items-start gap-4">
+                    <span className="w-8 h-8 rounded-full bg-green-600 text-white flex items-center justify-center font-bold text-xs shrink-0">7</span>
+                    <div>
+                        <h4 className="font-bold text-gray-900 text-sm">Step 7: Registration and Free Map Approval</h4>
+                        <p className="text-xs text-gray-700 leading-relaxed mt-1">When you're ready to build, your building map approval on the returned plot is processed without any development charge, since it was already covered under the pooling policy.</p>
+                    </div>
+                </div>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">A Real Example: Anand Kashi Township, Kallipur</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                To understand how this looks in practice, consider <strong>Anand Kashi Township</strong> — VDA's flagship project under this policy, spread across 250 acres in Kallipur.
+            </p>
+            <ul className="list-disc list-inside space-y-2 mb-6 text-gray-700 text-sm font-medium">
+                <li>It is planned as Varanasi's first theme-based gated city, inspired by Kashi's cultural heritage.</li>
+                <li>The first phase includes over 300 residential plots, ranging from 72 sq m to 450 sq m.</li>
+                <li>Planned facilities include hotels, hospitals, schools, group housing, and commercial establishments.</li>
+                <li>Plots are being allotted through a transparent lottery system, with successful applicants getting plots at the base rate.</li>
+                <li>RERA registration for the project is underway, with launch expected around July 2026.</li>
+                <li>As of the policy's approval, landowners had already contributed over <strong>45–55 acres</strong> across Kallipur and Madhni voluntarily under the land pooling model.</li>
+            </ul>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Comparison: Old Land Acquisition vs VDA Land Pooling Scheme</h2>
+            <div className="overflow-x-auto my-6 border border-gray-200 rounded-2xl shadow-sm bg-white">
+                <table className="w-full text-left text-sm text-gray-700 border-collapse">
+                    <thead className="bg-slate-900 text-white font-bold text-xs uppercase">
+                        <tr>
+                            <th className="p-3.5">Feature</th>
+                            <th className="p-3.5">Old Land Acquisition</th>
+                            <th className="p-3.5 text-green-400">VDA Land Pooling Scheme</th>
+                        </tr>
+                    </thead>
+                    <tbody className="divide-y divide-gray-100 font-medium text-xs">
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Nature of participation</td>
+                            <td className="p-3.5 text-red-600">Compulsory</td>
+                            <td className="p-3.5 font-bold text-green-700">Voluntary</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">What you receive</td>
+                            <td className="p-3.5">One-time cash compensation</td>
+                            <td className="p-3.5 font-bold text-green-700">Developed / semi-developed land back</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Legal disputes</td>
+                            <td className="p-3.5 text-red-600">Common, often multi-year court cases</td>
+                            <td className="p-3.5 font-bold text-green-700">Minimal — no forced taking</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Land value after process</td>
+                            <td className="p-3.5">Compensation often below market rate</td>
+                            <td className="p-3.5 font-bold text-green-700">Developed plot value much higher than raw land</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Development charges</td>
+                            <td className="p-3.5">Not applicable (land taken outright)</td>
+                            <td className="p-3.5 font-bold text-green-700">Waived on returned plot</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Ownership after process</td>
+                            <td className="p-3.5 text-red-600">None — land transferred fully to authority</td>
+                            <td className="p-3.5 font-bold text-green-700">You retain a smaller, higher-value share</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Infrastructure</td>
+                            <td className="p-3.5">Not your concern — land is gone</td>
+                            <td className="p-3.5 font-bold text-green-700">Built by VDA on your remaining share</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Legal Framework Backing the Scheme</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                Farmers should know that this isn't an ad-hoc arrangement — it's built on solid statutory foundations:
+            </p>
+            <ul className="list-disc list-inside space-y-2 mb-6 text-gray-700 text-sm font-medium">
+                <li><strong>Uttar Pradesh Land Pooling Policy, 2021</strong></li>
+                <li><strong>UP Town Planning and Development Act, 1973</strong></li>
+                <li><strong>Model Land Pooling Act, 2016</strong> (Ministry of Housing and Urban Affairs, Government of India)</li>
+                <li><strong>Alignment with the Varanasi Master Plan 2031</strong></li>
+            </ul>
+            <p className="text-gray-700 leading-relaxed mb-6">
+                This legal backing means the scheme has statutory legitimacy and isn't dependent on informal assurances from officials.
+            </p>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Frequently Asked Questions (FAQs)</h2>
+            <div className="space-y-4 my-6">
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">Q1. Is participation in the VDA Land Pooling Scheme mandatory?</h4>
+                    <p className="text-sm text-gray-600">No. It is entirely voluntary. VDA is inviting landowners to opt in; your land is not being forcibly acquired.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">Q2. What happens if I own less than 10 acres?</h4>
+                    <p className="text-sm text-gray-600">You will get back 30% of your original land, but it will be fully developed with roads, sewage, drainage, and electricity already provided.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">Q3. What happens if I own more than 10 acres?</h4>
+                    <p className="text-sm text-gray-600">You will get back 50% of your land, though it will be semi-developed rather than fully finished.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">Q4. Will I have to pay for converting my agricultural land to residential/commercial use?</h4>
+                    <p className="text-sm text-gray-600">No, land use conversion happens automatically once your land is pooled into a notified scheme.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">Q5. Do I have to pay development charges when I later build on my returned plot?</h4>
+                    <p className="text-sm text-gray-600">No. Development charges on the returned plot are waived under this policy.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">Q6. Which areas in Varanasi does this scheme currently cover?</h4>
+                    <p className="text-sm text-gray-600">Currently, it applies to land within Anand Kashi City (Kallipur), Rudra Vihar (Madhni), and Sports City (Ganjari) — all part of the Varanasi Master Plan 2031 development corridors. VDA may extend the policy to other notified zones in future.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">Q7. Is my returned plot legally secure?</h4>
+                    <p className="text-sm text-gray-600">Yes. Returned plots come with clear title and are registered under RERA, reducing the risk of future ownership disputes.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">Q8. How do I check if my land qualifies?</h4>
+                    <p className="text-sm text-gray-600">Contact the VDA office directly or check your khasra/plot number against the notified scheme boundaries published on the official VDA website (vdavns.com) or visit the VDA office at Varanasi.</p>
+                </div>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Final Thoughts</h2>
+            <p className="text-gray-700 leading-relaxed mb-6">
+                For generations, farmers around expanding Indian cities have watched their agricultural land get absorbed into "development" while receiving little more than a compensation cheque and a sense of having lost out. The <strong>VDA Land Pooling Scheme</strong> flips that script — turning farmers into stakeholders in Varanasi's urban growth story, with tangible, higher-value, legally secure assets to show for it.
+            </p>
+            <p className="text-gray-700 leading-relaxed mb-6">
+                If your land falls within Kallipur, Madhni, Ganjari, or any future notified corridor under the Varanasi Master Plan 2031, it is worth visiting the VDA office or checking the official VDA website for the latest documentation requirements and application process before deciding whether to participate.
+            </p>
+
+            <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl text-xs text-gray-600 leading-relaxed my-6">
+                <p className="font-bold text-gray-900 mb-1">📜 Disclaimer</p>
+                This article is for general informational purposes based on publicly available VDA press releases and official policy announcements as of September 2026. For land-specific eligibility, exact plot allotment, and legal documentation, always consult the Varanasi Development Authority office directly or a qualified property lawyer before taking any action.
+            </div>
+
+            <div className="p-6 bg-slate-900 text-white rounded-3xl my-8 space-y-3">
+                <h4 className="font-bold text-lg text-emerald-400">🏛️ Official VDA Contact Details</h4>
+                <ul className="text-xs space-y-1.5 font-medium text-gray-300">
+                    <li><strong>Website:</strong> <a href="http://vdavns.com" target="_blank" rel="noopener noreferrer" className="text-green-400 underline">vdavns.com</a></li>
+                    <li><strong>Vice-Chairman Office:</strong> 0542-2282455</li>
+                    <li><strong>Secretary Office:</strong> 0542-2280326</li>
+                    <li><strong>Email:</strong> vdavaranasi@gmail.com</li>
+                </ul>
+            </div>
+
+            <!-- End-Article Legal Desk CTA -->
+            <div className="my-12 p-8 md:p-10 bg-gradient-to-br from-green-900 via-emerald-950 to-slate-900 text-white rounded-3xl shadow-2xl border border-green-800/40 relative overflow-hidden text-center md:text-left">
+                <div className="flex flex-col md:flex-row items-center justify-between gap-8">
+                    <div className="space-y-3 max-w-2xl">
+                        <span className="inline-block bg-green-500/20 text-green-300 border border-green-500/30 text-xs font-bold px-3.5 py-1 rounded-full uppercase tracking-wider">PropertyPass Legal Verification Desk</span>
+                        <h3 className="text-2xl md:text-3xl font-extrabold text-white">Need Official Document Check for Land Pooling?</h3>
+                        <p className="text-sm text-gray-300 leading-relaxed">
+                            Connect directly with PropertyPass Legal Team in Varanasi to verify Khatauni, Khasra, VDA notified boundaries, and RERA registration status.
+                        </p>
+                    </div>
+                    <div className="shrink-0 flex flex-col gap-3 w-full md:w-auto">
+                        <a href="https://wa.me/918400565666?text=Hi%20Legal%20Desk,%20please%20verify%20my%20land%20pooling%20documents." target="_blank" rel="noopener noreferrer" className="bg-green-500 hover:bg-green-600 text-gray-950 font-black text-base px-8 py-4 rounded-2xl flex items-center justify-center gap-2 transition-all shadow-xl shadow-green-500/20">
+                            💬 WhatsApp Legal Desk (+91 8400565666)
+                        </a>
+                        <p className="text-[11px] text-gray-400 text-center">Fast response within 30 mins • Official Verification</p>
+                    </div>
+                </div>
+            </div>
+        `
+    },
+    {
         id: 'blog-vda-kallipur-residential-plot-scheme-guide',
         slug: 'vda-kallipur-residential-plot-scheme-varanasi-eligibility-price-guide',
         title: "VDA Kallipur Residential Plot Scheme, Varanasi: Eligibility, Price List & Complete Guide (2026)",
