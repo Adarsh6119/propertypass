@@ -105,6 +105,8 @@ export default function sitemap() {
         { url: 'https://propertypass.in/residential-plot-in-varanasi', lastModified: new Date(), changeFrequency: 'daily', priority: 1 },
         { url: 'https://propertypass.in/commercial-plot-in-varanasi', lastModified: new Date(), changeFrequency: 'daily', priority: 1 },
         { url: 'https://propertypass.in/vda-approved-plot-in-varanasi', lastModified: new Date(), changeFrequency: 'daily', priority: 1 },
+        { url: 'https://propertypass.in/nagar-nigam-plots-in-varanasi', lastModified: new Date(), changeFrequency: 'daily', priority: 1 },
+        { url: 'https://propertypass.in/invest-in-land-in-varanasi', lastModified: new Date(), changeFrequency: 'daily', priority: 1 },
         { url: 'https://propertypass.in/registry-process-in-varanasi', lastModified: new Date(), changeFrequency: 'daily', priority: 1 },
         { url: 'https://propertypass.in/varanasi-property-verification', lastModified: new Date(), changeFrequency: 'weekly', priority: 1 },
         { url: 'https://propertypass.in/verified-properties-under-50-lakh-varanasi', lastModified: new Date(), changeFrequency: 'weekly', priority: 0.9 },

@@ -59,6 +59,12 @@ export default function Footer() {
                                 </Link>
                             </li>
                             <li>
+                                <Link href="/nagar-nigam-plots-in-varanasi" className="hover:text-green-400 transition-colors flex items-center gap-1.5 font-medium text-gray-300">
+                                    <ChevronRight className="w-3.5 h-3.5 text-green-500 flex-shrink-0" />
+                                    Nagar Nigam Plots in Varanasi
+                                </Link>
+                            </li>
+                            <li>
                                 <Link href="/vda-approved-hub" className="hover:text-green-400 transition-colors flex items-center gap-1.5">
                                     <ChevronRight className="w-3.5 h-3.5 text-gray-600 flex-shrink-0" />
                                     VDA Approved Hub
@@ -95,6 +101,12 @@ export default function Footer() {
                     <div>
                         <h3 className="text-base font-bold mb-4 text-white uppercase tracking-wider">Quick Links & Guides</h3>
                         <ul className="space-y-2.5 text-gray-400 text-sm">
+                            <li>
+                                <Link href="/invest-in-land-in-varanasi" className="hover:text-green-400 transition-colors flex items-center gap-1.5 font-medium text-gray-300">
+                                    <ChevronRight className="w-3.5 h-3.5 text-green-500 flex-shrink-0" />
+                                    Outstation Land Investment Guide
+                                </Link>
+                            </li>
                             <li>
                                 <Link href="/registry-process-in-varanasi" className="hover:text-green-400 transition-colors flex items-center gap-1.5 font-medium text-gray-300">
                                     <ChevronRight className="w-3.5 h-3.5 text-green-500 flex-shrink-0" />
