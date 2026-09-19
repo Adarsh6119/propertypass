@@ -17,7 +17,7 @@ import {
     CheckSquare, ShieldCheck, AlertCircle
 } from 'lucide-react';
 
-export const revalidate = 3600; // ISR 1 hour
+export const dynamic = 'force-static';
 
 export async function generateMetadata() {
     const title = "Investing in Land in Varanasi | Guide for Outstation & Non-Resident Buyers";

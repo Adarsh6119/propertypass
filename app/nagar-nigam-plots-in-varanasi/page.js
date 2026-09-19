@@ -15,7 +15,7 @@ import {
     FileCheck, Building2, Phone, MessageCircle, Clock, Map, Check
 } from 'lucide-react';
 
-export const revalidate = 3600; // ISR 1 hour
+export const dynamic = 'force-static';
 
 export async function generateMetadata() {
     const title = "Nagar Nigam Plots in Varanasi | Freehold Land in All Areas";
