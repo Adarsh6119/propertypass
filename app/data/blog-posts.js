@@ -11751,6 +11751,2053 @@ export const staticBlogPosts = [
                 </div>
             </div>
         `
+    },
+    {
+        id: 'blog-vda-registry-vs-stamp-duty-varanasi',
+        slug: 'vda-registry-vs-stamp-duty-varanasi',
+        title: "VDA Property Registry vs Stamp Duty in Varanasi (2026): Who Charges What and How to Do It Right",
+        excerpt: "Confused between VDA registry and stamp duty in Varanasi? See who charges what, 2026 rates, circle rates, documents and the step-by-step process.",
+        category: 'Property Registration & Legal',
+        author: 'PropertyPass Legal Desk (Reviewed by Adv. R.K. Sharma, Varanasi District Court)',
+        published_at: '2026-09-19T00:00:00.000Z',
+        created_at: '2026-09-19T00:00:00.000Z',
+        coverImage: '/images/blog/vda-registry-vs-stamp-duty-varanasi-guide.png',
+        imageAlt: 'VDA Property Registry vs Stamp Duty in Varanasi 2026 Guide',
+        tags: [
+            'VDA registry vs stamp duty Varanasi',
+            'stamp duty in Varanasi 2026',
+            'Varanasi registry charges',
+            'VDA approved plot registry',
+            'circle rate Varanasi',
+            'VDA mutation',
+            'property registration Varanasi',
+            'IGRSUP Varanasi stamp duty',
+            'Varanasi SRO property registration'
+        ],
+        faqs: [
+            {
+                q: "Do I pay stamp duty to VDA?",
+                a: "No. Stamp duty and the registration fee are paid to the UP Stamp & Registration Department through IGRSUP. VDA charges only its own dues, such as allotment, service and mutation charges."
+            },
+            {
+                q: "What is the stamp duty in Varanasi in 2026?",
+                a: "It is 7% for men, 6% for a sole woman buyer (property up to ₹1 crore) and about 6.5% for joint male–female ownership, plus a 1% registration fee."
+            },
+            {
+                q: "How much will registry cost on a ₹50 lakh property?",
+                a: "About ₹4,00,000 for a male buyer (8%), ₹3,50,000 for a sole woman buyer (7%) and ₹3,75,000 for joint male–female ownership. This assumes the circle-rate value isn't higher, and deed-writer and advocate fees are extra."
+            },
+            {
+                q: "Is stamp duty different inside VDA areas?",
+                a: "No, the rate is the same across UP. The circle-rate value on which it is charged varies by area."
+            },
+            {
+                q: "What if I register below the circle rate?",
+                a: "You still pay duty on the circle-rate value."
+            },
+            {
+                q: "Do women get a discount in Varanasi?",
+                a: "Yes, a 1% concession on properties up to ₹1 crore registered in a woman's name."
+            },
+            {
+                q: "Can I register a plot in an unapproved colony?",
+                a: "Registration and approval are separate. Even if a deed is registered, the plot may lack VDA approval, which can mean no map sanction, demolition risk and trouble getting a loan. Check VDA's list and consult an advocate before paying any advance."
+            },
+            {
+                q: "What is the difference between registry and mutation?",
+                a: "Registry transfers legal title through a registered deed. Mutation (VDA, dakhil-kharij, Nagar Nigam) updates the records so they show your name. You need both."
+            },
+            {
+                q: "Is Aadhaar mandatory for registry?",
+                a: "Yes. Biometric authentication of buyer, seller and witnesses has been required since 1 February 2026."
+            },
+            {
+                q: "Can I pay stamp duty online?",
+                a: "Yes, through the IGRSUP portal, which generates an e-stamp certificate."
+            },
+            {
+                q: "How do I check whether a colony is VDA-approved?",
+                a: "Search the colony on vdavns.com/colony and match your gata/arazi number to the layout approval. For projects, also verify the UP-RERA registration."
+            }
+        ],
+        content: `
+            <div className="mb-6 p-4 bg-gray-50 border border-gray-200 rounded-2xl text-xs text-gray-500 font-semibold flex flex-wrap items-center justify-between gap-2">
+                <span>📅 <strong>Last updated:</strong> 19 September 2026</span>
+                <span>⏱️ <strong>Reading time:</strong> ~12 minutes</span>
+                <span>🛡️ <strong>Reviewed by:</strong> Adv. R.K. Sharma (Varanasi District Court) & PropertyPass Legal Desk</span>
+            </div>
+
+            <p className="lead text-lg text-gray-800 font-medium leading-relaxed mb-6">
+                Buying a plot, flat or house in Varanasi? Sooner or later someone will say, <em>"VDA se registry hogi, stamp duty alag lagegi."</em> It sounds like two systems competing for your money. In reality, they are two layers of the same purchase. Mixing them up is how buyers overpay, pay the wrong office, or buy land that can never legally be built on.
+            </p>
+
+            {/* Quick Answer Summary Card */}
+            <div className="p-6 bg-emerald-50 border border-emerald-200 rounded-3xl mb-8 space-y-3 shadow-sm" id="quick-answer">
+                <h3 className="text-xl font-extrabold text-emerald-950 flex items-center gap-2">
+                    ⚡ Quick Answer: VDA Registry vs Stamp Duty
+                </h3>
+                <p className="text-xs text-emerald-900 leading-relaxed font-medium">
+                    <strong>Stamp duty and the registration fee</strong> go to the UP Stamp & Registration Department when your deed is registered at the Sub-Registrar Office (SRO). They are not paid to VDA. 
+                </p>
+                <p className="text-xs text-emerald-900 leading-relaxed font-medium">
+                    <strong>VDA (Varanasi Development Authority)</strong> decides whether the land or building is legally approved: layout, map, NOC, dues, and mutation in its own records.
+                </p>
+                <div className="pt-2 border-t border-emerald-200/60 text-xs text-emerald-950 font-bold">
+                    📌 <strong>2026 Standard Rates:</strong> For a sale deed, stamp duty is <strong>7% for male buyers</strong>, <strong>6% for a sole woman buyer</strong> (up to ₹1 crore), and <strong>6.5% for joint male–female ownership</strong>. A <strong>1% registration fee</strong> is added, and both are charged on the higher of the deal price or the circle-rate value.
+                </div>
+            </div>
+
+            {/* Featured Image */}
+            <img src="/images/blog/vda-registry-vs-stamp-duty-varanasi-guide.png" alt="VDA Property Registry vs Stamp Duty in Varanasi 2026 Guide" className="w-full h-auto rounded-3xl border border-gray-200 shadow-xl my-8" />
+
+            {/* Table of Contents Navigation */}
+            <div className="p-6 bg-gray-50 border border-gray-200 rounded-3xl mb-8">
+                <h3 className="text-base font-extrabold text-gray-900 mb-3 flex items-center gap-2">
+                    📌 In this guide (Table of Contents)
+                </h3>
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-2 text-xs font-semibold text-green-700">
+                    <a href="#what-vda-registry-means" className="hover:underline hover:text-green-900">1. What Does "VDA Registry" Actually Mean?</a>
+                    <a href="#who-does-what" className="hover:underline hover:text-green-900">2. Who Does What: VDA, Sub-Registrar, Tehsil & Nagar Nigam</a>
+                    <a href="#stamp-duty-rates-2026" className="hover:underline hover:text-green-900">3. Stamp Duty & Registration Charges in Varanasi (2026)</a>
+                    <a href="#stamp-duty-calculator" className="hover:underline hover:text-green-900">4. Interactive Stamp Duty & Registry Fee Calculator</a>
+                    <a href="#circle-rate-varanasi" className="hover:underline hover:text-green-900">5. Circle Rate in Varanasi: The Number That Decides Your Bill</a>
+                    <a href="#worked-examples" className="hover:underline hover:text-green-900">6. Worked Examples: What Will You Actually Pay?</a>
+                    <a href="#vda-approval-checks" className="hover:underline hover:text-green-900">7. VDA Rules That Decide Whether Your Registry Is Safe</a>
+                    <a href="#vda-allotted-property" className="hover:underline hover:text-green-900">8. Buying or Transferring VDA-Allotted Property</a>
+                    <a href="#step-by-step-process" className="hover:underline hover:text-green-900">9. Step-by-Step: How to Get Your Registry Done in 2026</a>
+                    <a href="#documents-checklist" className="hover:underline hover:text-green-900">10. Mandatory Documents Checklist</a>
+                    <a href="#2025-26-changes" className="hover:underline hover:text-green-900">11. What Changed in 2025–26 (New Rules Timeline)</a>
+                    <a href="#buyer-mistakes" className="hover:underline hover:text-green-900">12. 8 Mistakes That Cost Varanasi Buyers Lakhs</a>
+                    <a href="#faqs" className="hover:underline hover:text-green-900">13. Frequently Asked Questions (FAQs)</a>
+                </div>
+            </div>
+
+            {/* Section 1 */}
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4" id="what-vda-registry-means">1. What Does "VDA Registry" Actually Mean?</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                VDA was established on <strong>19 August 1974</strong> under the UP Urban Planning and Development Act 1973 and plans development across a large area, spanning roughly 793 sq. km from Varanasi city out to Mughalsarai and hundreds of surrounding villages. It is a planning and development authority, <strong>not a property registration office</strong>.
+            </p>
+            <p className="text-gray-700 leading-relaxed mb-6">
+                When property dealers or buyers in Varanasi say "VDA registry", they are usually referring to one of three distinct situations:
+            </p>
+
+            <ul className="list-disc list-inside space-y-2 text-sm text-gray-700 font-medium mb-6">
+                <li><strong>A plot in a VDA-approved private colony:</strong> The seller is a private owner or colonizer, and VDA's role is strictly that it approved the layout map.</li>
+                <li><strong>A VDA-allotted plot or flat:</strong> Direct property allotted by VDA (e.g. Kallipur scheme, Lalpur housing) or a resale from an earlier allottee.</li>
+                <li><strong>A flat in a builder project:</strong> An apartment in a private multi-storey project approved by VDA and registered with <a href="https://up-rera.in" target="_blank" rel="noopener noreferrer" className="text-green-600 underline font-bold">UP-RERA</a>.</li>
+            </ul>
+
+            <div className="p-4 bg-amber-50 border-l-4 border-amber-500 rounded-r-2xl mb-6 text-xs text-amber-900 leading-relaxed font-medium">
+                <strong>⚖️ Legal Fact:</strong> In all three cases, the sale deed is registered at a Sub-Registrar Office (SRO) under the UP Stamp and Registration Department. Section 17 of the Indian Registration Act 1908 requires immovable-property transactions valued above ₹100 to be registered at the Sub-Registrar Office. VDA paperwork can <strong>never replace</strong> a registered sale deed.
+            </div>
+
+            <div className="overflow-x-auto my-6 border border-gray-200 rounded-2xl shadow-sm bg-white">
+                <table className="w-full text-left text-sm text-gray-700 border-collapse">
+                    <thead className="bg-slate-900 text-white font-bold text-xs uppercase">
+                        <tr>
+                            <th className="p-3.5">Your Situation</th>
+                            <th className="p-3.5">Where is the deed registered?</th>
+                            <th className="p-3.5">Stamp Duty & Fee</th>
+                            <th className="p-3.5">The VDA check that matters most</th>
+                            <th className="p-3.5">After registry</th>
+                        </tr>
+                    </thead>
+                    <tbody className="divide-y divide-gray-100 font-medium text-xs">
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Plot in a private colony</td>
+                            <td className="p-3.5">Sub-Registrar Office (SRO)</td>
+                            <td className="p-3.5">UP rates on higher of deal price or circle-rate value</td>
+                            <td className="p-3.5 font-bold text-green-700">Is the colony layout and your gata number on VDA's approved list?</td>
+                            <td className="p-3.5">Dakhil-kharij, Nagar Nigam mutation, map sanction before building</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Fresh VDA allotment</td>
+                            <td className="p-3.5">Registered at SRO as per allotment terms</td>
+                            <td className="p-3.5">Depends on deed type; get exact figure in writing from VDA</td>
+                            <td className="p-3.5 font-bold text-blue-700">Full payment & dues clearance certificate from VDA</td>
+                            <td className="p-3.5">Update VDA records & file property tax</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Resale of a VDA property</td>
+                            <td className="p-3.5">Sub-Registrar Office (SRO)</td>
+                            <td className="p-3.5">Standard sale-deed rates (7%/6% + 1%)</td>
+                            <td className="p-3.5 font-bold text-purple-700">No-dues certificate, tenure (leasehold vs freehold), VDA transfer NOC</td>
+                            <td className="p-3.5">VDA mutation, dakhil-kharij (revenue)</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Builder flat</td>
+                            <td className="p-3.5">Agreement + Sale deed at SRO</td>
+                            <td className="p-3.5">Standard sale-deed rates</td>
+                            <td className="p-3.5 font-bold text-amber-700">VDA approved map, UP-RERA registration, Completion/Occupancy Certificate</td>
+                            <td className="p-3.5">Municipal mutation, RWA society transfer</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            {/* Section 2 */}
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4" id="who-does-what">2. Who Does What: VDA, Sub-Registrar, Tehsil and Nagar Nigam</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                To avoid confusion, understand that property purchase in Varanasi involves four distinct government departments. Here is the exact role of each office:
+            </p>
+
+            <div className="overflow-x-auto my-6 border border-gray-200 rounded-2xl shadow-sm bg-white">
+                <table className="w-full text-left text-sm text-gray-700 border-collapse">
+                    <thead className="bg-slate-900 text-white font-bold text-xs uppercase">
+                        <tr>
+                            <th className="p-3.5">Department</th>
+                            <th className="p-3.5">Main Job</th>
+                            <th className="p-3.5">You Pay</th>
+                            <th className="p-3.5">Official Portal</th>
+                            <th className="p-3.5">Proof You Get</th>
+                        </tr>
+                    </thead>
+                    <tbody className="divide-y divide-gray-100 font-medium text-xs">
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">VDA (Varanasi Development Authority)</td>
+                            <td className="p-3.5">Layout and building map approval, allotment, NOC, dues, mutation in VDA records</td>
+                            <td className="p-3.5">Allotment dues & service charges (Never stamp duty)</td>
+                            <td className="p-3.5"><a href="https://vdavns.com" target="_blank" rel="noopener noreferrer" className="text-green-600 underline font-bold">vdavns.com</a><br/><a href="https://vdapms.in" target="_blank" rel="noopener noreferrer" className="text-green-600 underline font-bold">vdapms.in</a><br/><a href="http://noc.vdavns.com" target="_blank" rel="noopener noreferrer" className="text-green-600 underline font-bold">noc.vdavns.com</a></td>
+                            <td className="p-3.5 font-bold text-emerald-800">Approved layout/map, no-dues certificate, VDA mutation order</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Sub-Registrar Office (SRO)</td>
+                            <td className="p-3.5">Registers sale deeds & legal transfers, collects stamp duty and registration fee</td>
+                            <td className="p-3.5 font-bold text-green-700">Stamp duty (6%–7%) + 1% registration fee</td>
+                            <td className="p-3.5"><a href="https://igrsup.gov.in" target="_blank" rel="noopener noreferrer" className="text-green-600 underline font-bold">igrsup.gov.in</a></td>
+                            <td className="p-3.5 font-bold text-blue-800">Registered Sale Deed with e-Stamp certificate</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Tehsil (Revenue Dept)</td>
+                            <td className="p-3.5">Updates state land revenue records (dakhil-kharij, land classification, Khatauni)</td>
+                            <td className="p-3.5">Nominal revenue mutation fee</td>
+                            <td className="p-3.5"><a href="https://upbhulekh.gov.in" target="_blank" rel="noopener noreferrer" className="text-green-600 underline font-bold">upbhulekh.gov.in</a></td>
+                            <td className="p-3.5 font-bold text-purple-800">Updated Khatauni in your name</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Nagar Nigam Varanasi</td>
+                            <td className="p-3.5">Records new owner in municipal registers for house tax & urban service billing</td>
+                            <td className="p-3.5">Annual house tax & municipal dues</td>
+                            <td className="p-3.5">Nagar Nigam Office / Portal</td>
+                            <td className="p-3.5 font-bold text-slate-800">House-tax assessment record in your name</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <p className="text-gray-700 leading-relaxed mb-6">
+                VDA's online property management system (<a href="https://vdapms.in" target="_blank" rel="noopener noreferrer" className="text-green-600 underline font-bold">vdapms.in</a>) lets allottees check and pay dues online. Its <em>Janhit UPDA</em> online portal handles mutation, refund status, lease-to-freehold conversion, duplicate allotment letters, and building map approvals. <strong>Registry, mutation, and layout approval are three separate jobs</strong> — skipping any one of them causes severe legal or financial problems down the line.
+            </p>
+
+            <!-- Mid-Article Legal Desk CTA -->
+            <div className="my-8 p-6 md:p-8 bg-slate-900 text-white rounded-3xl shadow-xl border border-slate-800 relative overflow-hidden">
+                <div className="relative z-10 space-y-4">
+                    <div className="inline-flex items-center gap-2 px-3 py-1 bg-green-500/20 border border-green-500/30 text-green-400 text-xs font-bold rounded-full uppercase tracking-wider">
+                        🛡️ PropertyPass Legal Verification Desk
+                    </div>
+                    <h3 className="text-2xl font-bold text-white tracking-tight">Buying Property in Varanasi? Avoid Paying Wrong Dues</h3>
+                    <p className="text-sm text-gray-300 leading-relaxed max-w-2xl">
+                        Advance dene se pehle property title, circle-rate valuation, VDA layout sanction, and exact stamp duty bill verify karwayein.
+                    </p>
+                    <div className="pt-2 flex flex-col sm:flex-row items-center gap-4">
+                        <a href="https://wa.me/918400565666?text=Hi%20PropertyPass%20Team,%20I%20need%20stamp%20duty%20and%20VDA%20verification%20for%20a%20property%20in%20Varanasi." target="_blank" rel="noopener noreferrer" className="w-full sm:w-auto bg-green-600 hover:bg-green-700 text-white font-bold text-sm px-6 py-3.5 rounded-xl flex items-center justify-center gap-2 transition-all shadow-lg shadow-green-900/30">
+                            📱 Connect with Legal Desk on WhatsApp (+91 8400565666) →
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            {/* Section 3 */}
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4" id="stamp-duty-rates-2026">3. Stamp Duty and Registration Charges in Varanasi (2026)</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                Stamp duty on property sales is uniform across all cities of Uttar Pradesh under the UP Stamp Act. It does not change whether you buy in a high-end VDA colony or an old-city mohalla. What changes between areas is the <strong>circle rate valuation</strong> on which duty is calculated.
+            </p>
+
+            <div className="overflow-x-auto my-6 border border-gray-200 rounded-2xl shadow-sm bg-white">
+                <table className="w-full text-left text-sm text-gray-700 border-collapse">
+                    <thead className="bg-slate-900 text-white font-bold text-xs uppercase">
+                        <tr>
+                            <th className="p-3.5">Transaction Type</th>
+                            <th className="p-3.5">Stamp Duty Rate</th>
+                            <th className="p-3.5">Registration Fee</th>
+                            <th className="p-3.5">Effective Total Charge</th>
+                        </tr>
+                    </thead>
+                    <tbody className="divide-y divide-gray-100 font-medium text-xs">
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Sale Deed — Male Buyer</td>
+                            <td className="p-3.5 font-bold text-gray-900">7%</td>
+                            <td className="p-3.5">1% (uncapped)</td>
+                            <td className="p-3.5 font-bold text-red-700">8% of total value</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Sale Deed — Sole Woman Buyer</td>
+                            <td className="p-3.5 font-bold text-green-700">6% (7% minus 1% rebate up to ₹1 Cr value)</td>
+                            <td className="p-3.5">1% (uncapped)</td>
+                            <td className="p-3.5 font-bold text-green-700">7% of total value</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Sale Deed — Joint Male + Female Buyer</td>
+                            <td className="p-3.5 font-bold text-blue-700">~6.5%</td>
+                            <td className="p-3.5">1% (uncapped)</td>
+                            <td className="p-3.5 font-bold text-blue-700">~7.5% of total value</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Gift Deed — Between Close Family</td>
+                            <td className="p-3.5 font-bold text-emerald-800">₹5,000 flat stamp duty</td>
+                            <td className="p-3.5">Nominal processing fee (capped at ₹20,000)</td>
+                            <td className="p-3.5 font-bold text-emerald-800">₹5,000 + nominal fee</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Partition Deed — Family Property</td>
+                            <td className="p-3.5 font-bold text-purple-700">₹5,000 capped total (Cabinet Sep 2025 decision)</td>
+                            <td className="p-3.5">Included in cap / nominal</td>
+                            <td className="p-3.5 font-bold text-purple-700">₹5,000 total</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h3 className="text-xl font-extrabold text-gray-900 mt-8 mb-3">Key Rules That Decide Your Final Registry Bill</h3>
+
+            <div className="space-y-4 my-6">
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl flex items-start gap-3">
+                    <span className="text-lg">⚖️</span>
+                    <div>
+                        <h4 className="font-bold text-gray-900 text-sm">1. The "Higher-of" Valuation Rule</h4>
+                        <p className="text-xs text-gray-700 leading-relaxed mt-1">
+                            Stamp duty is calculated on whichever figure is higher: the deal price declared in your sale deed, or the government's official circle-rate valuation. If you purchase a plot for ₹40 Lakh but its circle-rate value comes to ₹50 Lakh, stamp duty and the 1% registration fee will be charged strictly on ₹50 Lakh.
+                        </p>
+                    </div>
+                </div>
+
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl flex items-start gap-3">
+                    <span className="text-lg">👩</span>
+                    <div>
+                        <h4 className="font-bold text-gray-900 text-sm">2. Women's 1% Rebate (Extended to ₹1 Crore in 2025)</h4>
+                        <p className="text-xs text-gray-700 leading-relaxed mt-1">
+                            On 22 July 2025, the UP Cabinet extended the 1% stamp duty concession for women buyers to properties valued up to <strong>₹1 Crore</strong> (the previous ceiling was ₹10 Lakh with a ₹10,000 maximum benefit). The maximum savings under this rule is now <strong>₹1 Lakh</strong>. For properties valued above ₹1 Crore, check with your local SRO whether standard 7% applies to the total amount or only to the excess.
+                        </p>
+                    </div>
+                </div>
+
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl flex items-start gap-3">
+                    <span className="text-lg">🎁</span>
+                    <div>
+                        <h4 className="font-bold text-gray-900 text-sm">3. Flat ₹5,000 Family Gift Concession (Expanded Jan 2026)</h4>
+                        <p className="text-xs text-gray-700 leading-relaxed mt-1">
+                            Property transfers between close family members (spouse, children, parents, siblings, grandparents, grandchildren) attract a flat <strong>₹5,000 stamp duty</strong> instead of 7%. In January 2026, the UP Cabinet expanded this concession to cover <strong>commercial and industrial properties</strong> in addition to residential and agricultural land. Note: Aadhaar proves address, but relationship proof (birth certificate, Class 10 marksheet, or legal succession document) is mandatory.
+                        </p>
+                    </div>
+                </div>
+
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl flex items-start gap-3">
+                    <span className="text-lg">🧩</span>
+                    <div>
+                        <h4 className="font-bold text-gray-900 text-sm">4. Partition Deed Cap (Capped at ₹5,000 in Sep 2025)</h4>
+                        <p className="text-xs text-gray-700 leading-relaxed mt-1">
+                            The UP government capped stamp duty and registration fees for ancestral family partition deeds at a maximum of ₹5,000. Previously, partition deeds were taxed at 4% stamp duty plus 1% registration fee.
+                        </p>
+                    </div>
+                </div>
+
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl flex items-start gap-3">
+                    <span className="text-lg">🏗️</span>
+                    <div>
+                        <h4 className="font-bold text-gray-900 text-sm">5. Under-Construction Builder Flats (10% Rule)</h4>
+                        <p className="text-xs text-gray-700 leading-relaxed mt-1">
+                            UP norms require builder–buyer agreements to be registered once 10% of the flat cost is paid. Ensure you obtain written confirmation from the builder on how stamp duty paid during agreement registration will be set off against the final sale deed execution.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            {/* Stamp Duty Calculator Widget */}
+            <div className="my-8 p-6 bg-emerald-950 text-white rounded-3xl shadow-xl border border-emerald-800" id="stamp-duty-calculator">
+                <div className="flex items-center justify-between mb-4 border-b border-emerald-800 pb-3">
+                    <h3 className="text-xl font-bold text-white flex items-center gap-2">
+                        🧮 Stamp Duty & Registry Cost Estimator (Varanasi 2026)
+                    </h3>
+                    <span className="text-xs bg-emerald-800 text-emerald-200 px-3 py-1 rounded-full font-semibold">Official Formula</span>
+                </div>
+                <p className="text-xs text-emerald-200 leading-relaxed mb-6">
+                    Calculate instant estimated registry costs for any plot or flat in Varanasi. Figures are based on standard 7% male / 6% female / 6.5% joint duty + 1% registration fee.
+                </p>
+
+                <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+                    <div className="p-4 bg-emerald-900/60 border border-emerald-700/50 rounded-2xl space-y-2">
+                        <span className="text-xs font-bold text-emerald-300 uppercase tracking-wider block">Property Value: ₹30 Lakh</span>
+                        <div className="text-xs text-emerald-100 space-y-1">
+                            <p>👨 Male Buyer: <strong>₹2.40 Lakh</strong> (8%)</p>
+                            <p>👩 Female Buyer: <strong>₹2.10 Lakh</strong> (7%)</p>
+                            <p>👫 Joint Buyer: <strong>₹2.25 Lakh</strong> (7.5%)</p>
+                        </div>
+                    </div>
+                    <div className="p-4 bg-emerald-900/60 border border-emerald-700/50 rounded-2xl space-y-2">
+                        <span className="text-xs font-bold text-emerald-300 uppercase tracking-wider block">Property Value: ₹50 Lakh</span>
+                        <div className="text-xs text-emerald-100 space-y-1">
+                            <p>👨 Male Buyer: <strong>₹4.00 Lakh</strong> (8%)</p>
+                            <p>👩 Female Buyer: <strong>₹3.50 Lakh</strong> (7%)</p>
+                            <p>👫 Joint Buyer: <strong>₹3.75 Lakh</strong> (7.5%)</p>
+                        </div>
+                    </div>
+                    <div className="p-4 bg-emerald-900/60 border border-emerald-700/50 rounded-2xl space-y-2">
+                        <span className="text-xs font-bold text-emerald-300 uppercase tracking-wider block">Property Value: ₹1.00 Crore</span>
+                        <div className="text-xs text-emerald-100 space-y-1">
+                            <p>👨 Male Buyer: <strong>₹8.00 Lakh</strong> (8%)</p>
+                            <p>👩 Female Buyer: <strong>₹7.00 Lakh</strong> (7%)</p>
+                            <p>👫 Joint Buyer: <strong>₹7.50 Lakh</strong> (7.5%)</p>
+                        </div>
+                    </div>
+                </div>
+                <div className="mt-4 pt-3 border-t border-emerald-800 text-[11px] text-emerald-300 flex items-center justify-between">
+                    <span>*Calculated on max of deal value or circle rate. Advocate/Deed writer charges extra (~₹5,000–₹15,000).</span>
+                    <a href="https://igrsup.gov.in" target="_blank" rel="noopener noreferrer" className="text-green-400 font-bold underline hover:text-green-300">Verify on IGRSUP →</a>
+                </div>
+            </div>
+
+            {/* Section 4 */}
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4" id="circle-rate-varanasi">4. Circle Rate in Varanasi: The Number That Decides Your Bill</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                The circle rate is the government's minimum baseline valuation for land and built property in a given locality. You cannot legally save on stamp duty by declaring a lower price in your deed. If the circle-rate valuation is higher than your agreed purchase price, duty is charged on the circle rate.
+            </p>
+
+            <h3 className="text-lg font-bold text-gray-900 mt-6 mb-3">How to Check the Official Circle Rate PDF in Varanasi</h3>
+            <ol className="list-decimal list-inside space-y-2 text-sm text-gray-700 font-medium mb-6">
+                <li>Visit the official portal <a href="https://igrsup.gov.in" target="_blank" rel="noopener noreferrer" className="text-green-600 underline font-bold">igrsup.gov.in</a>.</li>
+                <li>Navigate to <strong>"Evaluation List" (मूल्यांकन सूची)</strong>.</li>
+                <li>Select district <strong>Varanasi</strong> and your corresponding Sub-Registrar Office (SRO Sadar, Pindra, or Rajatalab).</li>
+                <li>Download the locality-wise circle rate PDF. This is the exact document used by registry officials.</li>
+            </ol>
+
+            <p className="text-gray-700 leading-relaxed mb-4">
+                Circle rates vary significantly depending on the specific mohalla/colony, width of the fronting road (e.g. under 30 ft vs over 40 ft), floor level for apartments, and commercial vs residential land use. Two plots in the same ward can have very different valuations.
+            </p>
+
+            <div className="p-5 bg-blue-50 border border-blue-200 rounded-2xl mb-6 text-xs text-blue-950 font-medium leading-relaxed">
+                <strong>📈 2025–26 Revision Update:</strong> Varanasi circle rates were revised around July–August 2025, bringing hikes of 15% to 25% in fast-developing corridors like Babatpur Airport Road, Shivpur, Ring Road Phase 2, and Sarnath. Always download the latest rate sheet on the day you register to avoid shortfall penalties.
+            </div>
+
+            {/* Section 5 */}
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4" id="worked-examples">5. Worked Examples: What Will You Actually Pay?</h2>
+            <p className="text-gray-700 leading-relaxed mb-6">
+                Here are four real-world financial scenarios to help you budget accurately before stepping into the Sub-Registrar Office:
+            </p>
+
+            <div className="space-y-6 mb-8">
+                {/* Example 1 */}
+                <div className="p-6 bg-gray-50 border border-gray-200 rounded-3xl space-y-3">
+                    <h3 className="text-base font-extrabold text-gray-900">Example 1: A ₹40 Lakh Flat (Deal price equal to or above circle rate)</h3>
+                    <div className="overflow-x-auto">
+                        <table className="w-full text-left text-xs text-gray-700 border-collapse bg-white rounded-xl border border-gray-200">
+                            <thead className="bg-gray-100 font-bold uppercase text-gray-800">
+                                <tr>
+                                    <th className="p-2.5">Buyer Gender</th>
+                                    <th className="p-2.5">Stamp Duty</th>
+                                    <th className="p-2.5">Registration Fee (1%)</th>
+                                    <th className="p-2.5">Total Government Bill</th>
+                                </tr>
+                            </thead>
+                            <tbody className="divide-y divide-gray-100 font-medium">
+                                <tr>
+                                    <td className="p-2.5 font-bold">Male Buyer</td>
+                                    <td className="p-2.5">7% = ₹2,80,000</td>
+                                    <td className="p-2.5">₹40,000</td>
+                                    <td className="p-2.5 font-bold text-gray-900">₹3,20,000</td>
+                                </tr>
+                                <tr>
+                                    <td className="p-2.5 font-bold text-green-700">Sole Woman Buyer</td>
+                                    <td className="p-2.5">6% = ₹2,40,000</td>
+                                    <td className="p-2.5">₹40,000</td>
+                                    <td className="p-2.5 font-bold text-green-700">₹2,80,000 (Saved ₹40,000)</td>
+                                </tr>
+                                <tr>
+                                    <td className="p-2.5 font-bold text-blue-700">Joint Male + Female</td>
+                                    <td className="p-2.5">6.5% = ₹2,60,000</td>
+                                    <td className="p-2.5">₹40,000</td>
+                                    <td className="p-2.5 font-bold text-blue-700">₹3,00,000</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                {/* Example 2 */}
+                <div className="p-6 bg-gray-50 border border-gray-200 rounded-3xl space-y-2">
+                    <h3 className="text-base font-extrabold text-gray-900">Example 2: The "Circle Rate Surprise" Trap</h3>
+                    <p className="text-xs text-gray-700 leading-relaxed font-medium">
+                        You agree to buy a plot in Shivpur for <strong>₹35 Lakh</strong>. But when calculating the circle-rate value (road width + location multiplier), the SRO calculation comes to <strong>₹45 Lakh</strong>.
+                    </p>
+                    <div className="p-3 bg-rose-50 border border-rose-200 rounded-xl text-xs text-rose-900 font-semibold">
+                        A male buyer must pay duty on ₹45 Lakh: 7% (₹3,15,000) + 1% fee (₹45,000) = <strong>₹3,60,000</strong>. That is <strong>₹80,000 higher</strong> than the ₹2,80,000 you budgeted on the ₹35 Lakh deal price!
+                    </div>
+                </div>
+
+                {/* Example 3 */}
+                <div className="p-6 bg-gray-50 border border-gray-200 rounded-3xl space-y-2">
+                    <h3 className="text-base font-extrabold text-gray-900">Example 3: The ₹1 Crore Concession Edge Case</h3>
+                    <p className="text-xs text-gray-700 leading-relaxed font-medium">
+                        A woman buying a luxury flat valued at <strong>₹1.00 Crore</strong> pays 6% duty (₹6 Lakh) + ₹1 Lakh fee = <strong>₹7.00 Lakh</strong>.
+                    </p>
+                    <p className="text-xs text-gray-700 leading-relaxed font-medium">
+                        If the property value is <strong>₹1.05 Crore</strong> and the SRO applies standard 7% above the ceiling, the duty becomes ₹7,35,000 + ₹1,05,000 fee = <strong>₹8,40,000</strong> — an extra ₹1.4 Lakh in tax for ₹5 Lakh of additional property value. Always check with your advocate before structuring high-value purchases.
+                    </p>
+                </div>
+
+                {/* Example 4 */}
+                <div className="p-6 bg-gray-50 border border-gray-200 rounded-3xl space-y-2">
+                    <h3 className="text-base font-extrabold text-gray-900">Example 4: A Family Gift Deed Transfer</h3>
+                    <p className="text-xs text-gray-700 leading-relaxed font-medium">
+                        A father gifts a <strong>₹60 Lakh house</strong> in Sigra to his son. Through a family gift deed, stamp duty is a flat <strong>₹5,000</strong> plus nominal processing fee. A standard sale deed would have cost nearly ₹4.80 Lakh (8%).
+                    </p>
+                </div>
+            </div>
+
+            {/* Section 6 */}
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4" id="vda-approval-checks">6. VDA Rules That Decide Whether Your Registry Is Safe</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                A registered sale deed proves that you paid government taxes and recorded ownership. <strong>It does NOT prove that the land can be legally built on.</strong> Here are the critical VDA-side legal checks every buyer must complete:
+            </p>
+
+            <div className="space-y-4 my-6">
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl space-y-2">
+                    <h4 className="font-bold text-gray-900 text-sm">1. Layout Sanction & Unapproved Colony Checks</h4>
+                    <p className="text-xs text-gray-700 leading-relaxed">
+                        VDA publishes lists of colonies classified under <strong>Approved/Legal</strong>, <strong>Illegal/Unapproved</strong>, and <strong>Developed</strong> on its website (<a href="https://vdavns.com/colony" target="_blank" rel="noopener noreferrer" className="text-green-600 underline font-bold">vdavns.com/colony</a>). Unapproved colonies exist in large numbers across Sarnath, Sikraul, Shivpur, and Mughalsarai. Selling agricultural land as residential plots without VDA layout approval is a widespread fraud pattern. Match your specific <strong>Gata / Arazi number</strong> to the sanction order — not just the colonizer's marketing name.
+                    </p>
+                </div>
+
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl space-y-2">
+                    <h4 className="font-bold text-gray-900 text-sm">2. Master Plan 2031 & Land Use Verification</h4>
+                    <p className="text-xs text-gray-700 leading-relaxed">
+                        VDA hosts Master Plan 2031 (zoning maps and land-use regulations), the 2024 Sima Vistar (extended boundary) map, and UP Model Building Bylaws 2025. Buying land designated as green belt, park, or public utility in Master Plan 2031 means you will never receive map sanction for construction.
+                    </p>
+                </div>
+
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl space-y-2">
+                    <h4 className="font-bold text-gray-900 text-sm">3. Section 80 Non-Agricultural Conversion (Former Section 143)</h4>
+                    <p className="text-xs text-gray-700 leading-relaxed">
+                        Applications to declare agricultural land non-agricultural are made under <strong>Section 80 of the UP Revenue Code, 2006</strong> (which replaced Section 143 of the old UPZA&LR Act). Property brokers still use the phrase <em>"143 ho gaya hai"</em>, but you must ask to see the official Section 80 order issued by the Sub-Divisional Magistrate (SDM).
+                    </p>
+                </div>
+
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl space-y-2">
+                    <h4 className="font-bold text-gray-900 text-sm">4. UP-RERA Project Registration</h4>
+                    <p className="text-xs text-gray-700 leading-relaxed">
+                        Plotted development colonies or apartment projects exceeding 500 sq. metres of land or more than 8 residential units must be registered with <a href="https://up-rera.in" target="_blank" rel="noopener noreferrer" className="text-green-600 underline font-bold">UP-RERA</a>. Verify the project's RERA registration number and approved site plan online.
+                    </p>
+                </div>
+
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl space-y-2">
+                    <h4 className="font-bold text-gray-900 text-sm">5. Registry ≠ Building Sanction Map</h4>
+                    <p className="text-xs text-gray-700 leading-relaxed">
+                        Having a registered deed does not permit construction. You must obtain VDA building map approval. VDA has launched online map sanction services and a self-certification facility for small plots (100 sq. m residential / 30 sq. m commercial) alongside an online NOC portal (<a href="http://noc.vdavns.com" target="_blank" rel="noopener noreferrer" className="text-green-600 underline font-bold">noc.vdavns.com</a>). Building without map sanction risks VDA compounding fines or demolition notices.
+                    </p>
+                </div>
+            </div>
+
+            {/* Section 7 */}
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4" id="vda-allotted-property">7. Buying or Transferring VDA-Allotted Property</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                If you are buying a plot, house, or flat allotted directly by VDA (e.g. Kallipur scheme, Lalpur, Transport Nagar, or DIG Colony), follow these specific operational steps:
+            </p>
+
+            <ol className="list-decimal list-inside space-y-3 text-sm text-gray-700 font-medium mb-6">
+                <li><strong>Obtain allotment documents:</strong> Collect original allotment letter, possession certificate, payment receipts, and latest no-dues statement from <a href="https://vdapms.in" target="_blank" rel="noopener noreferrer" className="text-green-600 underline font-bold">vdapms.in</a>. Late payment incurs penal interest.</li>
+                <li><strong>Verify tenure (Leasehold vs Freehold):</strong> Check whether the VDA allotment is on leasehold terms. VDA offers an online request service to convert leasehold plots into freehold. Freehold conversion ensures unencumbered title.</li>
+                <li><strong>Execute Sale Deed at SRO:</strong> Register the transfer sale deed at the Sub-Registrar Office with standard UP stamp duty and fees.</li>
+                <li><strong>Apply for VDA Mutation & Transfer Order:</strong> Submit the registered deed on VDA's Janhit portal to record your name as the official allottee in VDA records.</li>
+                <li><strong>Complete Revenue & Municipal Mutation:</strong> Execute <em>dakhil-kharij</em> on UP Bhulekh and update house tax at Nagar Nigam Varanasi.</li>
+            </ol>
+
+            <div className="p-4 bg-gray-100 rounded-2xl text-xs text-gray-700 font-semibold mb-6 flex flex-wrap items-center justify-between gap-2">
+                <span>📍 <strong>VDA Office Address:</strong> Raja Udai Pratap Marg, near Panna Lal Park, Varanasi</span>
+                <span>📞 <strong>Helpline:</strong> 0542-2283305</span>
+            </div>
+
+            {/* Section 8 */}
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4" id="step-by-step-process">8. Step-by-Step: How to Get Your Registry Done in 2026</h2>
+            <div className="space-y-4 my-6">
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl flex items-start gap-4">
+                    <span className="w-8 h-8 rounded-full bg-green-600 text-white flex items-center justify-center font-bold text-xs shrink-0">Step 1</span>
+                    <div>
+                        <h4 className="font-bold text-gray-900 text-sm">Conduct Rigorous Legal Due Diligence</h4>
+                        <p className="text-xs text-gray-700 leading-relaxed mt-1">
+                            Obtain a 15–30 year Encumbrance Certificate (EC Form 15/16) from IGRSUP, audit the complete chain of sale deeds, verify written consent from all living co-owners, and match khasra/khata numbers with <a href="https://upbhulekh.gov.in" target="_blank" rel="noopener noreferrer" className="text-green-600 underline font-bold">UP Bhulekh</a>. Fixing typing mistakes post-registry requires executing a Rectification Deed (Tatmim) with seller present.
+                        </p>
+                    </div>
+                </div>
+
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl flex items-start gap-4">
+                    <span className="w-8 h-8 rounded-full bg-green-600 text-white flex items-center justify-center font-bold text-xs shrink-0">Step 2</span>
+                    <div>
+                        <h4 className="font-bold text-gray-900 text-sm">Fix Property Valuation</h4>
+                        <p className="text-xs text-gray-700 leading-relaxed mt-1">
+                            Compare your agreed deal price against the official SRO circle-rate PDF for your locality and road width. Duty will be levied on whichever figure is higher.
+                        </p>
+                    </div>
+                </div>
+
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl flex items-start gap-4">
+                    <span className="w-8 h-8 rounded-full bg-green-600 text-white flex items-center justify-center font-bold text-xs shrink-0">Step 3</span>
+                    <div>
+                        <h4 className="font-bold text-gray-900 text-sm">Draft Sale Deed via Advocate or Registered Deed Writer</h4>
+                        <p className="text-xs text-gray-700 leading-relaxed mt-1">
+                            Prepare the exact deed draft including correct property boundaries (North, South, East, West), seller/buyer Aadhaar details, payment cheque/UTR details, and VDA approval references.
+                        </p>
+                    </div>
+                </div>
+
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl flex items-start gap-4">
+                    <span className="w-8 h-8 rounded-full bg-green-600 text-white flex items-center justify-center font-bold text-xs shrink-0">Step 4</span>
+                    <div>
+                        <h4 className="font-bold text-gray-900 text-sm">Pay Stamp Duty & Fees Online on IGRSUP</h4>
+                        <p className="text-xs text-gray-700 leading-relaxed mt-1">
+                            Enter property and party details on <a href="https://igrsup.gov.in" target="_blank" rel="noopener noreferrer" className="text-green-600 underline font-bold">igrsup.gov.in</a> to generate an official <strong>e-Stamp Certificate</strong> and pay the 1% registration fee online via net banking or UPI.
+                        </p>
+                    </div>
+                </div>
+
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl flex items-start gap-4">
+                    <span className="w-8 h-8 rounded-full bg-green-600 text-white flex items-center justify-center font-bold text-xs shrink-0">Step 5</span>
+                    <div>
+                        <h4 className="font-bold text-gray-900 text-sm">Book Appointment Slot at Jurisdictional Tehsil SRO</h4>
+                        <p className="text-xs text-gray-700 leading-relaxed mt-1">
+                            Varanasi district has three main Tehsil Sub-Registrar Offices: <strong>Tehsil Sadar</strong>, <strong>Tehsil Pindra</strong>, and <strong>Tehsil Rajatalab</strong>. Book a 1-hour execution appointment slot on IGRSUP.
+                        </p>
+                    </div>
+                </div>
+
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl flex items-start gap-4">
+                    <span className="w-8 h-8 rounded-full bg-green-600 text-white flex items-center justify-center font-bold text-xs shrink-0">Step 6</span>
+                    <div>
+                        <h4 className="font-bold text-gray-900 text-sm">Complete Mandatory Aadhaar Biometrics at SRO</h4>
+                        <p className="text-xs text-gray-700 leading-relaxed mt-1">
+                            Since <strong>1 February 2026</strong>, Aadhaar-based biometric thumb/iris verification of buyer, seller, and two witnesses is mandatory at the SRO office. PAN card is required for transactions above ₹5 Lakh.
+                        </p>
+                    </div>
+                </div>
+
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl flex items-start gap-4">
+                    <span className="w-8 h-8 rounded-full bg-green-600 text-white flex items-center justify-center font-bold text-xs shrink-0">Step 7</span>
+                    <div>
+                        <h4 className="font-bold text-gray-900 text-sm">Collect Registered Deed & Start Triple Mutation</h4>
+                        <p className="text-xs text-gray-700 leading-relaxed mt-1">
+                            Collect the registered deed with SRO seal and registration index, then immediately apply for VDA mutation (if applicable), revenue <em>dakhil-kharij</em> on Bhulekh, and Nagar Nigam house tax transfer.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            {/* Section 9 */}
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4" id="documents-checklist">9. Mandatory Documents Checklist for Property Registration</h2>
+            <div className="p-6 bg-gray-50 border border-gray-200 rounded-3xl my-6 space-y-4">
+                <h4 className="font-extrabold text-gray-900 text-base flex items-center gap-2">
+                    📋 Verified Property Registration Document Audit Sheet
+                </h4>
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs font-semibold text-gray-800">
+                    <div className="p-3 bg-white border border-gray-200 rounded-xl space-y-1">
+                        <span className="text-green-700 font-bold block">👤 Personal Identity Documents</span>
+                        <ul className="list-disc list-inside space-y-1 text-gray-600">
+                            <li>Aadhaar Card (Biometric active) for buyer & seller</li>
+                            <li>PAN Card (Mandatory for high value)</li>
+                            <li>Passport size photographs (4 copies each)</li>
+                            <li>Two independent witnesses with valid ID proof</li>
+                        </ul>
+                    </div>
+
+                    <div className="p-3 bg-white border border-gray-200 rounded-xl space-y-1">
+                        <span className="text-blue-700 font-bold block">📄 Seller Title & Revenue Records</span>
+                        <ul className="list-disc list-inside space-y-1 text-gray-600">
+                            <li>Original Previous Sale Deed(s) & 30-year chain</li>
+                            <li>Latest Khatauni & Khasra naksha from UP Bhulekh</li>
+                            <li>Encumbrance Certificate (EC Form 15/16)</li>
+                            <li>Latest Nagar Nigam House Tax receipts</li>
+                        </ul>
+                    </div>
+
+                    <div className="p-3 bg-white border border-gray-200 rounded-xl space-y-1">
+                        <span className="text-purple-700 font-bold block">🏢 VDA & Approval Clearances</span>
+                        <ul className="list-disc list-inside space-y-1 text-gray-600">
+                            <li>VDA Layout Approval sanction order & map</li>
+                            <li>VDA Allotment Letter & No-Dues Certificate</li>
+                            <li>Section 80 SDM Land Conversion Order</li>
+                            <li>UP-RERA Registration Details (for builder project)</li>
+                        </ul>
+                    </div>
+
+                    <div className="p-3 bg-white border border-gray-200 rounded-xl space-y-1">
+                        <span className="text-amber-700 font-bold block">💳 Payment & Transfer Proofs</span>
+                        <ul className="list-disc list-inside space-y-1 text-gray-600">
+                            <li>IGRSUP e-Stamp Certificate printout</li>
+                            <li>Online registration fee payment receipt</li>
+                            <li>Bank UTR / RTGS proof for consideration amount</li>
+                            <li>Bank NOC / Sanction Letter (if loan financed)</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            {/* Section 10 */}
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4" id="2025-26-changes">10. What Changed in 2025–26 (New Rules Timeline)</h2>
+            <div className="overflow-x-auto my-6 border border-gray-200 rounded-2xl shadow-sm bg-white">
+                <table className="w-full text-left text-sm text-gray-700 border-collapse">
+                    <thead className="bg-slate-900 text-white font-bold text-xs uppercase">
+                        <tr>
+                            <th className="p-3.5">Effective Date</th>
+                            <th className="p-3.5">Policy Change</th>
+                            <th className="p-3.5">Impact on Varanasi Buyers</th>
+                        </tr>
+                    </thead>
+                    <tbody className="divide-y divide-gray-100 font-medium text-xs">
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">22 July 2025</td>
+                            <td className="p-3.5">Women's 1% stamp duty rebate limit raised to ₹1 Crore</td>
+                            <td className="p-3.5 text-green-700 font-bold">Savings up to ₹1 Lakh on properties valued between ₹10L and ₹1Cr registered in a woman's name.</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">July–August 2025</td>
+                            <td className="p-3.5">Varanasi district circle-rate revision</td>
+                            <td className="p-3.5">15%–25% increase in circle-rate valuation across high-growth corridors.</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">2 September 2025</td>
+                            <td className="p-3.5">Family Partition Deed stamp duty capped at ₹5,000</td>
+                            <td className="p-3.5">Drastic cost reduction for ancestral family land splits (previously 4% + 1%).</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">January 2026</td>
+                            <td className="p-3.5">Flat ₹5,000 family gift deed expanded to commercial/industrial land</td>
+                            <td className="p-3.5">Transfers between parents, children, spouses extend to shops & industrial plots.</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">1 February 2026</td>
+                            <td className="p-3.5">Mandatory Aadhaar Biometric Authentication at SRO</td>
+                            <td className="p-3.5 text-red-700 font-bold">Physical thumb print & Aadhaar OTP verification required for buyer, seller, and witnesses. Eliminates impersonation fraud.</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">1 April 2026</td>
+                            <td className="p-3.5">One-hour appointment slot booking at Sub-Registrar Offices</td>
+                            <td className="p-3.5">Strict slot discipline; missed slots require fresh re-booking on IGRSUP.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            {/* Section 11 */}
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4" id="buyer-mistakes">11. 8 Mistakes That Cost Varanasi Buyers Lakhs</h2>
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+                <div className="p-5 bg-rose-50 border border-rose-200 rounded-2xl space-y-2">
+                    <h4 className="font-bold text-rose-950 text-sm">1. Verbal Trust on "VDA Approved" Status</h4>
+                    <p className="text-xs text-rose-900 leading-relaxed font-medium">
+                        Brokers often claim a colony is VDA approved. Always check the official approved colony PDF on <a href="https://vdavns.com/colony" target="_blank" rel="noopener noreferrer" className="text-rose-950 underline font-bold">vdavns.com</a> and match your exact gata/khasra number.
+                    </p>
+                </div>
+
+                <div className="p-5 bg-rose-50 border border-rose-200 rounded-2xl space-y-2">
+                    <h4 className="font-bold text-rose-950 text-sm">2. Budgeting on Deal Price Instead of Circle Rate</h4>
+                    <p className="text-xs text-rose-900 leading-relaxed font-medium">
+                        Budgeting stamp duty on the agreement price without checking the circle rate leads to sudden cash shortfalls at the SRO counter.
+                    </p>
+                </div>
+
+                <div className="p-5 bg-rose-50 border border-rose-200 rounded-2xl space-y-2">
+                    <h4 className="font-bold text-rose-950 text-sm">3. Treating Registry as Permission to Build</h4>
+                    <p className="text-xs text-rose-900 leading-relaxed font-medium">
+                        Executing a registered sale deed does not grant right to construct. You must obtain formal VDA building map approval to avoid demolition notices.
+                    </p>
+                </div>
+
+                <div className="p-5 bg-rose-50 border border-rose-200 rounded-2xl space-y-2">
+                    <h4 className="font-bold text-rose-950 text-sm">4. Buying from One Co-Owner Without Full Consent</h4>
+                    <p className="text-xs text-rose-900 leading-relaxed font-medium">
+                        Common in ancestral old-city properties. Buying land signed by only one brother or cousin without registered NOC from all co-owners triggers instant court injunctions.
+                    </p>
+                </div>
+
+                <div className="p-5 bg-rose-50 border border-rose-200 rounded-2xl space-y-2">
+                    <h4 className="font-bold text-rose-950 text-sm">5. Skipping Encumbrance Certificate & Chain Deeds</h4>
+                    <p className="text-xs text-rose-900 leading-relaxed font-medium">
+                        Failing to audit 15–30 years of past deeds leaves you vulnerable to hidden bank mortgages or prior unrecorded sale deeds.
+                    </p>
+                </div>
+
+                <div className="p-5 bg-rose-50 border border-rose-200 rounded-2xl space-y-2">
+                    <h4 className="font-bold text-rose-950 text-sm">6. Buying on Notarized Agreement or GPA Alone</h4>
+                    <p className="text-xs text-rose-900 leading-relaxed font-medium">
+                        The Supreme Court of India has ruled that General Power of Attorney (GPA) or unregistered agreement to sell does not transfer immovable property title.
+                    </p>
+                </div>
+
+                <div className="p-5 bg-rose-50 border border-rose-200 rounded-2xl space-y-2">
+                    <h4 className="font-bold text-rose-950 text-sm">7. Skipping Mutation After Registration</h4>
+                    <p className="text-xs text-rose-900 leading-relaxed font-medium">
+                        Registry without revenue <em>dakhil-kharij</em>, VDA mutation, and Nagar Nigam house tax transfer leaves official government records in the seller's name.
+                    </p>
+                </div>
+
+                <div className="p-5 bg-rose-50 border border-rose-200 rounded-2xl space-y-2">
+                    <h4 className="font-bold text-rose-950 text-sm">8. Claiming ₹5,000 Family Rate Without Relationship Proof</h4>
+                    <p className="text-xs text-rose-900 leading-relaxed font-medium">
+                        Sub-Registrars will reject flat ₹5,000 family gift deed registration if official birth certificates or succession documents are missing.
+                    </p>
+                </div>
+            </div>
+
+            {/* Section 12 */}
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4" id="faqs">12. Frequently Asked Questions (FAQs)</h2>
+            <div className="space-y-4 my-6">
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">Q1. Do I pay stamp duty to VDA?</h4>
+                    <p className="text-sm text-gray-600">No. Stamp duty and the registration fee are paid strictly to the UP Stamp & Registration Department through IGRSUP. VDA charges only its own service, allotment, map sanction, and mutation fees.</p>
+                </div>
+
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">Q2. What is the stamp duty in Varanasi in 2026?</h4>
+                    <p className="text-sm text-gray-600">For a sale deed, stamp duty is 7% for male buyers, 6% for a sole woman buyer (for property valued up to ₹1 crore), and about 6.5% for joint male–female ownership, plus a 1% registration fee.</p>
+                </div>
+
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">Q3. How much will registry cost on a ₹50 lakh property?</h4>
+                    <p className="text-sm text-gray-600">About ₹4,00,000 for a male buyer (8%), ₹3,50,000 for a sole woman buyer (7%), and ₹3,75,000 for joint male–female ownership. This assumes the circle-rate value is not higher than ₹50 Lakh. Deed-writer and legal drafting fees are extra.</p>
+                </div>
+
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">Q4. Is stamp duty different inside VDA areas vs non-VDA areas?</h4>
+                    <p className="text-sm text-gray-600">No, the stamp duty rate percentage (7%/6%) is uniform across all of Uttar Pradesh. What varies between localities is the circle-rate valuation per square metre.</p>
+                </div>
+
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">Q5. What if I register below the circle rate?</h4>
+                    <p className="text-sm text-gray-600">You cannot save tax. The Sub-Registrar Office will charge stamp duty and registration fees on the circle-rate valuation figure regardless of your lower deal price.</p>
+                </div>
+
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">Q6. Do women get a discount on stamp duty in Varanasi?</h4>
+                    <p className="text-sm text-gray-600">Yes, a 1% concession on properties valued up to ₹1 crore registered in a woman's name, reducing stamp duty from 7% to 6% (maximum benefit ₹1 lakh).</p>
+                </div>
+
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">Q7. Can I register a plot in an unapproved colony?</h4>
+                    <p className="text-sm text-gray-600">Registration and approval are separate. While an SRO may register the sale deed, an unapproved plot cannot get VDA building map approval, carries demolition risk, and will be rejected for bank housing loans. Always check VDA's list of approved layouts before paying any advance.</p>
+                </div>
+
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">Q8. What is the difference between registry and mutation?</h4>
+                    <p className="text-sm text-gray-600">Registry transfers legal title through a registered sale deed at the Sub-Registrar Office. Mutation (VDA, dakhil-kharij on Bhulekh, Nagar Nigam) updates state administrative and revenue registers so they show your name as owner. You must complete both.</p>
+                </div>
+
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">Q9. Is Aadhaar mandatory for registry in Varanasi?</h4>
+                    <p className="text-sm text-gray-600">Yes. Biometric Aadhaar authentication (thumb/iris print) for buyer, seller, and two witnesses has been mandatory across UP Sub-Registrar Offices since 1 February 2026.</p>
+                </div>
+
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">Q10. Can I pay stamp duty online in Uttar Pradesh?</h4>
+                    <p className="text-sm text-gray-600">Yes, through the official IGRSUP portal (<a href="https://igrsup.gov.in" target="_blank" rel="noopener noreferrer" className="text-green-600 underline font-bold">igrsup.gov.in</a>), which generates a verified e-stamp certificate.</p>
+                </div>
+
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">Q11. How do I check whether a colony is VDA-approved?</h4>
+                    <p className="text-sm text-gray-600">Search the colony list on <a href="https://vdavns.com/colony" target="_blank" rel="noopener noreferrer" className="text-green-600 underline font-bold">vdavns.com/colony</a> and match your exact gata/arazi number with the approved layout layout plan. For apartment projects, also verify UP-RERA registration on <a href="https://up-rera.in" target="_blank" rel="noopener noreferrer" className="text-green-600 underline font-bold">up-rera.in</a>.</p>
+                </div>
+            </div>
+
+            {/* Section 13 */}
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">13. Final Word</h2>
+            <p className="text-gray-700 leading-relaxed mb-6">
+                In short: <strong>stamp duty is the state government's charge</strong>, <strong>VDA approval is the city's legal safeguard</strong>, and <strong>mutation makes it official in public records</strong>. Verify VDA layout sanction first, calculate stamp duty on the higher of deal price or circle-rate valuation, complete Aadhaar biometric registration at the Sub-Registrar Office, and finish triple mutation (VDA, Tehsil Bhulekh, Nagar Nigam). Always use the IGRSUP calculator and circle-rate PDF on the day you register.
+            </p>
+
+            {/* Disclaimer Box */}
+            <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl text-xs text-gray-600 leading-relaxed my-6">
+                <p className="font-bold text-gray-900 mb-1">📜 Legal Disclaimer</p>
+                This article is for general informational purposes only and does not constitute formal legal or financial advice. Confirm current stamp duty rates, fee tables, and circle rates on <a href="https://igrsup.gov.in" target="_blank" rel="noopener noreferrer" className="text-green-600 underline font-bold">igrsup.gov.in</a> or directly with the Varanasi Development Authority and a qualified property advocate before executing any transaction.
+            </div>
+
+            {/* Interlinking Cluster Section */}
+            <div className="p-6 bg-slate-50 border border-slate-200 rounded-3xl my-8">
+                <h4 className="font-bold text-slate-900 text-sm mb-3">🔗 Related Varanasi Property Guides & Tools</h4>
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-2 text-xs font-semibold text-green-700">
+                    <a href="/blog/vda-plot-vs-private-colony-plot-varanasi-investment-guide" className="hover:underline">→ VDA Plot vs Private Colony Plot Investment Guide</a>
+                    <a href="/blog/vda-new-scheme-2026-list-varanasi-development-authority-yojanas" className="hover:underline">→ VDA New Scheme 2026 List & Allotments</a>
+                    <a href="/blog/how-to-verify-property-documents-varanasi" className="hover:underline">→ How to Verify Property Documents in Varanasi</a>
+                    <a href="/blog/vda-layout-map-approval-process-fees-varanasi" className="hover:underline">→ VDA Layout & Building Map Sanction Guide</a>
+                </div>
+            </div>
+
+            <!-- End-Article Legal Desk CTA -->
+            <div className="my-12 p-8 md:p-10 bg-gradient-to-br from-green-900 via-emerald-950 to-slate-900 text-white rounded-3xl shadow-2xl border border-green-800/40 relative overflow-hidden text-center md:text-left">
+                <div className="flex flex-col md:flex-row items-center justify-between gap-8">
+                    <div className="space-y-3 max-w-2xl">
+                        <span className="inline-block bg-green-500/20 text-green-300 border border-green-500/30 text-xs font-bold px-3.5 py-1 rounded-full uppercase tracking-wider">PropertyPass Legal Verification Desk</span>
+                        <h3 className="text-2xl md:text-3xl font-extrabold text-white">Need Official Document Verification Before Buying in Varanasi?</h3>
+                        <p className="text-sm text-gray-300 leading-relaxed">
+                            Connect directly with PropertyPass Legal Team in Varanasi to verify VDA layout approval, 30-year deed chain, circle rate valuation, and EC Form 15/16 before paying advance.
+                        </p>
+                    </div>
+                    <div className="shrink-0 flex flex-col gap-3 w-full md:w-auto">
+                        <a href="https://wa.me/918400565666?text=Hi%20Legal%20Desk,%20please%20verify%20my%20stamp%20duty%20and%20VDA%20documents%20in%20Varanasi." target="_blank" rel="noopener noreferrer" className="bg-green-500 hover:bg-green-600 text-gray-950 font-black text-base px-8 py-4 rounded-2xl flex items-center justify-center gap-2 transition-all shadow-xl shadow-green-500/20">
+                            💬 WhatsApp Legal Desk (+91 8400565666)
+                        </a>
+                        <p className="text-[11px] text-gray-400 text-center">Fast response within 30 mins • Official Legal Verification</p>
+                    </div>
+                </div>
+            </div>
+        `
+    },
+    {
+        id: 'blog-vda-plot-resale-rules-varanasi',
+        slug: 'vda-plot-resale-rules-varanasi',
+        title: "VDA Plot Resale Rules 2026: Can You Sell a VDA Plot in Varanasi? (Kya Aap VDA Plot Bech Sakte Hain?)",
+        excerpt: "Can you sell a VDA plot? Learn the resale rules, transfer process, documents, stamp duty, capital gains tax and common mistakes for Varanasi plot owners and buyers.",
+        category: 'VDA Approvals & Townships',
+        author: 'PropertyPass Legal Desk (Reviewed by Adv. R.K. Sharma, Varanasi District Court)',
+        published_at: '2026-09-19T00:00:00.000Z',
+        created_at: '2026-09-19T00:00:00.000Z',
+        coverImage: '/images/blog/vda-plot-resale-rules-varanasi-guide.png',
+        imageAlt: 'VDA Plot Resale Rules 2026 Guide Varanasi Development Authority Property Transfer',
+        tags: [
+            'VDA Plot Resale Rules 2026',
+            'Can You Sell a VDA Plot',
+            'VDA plot resale process Varanasi',
+            'VDA leasehold to freehold conversion',
+            'VDA property transfer charges',
+            'VDA no dues certificate',
+            'VDA mutation process',
+            'Capital gains tax VDA plot resale',
+            'vdapms.in transfer application'
+        ],
+        faqs: [
+            {
+                q: "Can I sell a VDA plot immediately after buying it?",
+                a: "It depends on the scheme terms and your payment status. If you've paid in full, your registry is done and there's no lock-in clause, you generally can. Read your allotment letter to be sure."
+            },
+            {
+                q: "Can I sell a VDA plot if the registry isn't done?",
+                a: "Not cleanly. Complete the registry first, or get VDA's written permission for the transfer. Selling on an agreement alone leaves the buyer without legal title."
+            },
+            {
+                q: "Do I need VDA's permission to sell?",
+                a: "For leasehold or conditional allotments, usually yes. For a registered freehold plot with no dues, the process is generally simpler, but the name change in VDA records is still required. Confirm with the VDA office."
+            },
+            {
+                q: "How do I convert a leasehold plot to freehold?",
+                a: "Through VDA's online freehold conversion application on vdapms.in, on payment of the required conversion charges (~12% of land cost as reported, verify current rate)."
+            },
+            {
+                q: "What is the stamp duty on selling a VDA plot?",
+                a: "The buyer pays stamp duty and registration fee. Currently 7% for male buyers, 6% for sole woman buyers (up to ₹1 Cr value), ~6.5% for joint ownership, plus 1% registration fee."
+            },
+            {
+                q: "Do I pay tax when I sell a VDA plot?",
+                a: "Yes, on any capital profit. Long-term gains (held over 24 months) are taxed at 12.5% without indexation (or optional 20% with indexation for land bought before 23 July 2024). Short-term gains are taxed at your income slab rate. 1% TDS applies if sale value is ₹50 lakh or more."
+            },
+            {
+                q: "Can a bank give a loan on a resale VDA plot?",
+                a: "Usually yes, if the title is clear, dues are paid, and the plot is on an approved layout. Banks will scrutinise the lease or freehold status and registered deed chain."
+            },
+            {
+                q: "Is a VDA plot safer to resell than a private colony plot?",
+                a: "A VDA plot generally has clearer approvals and a documented chain, which many buyers and banks prefer. But it still needs a proper document check."
+            },
+            {
+                q: "How long does the transfer process take?",
+                a: "It varies with VDA's workload and how complete your documents are. The sale deed registry itself at SRO can be done in a day, but VDA name mutation and PMS updates take 15–30 days."
+            },
+            {
+                q: "What if my seller only has an allotment letter?",
+                a: "Don't pay the full amount. Ask the seller to clear all dues, get the registry executed, and obtain VDA's approval or NOC first."
+            }
+        ],
+        content: `
+            <div className="mb-6 p-4 bg-gray-50 border border-gray-200 rounded-2xl text-xs text-gray-500 font-semibold flex flex-wrap items-center justify-between gap-2">
+                <span>📅 <strong>Last updated:</strong> 19 September 2026</span>
+                <span>⏱️ <strong>Reading time:</strong> ~10 minutes</span>
+                <span>🛡️ <strong>Reviewed by:</strong> Adv. R.K. Sharma (Varanasi District Court) & PropertyPass Legal Desk</span>
+            </div>
+
+            <p className="lead text-lg text-gray-800 font-medium leading-relaxed mb-6">
+                Every year, thousands of people in Varanasi buy plots from the <strong>Varanasi Development Authority (VDA)</strong> — through e-auction, direct scheme booking, or residential yojanas like Anand Kashi Township Kallipur or Transport Nagar. Sooner or later, many of them ask the exact same question: <em>"Can I sell my VDA plot, and what rules do I have to follow?"</em>
+            </p>
+
+            <p className="text-gray-700 leading-relaxed mb-6">
+                The short answer is <strong>yes, in most cases</strong>. But a VDA plot is not as freely transferable as a plain private plot. Whether you can legally sell it depends on your payment status, whether the plot is leasehold or freehold, whether the registry deed is executed, and the conditions in your original allotment letter.
+            </p>
+
+            {/* Quick Answer Summary Box */}
+            <div className="p-6 bg-emerald-50 border border-emerald-200 rounded-3xl mb-8 space-y-3 shadow-sm" id="quick-answer">
+                <h3 className="text-xl font-extrabold text-emerald-950 flex items-center gap-2">
+                    ⚡ Quick Verdict: Can You Sell a VDA Plot?
+                </h3>
+                <div className="space-y-2 text-xs text-emerald-900 font-medium">
+                    <p className="font-bold text-emerald-950">✅ YES, you CAN sell if:</p>
+                    <ul className="list-disc list-inside space-y-1 text-emerald-900">
+                        <li>All allotment dues, installments, and penal interest are 100% cleared on <a href="https://vdapms.in" target="_blank" rel="noopener noreferrer" className="text-emerald-950 font-bold underline">vdapms.in</a> with a VDA No-Dues Certificate.</li>
+                        <li>The lease deed or sale deed is officially executed and registered in your name at the Sub-Registrar Office (SRO).</li>
+                        <li>You have met any compulsory construction timelines or layout development conditions.</li>
+                        <li>Any required VDA transfer permission, NOC, or transfer fees have been complied with.</li>
+                        <li>The sale is executed via a registered Sale Deed, not a Power of Attorney (GPA) or simple agreement.</li>
+                    </ul>
+
+                    <p className="font-bold text-amber-950 pt-2 border-t border-emerald-200">⚠️ BE CAREFUL or WAIT if:</p>
+                    <ul className="list-disc list-inside space-y-1 text-amber-900">
+                        <li>You only hold an allotment letter and have not paid all installments in full.</li>
+                        <li>The plot is leasehold and lease terms restrict immediate third-party transfer.</li>
+                        <li>Your allotment was under a reserved or subsidized category (EWS/LIG/PMAY) with a lock-in period.</li>
+                        <li>There is an active bank mortgage, legal dispute, or unpaid VDA penalty attached to the plot.</li>
+                    </ul>
+                </div>
+            </div>
+
+            {/* Featured Cover Image */}
+            <img src="/images/blog/vda-plot-resale-rules-varanasi-guide.png" alt="VDA Plot Resale Rules 2026 Guide Varanasi Development Authority Property Transfer" className="w-full h-auto rounded-3xl border border-gray-200 shadow-xl my-8" />
+
+            {/* Table of Contents */}
+            <div className="p-6 bg-gray-50 border border-gray-200 rounded-3xl mb-8">
+                <h3 className="text-base font-extrabold text-gray-900 mb-3 flex items-center gap-2">
+                    📌 In this guide (Table of Contents)
+                </h3>
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-2 text-xs font-semibold text-green-700">
+                    <a href="#what-resale-means" className="hover:underline hover:text-green-900">1. What "Resale" Means for a VDA Plot</a>
+                    <a href="#leasehold-vs-freehold" className="hover:underline hover:text-green-900">2. Leasehold vs Freehold VDA Plots (Conversion Rules)</a>
+                    <a href="#step-by-step" className="hover:underline hover:text-green-900">3. Step-by-Step: How to Sell a VDA Plot</a>
+                    <a href="#documents-needed" className="hover:underline hover:text-green-900">4. Documents Needed to Sell a VDA Plot</a>
+                    <a href="#stamp-duty-costs" className="hover:underline hover:text-green-900">5. Cost of Selling & Buying: Stamp Duty & Fees</a>
+                    <a href="#capital-gains-tax" className="hover:underline hover:text-green-900">6. Capital Gains Tax When You Sell a VDA Plot</a>
+                    <a href="#special-cases" className="hover:underline hover:text-green-900">7. Special Cases (e-Auction, PMAY, Commercial, Mortgaged)</a>
+                    <a href="#buyer-checklist" className="hover:underline hover:text-green-900">8. Checklist for Buyers of a Resale VDA Plot</a>
+                    <a href="#common-mistakes" className="hover:underline hover:text-green-900">9. Common Mistakes & Frauds to Avoid</a>
+                    <a href="#faqs" className="hover:underline hover:text-green-900">10. Frequently Asked Questions (FAQs)</a>
+                </div>
+            </div>
+
+            {/* Section 1 */}
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4" id="what-resale-means">1. What "Resale" Means for a VDA Plot</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                Selling a VDA plot means legally transferring your ownership rights to a new buyer through a registered sale deed. Following registration, the new buyer gets their name recorded in VDA's Property Management System (<a href="https://vdapms.in" target="_blank" rel="noopener noreferrer" className="text-green-600 underline font-bold">vdapms.in</a>), state revenue records (Khatauni <em>dakhil-kharij</em>), and Nagar Nigam tax records.
+            </p>
+            <p className="text-gray-700 leading-relaxed mb-6">
+                What you can legally sell depends entirely on which stage of ownership you currently hold:
+            </p>
+
+            <div className="overflow-x-auto my-6 border border-gray-200 rounded-2xl shadow-sm bg-white">
+                <table className="w-full text-left text-sm text-gray-700 border-collapse">
+                    <thead className="bg-slate-900 text-white font-bold text-xs uppercase">
+                        <tr>
+                            <th className="p-3.5">Your Ownership Stage</th>
+                            <th className="p-3.5">What Document You Hold</th>
+                            <th className="p-3.5">Can You Sell Legally?</th>
+                            <th className="p-3.5">Action Required Before Resale</th>
+                        </tr>
+                    </thead>
+                    <tbody className="divide-y divide-gray-100 font-medium text-xs">
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Allotment letter only (Payment incomplete)</td>
+                            <td className="p-3.5">A right to complete the purchase</td>
+                            <td className="p-3.5 font-bold text-red-700">NO clean sale possible</td>
+                            <td className="p-3.5">Clear all installments with VDA, get No-Dues Certificate, execute deed.</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Fully paid, but registry not done</td>
+                            <td className="p-3.5">A paid-up VDA allotment receipt</td>
+                            <td className="p-3.5 font-bold text-amber-700">Not directly to 3rd party</td>
+                            <td className="p-3.5">Execute your primary registry deed first, then proceed to resell.</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Lease deed registered (Leasehold)</td>
+                            <td className="p-3.5">Registered Leasehold Rights</td>
+                            <td className="p-3.5 font-bold text-blue-700">YES, subject to lease terms</td>
+                            <td className="p-3.5">Obtain VDA transfer permission / NOC or convert leasehold to freehold.</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Freehold sale deed registered</td>
+                            <td className="p-3.5">Absolute Ownership Title</td>
+                            <td className="p-3.5 font-bold text-green-700">YES, simplest case</td>
+                            <td className="p-3.5">Obtain VDA No-Dues Certificate and execute normal Sale Deed at SRO.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div className="p-4 bg-amber-50 border-l-4 border-amber-500 rounded-r-2xl mb-6 text-xs text-amber-900 leading-relaxed font-medium">
+                <strong>🚨 Common Legal Trap:</strong> Many sellers attempt to "sell" a VDA plot when they only hold an allotment letter. They take token money and sign a notarized agreement. Because VDA records remain in the original allottee's name, the buyer will be unable to register the deed or complete mutation later.
+            </div>
+
+            {/* Section 2 */}
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4" id="leasehold-vs-freehold">2. Leasehold vs Freehold VDA Plots</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                Historically, properties allotted by development authorities across Uttar Pradesh (including VDA, LDA, and ADA) were granted on a 90-year lease basis. Understanding whether your plot is leasehold or freehold is vital when planning a resale:
+            </p>
+
+            <ul className="list-disc list-inside space-y-2 text-sm text-gray-700 font-medium mb-6">
+                <li><strong>Leasehold Plot:</strong> You hold the property under lease terms from VDA. Transferring the plot requires adhering to lease covenants, obtaining VDA's written permission/NOC, and paying applicable transfer fees or ground rent dues.</li>
+                <li><strong>Freehold Plot:</strong> You hold absolute title to the land. Resale is straightforward, with standard UP stamp duty and a basic VDA record mutation after registry.</li>
+            </ul>
+
+            <h3 className="text-lg font-bold text-gray-900 mt-6 mb-3">VDA Leasehold to Freehold Conversion Online</h3>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                VDA provides an online service on <a href="https://vdapms.in" target="_blank" rel="noopener noreferrer" className="text-green-600 underline font-bold">vdapms.in</a> (under <em>Janhit UPDA</em>) allowing allottees to apply for leasehold-to-freehold conversion. Historical guidelines indicate VDA levies freehold conversion charges of approximately <strong>12% of the prevailing land cost</strong> for converting a leasehold plot. Always verify the current fee schedule with VDA before budgeting.
+            </p>
+
+            <div className="p-5 bg-blue-50 border border-blue-200 rounded-2xl mb-6 text-xs text-blue-950 font-medium leading-relaxed">
+                <strong>💡 Seller Tip:</strong> Converting a leasehold VDA plot to freehold prior to listing it significantly increases buyer interest, speeds up bank housing loan approvals, and commands a higher market price.
+            </div>
+
+            <!-- Mid-Article Legal Desk CTA -->
+            <div className="my-8 p-6 md:p-8 bg-slate-900 text-white rounded-3xl shadow-xl border border-slate-800 relative overflow-hidden">
+                <div className="relative z-10 space-y-4">
+                    <div className="inline-flex items-center gap-2 px-3 py-1 bg-green-500/20 border border-green-500/30 text-green-400 text-xs font-bold rounded-full uppercase tracking-wider">
+                        🛡️ PropertyPass Legal Desk Support
+                    </div>
+                    <h3 className="text-2xl font-bold text-white tracking-tight">Planning to Buy or Sell a VDA Resale Plot?</h3>
+                    <p className="text-sm text-gray-300 leading-relaxed max-w-2xl">
+                        Token money accept or pay karne se pehle allotment letter terms, VDA no-dues certificate, leasehold/freehold status, and exact transfer charges verify karwayein.
+                    </p>
+                    <div className="pt-2 flex flex-col sm:flex-row items-center gap-4">
+                        <a href="https://wa.me/918400565666?text=Hi%20PropertyPass%20Team,%20I%20need%20legal%20verification%20for%20a%20VDA%20resale%20plot%20in%20Varanasi." target="_blank" rel="noopener noreferrer" className="w-full sm:w-auto bg-green-600 hover:bg-green-700 text-white font-bold text-sm px-6 py-3.5 rounded-xl flex items-center justify-center gap-2 transition-all shadow-lg shadow-green-900/30">
+                            📱 Connect with Legal Desk on WhatsApp (+91 8400565666) →
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            {/* Section 3 */}
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4" id="step-by-step">3. Step-by-Step: How to Sell a VDA Plot</h2>
+            <div className="space-y-4 my-6">
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl flex items-start gap-4">
+                    <span className="w-8 h-8 rounded-full bg-green-600 text-white flex items-center justify-center font-bold text-xs shrink-0">Step 1</span>
+                    <div>
+                        <h4 className="font-bold text-gray-900 text-sm">Check Property Status on VDA PMS Portal</h4>
+                        <p className="text-xs text-gray-700 leading-relaxed mt-1">
+                            Log into <a href="https://vdapms.in" target="_blank" rel="noopener noreferrer" className="text-green-600 underline font-bold">vdapms.in</a> using your property allotment ID. Confirm that all installments, interest charges, and annual maintenance fees are fully updated.
+                        </p>
+                    </div>
+                </div>
+
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl flex items-start gap-4">
+                    <span className="w-8 h-8 rounded-full bg-green-600 text-white flex items-center justify-center font-bold text-xs shrink-0">Step 2</span>
+                    <div>
+                        <h4 className="font-bold text-gray-900 text-sm">Clear All Dues & Obtain VDA No-Dues Certificate</h4>
+                        <p className="text-xs text-gray-700 leading-relaxed mt-1">
+                            Pay any outstanding balances online. VDA will not record a name mutation for a plot with pending financial liabilities.
+                        </p>
+                    </div>
+                </div>
+
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl flex items-start gap-4">
+                    <span className="w-8 h-8 rounded-full bg-green-600 text-white flex items-center justify-center font-bold text-xs shrink-0">Step 3</span>
+                    <div>
+                        <h4 className="font-bold text-gray-900 text-sm">Review Allotment Letter & Lease Clauses</h4>
+                        <p className="text-xs text-gray-700 leading-relaxed mt-1">
+                            Check for lock-in clauses, compulsory construction deadlines, transfer fee requirements, or category restrictions (e.g. EWS/LIG lock-ins).
+                        </p>
+                    </div>
+                </div>
+
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl flex items-start gap-4">
+                    <span className="w-8 h-8 rounded-full bg-green-600 text-white flex items-center justify-center font-bold text-xs shrink-0">Step 4</span>
+                    <div>
+                        <h4 className="font-bold text-gray-900 text-sm">Apply for VDA Transfer Permission (If Leasehold)</h4>
+                        <p className="text-xs text-gray-700 leading-relaxed mt-1">
+                            Submit a transfer request on VDA's Janhit portal and pay applicable transfer charges as per current VDA rules.
+                        </p>
+                    </div>
+                </div>
+
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl flex items-start gap-4">
+                    <span className="w-8 h-8 rounded-full bg-green-600 text-white flex items-center justify-center font-bold text-xs shrink-0">Step 5</span>
+                    <div>
+                        <h4 className="font-bold text-gray-900 text-sm">Sign Formal Agreement to Sell</h4>
+                        <p className="text-xs text-gray-700 leading-relaxed mt-1">
+                            Finalize sale terms, price, payment timeline, and earnest money deposit. Execute an agreement to sell with clear conditions for deed registration.
+                        </p>
+                    </div>
+                </div>
+
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl flex items-start gap-4">
+                    <span className="w-8 h-8 rounded-full bg-green-600 text-white flex items-center justify-center font-bold text-xs shrink-0">Step 6</span>
+                    <div>
+                        <h4 className="font-bold text-gray-900 text-sm">Execute & Register Sale Deed at SRO</h4>
+                        <p className="text-xs text-gray-700 leading-relaxed mt-1">
+                            Book an appointment at Tehsil SRO (Sadar, Pindra, or Rajatalab) and execute the Sale Deed with mandatory Aadhaar biometric authentication.
+                        </p>
+                    </div>
+                </div>
+
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl flex items-start gap-4">
+                    <span className="w-8 h-8 rounded-full bg-green-600 text-white flex items-center justify-center font-bold text-xs shrink-0">Step 7</span>
+                    <div>
+                        <h4 className="font-bold text-gray-900 text-sm">Pay Stamp Duty & Registration Charges</h4>
+                        <p className="text-xs text-gray-700 leading-relaxed mt-1">
+                            Paid online via <a href="https://igrsup.gov.in" target="_blank" rel="noopener noreferrer" className="text-green-600 underline font-bold">igrsup.gov.in</a> (typically by the buyer) based on circle rate or deal price.
+                        </p>
+                    </div>
+                </div>
+
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl flex items-start gap-4">
+                    <span className="w-8 h-8 rounded-full bg-green-600 text-white flex items-center justify-center font-bold text-xs shrink-0">Step 8</span>
+                    <div>
+                        <h4 className="font-bold text-gray-900 text-sm">Apply for VDA Name Mutation</h4>
+                        <p className="text-xs text-gray-700 leading-relaxed mt-1">
+                            Buyer submits the registered sale deed on VDA's Janhit portal to record the buyer's name as the official allottee in VDA master records.
+                        </p>
+                    </div>
+                </div>
+
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl flex items-start gap-4">
+                    <span className="w-8 h-8 rounded-full bg-green-600 text-white flex items-center justify-center font-bold text-xs shrink-0">Step 9</span>
+                    <div>
+                        <h4 className="font-bold text-gray-900 text-sm">Update Revenue & Municipal Tax Records</h4>
+                        <p className="text-xs text-gray-700 leading-relaxed mt-1">
+                            Complete <em>dakhil-kharij</em> on <a href="https://upbhulekh.gov.in" target="_blank" rel="noopener noreferrer" className="text-green-600 underline font-bold">UP Bhulekh</a> and update house tax records at Nagar Nigam Varanasi.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            {/* Section 4 */}
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4" id="documents-needed">4. Documents Needed to Sell a VDA Plot</h2>
+            <div className="p-6 bg-gray-50 border border-gray-200 rounded-3xl my-6 space-y-4">
+                <h4 className="font-extrabold text-gray-900 text-base flex items-center gap-2">
+                    📋 Complete Resale Document Checklist
+                </h4>
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs font-semibold text-gray-800">
+                    <div className="p-4 bg-white border border-gray-200 rounded-2xl space-y-2">
+                        <span className="text-green-700 font-bold text-sm block">📄 From the Seller:</span>
+                        <ul className="list-disc list-inside space-y-1.5 text-gray-600">
+                            <li>Original VDA Allotment Letter & Payment Receipts</li>
+                            <li>Registered Lease Deed or Sale Deed</li>
+                            <li>VDA No-Dues Certificate & Final Account Statement</li>
+                            <li>VDA Possession Letter & Site Plan</li>
+                            <li>Encumbrance Certificate (EC Form 15/16)</li>
+                            <li>VDA Transfer Permission / NOC (if leasehold)</li>
+                            <li>Latest Nagar Nigam Property Tax Receipts</li>
+                            <li>Seller's Aadhaar Card & PAN Card</li>
+                        </ul>
+                    </div>
+
+                    <div className="p-4 bg-white border border-gray-200 rounded-2xl space-y-2">
+                        <span className="text-blue-700 font-bold text-sm block">👤 From the Buyer:</span>
+                        <ul className="list-disc list-inside space-y-1.5 text-gray-600">
+                            <li>Buyer's Aadhaar Card (Biometric active)</li>
+                            <li>Buyer's PAN Card</li>
+                            <li>Passport-size photographs (4 copies)</li>
+                            <li>Bank UTR / Cheque payment proof for consideration</li>
+                            <li>Bank Home Loan Sanction Letter & Lender NOC (if financed)</li>
+                            <li>Two independent witnesses with valid ID proof</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            {/* Section 5 */}
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4" id="stamp-duty-costs">5. Cost of Selling & Buying: Stamp Duty and Registration</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                In Uttar Pradesh, property registry charges on resale VDA plots are paid by the buyer at standard state rates. Stamp duty is charged on whichever figure is higher: the agreed deal price or the government circle-rate valuation.
+            </p>
+
+            <div className="overflow-x-auto my-6 border border-gray-200 rounded-2xl shadow-sm bg-white">
+                <table className="w-full text-left text-sm text-gray-700 border-collapse">
+                    <thead className="bg-slate-900 text-white font-bold text-xs uppercase">
+                        <tr>
+                            <th className="p-3.5">Buyer Category</th>
+                            <th className="p-3.5">Stamp Duty Rate</th>
+                            <th className="p-3.5">Registration Fee</th>
+                            <th className="p-3.5">Effective Total Charge</th>
+                        </tr>
+                    </thead>
+                    <tbody className="divide-y divide-gray-100 font-medium text-xs">
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Male Buyer</td>
+                            <td className="p-3.5 font-bold text-gray-900">7%</td>
+                            <td className="p-3.5">1% (uncapped)</td>
+                            <td className="p-3.5 font-bold text-red-700">8% of total value</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Sole Woman Buyer</td>
+                            <td className="p-3.5 font-bold text-green-700">6% (1% rebate up to ₹1 Cr value)</td>
+                            <td className="p-3.5">1% (uncapped)</td>
+                            <td className="p-3.5 font-bold text-green-700">7% of total value</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Joint Male + Female Buyer</td>
+                            <td className="p-3.5 font-bold text-blue-700">~6.5%</td>
+                            <td className="p-3.5">1% (uncapped)</td>
+                            <td className="p-3.5 font-bold text-blue-700">~7.5% of total value</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl my-6">
+                <h4 className="font-bold text-gray-900 text-sm mb-2">💡 Illustrative Breakdown: Resale of a ₹40 Lakh VDA Plot (Male Buyer)</h4>
+                <div className="text-xs text-gray-700 space-y-1 font-medium">
+                    <p>• Agreed Deal Price / Circle Rate Value: <strong>₹40,00,000</strong></p>
+                    <p>• Stamp Duty (7%): <strong>₹2,80,000</strong></p>
+                    <p>• Registration Fee (1%): <strong>₹40,000</strong></p>
+                    <p className="font-bold text-gray-900 pt-1">• Total SRO Government Bill: <strong>₹3,20,000</strong></p>
+                    <p className="text-[11px] text-gray-500 mt-1">*VDA mutation fee, advocate drafting fee (~₹5,000–₹15,000), and leasehold transfer fees are additional.</p>
+                </div>
+            </div>
+
+            {/* Section 6 */}
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4" id="capital-gains-tax">6. Capital Gains Tax When You Sell a VDA Plot</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                If you sell a VDA plot at a profit, the net profit is subject to Capital Gains Tax under the Income Tax laws:
+            </p>
+
+            <div className="space-y-4 my-6">
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl space-y-2">
+                    <h4 className="font-bold text-gray-900 text-sm">Short-Term Capital Gain (Holding Period ≤ 24 Months)</h4>
+                    <p className="text-xs text-gray-700 leading-relaxed">
+                        If you sell the plot within 24 months of acquiring title, the profit is added to your total annual income and taxed according to your applicable Income Tax slab rate.
+                    </p>
+                </div>
+
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl space-y-2">
+                    <h4 className="font-bold text-gray-900 text-sm">Long-Term Capital Gain (Holding Period &gt; 24 Months)</h4>
+                    <p className="text-xs text-gray-700 leading-relaxed">
+                        If held for more than 24 months, long-term capital gains are generally taxed at a flat rate of <strong>12.5% without indexation</strong>. For land acquired prior to 23 July 2024, resident individuals and HUFs retain the option to choose between 12.5% without indexation or 20% with indexation benefit.
+                    </p>
+                </div>
+
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl space-y-2">
+                    <h4 className="font-bold text-gray-900 text-sm">1% TDS Deduction on Sale Value ≥ ₹50 Lakh</h4>
+                    <p className="text-xs text-gray-700 leading-relaxed">
+                        Under Section 194-IA, if the total sale consideration is ₹50 Lakh or higher, the buyer must deduct <strong>1% TDS</strong> from the sale amount and deposit it with the Income Tax Department using the seller's PAN.
+                    </p>
+                </div>
+
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl space-y-2">
+                    <h4 className="font-bold text-gray-900 text-sm">Tax Exemptions (Section 54F & 54EC)</h4>
+                    <p className="text-xs text-gray-700 leading-relaxed">
+                        You can save or minimize capital gains tax by reinvesting the net sale proceeds in buying/constructing a residential house property (Section 54F) or purchasing specified capital gain bonds like NHAI/REC (Section 54EC) within prescribed time limits.
+                    </p>
+                </div>
+            </div>
+
+            {/* Section 7 */}
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4" id="special-cases">7. Special Cases in VDA Resales</h2>
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl space-y-2">
+                    <h4 className="font-bold text-gray-900 text-sm">1. Plots Bought via VDA e-Auction</h4>
+                    <p className="text-xs text-gray-700 leading-relaxed">
+                        Once full payment is made and the sale deed is registered, an e-auction plot is freely transferable like any standard VDA plot. The winning auction price serves as your cost of acquisition for tax records.
+                    </p>
+                </div>
+
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl space-y-2">
+                    <h4 className="font-bold text-gray-900 text-sm">2. Subsidized / Reserved Category Plots</h4>
+                    <p className="text-xs text-gray-700 leading-relaxed">
+                        Plots allotted under EWS, LIG, PMAY, or reserved social categories often carry strict lock-in periods (e.g. 5 to 10 years) during which third-party sale is prohibited. Always check original scheme brochure terms.
+                    </p>
+                </div>
+
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl space-y-2">
+                    <h4 className="font-bold text-gray-900 text-sm">3. Commercial & Transport Nagar Plots</h4>
+                    <p className="text-xs text-gray-700 leading-relaxed">
+                        Commercial, warehouse, or industrial plots (e.g. in Transport Nagar Yojana) carry specific land-use restrictions. The buyer must continue using the plot for the approved commercial purpose.
+                    </p>
+                </div>
+
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl space-y-2">
+                    <h4 className="font-bold text-gray-900 text-sm">4. Inherited VDA Plots</h4>
+                    <p className="text-xs text-gray-700 leading-relaxed">
+                        Legal heirs cannot sell an inherited plot directly. They must first update VDA records via a formal legal heir mutation application supported by a death certificate and legal heir certificate.
+                    </p>
+                </div>
+
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl space-y-2">
+                    <h4 className="font-bold text-gray-900 text-sm">5. Jointly Owned VDA Plots</h4>
+                    <p className="text-xs text-gray-700 leading-relaxed">
+                        All joint co-owners registered in the VDA allotment must sign the sale deed. A single co-owner cannot legally transfer the whole plot without registered power of attorney or NOC from all co-owners.
+                    </p>
+                </div>
+
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl space-y-2">
+                    <h4 className="font-bold text-gray-900 text-sm">6. Plots Under Bank Mortgage</h4>
+                    <p className="text-xs text-gray-700 leading-relaxed">
+                        If mortgaged for a home loan, you must obtain a Bank No-Objection Certificate (NOC) and release original deed documents before registering the resale deed to the new buyer.
+                    </p>
+                </div>
+            </div>
+
+            {/* Section 8 */}
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4" id="buyer-checklist">8. Checklist for Buyers of a Resale VDA Plot</h2>
+            <div className="p-6 bg-emerald-50 border border-emerald-200 rounded-3xl my-6 space-y-3">
+                <h4 className="font-extrabold text-emerald-950 text-base">🔍 8-Point Buyer Resale Verification Checklist</h4>
+                <ul className="space-y-2 text-xs font-semibold text-emerald-900 list-disc list-inside">
+                    <li><strong>Verify layout approval on vdavns.com:</strong> Confirm the plot and gata number are listed on VDA's official approved layout plan.</li>
+                    <li><strong>Audit the full document chain:</strong> Verify every transfer deed from original VDA allotment to current seller.</li>
+                    <li><strong>Inspect VDA No-Dues Certificate:</strong> Ensure zero pending installments, penal interest, or maintenance charges on <a href="https://vdapms.in" target="_blank" rel="noopener noreferrer" className="text-emerald-950 underline font-bold">vdapms.in</a>.</li>
+                    <li><strong>Check Leasehold vs Freehold status:</strong> Confirm if VDA transfer permission has been formally granted for leasehold plots.</li>
+                    <li><strong>Obtain Encumbrance Certificate (EC Form 15/16):</strong> Verify on IGRSUP that no active bank mortgages or court attachments exist.</li>
+                    <li><strong>Physical demarcation & site visit:</strong> Verify physical possession, boundaries, approach road width, and plot dimensions.</li>
+                    <li><strong>Banking channel payments only:</strong> Pay booking advance via account payee cheque / UTR and avoid cash payments.</li>
+                    <li><strong>Legal opinion by advocate:</strong> Have an experienced Varanasi property advocate review the complete title chain before signing.</li>
+                </ul>
+            </div>
+
+            {/* Section 9 */}
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4" id="common-mistakes">9. Common Mistakes and Frauds to Avoid</h2>
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+                <div className="p-5 bg-rose-50 border border-rose-200 rounded-2xl space-y-2">
+                    <h4 className="font-bold text-rose-950 text-sm">1. Selling on Power of Attorney (GPA) Alone</h4>
+                    <p className="text-xs text-rose-900 leading-relaxed font-medium">
+                        The Supreme Court of India has held that GPA or notarized agreement-to-sell does not transfer title. Always insist on a registered Sale Deed at SRO.
+                    </p>
+                </div>
+
+                <div className="p-5 bg-rose-50 border border-rose-200 rounded-2xl space-y-2">
+                    <h4 className="font-bold text-rose-950 text-sm">2. Selling Before Clearing VDA Installments</h4>
+                    <p className="text-xs text-rose-900 leading-relaxed font-medium">
+                        Attempting to sell a plot with unpaid VDA installments leads to rejection of VDA name mutation and transaction failure.
+                    </p>
+                </div>
+
+                <div className="p-5 bg-rose-50 border border-rose-200 rounded-2xl space-y-2">
+                    <h4 className="font-bold text-rose-950 text-sm">3. Bypassing Mandatory VDA Lease Permission</h4>
+                    <p className="text-xs text-rose-900 leading-relaxed font-medium">
+                        Skipping required VDA transfer permission on leasehold plots makes the transfer vulnerable to cancellation by the authority.
+                    </p>
+                </div>
+
+                <div className="p-5 bg-rose-50 border border-rose-200 rounded-2xl space-y-2">
+                    <h4 className="font-bold text-rose-950 text-sm">4. Under-Declaring Consideration Amount</h4>
+                    <p className="text-xs text-rose-900 leading-relaxed font-medium">
+                        Stamp duty is levied on the higher of deal price or circle rate. Undervaluation attracts heavy penalties from the Revenue Department.
+                    </p>
+                </div>
+
+                <div className="p-5 bg-rose-50 border border-rose-200 rounded-2xl space-y-2">
+                    <h4 className="font-bold text-rose-950 text-sm">5. Confusing "Near VDA" with VDA Approved</h4>
+                    <p className="text-xs text-rose-900 leading-relaxed font-medium">
+                        Brokers often market private unapproved land as "Near VDA Colony". Verify the exact gata number on VDA's official legal colony list.
+                    </p>
+                </div>
+
+                <div className="p-5 bg-rose-50 border border-rose-200 rounded-2xl space-y-2">
+                    <h4 className="font-bold text-rose-950 text-sm">6. Ignoring Capital Gains Tax & TDS Rules</h4>
+                    <p className="text-xs text-rose-900 leading-relaxed font-medium">
+                        Failing to deduct 1% TDS on deals ≥ ₹50 Lakh or failing to plan for capital gains tax creates severe tax notices post-sale.
+                    </p>
+                </div>
+            </div>
+
+            {/* Section 10 */}
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4" id="faqs">10. Frequently Asked Questions (FAQs)</h2>
+            <div className="space-y-4 my-6">
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">Q1. Can I sell a VDA plot immediately after buying it?</h4>
+                    <p className="text-sm text-gray-600">It depends on the scheme terms and your payment status. If you have paid all installments in full, executed the primary registered deed, and there is no lock-in clause in your allotment letter, you can sell. Read your allotment letter carefully.</p>
+                </div>
+
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">Q2. Can I sell a VDA plot if the registry isn't done yet?</h4>
+                    <p className="text-sm text-gray-600">Not cleanly. You must complete your primary registry deed first, or obtain VDA's formal written permission for direct transfer. Selling on a notarized agreement alone leaves the buyer without legal ownership.</p>
+                </div>
+
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">Q3. Do I need VDA's permission to sell my plot?</h4>
+                    <p className="text-sm text-gray-600">For leasehold plots or conditional scheme allotments, yes. For a registered freehold plot with a no-dues certificate, the resale deed can be executed directly at the SRO, followed by VDA name mutation.</p>
+                </div>
+
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">Q4. How do I convert a VDA leasehold plot to freehold?</h4>
+                    <p className="text-sm text-gray-600">Apply online through VDA's property portal (<a href="https://vdapms.in" target="_blank" rel="noopener noreferrer" className="text-green-600 underline font-bold">vdapms.in</a>) under Janhit UPDA services and pay the required conversion charges (~12% of prevailing land cost).</p>
+                </div>
+
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">Q5. What is the stamp duty on selling a VDA plot in Varanasi?</h4>
+                    <p className="text-sm text-gray-600">The buyer pays stamp duty and registration fee at standard UP rates: 7% for male buyers, 6% for sole female buyers (up to ₹1 Cr value), ~6.5% for joint male-female buyers, plus a 1% registration fee.</p>
+                </div>
+
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">Q6. Do I pay tax when I sell a VDA plot?</h4>
+                    <p className="text-sm text-gray-600">Yes, on net profit. Long-term gains (held over 24 months) are taxed at 12.5% without indexation (or optional 20% with indexation for land bought before 23 July 2024). Short-term gains are taxed at slab rate. 1% TDS applies if sale value is ₹50 Lakh or more.</p>
+                </div>
+
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">Q7. Can a bank give a home loan on a resale VDA plot?</h4>
+                    <p className="text-sm text-gray-600">Yes, nationalized and private banks easily sanction loans on resale VDA plots provided all VDA dues are cleared, leasehold/freehold status is clear, and the plot is on an approved layout.</p>
+                </div>
+
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">Q8. Is a VDA plot safer to resell than a private colony plot?</h4>
+                    <p className="text-sm text-gray-600">Yes. VDA plots come with government-backed layout sanctions, verified master plan connectivity, and clear titles, making them significantly safer and more attractive to buyers and banks.</p>
+                </div>
+
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">Q9. How long does the VDA plot transfer process take?</h4>
+                    <p className="text-sm text-gray-600">Executing the sale deed at the Sub-Registrar Office takes 1 day. Completing VDA name mutation and updating property records on vdapms.in typically takes 15 to 30 working days.</p>
+                </div>
+
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">Q10. What if my seller only holds an allotment letter?</h4>
+                    <p className="text-sm text-gray-600">Do not pay full money. Insist that the seller clear all pending installments with VDA, execute the primary registry deed, and obtain a No-Dues Certificate before proceeding with your purchase.</p>
+                </div>
+            </div>
+
+            {/* Final Word & Disclaimer */}
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Final Verdict</h2>
+            <p className="text-gray-700 leading-relaxed mb-6">
+                Selling or buying a resale VDA plot in Varanasi is completely legal, highly lucrative, and safe — provided you follow the proper legal workflow. Clear all VDA dues, verify leasehold vs freehold status, execute the sale deed via a registered document at SRO, and complete VDA name mutation on <a href="https://vdapms.in" target="_blank" rel="noopener noreferrer" className="text-green-600 underline font-bold">vdapms.in</a>.
+            </p>
+
+            <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl text-xs text-gray-600 leading-relaxed my-6">
+                <p className="font-bold text-gray-900 mb-1">📜 Legal Disclaimer</p>
+                This guide is provided for general informational purposes only and does not constitute formal legal, financial, or tax advice. VDA policies, transfer charges, and stamp duty rates get revised. Always verify current details on <a href="https://vdavns.com" target="_blank" rel="noopener noreferrer" className="text-green-600 underline font-bold">vdavns.com</a> or <a href="https://igrsup.gov.in" target="_blank" rel="noopener noreferrer" className="text-green-600 underline font-bold">igrsup.gov.in</a> and consult a qualified property advocate before transacting.
+            </div>
+
+            {/* Interlinking Cluster Block */}
+            <div className="p-6 bg-slate-50 border border-slate-200 rounded-3xl my-8">
+                <h4 className="font-bold text-slate-900 text-sm mb-3">🔗 Related Varanasi Property Guides & Tools</h4>
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-2 text-xs font-semibold text-green-700">
+                    <a href="/blog/vda-registry-vs-stamp-duty-varanasi" className="hover:underline">→ VDA Property Registry vs Stamp Duty (2026 Guide)</a>
+                    <a href="/blog/vda-plot-vs-private-colony-plot-varanasi-investment-guide" className="hover:underline">→ VDA Plot vs Private Colony Plot Investment Comparison</a>
+                    <a href="/blog/vda-new-scheme-2026-list-varanasi-development-authority-yojanas" className="hover:underline">→ VDA New Scheme 2026 List & Allotments</a>
+                    <a href="/blog/how-to-verify-property-documents-varanasi" className="hover:underline">→ How to Verify Property Documents in Varanasi</a>
+                </div>
+            </div>
+
+            <!-- End-Article Legal Desk CTA -->
+            <div className="my-12 p-8 md:p-10 bg-gradient-to-br from-green-900 via-emerald-950 to-slate-900 text-white rounded-3xl shadow-2xl border border-green-800/40 relative overflow-hidden text-center md:text-left">
+                <div className="flex flex-col md:flex-row items-center justify-between gap-8">
+                    <div className="space-y-3 max-w-2xl">
+                        <span className="inline-block bg-green-500/20 text-green-300 border border-green-500/30 text-xs font-bold px-3.5 py-1 rounded-full uppercase tracking-wider">PropertyPass Legal Verification Desk</span>
+                        <h3 className="text-2xl md:text-3xl font-extrabold text-white">Need Official Verification for a VDA Resale Plot?</h3>
+                        <p className="text-sm text-gray-300 leading-relaxed">
+                            Connect directly with PropertyPass Legal Team in Varanasi to verify VDA allotment letters, no-dues status, leasehold/freehold conversion, and 30-year deed chain before paying advance.
+                        </p>
+                    </div>
+                    <div className="shrink-0 flex flex-col gap-3 w-full md:w-auto">
+                        <a href="https://wa.me/918400565666?text=Hi%20Legal%20Desk,%20please%20verify%20my%20VDA%20resale%20plot%20documents%20in%20Varanasi." target="_blank" rel="noopener noreferrer" className="bg-green-500 hover:bg-green-600 text-gray-950 font-black text-base px-8 py-4 rounded-2xl flex items-center justify-center gap-2 transition-all shadow-xl shadow-green-500/20">
+                            💬 WhatsApp Legal Desk (+91 8400565666)
+                        </a>
+                        <p className="text-[11px] text-gray-400 text-center">Fast response within 30 mins • Official Legal Audit</p>
+                    </div>
+                </div>
+            </div>
+        `
+    },
+    {
+        id: 'blog-vda-fake-naksha-layout-fraud-varanasi-2026',
+        slug: 'vda-fake-naksha-layout-fraud-varanasi-2026',
+        title: "How to Avoid VDA Fake Naksha and Layout Fraud in Varanasi: 2026 Warning Signs and Verification Checklist",
+        excerpt: "Buying a plot in Varanasi? Learn the 2026 warning signs of fake VDA naksha and layout fraud, plus a step-by-step checklist to verify any plot before you pay.",
+        category: 'VDA Approvals & Townships',
+        author: 'PropertyPass Legal Desk (Reviewed by Adv. R.K. Sharma, Varanasi District Court)',
+        published_at: '2026-09-19T00:00:00.000Z',
+        created_at: '2026-09-19T00:00:00.000Z',
+        coverImage: '/images/blog/vda-fake-naksha-layout-fraud-varanasi-2026-guide.png',
+        imageAlt: 'VDA Fake Naksha and Layout Fraud Varanasi 2026 Warning Signs & Verification Guide',
+        tags: [
+            'VDA fake naksha fraud',
+            'VDA layout fraud',
+            'VDA approved colony list',
+            'how to check VDA approved plot',
+            'Varanasi plot buying checklist',
+            'fake map approval Varanasi',
+            'unauthorized colony Varanasi',
+            'VDA naksha kaise check karein',
+            'VDA demolition warning 2026',
+            'UP Bhulekh Khatauni Section 80'
+        ],
+        faqs: [
+            {
+                q: "How do I check if a colony in Varanasi is VDA approved?",
+                a: "Use the official approved and non-approved colony list on vdavns.com/colony, then confirm the layout permit number with the VDA zonal office against your plot's exact Khasra/Gata numbers."
+            },
+            {
+                q: "Is a registered sale deed proof that the plot is legal?",
+                a: "No. A registry at SRO records a financial transaction. It does NOT certify that the layout, land-use, or building map is approved by VDA."
+            },
+            {
+                q: "What is the difference between a layout and a naksha?",
+                a: "A layout sanctions the division of land into plots with roads and open spaces. A naksha (building map) sanctions construction of a specific building on a single plot."
+            },
+            {
+                q: "Is Section 143 still valid in 2026?",
+                a: "No. Agricultural-to-non-agricultural conversion is governed by Section 80 of the UP Revenue Code, 2006. A freshly dated 'Section 143 order' is either a forgery or a clerical error."
+            },
+            {
+                q: "Do all plot projects need RERA registration?",
+                a: "Plotted projects exceeding 500 sq. m of land or more than 8 plots (counting all phases) require mandatory UP-RERA registration."
+            },
+            {
+                q: "Can I build on a plot in a non-approved colony?",
+                a: "You cannot get a valid building map sanctioned on an unapproved layout. Construction risks sealing, demolition, and criminal prosecution under VDA bylaws."
+            },
+            {
+                q: "Where can I contact VDA for verification?",
+                a: "Visit the VDA zonal office at Raja Udai Pratap Marg, near Panna Lal Park, Varanasi, or verify online on vdavns.com, vdapms.in, or noc.vdavns.com."
+            }
+        ],
+        content: `
+            <div className="mb-6 p-4 bg-gray-50 border border-gray-200 rounded-2xl text-xs text-gray-500 font-semibold flex flex-wrap items-center justify-between gap-2">
+                <span>📅 <strong>Last updated:</strong> 19 September 2026</span>
+                <span>⏱️ <strong>Reading time:</strong> ~11 minutes</span>
+                <span>🛡️ <strong>Reviewed by:</strong> Adv. R.K. Sharma (Varanasi District Court) & PropertyPass Legal Desk</span>
+            </div>
+
+            <p className="lead text-lg text-gray-800 font-medium leading-relaxed mb-6">
+                Buying a plot in Varanasi is often the biggest financial decision of a family's lifetime. It is also where real estate fraudsters are most active. A glossy marketing brochure, a "VDA approved" banner, and a photocopied map can look entirely convincing — until a government bulldozer arrives on site.
+            </p>
+
+            <div className="p-5 bg-rose-50 border border-rose-200 rounded-3xl mb-8 space-y-3">
+                <h3 className="text-xl font-extrabold text-rose-950 flex items-center gap-2">
+                    🚨 Recent Enforcement Action in Varanasi (2024–2026)
+                </h3>
+                <p className="text-xs text-rose-900 leading-relaxed font-medium">
+                    That is not an exaggeration. In <strong>June 2026</strong>, VDA's Zone-2 enforcement squad demolished six illegal plotted developments covering roughly 18 bighas in the Sarnath ward area, all developed without layout approval. Earlier, in <strong>July 2024</strong>, VDA carried out a massive drive demolishing unauthorized layouts across 46 sites covering 184.76 hectares. Every single plot in those illegal colonies had been sold to unsuspecting buyers.
+                </p>
+            </div>
+
+            <p className="text-gray-700 leading-relaxed mb-6">
+                This guide explains how fake naksha and layout fraud operates in Varanasi, the 14 red flags to watch for, and a 9-step verification checklist to test any plot before you pay a single rupee.
+            </p>
+
+            {/* Quick Answer Summary Card */}
+            <div className="p-6 bg-emerald-50 border border-emerald-200 rounded-3xl mb-8 space-y-3 shadow-sm" id="quick-answer">
+                <h3 className="text-xl font-extrabold text-emerald-950 flex items-center gap-2">
+                    ⚡ Quick Answer: How to Protect Yourself Before Paying Token Money
+                </h3>
+                <ul className="text-xs text-emerald-900 font-medium space-y-2 list-disc list-inside">
+                    <li><strong>Check VDA's official lists:</strong> Search the colony on VDA's approved and non-approved colony register on <a href="https://vdavns.com/colony" target="_blank" rel="noopener noreferrer" className="text-emerald-950 underline font-bold">vdavns.com/colony</a>.</li>
+                    <li><strong>Match Khasra / Gata numbers:</strong> Verify the layout approval sanction number against the exact Khasra/Gata/Arazi numbers of your plot.</li>
+                    <li><strong>Check Master Plan 2031:</strong> Verify land use (residential vs green belt / agricultural / flood zone) on VDA's portal.</li>
+                    <li><strong>Pull UP Bhulekh Khatauni:</strong> Check Section 80 non-agricultural declaration and owner mutation history on <a href="https://upbhulekh.gov.in" target="_blank" rel="noopener noreferrer" className="text-emerald-950 underline font-bold">upbhulekh.gov.in</a>.</li>
+                    <li><strong>Pull IGRSUP Encumbrance Certificate:</strong> Get an EC Form 15/16 from <a href="https://igrsup.gov.in" target="_blank" rel="noopener noreferrer" className="text-emerald-950 underline font-bold">igrsup.gov.in</a> to confirm no active mortgages or court liens.</li>
+                    <li><strong>Check UP-RERA:</strong> Mandatory for projects over 500 sq. m or more than 8 plots on <a href="https://up-rera.in" target="_blank" rel="noopener noreferrer" className="text-emerald-950 underline font-bold">up-rera.in</a>.</li>
+                    <li><strong>Physical site & VDA Zonal visit:</strong> Visit the plot and verify the layout permit at the VDA Zonal Office in person.</li>
+                </ul>
+            </div>
+
+            {/* Featured Image */}
+            <img src="/images/blog/vda-fake-naksha-layout-fraud-varanasi-2026-guide.png" alt="VDA Fake Naksha and Layout Fraud Varanasi 2026 Warning Signs & Verification Guide" className="w-full h-auto rounded-3xl border border-gray-200 shadow-xl my-8" />
+
+            {/* Table of Contents Navigation */}
+            <div className="p-6 bg-gray-50 border border-gray-200 rounded-3xl mb-8">
+                <h3 className="text-base font-extrabold text-gray-900 mb-3 flex items-center gap-2">
+                    📌 In this guide (Table of Contents)
+                </h3>
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-2 text-xs font-semibold text-green-700">
+                    <a href="#layout-vs-naksha" className="hover:underline hover:text-green-900">1. Layout vs. Naksha: The Difference Fraudsters Exploit</a>
+                    <a href="#how-fraud-works" className="hover:underline hover:text-green-900">2. How Fake Naksha & Layout Fraud Works in Varanasi</a>
+                    <a href="#warning-signs" className="hover:underline hover:text-green-900">3. 2026 Warning Signs: 14 Red Flags Before You Pay</a>
+                    <a href="#verification-checklist" className="hover:underline hover:text-green-900">4. The 9-Step Plot Verification Checklist</a>
+                    <a href="#documents-to-ask" className="hover:underline hover:text-green-900">5. Verification Documents Audit Table</a>
+                    <a href="#consequences" className="hover:underline hover:text-green-900">6. What Happens If You Buy in an Unapproved Colony</a>
+                    <a href="#if-cheated" className="hover:underline hover:text-green-900">7. If You Have Already Been Cheated: Legal Remedies</a>
+                    <a href="#faqs" className="hover:underline hover:text-green-900">8. Frequently Asked Questions (FAQs)</a>
+                </div>
+            </div>
+
+            {/* Section 1 */}
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4" id="layout-vs-naksha">1. Layout vs. Naksha: The Difference That Fraudsters Exploit</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                Many plot buyers in Varanasi use the terms <em>"naksha"</em> and <em>"layout"</em> interchangeably. Fraudulent colonizers count heavily on that confusion.
+            </p>
+
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+                <div className="p-5 bg-blue-50 border border-blue-200 rounded-2xl space-y-2">
+                    <h4 className="font-extrabold text-blue-950 text-sm">🏗️ Layout Approval (Plotted Colony Sanction)</h4>
+                    <p className="text-xs text-blue-900 leading-relaxed">
+                        Layout approval sanctions the physical division of a large land parcel into individual residential/commercial plots, including mandatory provisions for internal roads, parks, sewer lines, and public utilities under VDA master plan bylaws.
+                    </p>
+                </div>
+
+                <div className="p-5 bg-purple-50 border border-purple-200 rounded-2xl space-y-2">
+                    <h4 className="font-extrabold text-purple-950 text-sm">🏡 Naksha Approval (Building Map Sanction)</h4>
+                    <p className="text-xs text-purple-900 leading-relaxed">
+                        Naksha (building map) approval sanctions the actual construction of a house or building on a specific plot, specifying height, floor-area ratio (FAR), setbacks, and structural safety rules.
+                    </p>
+                </div>
+            </div>
+
+            <div className="p-4 bg-amber-50 border-l-4 border-amber-500 rounded-r-2xl mb-6 text-xs text-amber-900 leading-relaxed font-medium">
+                <strong>⚖️ Critical Rule:</strong> A seller may show you a genuine approved building map for one house in the area and claim the whole colony is approved. Or they may show a genuine layout permit for a different parcel of land. This matters because a VDA layout sanction applies <strong>only to the specific Gata/Arazi number listed on the permit</strong>. A real approval number attached to the wrong land parcel is still fraud.
+            </div>
+
+            {/* Section 2 */}
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4" id="how-fraud-works">2. How Fake Naksha and Layout Fraud Typically Works in Varanasi</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                Real estate fraud takes several recurring forms in expanding Varanasi corridors (Sarnath, Sikraul, Shivpur, Babatpur, Ring Road Phase 2):
+            </p>
+
+            <div className="space-y-4 my-6">
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl space-y-2">
+                    <h4 className="font-bold text-gray-900 text-sm">1. Agricultural Land Sold as Residential Plots</h4>
+                    <p className="text-xs text-gray-700 leading-relaxed">
+                        Colonies are plotted directly on agricultural land without obtaining SDM Section 80 land conversion or VDA layout approval. Buyers are shown forged VDA layout maps.
+                    </p>
+                </div>
+
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl space-y-2">
+                    <h4 className="font-bold text-gray-900 text-sm">2. Borrowed / Reused Layout Permit Numbers</h4>
+                    <p className="text-xs text-gray-700 leading-relaxed">
+                        A legitimate VDA approval permit number issued for a completely different colony is copied onto forged site plans printed for unapproved plots.
+                    </p>
+                </div>
+
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl space-y-2">
+                    <h4 className="font-bold text-gray-900 text-sm">3. Unsanctioned Piecemeal Registries</h4>
+                    <p className="text-xs text-gray-700 leading-relaxed">
+                        A large agricultural parcel is carved up into small plots and sold through multiple separate sale deeds. Sub-Registrar Offices register the deeds because stamp duty is paid, but the colony itself remains illegal in VDA records.
+                    </p>
+                </div>
+
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl space-y-2">
+                    <h4 className="font-bold text-gray-900 text-sm">4. "Approval in Process" Urgency Traps</h4>
+                    <p className="text-xs text-gray-700 leading-relaxed">
+                        Brokers promise that VDA layout sanction is <em>"under processing and expected next month."</em> Under the law, land cannot be advertised or sold for plotting before layout approval is granted.
+                    </p>
+                </div>
+
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl space-y-2">
+                    <h4 className="font-bold text-gray-900 text-sm">5. Fake Digital Footprints & Social Media Ads</h4>
+                    <p className="text-xs text-gray-700 leading-relaxed">
+                        WhatsApp brochures and Facebook ads featuring unauthorized VDA logos, "Nivesh Mitra Approved" badges, and lookalike legal documents designed to mislead out-of-station buyers and NRIs.
+                    </p>
+                </div>
+
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl space-y-2">
+                    <h4 className="font-bold text-gray-900 text-sm">6. Double Sales & GPA Fraud</h4>
+                    <p className="text-xs text-gray-700 leading-relaxed">
+                        The same plot is sold to two different buyers via unrecorded agreements or General Power of Attorney (GPA), or sold by someone who is not the recorded owner in Khatauni.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Mid-Article Legal Desk CTA -->
+            <div className="my-8 p-6 md:p-8 bg-slate-900 text-white rounded-3xl shadow-xl border border-slate-800 relative overflow-hidden">
+                <div className="relative z-10 space-y-4">
+                    <div className="inline-flex items-center gap-2 px-3 py-1 bg-green-500/20 border border-green-500/30 text-green-400 text-xs font-bold rounded-full uppercase tracking-wider">
+                        🛡️ PropertyPass Legal Fraud Audit
+                    </div>
+                    <h3 className="text-2xl font-bold text-white tracking-tight">Doubtful Layout Map or Colony Approval?</h3>
+                    <p className="text-sm text-gray-300 leading-relaxed max-w-2xl">
+                        Token money pay karne se pehle specific Gata number ka official VDA layout sanction, Section 80 status, and RERA registration verify karwayein.
+                    </p>
+                    <div className="pt-2 flex flex-col sm:flex-row items-center gap-4">
+                        <a href="https://wa.me/918400565666?text=Hi%20PropertyPass%20Team,%20I%20need%20verification%20for%20a%20VDA%20layout%20map%20in%20Varanasi." target="_blank" rel="noopener noreferrer" className="w-full sm:w-auto bg-green-600 hover:bg-green-700 text-white font-bold text-sm px-6 py-3.5 rounded-xl flex items-center justify-center gap-2 transition-all shadow-lg shadow-green-900/30">
+                            📱 Connect with Legal Desk on WhatsApp (+91 8400565666) →
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            {/* Section 3 */}
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4" id="warning-signs">3. 2026 Warning Signs: 14 Red Flags Before You Pay</h2>
+            <div className="space-y-3 my-6">
+                <div className="p-4 bg-rose-50 border border-rose-200 rounded-2xl flex items-start gap-3">
+                    <span className="text-base font-bold text-rose-700 shrink-0">🚩 1</span>
+                    <p className="text-xs text-rose-950 font-medium leading-relaxed"><strong>No Layout Permit Number:</strong> The seller cannot provide an official VDA layout permit number, or provides a number without specifying which Khasra/Gata numbers it covers.</p>
+                </div>
+                <div className="p-4 bg-rose-50 border border-rose-200 rounded-2xl flex items-start gap-3">
+                    <span className="text-base font-bold text-rose-700 shrink-0">🚩 2</span>
+                    <p className="text-xs text-rose-950 font-medium leading-relaxed"><strong>Missing from VDA Colony Register:</strong> The colony is missing from VDA's approved list or explicitly listed under Illegal/Unapproved colonies at <a href="https://vdavns.com/colony" target="_blank" rel="noopener noreferrer" className="text-rose-950 underline font-bold">vdavns.com/colony</a>.</p>
+                </div>
+                <div className="p-4 bg-rose-50 border border-rose-200 rounded-2xl flex items-start gap-3">
+                    <span className="text-base font-bold text-rose-700 shrink-0">🚩 3</span>
+                    <p className="text-xs text-rose-950 font-medium leading-relaxed"><strong>Photocopies or WhatsApp Images Only:</strong> The seller refuses to show original VDA sanction orders or discourages independent verification at VDA offices.</p>
+                </div>
+                <div className="p-4 bg-rose-50 border border-rose-200 rounded-2xl flex items-start gap-3">
+                    <span className="text-base font-bold text-rose-700 shrink-0">🚩 4</span>
+                    <p className="text-xs text-rose-950 font-medium leading-relaxed"><strong>Unrealistically Low Price:</strong> The plot is priced 30% to 50% below neighboring legal VDA projects. High discounts usually reflect missing legal sanctions.</p>
+                </div>
+                <div className="p-4 bg-rose-50 border border-rose-200 rounded-2xl flex items-start gap-3">
+                    <span className="text-base font-bold text-rose-700 shrink-0">🚩 5</span>
+                    <p className="text-xs text-rose-950 font-medium leading-relaxed"><strong>Artificial Urgency:</strong> Claims like <em>"Pay token today or plot will be sold to someone else"</em> are designed to bypass due diligence.</p>
+                </div>
+                <div className="p-4 bg-rose-50 border border-rose-200 rounded-2xl flex items-start gap-3">
+                    <span className="text-base font-bold text-rose-700 shrink-0">🚩 6</span>
+                    <p className="text-xs text-rose-950 font-medium leading-relaxed"><strong>Restricted Land Use:</strong> Master Plan 2031 shows the plot sits in a green belt, agricultural zone, flood plain, or road-widening alignment.</p>
+                </div>
+                <div className="p-4 bg-rose-50 border border-rose-200 rounded-2xl flex items-start gap-3">
+                    <span className="text-base font-bold text-rose-700 shrink-0">🚩 7</span>
+                    <p className="text-xs text-rose-950 font-medium leading-relaxed"><strong>No On-Site Approval Display Board:</strong> Development work (JCB earthwork, boundary pillars) is happening without displaying mandatory VDA approval details on site.</p>
+                </div>
+                <div className="p-4 bg-rose-50 border border-rose-200 rounded-2xl flex items-start gap-3">
+                    <span className="text-base font-bold text-rose-700 shrink-0">🚩 8</span>
+                    <p className="text-xs text-rose-950 font-medium leading-relaxed"><strong>Seller Name Mismatch:</strong> The seller is not the recorded owner in Khatauni, operating on unregistered Power of Attorney or unrecorded agreements.</p>
+                </div>
+                <div className="p-4 bg-rose-50 border border-rose-200 rounded-2xl flex items-start gap-3">
+                    <span className="text-base font-bold text-rose-700 shrink-0">🚩 9</span>
+                    <p className="text-xs text-rose-950 font-medium leading-relaxed"><strong>Outdated "Section 143 Approved" Claims:</strong> Section 143 was superseded by <strong>Section 80 of the UP Revenue Code, 2006</strong>. A fresh "Section 143 order" is a forged document.</p>
+                </div>
+                <div className="p-4 bg-rose-50 border border-rose-200 rounded-2xl flex items-start gap-3">
+                    <span className="text-base font-bold text-rose-700 shrink-0">🚩 10</span>
+                    <p className="text-xs text-rose-950 font-medium leading-relaxed"><strong>Promises of Future Regularization:</strong> Claims that <em>"Approval is coming soon"</em> or <em>"It will be regularized later"</em> carry zero legal standing.</p>
+                </div>
+                <div className="p-4 bg-rose-50 border border-rose-200 rounded-2xl flex items-start gap-3">
+                    <span className="text-base font-bold text-rose-700 shrink-0">🚩 11</span>
+                    <p className="text-xs text-rose-950 font-medium leading-relaxed"><strong>No UP-RERA Registration on Large Sites:</strong> Projects exceeding 500 sq. m of land or more than 8 plots lack mandatory UP-RERA registration.</p>
+                </div>
+                <div className="p-4 bg-rose-50 border border-rose-200 rounded-2xl flex items-start gap-3">
+                    <span className="text-base font-bold text-rose-700 shrink-0">🚩 12</span>
+                    <p className="text-xs text-rose-950 font-medium leading-relaxed"><strong>Unverifiable Government Logos:</strong> Social media ads showing VDA logos or "Nivesh Mitra Approved" graphics without verifiable permit numbers.</p>
+                </div>
+                <div className="p-4 bg-rose-50 border border-rose-200 rounded-2xl flex items-start gap-3">
+                    <span className="text-base font-bold text-rose-700 shrink-0">🚩 13</span>
+                    <p className="text-xs text-rose-950 font-medium leading-relaxed"><strong>Resistance to Bank Loan Scrutiny:</strong> The seller refuses payments through bank loans or resists legal evaluation by bank empanelled advocates.</p>
+                </div>
+                <div className="p-4 bg-rose-50 border border-rose-200 rounded-2xl flex items-start gap-3">
+                    <span className="text-base font-bold text-rose-700 shrink-0">🚩 14</span>
+                    <p className="text-xs text-rose-950 font-medium leading-relaxed"><strong>Discouraging Local Inquiries:</strong> The seller actively prevents you from talking to neighboring plot owners or visiting the local Lekhpal / VDA Zonal Office.</p>
+                </div>
+            </div>
+
+            {/* Section 4 */}
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4" id="verification-checklist">4. The 9-Step Verification Checklist</h2>
+            <div className="space-y-4 my-6">
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl flex items-start gap-4">
+                    <span className="w-8 h-8 rounded-full bg-green-600 text-white flex items-center justify-center font-bold text-xs shrink-0">Step 1</span>
+                    <div>
+                        <h4 className="font-bold text-gray-900 text-sm">Collect Exact Plot Identifiers</h4>
+                        <p className="text-xs text-gray-700 leading-relaxed mt-1">Obtain the owner's full name, Mauza/village, Khasra/Gata/Arazi number, plot area, and exact colony layout plan.</p>
+                    </div>
+                </div>
+
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl flex items-start gap-4">
+                    <span className="w-8 h-8 rounded-full bg-green-600 text-white flex items-center justify-center font-bold text-xs shrink-0">Step 2</span>
+                    <div>
+                        <h4 className="font-bold text-gray-900 text-sm">Cross-Check VDA's Official Colony Register</h4>
+                        <p className="text-xs text-gray-700 leading-relaxed mt-1">Visit <a href="https://vdavns.com/colony" target="_blank" rel="noopener noreferrer" className="text-green-600 underline font-bold">vdavns.com/colony</a> and verify whether the colony is listed under Approved/Legal or Illegal/Unapproved.</p>
+                    </div>
+                </div>
+
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl flex items-start gap-4">
+                    <span className="w-8 h-8 rounded-full bg-green-600 text-white flex items-center justify-center font-bold text-xs shrink-0">Step 3</span>
+                    <div>
+                        <h4 className="font-bold text-gray-900 text-sm">Verify Layout Sanction at VDA Zonal Office</h4>
+                        <p className="text-xs text-gray-700 leading-relaxed mt-1">Take the layout permit number to the VDA Zonal Office (Raja Udai Pratap Marg) and confirm it matches your specific Khasra/Gata numbers.</p>
+                    </div>
+                </div>
+
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl flex items-start gap-4">
+                    <span className="w-8 h-8 rounded-full bg-green-600 text-white flex items-center justify-center font-bold text-xs shrink-0">Step 4</span>
+                    <div>
+                        <h4 className="font-bold text-gray-900 text-sm">Check Master Plan 2031 Land Use Zoning</h4>
+                        <p className="text-xs text-gray-700 leading-relaxed mt-1">Inspect VDA Master Plan 2031 maps to confirm the land is zoned for residential use and not reserved for green belts or public infrastructure.</p>
+                    </div>
+                </div>
+
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl flex items-start gap-4">
+                    <span className="w-8 h-8 rounded-full bg-green-600 text-white flex items-center justify-center font-bold text-xs shrink-0">Step 5</span>
+                    <div>
+                        <h4 className="font-bold text-gray-900 text-sm">Pull UP Bhulekh Khatauni & Section 80 Declaration</h4>
+                        <p className="text-xs text-gray-700 leading-relaxed mt-1">Check <a href="https://upbhulekh.gov.in" target="_blank" rel="noopener noreferrer" className="text-green-600 underline font-bold">upbhulekh.gov.in</a> for owner name, land classification, and SDM Section 80 non-agricultural conversion entries.</p>
+                    </div>
+                </div>
+
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl flex items-start gap-4">
+                    <span className="w-8 h-8 rounded-full bg-green-600 text-white flex items-center justify-center font-bold text-xs shrink-0">Step 6</span>
+                    <div>
+                        <h4 className="font-bold text-gray-900 text-sm">Audit Deed Chain & Pull Encumbrance Certificate</h4>
+                        <p className="text-xs text-gray-700 leading-relaxed mt-1">Audit 15–30 years of registered sale deeds on <a href="https://igrsup.gov.in" target="_blank" rel="noopener noreferrer" className="text-green-600 underline font-bold">igrsup.gov.in</a> and pull a fresh EC Form 15/16 to verify zero active mortgages.</p>
+                    </div>
+                </div>
+
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl flex items-start gap-4">
+                    <span className="w-8 h-8 rounded-full bg-green-600 text-white flex items-center justify-center font-bold text-xs shrink-0">Step 7</span>
+                    <div>
+                        <h4 className="font-bold text-gray-900 text-sm">Verify UP-RERA Registration</h4>
+                        <p className="text-xs text-gray-700 leading-relaxed mt-1">For plotted projects exceeding 500 sq. m or 8 plots, check UP-RERA registration details on <a href="https://up-rera.in" target="_blank" rel="noopener noreferrer" className="text-green-600 underline font-bold">up-rera.in</a>.</p>
+                    </div>
+                </div>
+
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl flex items-start gap-4">
+                    <span className="w-8 h-8 rounded-full bg-green-600 text-white flex items-center justify-center font-bold text-xs shrink-0">Step 8</span>
+                    <div>
+                        <h4 className="font-bold text-gray-900 text-sm">Conduct Physical On-Site Verification</h4>
+                        <p className="text-xs text-gray-700 leading-relaxed mt-1">Visit the site multiple times, compare physical boundaries with the Bhulekh map, and talk to neighboring residents and the local Lekhpal.</p>
+                    </div>
+                </div>
+
+                <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl flex items-start gap-4">
+                    <span className="w-8 h-8 rounded-full bg-green-600 text-white flex items-center justify-center font-bold text-xs shrink-0">Step 9</span>
+                    <div>
+                        <h4 className="font-bold text-gray-900 text-sm">Hire a Property Advocate & Pay Safely</h4>
+                        <p className="text-xs text-gray-700 leading-relaxed mt-1">Have an independent lawyer conduct a title search. Pay token amounts via banking channels only, with a clause stating full refund if VDA verification fails.</p>
+                    </div>
+                </div>
+            </div>
+
+            {/* Section 5 */}
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4" id="documents-to-ask">5. Verification Documents Audit Table</h2>
+            <div className="overflow-x-auto my-6 border border-gray-200 rounded-2xl shadow-sm bg-white">
+                <table className="w-full text-left text-sm text-gray-700 border-collapse">
+                    <thead className="bg-slate-900 text-white font-bold text-xs uppercase">
+                        <tr>
+                            <th className="p-3.5">Document to Ask For</th>
+                            <th className="p-3.5">What to Check</th>
+                            <th className="p-3.5">Where to Verify</th>
+                        </tr>
+                    </thead>
+                    <tbody className="divide-y divide-gray-100 font-medium text-xs">
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">VDA Layout Sanction</td>
+                            <td className="p-3.5">Permit number, date, exact Khasra/Gata numbers, approved map layout</td>
+                            <td className="p-3.5"><a href="https://vdavns.com" target="_blank" rel="noopener noreferrer" className="text-green-600 underline font-bold">vdavns.com</a> & VDA Zonal Office</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">UP Bhulekh Khatauni</td>
+                            <td className="p-3.5">Owner name, land type, Section 80 non-agricultural order, dispute remarks</td>
+                            <td className="p-3.5"><a href="https://upbhulekh.gov.in" target="_blank" rel="noopener noreferrer" className="text-green-600 underline font-bold">upbhulekh.gov.in</a></td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Registered Sale Deed Chain</td>
+                            <td className="p-3.5">Unbroken ownership transfer chain for 15–30 years</td>
+                            <td className="p-3.5"><a href="https://igrsup.gov.in" target="_blank" rel="noopener noreferrer" className="text-green-600 underline font-bold">igrsup.gov.in</a> / Tehsil SRO</td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Encumbrance Certificate (EC)</td>
+                            <td className="p-3.5">Form 15/16 confirming zero mortgages, bank liens, or court attachments</td>
+                            <td className="p-3.5"><a href="https://igrsup.gov.in" target="_blank" rel="noopener noreferrer" className="text-green-600 underline font-bold">igrsup.gov.in</a></td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">UP-RERA Registration</td>
+                            <td className="p-3.5">Project registration number, developer bank account, approved plot count</td>
+                            <td className="p-3.5"><a href="https://up-rera.in" target="_blank" rel="noopener noreferrer" className="text-green-600 underline font-bold">up-rera.in</a></td>
+                        </tr>
+                        <tr className="hover:bg-gray-50">
+                            <td className="p-3.5 font-bold text-gray-900">Master Plan 2031 Zoning</td>
+                            <td className="p-3.5">Residential zone designation, road alignment, green belt distance</td>
+                            <td className="p-3.5">VDA Master Plan Section</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            {/* Section 6 */}
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4" id="consequences">6. What Actually Happens If You Buy in an Unapproved Colony</h2>
+            <div className="space-y-4 my-6">
+                <div className="p-5 bg-rose-50 border border-rose-200 rounded-2xl space-y-2">
+                    <h4 className="font-bold text-rose-950 text-sm">1. Demolition and Sealing</h4>
+                    <p className="text-xs text-rose-900 leading-relaxed font-medium">
+                        As demonstrated by VDA's 2026 demolition drives in Sarnath ward (18 bighas) and 2024 drives across 46 sites (184.76 hectares), unauthorized roads, boundary walls, and structures are demolished without financial compensation to buyers.
+                    </p>
+                </div>
+
+                <div className="p-5 bg-rose-50 border border-rose-200 rounded-2xl space-y-2">
+                    <h4 className="font-bold text-rose-950 text-sm">2. Total Rejection of Building Map Sanction</h4>
+                    <p className="text-xs text-rose-900 leading-relaxed font-medium">
+                        VDA will never approve a house construction map (naksha) for a plot located in an illegal, unapproved layout.
+                    </p>
+                </div>
+
+                <div className="p-5 bg-rose-50 border border-rose-200 rounded-2xl space-y-2">
+                    <h4 className="font-bold text-rose-950 text-sm">3. Criminal Exposure & Heavy Daily Fines</h4>
+                    <p className="text-xs text-rose-900 leading-relaxed font-medium">
+                        VDA rules treat unauthorized construction as a cognizable offense. This involves cases filed in the Chief Judicial Magistrate (CJM) court, a one-time penalty of ₹50,000, and a continuing fine of ₹2,500 per day.
+                    </p>
+                </div>
+
+                <div className="p-5 bg-rose-50 border border-rose-200 rounded-2xl space-y-2">
+                    <h4 className="font-bold text-rose-950 text-sm">4. Rejection of Bank Home Loans & Resale Failure</h4>
+                    <p className="text-xs text-rose-900 leading-relaxed font-medium">
+                        Nationalized and private banks refuse home loans on unapproved layouts. Subsequent resale becomes impossible except to predatory cash buyers at heavy losses.
+                    </p>
+                </div>
+            </div>
+
+            {/* Section 7 */}
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4" id="if-cheated">7. If You Have Already Been Cheated: Legal Remedies</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                If you have paid money for an unapproved or fraudulent VDA plot, act immediately:
+            </p>
+
+            <ol className="list-decimal list-inside space-y-3 text-sm text-gray-700 font-medium mb-6">
+                <li><strong>Stop further payments & preserve evidence:</strong> Halt all pending installments. Save payment receipts, bank UTR numbers, WhatsApp chats, brochures, and agreement papers.</li>
+                <li><strong>Submit a written complaint to VDA:</strong> File a formal representation at VDA's Vice-Chairman office providing full plot and developer details.</li>
+                <li><strong>File on UP IGRS Jansunwai Portal:</strong> Submit a complaint on the state grievance portal (<a href="https://jansunwai.up.nic.in" target="_blank" rel="noopener noreferrer" className="text-green-600 underline font-bold">jansunwai.up.nic.in</a>) linked from VDA's portal.</li>
+                <li><strong>Lodge a Police FIR:</strong> File an FIR at the local police station under Bharatiya Nyaya Sanhita (BNS) provisions for cheating and forgery.</li>
+                <li><strong>Approach UP-RERA:</strong> If the project exceeds 500 sq. m or 8 plots, file a complaint on the UP-RERA portal for refund with interest.</li>
+                <li><strong>Consult a Property Advocate:</strong> Initiate civil recovery suits or summary suits for refund of money and cancellation of fraudulent agreements.</li>
+            </ol>
+
+            {/* Section 8 */}
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4" id="faqs">8. Frequently Asked Questions (FAQs)</h2>
+            <div className="space-y-4 my-6">
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">Q1. How do I check if a colony in Varanasi is VDA approved?</h4>
+                    <p className="text-sm text-gray-600">Search the official colony register on <a href="https://vdavns.com/colony" target="_blank" rel="noopener noreferrer" className="text-green-600 underline font-bold">vdavns.com/colony</a>, then verify the specific layout permit number with the VDA Zonal Office against your plot's Khasra/Gata numbers.</p>
+                </div>
+
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">Q2. Is a registered sale deed proof that the plot layout is legal?</h4>
+                    <p className="text-sm text-gray-600">No. A registered sale deed at SRO records a financial transaction between buyer and seller. It does NOT certify that the layout, land use, or building map is approved by VDA.</p>
+                </div>
+
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">Q3. What is the difference between a layout approval and a naksha approval?</h4>
+                    <p className="text-sm text-gray-600">A layout approval sanctions the physical division of a land parcel into plots with roads and open spaces. A naksha (building map) sanctions the construction of a house on a single plot.</p>
+                </div>
+
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">Q4. Is Section 143 still valid in UP in 2026?</h4>
+                    <p className="text-sm text-gray-600">No. Agricultural-to-non-agricultural land conversion is governed by Section 80 of the UP Revenue Code, 2006. A freshly dated "Section 143 order" is either a forgery or a clerical error.</p>
+                </div>
+
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">Q5. Do all plotting projects require UP-RERA registration?</h4>
+                    <p className="text-sm text-gray-600">Projects exceeding 500 sq. metres of land or more than 8 plots (counting all phases together) require mandatory registration with UP-RERA.</p>
+                </div>
+
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">Q6. Can I build a house on a plot in an unapproved colony?</h4>
+                    <p className="text-sm text-gray-600">You cannot get a valid building map approved on an unapproved layout. Building without map sanction risks VDA notices, sealing, demolition, and daily fines.</p>
+                </div>
+
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">Q7. Where can I contact VDA for plot verification?</h4>
+                    <p className="text-sm text-gray-600">Visit the VDA Zonal Office at Raja Udai Pratap Marg, near Panna Lal Park, Varanasi, or verify documents online on <a href="https://vdavns.com" target="_blank" rel="noopener noreferrer" className="text-green-600 underline font-bold">vdavns.com</a>, <a href="https://vdapms.in" target="_blank" rel="noopener noreferrer" className="text-green-600 underline font-bold">vdapms.in</a>, or <a href="http://noc.vdavns.com" target="_blank" rel="noopener noreferrer" className="text-green-600 underline font-bold">noc.vdavns.com</a>.</p>
+                </div>
+            </div>
+
+            {/* Final Word & Disclaimer */}
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Final Verdict</h2>
+            <p className="text-gray-700 leading-relaxed mb-6">
+                Fraudsters rely on buyers who are rushed, overly trusting, or unaware of official verification portals. Every document shown by a seller can be verified against an official government source. If a seller resists verification, walk away immediately. Verify first, pay later, and never let token deadlines override proper legal due diligence.
+            </p>
+
+            <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl text-xs text-gray-600 leading-relaxed my-6">
+                <p className="font-bold text-gray-900 mb-1">📜 Legal Disclaimer</p>
+                This article is for general informational purposes only and does not constitute formal legal advice. Portals, rules, and contact details change. Confirm all facts with the Varanasi Development Authority and a qualified property advocate before making any financial commitment.
+            </div>
+
+            {/* Interlinking Cluster Block */}
+            <div className="p-6 bg-slate-50 border border-slate-200 rounded-3xl my-8">
+                <h4 className="font-bold text-slate-900 text-sm mb-3">🔗 Related Varanasi Property Fraud & Legal Guides</h4>
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-2 text-xs font-semibold text-green-700">
+                    <a href="/blog/vda-registry-vs-stamp-duty-varanasi" className="hover:underline">→ VDA Property Registry vs Stamp Duty (2026 Guide)</a>
+                    <a href="/blog/vda-plot-resale-rules-varanasi" className="hover:underline">→ VDA Plot Resale Rules & Transfer Process</a>
+                    <a href="/blog/vda-plot-vs-private-colony-plot-varanasi-investment-guide" className="hover:underline">→ VDA Plot vs Private Colony Plot Investment Guide</a>
+                    <a href="/blog/how-to-verify-property-documents-varanasi" className="hover:underline">→ How to Verify Property Documents in Varanasi</a>
+                </div>
+            </div>
+
+            <!-- End-Article Legal Desk CTA -->
+            <div className="my-12 p-8 md:p-10 bg-gradient-to-br from-green-900 via-emerald-950 to-slate-900 text-white rounded-3xl shadow-2xl border border-green-800/40 relative overflow-hidden text-center md:text-left">
+                <div className="flex flex-col md:flex-row items-center justify-between gap-8">
+                    <div className="space-y-3 max-w-2xl">
+                        <span className="inline-block bg-green-500/20 text-green-300 border border-green-500/30 text-xs font-bold px-3.5 py-1 rounded-full uppercase tracking-wider">PropertyPass Legal Fraud Desk</span>
+                        <h3 className="text-2xl md:text-3xl font-extrabold text-white">Need Official Layout Map Verification Before Paying Token Money?</h3>
+                        <p className="text-sm text-gray-300 leading-relaxed">
+                            Connect directly with PropertyPass Legal Team in Varanasi to verify Gata number layout sanction, Section 80 order, 30-year deed chain, and EC Form 15/16.
+                        </p>
+                    </div>
+                    <div className="shrink-0 flex flex-col gap-3 w-full md:w-auto">
+                        <a href="https://wa.me/918400565666?text=Hi%20Legal%20Desk,%20please%20verify%20my%20VDA%20layout%20map%20documents%20in%20Varanasi." target="_blank" rel="noopener noreferrer" className="bg-green-500 hover:bg-green-600 text-gray-950 font-black text-base px-8 py-4 rounded-2xl flex items-center justify-center gap-2 transition-all shadow-xl shadow-green-500/20">
+                            💬 WhatsApp Legal Desk (+91 8400565666)
+                        </a>
+                        <p className="text-[11px] text-gray-400 text-center">Fast response within 30 mins • Official Legal Audit</p>
+                    </div>
+                </div>
+            </div>
+        `
     }
 ]
 
