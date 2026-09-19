@@ -24,13 +24,10 @@ export default function LivePropertyGrid({ locality, localityName, maxPrice, sho
     const [loading, setLoading] = useState(initialProperties ? false : true)
 
     useEffect(() => {
-        if (!initialProperties || initialProperties.length === 0) {
-            fetchProperties()
-        }
-    }, [locality, featuredOnly])
+        fetchProperties()
+    }, [locality, featuredOnly, maxPrice])
 
     const fetchProperties = async () => {
-        setLoading(true)
         try {
             let url = featuredOnly
                 ? `/api/properties/public?featured=true`
@@ -51,7 +48,16 @@ export default function LivePropertyGrid({ locality, localityName, maxPrice, sho
                         list = fallbackData.properties || []
                     }
                 }
-                setProperties(list)
+
+                if (list.length > 0) {
+                    if (initialProperties && initialProperties.length > 0) {
+                        const fetchedIds = new Set(list.map(p => p.id))
+                        const extraInitial = initialProperties.filter(p => !fetchedIds.has(p.id))
+                        setProperties([...list, ...extraInitial])
+                    } else {
+                        setProperties(list)
+                    }
+                }
             }
         } catch (err) {
             console.error('Failed to fetch live properties:', err)
