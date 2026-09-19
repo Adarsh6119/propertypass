@@ -115,13 +115,15 @@ export const staticFeaturedProperties = [
     }
 ]
 
+let isMongoDisabled = false;
+
 export async function getInitialProperties({ featuredOnly = false, locality = '', maxPrice = null } = {}) {
     try {
-        if (process.env.MONGO_URL) {
+        if (!isMongoDisabled && process.env.MONGO_URL) {
             const { MongoClient } = await import('mongodb')
             const client = new MongoClient(process.env.MONGO_URL, {
-                serverSelectionTimeoutMS: 2000,
-                connectTimeoutMS: 2000,
+                serverSelectionTimeoutMS: 1000,
+                connectTimeoutMS: 1000,
             })
             await client.connect()
             const db = client.db(process.env.DB_NAME || 'propertypass')
@@ -164,6 +166,7 @@ export async function getInitialProperties({ featuredOnly = false, locality = ''
             }
         }
     } catch (err) {
+        isMongoDisabled = true;
         console.warn('MongoDB query failed in getInitialProperties, falling back to static:', err.message)
     }
 
@@ -178,11 +181,11 @@ export async function getInitialProperties({ featuredOnly = false, locality = ''
 export async function getVdaPlotsLowToHigh() {
     let properties = []
     try {
-        if (process.env.MONGO_URL) {
+        if (!isMongoDisabled && process.env.MONGO_URL) {
             const { MongoClient } = await import('mongodb')
             const client = new MongoClient(process.env.MONGO_URL, {
-                serverSelectionTimeoutMS: 2000,
-                connectTimeoutMS: 2000,
+                serverSelectionTimeoutMS: 1000,
+                connectTimeoutMS: 1000,
             })
             await client.connect()
             const db = client.db(process.env.DB_NAME || 'propertypass')
@@ -210,6 +213,7 @@ export async function getVdaPlotsLowToHigh() {
             }
         }
     } catch (err) {
+        isMongoDisabled = true;
         console.warn('MongoDB query failed in getVdaPlotsLowToHigh:', err.message)
     }
 
@@ -223,11 +227,11 @@ export async function getPropertyById(id) {
     if (!id) return null
 
     try {
-        if (process.env.MONGO_URL) {
+        if (!isMongoDisabled && process.env.MONGO_URL) {
             const { MongoClient } = await import('mongodb')
             const client = new MongoClient(process.env.MONGO_URL, {
-                serverSelectionTimeoutMS: 2000,
-                connectTimeoutMS: 2000,
+                serverSelectionTimeoutMS: 1000,
+                connectTimeoutMS: 1000,
             })
             await client.connect()
             const db = client.db(process.env.DB_NAME || 'propertypass')
@@ -240,6 +244,7 @@ export async function getPropertyById(id) {
             }
         }
     } catch (err) {
+        isMongoDisabled = true;
         console.warn('MongoDB query failed in getPropertyById:', err.message)
     }
 

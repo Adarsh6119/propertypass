@@ -79,7 +79,7 @@ export default async function InvestInLandVaranasiPage() {
         },
         "mainEntityOfPage": pageUrl,
         "datePublished": "2026-01-15",
-        "dateModified": new Date().toISOString()
+        "dateModified": "2026-09-19"
     };
 
     const faqSchema = {
@@ -410,7 +410,7 @@ export default async function InvestInLandVaranasiPage() {
 
                 {/* SPECIAL LARGE LAND CTAs AND SHORTLIST FORM */}
                 <section className="container mx-auto px-4 max-w-6xl">
-                    <OutstationInvestorForm />
+                    <OutstationInvestorForm id="investor-lead-form-secondary" />
                 </section>
 
                 {/* FEATURED INVENTORY GRID */}

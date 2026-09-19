@@ -26,7 +26,7 @@ const PURPOSE_OPTIONS = [
     'Commercial / Warehouse / Industrial'
 ]
 
-export default function OutstationInvestorForm({ variant = 'full' }) {
+export default function OutstationInvestorForm({ variant = 'full', id = 'investor-lead-form' }) {
     const [formData, setFormData] = useState({
         fullName: '',
         mobile: '',
@@ -108,7 +108,7 @@ export default function OutstationInvestorForm({ variant = 'full' }) {
     }
 
     return (
-        <div id="investor-lead-form" className="bg-white rounded-3xl shadow-2xl border-2 border-green-500/20 p-6 sm:p-10 relative overflow-hidden">
+        <div id={id} className="bg-white rounded-3xl shadow-2xl border-2 border-green-500/20 p-6 sm:p-10 relative overflow-hidden">
             <div className="absolute top-0 right-0 bg-gradient-to-l from-green-700 to-emerald-800 text-white text-[11px] uppercase font-black px-5 py-2 rounded-bl-2xl tracking-widest flex items-center gap-1.5 shadow-md">
                 <Globe className="h-3.5 w-3.5 text-green-300" /> Outstation Investor Service
             </div>

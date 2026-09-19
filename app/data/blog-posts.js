@@ -13812,6 +13812,8 @@ function pickListingFields(post) {
     return picked
 }
 
+let isMongoDisabled = false
+
 export function getStaticBlogListingPosts() {
     return staticBlogPosts.map(pickListingFields)
 }
@@ -13820,11 +13822,11 @@ export async function getBlogPosts() {
     let posts = staticBlogPosts
 
     try {
-        if (process.env.MONGO_URL) {
+        if (!isMongoDisabled && process.env.MONGO_URL) {
             const { MongoClient } = await import('mongodb')
             const client = new MongoClient(process.env.MONGO_URL, {
-                serverSelectionTimeoutMS: 2000,
-                connectTimeoutMS: 2000,
+                serverSelectionTimeoutMS: 1000,
+                connectTimeoutMS: 1000,
             })
             await client.connect()
             const db = client.db(process.env.DB_NAME || 'propertypass')
@@ -13862,6 +13864,7 @@ export async function getBlogPosts() {
             }
         }
     } catch (err) {
+        isMongoDisabled = true
         console.warn('MongoDB query failed in getBlogPosts, falling back to static posts:', err.message)
     }
 
@@ -13872,11 +13875,11 @@ export async function getBlogPostBySlug(slug) {
     if (!slug) return null
 
     try {
-        if (process.env.MONGO_URL) {
+        if (!isMongoDisabled && process.env.MONGO_URL) {
             const { MongoClient } = await import('mongodb')
             const client = new MongoClient(process.env.MONGO_URL, {
-                serverSelectionTimeoutMS: 2000,
-                connectTimeoutMS: 2000,
+                serverSelectionTimeoutMS: 1000,
+                connectTimeoutMS: 1000,
             })
             await client.connect()
             const db = client.db(process.env.DB_NAME || 'propertypass')
@@ -13889,6 +13892,7 @@ export async function getBlogPostBySlug(slug) {
             }
         }
     } catch (err) {
+        isMongoDisabled = true
         console.warn('MongoDB query failed in getBlogPostBySlug, checking static posts:', err.message)
     }
 
