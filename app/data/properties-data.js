@@ -1,5 +1,37 @@
 export const staticFeaturedProperties = [
     {
+        id: 'prop-vda-1',
+        title: 'VDA Approved Residential Plot in Pindra',
+        location: 'Near NH-56 Highway, Pindra, Varanasi',
+        locality: 'pindra',
+        property_type: 'plot',
+        price: 1550000,
+        size: '1000 sq.ft',
+        vda_approval_number: 'VDA/2026/0112',
+        verification_status: 'verified',
+        is_published: true,
+        is_featured: true,
+        owner_contact: '+91 8400565666',
+        description: 'Affordable 100% VDA approved residential plot with 30ft wide road.',
+        createdAt: new Date().toISOString()
+    },
+    {
+        id: 'prop-vda-2',
+        title: 'Green City VDA Approved Plot in Shivpur',
+        location: 'Tarna, Shivpur, Varanasi',
+        locality: 'shivpur',
+        property_type: 'plot',
+        price: 2200000,
+        size: '1200 sq.ft',
+        vda_approval_number: 'VDA/2026/0204',
+        verification_status: 'verified',
+        is_published: true,
+        is_featured: true,
+        owner_contact: '+91 8400565666',
+        description: 'Gated VDA approved layout plot in Shivpur with electricity, drainage & parks.',
+        createdAt: new Date().toISOString()
+    },
+    {
         id: 'prop-static-1',
         title: 'Kashi Greens Phase 3 (VDA Approved Plot)',
         location: 'Near Highway, Pindra, Varanasi',
@@ -13,6 +45,22 @@ export const staticFeaturedProperties = [
         is_featured: true,
         owner_contact: '+91 8400565666',
         description: '100% VDA approved residential plot near Varanasi International Airport.',
+        createdAt: new Date().toISOString()
+    },
+    {
+        id: 'prop-vda-4',
+        title: 'Divine Enclave VDA Plot in Sarnath',
+        location: 'Ring Road Phase 1, Sarnath, Varanasi',
+        locality: 'sarnath',
+        property_type: 'plot',
+        price: 3250000,
+        size: '1500 sq.ft',
+        vda_approval_number: 'VDA/2026/0338',
+        verification_status: 'verified',
+        is_published: true,
+        is_featured: true,
+        owner_contact: '+91 8400565666',
+        description: 'Peaceful residential plot near Sarnath Stupa with VDA sanctioned layout.',
         createdAt: new Date().toISOString()
     },
     {
@@ -35,7 +83,7 @@ export const staticFeaturedProperties = [
     },
     {
         id: 'prop-static-3',
-        title: 'Airport Corridor Commercial Plot',
+        title: 'Airport Corridor Commercial VDA Plot',
         location: 'Babatpur Airport Road, Varanasi',
         locality: 'babatpur',
         property_type: 'plot',
@@ -47,6 +95,22 @@ export const staticFeaturedProperties = [
         is_featured: true,
         owner_contact: '+91 8400565666',
         description: 'Prime commercial road-facing plot ideal for warehouse, office, or showroom.',
+        createdAt: new Date().toISOString()
+    },
+    {
+        id: 'prop-vda-6',
+        title: 'Ring Road Corner VDA Commercial/Resi Plot',
+        location: 'Harahua Ring Road Crossing, Varanasi',
+        locality: 'harahua',
+        property_type: 'plot',
+        price: 6500000,
+        size: '2400 sq.ft',
+        vda_approval_number: 'VDA/2026/0712',
+        verification_status: 'verified',
+        is_published: true,
+        is_featured: true,
+        owner_contact: '+91 8400565666',
+        description: 'Premium corner VDA sanctioned plot on Ring Road with high growth potential.',
         createdAt: new Date().toISOString()
     }
 ]
@@ -111,6 +175,50 @@ export async function getInitialProperties({ featuredOnly = false, locality = ''
     return list
 }
 
+export async function getVdaPlotsLowToHigh() {
+    let properties = []
+    try {
+        if (process.env.MONGO_URL) {
+            const { MongoClient } = await import('mongodb')
+            const client = new MongoClient(process.env.MONGO_URL, {
+                serverSelectionTimeoutMS: 2000,
+                connectTimeoutMS: 2000,
+            })
+            await client.connect()
+            const db = client.db(process.env.DB_NAME || 'propertypass')
+
+            properties = await db.collection('properties')
+                .find({
+                    $and: [
+                        { property_type: 'plot' },
+                        {
+                            $or: [
+                                { vda_approval_number: { $exists: true, $ne: '' } },
+                                { title: { $regex: /VDA/i } },
+                                { description: { $regex: /VDA/i } }
+                            ]
+                        }
+                    ]
+                })
+                .sort({ price: 1 })
+                .toArray()
+
+            await client.close()
+
+            if (properties && properties.length > 0) {
+                return properties.map(({ _id, ...rest }) => rest)
+            }
+        }
+    } catch (err) {
+        console.warn('MongoDB query failed in getVdaPlotsLowToHigh:', err.message)
+    }
+
+    // Fallback filter & sort from static properties
+    return staticFeaturedProperties
+        .filter(p => p.property_type === 'plot' && (p.vda_approval_number || p.title.toLowerCase().includes('vda')))
+        .sort((a, b) => (a.price || 0) - (b.price || 0))
+}
+
 export async function getPropertyById(id) {
     if (!id) return null
 
@@ -137,3 +245,4 @@ export async function getPropertyById(id) {
 
     return staticFeaturedProperties.find(p => p.id === id) || null
 }
+

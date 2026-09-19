@@ -11,7 +11,9 @@ import {
 } from 'lucide-react'
 import ReadingProgressBar from '@/components/blog/ReadingProgressBar'
 import { getBlogPostBySlug, staticBlogPosts } from '@/app/data/blog-posts'
+import { getVdaPlotsLowToHigh } from '@/app/data/properties-data'
 import BuyerLeadForm from '@/app/components/BuyerLeadForm'
+import VdaPlotSidebar from '@/app/components/VdaPlotSidebar'
 
 export const dynamic = 'force-static'
 export const dynamicParams = true
@@ -67,6 +69,7 @@ export async function generateMetadata({ params }) {
 export default async function BlogPostDetail({ params }) {
     const slug = params?.slug || ''
     const post = await getBlogPostBySlug(slug)
+    const vdaPlots = await getVdaPlotsLowToHigh()
 
     if (!post) {
         notFound()
@@ -152,99 +155,110 @@ export default async function BlogPostDetail({ params }) {
             <ReadingProgressBar />
 
             <main className="pt-32 pb-20">
-                <article className="container mx-auto px-4 max-w-4xl">
-                    {/* Breadcrumbs & Category */}
-                    <div className="flex items-center gap-2 mb-8">
-                        <Link
-                            href="/blog"
-                            className="inline-flex items-center text-gray-500 hover:text-green-600 transition-colors text-sm font-semibold"
-                        >
-                            <ArrowLeft className="w-4 h-4 mr-2" />
-                            Back to Blog
-                        </Link>
-                        <span className="text-gray-300">•</span>
-                        <Badge className="bg-green-100 text-green-700 hover:bg-green-200 border-0">
-                            {post.category || 'Guide'}
-                        </Badge>
-                    </div>
+                <div className="container mx-auto px-4 max-w-7xl">
+                    <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+                        {/* Main Article Content */}
+                        <article className="lg:col-span-8">
+                            {/* Breadcrumbs & Category */}
+                            <div className="flex items-center gap-2 mb-8">
+                                <Link
+                                    href="/blog"
+                                    className="inline-flex items-center text-gray-500 hover:text-green-600 transition-colors text-sm font-semibold"
+                                >
+                                    <ArrowLeft className="w-4 h-4 mr-2" />
+                                    Back to Blog
+                                </Link>
+                                <span className="text-gray-300">•</span>
+                                <Badge className="bg-green-100 text-green-700 hover:bg-green-200 border-0">
+                                    {post.category || 'Guide'}
+                                </Badge>
+                            </div>
 
-                    {/* Title and Metadata */}
-                    <header className="mb-12">
-                        <h1 className="text-4xl md:text-5xl lg:text-6xl font-extrabold text-gray-900 mb-8 tracking-tight leading-[1.1]">
-                            {post.title}
-                        </h1>
+                            {/* Title and Metadata */}
+                            <header className="mb-12">
+                                <h1 className="text-3xl md:text-5xl lg:text-5xl font-extrabold text-gray-900 mb-8 tracking-tight leading-[1.15]">
+                                    {post.title}
+                                </h1>
 
-                        <div className="flex flex-wrap items-center justify-between gap-6 pb-8 border-b border-gray-100">
-                            <div className="flex items-center gap-4">
-                                <div className="w-12 h-12 rounded-full bg-green-600 flex items-center justify-center text-white font-bold text-lg shadow-lg shadow-green-600/20">
-                                    PP
-                                </div>
-                                <div>
-                                    <p className="text-gray-900 font-bold">{post.author || 'PropertyPass Team'}</p>
-                                    <div className="flex items-center gap-3 text-xs text-gray-500 font-medium">
-                                        <span className="flex items-center gap-1">
-                                            <Calendar className="w-3.5 h-3.5" />
-                                            {new Date(post.published_at || post.created_at || Date.now()).toLocaleDateString('en-IN', {
-                                                day: '2-digit',
-                                                month: 'short',
-                                                year: 'numeric'
-                                            })}
-                                        </span>
-                                        <span className="flex items-center gap-1">
-                                            <Clock className="w-3.5 h-3.5" />
-                                            5 min read
-                                        </span>
+                                <div className="flex flex-wrap items-center justify-between gap-6 pb-8 border-b border-gray-100">
+                                    <div className="flex items-center gap-4">
+                                        <div className="w-12 h-12 rounded-full bg-green-600 flex items-center justify-center text-white font-bold text-lg shadow-lg shadow-green-600/20">
+                                            PP
+                                        </div>
+                                        <div>
+                                            <p className="text-gray-900 font-bold">{post.author || 'PropertyPass Team'}</p>
+                                            <div className="flex items-center gap-3 text-xs text-gray-500 font-medium">
+                                                <span className="flex items-center gap-1">
+                                                    <Calendar className="w-3.5 h-3.5" />
+                                                    {new Date(post.published_at || post.created_at || Date.now()).toLocaleDateString('en-IN', {
+                                                        day: '2-digit',
+                                                        month: 'short',
+                                                        year: 'numeric'
+                                                    })}
+                                                </span>
+                                                <span className="flex items-center gap-1">
+                                                    <Clock className="w-3.5 h-3.5" />
+                                                    5 min read
+                                                </span>
+                                            </div>
+                                        </div>
                                     </div>
                                 </div>
-                            </div>
-                        </div>
-                    </header>
+                            </header>
 
-                    {/* Featured Image */}
-                    {post.coverImage && (
-                        <div className="mb-12 rounded-3xl overflow-hidden shadow-2xl">
-                            <img
-                                src={post.coverImage}
-                                alt={post.title}
-                                className="w-full h-auto max-h-[600px] object-cover"
+                            {/* Featured Image */}
+                            {post.coverImage && (
+                                <div className="mb-12 rounded-3xl overflow-hidden shadow-2xl">
+                                    <img
+                                        src={post.coverImage}
+                                        alt={post.title}
+                                        className="w-full h-auto max-h-[600px] object-cover"
+                                    />
+                                </div>
+                            )}
+
+                            {/* Main Article Content rendered directly into HTML */}
+                            <div
+                                className="prose prose-lg md:prose-xl prose-green max-w-none prose-headings:text-gray-900 prose-headings:font-extrabold prose-p:text-gray-700 prose-p:leading-relaxed prose-img:rounded-3xl prose-a:text-green-600 prose-blockquote:border-green-500 prose-blockquote:bg-green-50/50 prose-blockquote:py-2 prose-blockquote:px-6 prose-blockquote:rounded-r-2xl prose-strong:text-gray-900"
+                                dangerouslySetInnerHTML={{ __html: post.content }}
                             />
-                        </div>
-                    )}
 
-                    {/* Main Article Content rendered directly into HTML */}
-                    <div
-                        className="prose prose-lg md:prose-xl prose-green max-w-none prose-headings:text-gray-900 prose-headings:font-extrabold prose-p:text-gray-700 prose-p:leading-relaxed prose-img:rounded-3xl prose-a:text-green-600 prose-blockquote:border-green-500 prose-blockquote:bg-green-50/50 prose-blockquote:py-2 prose-blockquote:px-6 prose-blockquote:rounded-r-2xl prose-strong:text-gray-900"
-                        dangerouslySetInnerHTML={{ __html: post.content }}
-                    />
+                            {/* Footer Tags */}
+                            {post.tags && post.tags.length > 0 && (
+                                <div className="mt-16 pt-8 border-t border-gray-100">
+                                    <div className="flex flex-wrap gap-2 mb-10">
+                                        {post.tags.map(tag => (
+                                            <Badge key={tag} variant="secondary" className="bg-gray-100 text-gray-600 border-0 px-4 py-1">
+                                                #{tag}
+                                            </Badge>
+                                        ))}
+                                    </div>
+                                </div>
+                            )}
 
-                    {/* Footer Tags */}
-                    {post.tags && post.tags.length > 0 && (
-                        <div className="mt-16 pt-8 border-t border-gray-100">
-                            <div className="flex flex-wrap gap-2 mb-10">
-                                {post.tags.map(tag => (
-                                    <Badge key={tag} variant="secondary" className="bg-gray-100 text-gray-600 border-0 px-4 py-1">
-                                        #{tag}
-                                    </Badge>
-                                ))}
+                            {/* Author Card */}
+                            <div className="bg-gray-50 rounded-[2rem] p-8 md:p-10 flex flex-col md:flex-row items-center gap-8 my-12">
+                                <div className="w-24 h-24 rounded-full bg-green-600 flex items-center justify-center text-white font-bold text-3xl shrink-0">
+                                    PP
+                                </div>
+                                <div className="text-center md:text-left">
+                                    <h3 className="text-xl font-bold text-gray-900 mb-2">Written by {post.author || 'PropertyPass Team'}</h3>
+                                    <p className="text-gray-600 mb-4 leading-relaxed text-sm">
+                                        Dedicated to making Varanasi real estate safer through rigorous verification and expert guidance.
+                                        Our legal team works to ensure you invest in verified plots only.
+                                    </p>
+                                </div>
                             </div>
-                        </div>
-                    )}
+                        </article>
 
-                    {/* Author Card */}
-                    <div className="bg-gray-50 rounded-[2rem] p-8 md:p-10 flex flex-col md:flex-row items-center gap-8 my-12">
-                        <div className="w-24 h-24 rounded-full bg-green-600 flex items-center justify-center text-white font-bold text-3xl shrink-0">
-                            PP
-                        </div>
-                        <div className="text-center md:text-left">
-                            <h3 className="text-xl font-bold text-gray-900 mb-2">Written by {post.author || 'PropertyPass Team'}</h3>
-                            <p className="text-gray-600 mb-4 leading-relaxed text-sm">
-                                Dedicated to making Varanasi real estate safer through rigorous verification and expert guidance.
-                                Our legal team works to ensure you invest in verified plots only.
-                            </p>
-                        </div>
+                        {/* VDA Plots Sidebar (Only VDA Plots, Sorted Low to High Price) */}
+                        <aside className="lg:col-span-4 lg:sticky lg:top-28">
+                            <VdaPlotSidebar plots={vdaPlots} />
+                        </aside>
                     </div>
-                </article>
+                </div>
             </main>
+
 
             {/* Call to Action Section with Buyer Lead Form */}
             <section className="bg-slate-900 py-20 relative overflow-hidden">
