@@ -17,6 +17,7 @@ import StickyLeadBar from '@/app/components/StickyLeadBar'
 import FloatingWhatsAppCTA from '@/app/components/FloatingWhatsAppCTA'
 import LivePropertyGrid from '@/app/components/LivePropertyGrid'
 import FAQSchema from '@/app/components/FAQSchema'
+import { getInitialProperties } from '@/app/data/properties-data'
 
 // Custom locality-specific intelligence for Scenario B validated hubs
 const localityHubData = {
@@ -156,12 +157,13 @@ export async function generateMetadata({ params }) {
     }
 }
 
-export default function PropertyInLocalityPage({ params }) {
+export default async function PropertyInLocalityPage({ params }) {
     const slug = params?.slug || ''
     const data = getLocalityHub(slug)
     if (!data) notFound()
 
     const cleanSlug = slug.replace(/^property-in-/, '').replace('-varanasi', '').trim()
+    const initialProps = await getInitialProperties({ locality: cleanSlug })
 
     const schemaJson = {
         "@context": "https://schema.org",
@@ -397,7 +399,7 @@ export default function PropertyInLocalityPage({ params }) {
                         </div>
                         <h2 className="text-3xl font-bold text-gray-900 tracking-tight">Active Real Estate Listings in {data.name}</h2>
                     </div>
-                    <LivePropertyGrid localityName={data.name} showHeading={false} />
+                    <LivePropertyGrid locality={cleanSlug} localityName={data.name} showHeading={false} initialProperties={initialProps} />
                 </div>
             </section>
 

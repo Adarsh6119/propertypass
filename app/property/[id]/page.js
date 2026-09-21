@@ -11,7 +11,16 @@ import { Badge } from '@/components/ui/badge'
 import Header from '@/app/components/Header'
 import Footer from '@/app/components/Footer'
 import PropertyGallery from '@/components/property/PropertyGallery'
-import { getPropertyById } from '@/app/data/properties-data'
+import { getPropertyById, getInitialProperties } from '@/app/data/properties-data'
+
+export const revalidate = 3600
+
+export async function generateStaticParams() {
+    const properties = await getInitialProperties()
+    return (properties || []).map((prop) => ({
+        id: String(prop.id),
+    }))
+}
 
 export async function generateMetadata({ params }) {
     const property = await getPropertyById(params?.id)

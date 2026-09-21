@@ -18,6 +18,7 @@ import StickyLeadBar from '@/app/components/StickyLeadBar'
 import FloatingWhatsAppCTA from '@/app/components/FloatingWhatsAppCTA'
 import LivePropertyGrid from '@/app/components/LivePropertyGrid'
 import FAQSchema from '@/app/components/FAQSchema'
+import { getInitialProperties } from '@/app/data/properties-data'
 
 // Budget Configurations
 const budgetConfig = {
@@ -191,7 +192,7 @@ export async function generateMetadata({ params }) {
 // ========================================================================
 // MAIN PAGE COMPONENT
 // ========================================================================
-export default function RootDynamicPage({ params }) {
+export default async function RootDynamicPage({ params }) {
     const slug = params?.slug || ''
 
     // ====================================================================
@@ -200,6 +201,8 @@ export default function RootDynamicPage({ params }) {
     if (slug.startsWith('plots-under-') || slug.startsWith('plot-under-')) {
         const data = parseBudgetSlug(slug)
         if (!data) notFound()
+
+        const initialProperties = await getInitialProperties({ maxPrice: data.maxPrice })
 
         const faqs = [
             { q: `Are plots under ${data.displayBudget} in Varanasi safe to buy?`, a: `Yes! On PropertyPass, every listed plot under ${data.displayBudget} goes through a rigorous 5-step verification process including Khata record check, 30-year Sale Deed chain, VDA layout map approval, physical boundary inspection, and encumbrance certificate verification. We guarantee zero legal risk.` },
@@ -354,7 +357,7 @@ export default function RootDynamicPage({ params }) {
                                 <p className="text-gray-500 font-medium">Every plot below has been physically inspected and legally verified by PropertyPass team.</p>
                             </div>
                         </div>
-                        <LivePropertyGrid maxPrice={data.maxPrice} localityName={`Plots Under ${data.displayBudget}`} showHeading={false} />
+                        <LivePropertyGrid maxPrice={data.maxPrice} localityName={`Plots Under ${data.displayBudget}`} showHeading={false} initialProperties={initialProperties} />
                     </div>
                 </section>
 
@@ -468,6 +471,7 @@ export default function RootDynamicPage({ params }) {
 
         const localityName = data.name
         const cleanSlug = slug.replace(/^plots-for-sale-in-/, '').replace(/^plot-for-sale-in-/, '').replace('-varanasi', '').trim()
+        const initialProperties = await getInitialProperties({ locality: cleanSlug })
         const avgPrice = data.priceTrend?.avgPrice || 4500
         const yearlyGrowth = data.priceTrend?.yearlyGrowth || '12.5'
         const priceRange = data.priceTrend?.priceRange || '₹3,500 - ₹8,500 / sq.ft'
@@ -599,7 +603,7 @@ export default function RootDynamicPage({ params }) {
                                 <p className="text-gray-500 font-medium">Every listing has been physically inspected and legally verified by PropertyPass.</p>
                             </div>
                         </div>
-                        <LivePropertyGrid locality={cleanSlug} localityName={localityName} showHeading={false} />
+                        <LivePropertyGrid locality={cleanSlug} localityName={localityName} showHeading={false} initialProperties={initialProperties} />
                     </div>
                 </section>
 

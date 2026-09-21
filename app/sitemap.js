@@ -1,9 +1,9 @@
 import { localities } from './data/localities';
 import { vdaLocalities } from './data/vda-localities';
 import { staticBlogPosts } from './data/blog-posts';
-import { staticFeaturedProperties } from './data/properties-data';
+import { staticFeaturedProperties, getInitialProperties } from './data/properties-data';
 
-export default function sitemap() {
+export default async function sitemap() {
     const commercialPlotRoutes = localities.map((loc) => {
         const cleanSlug = loc.slug.replace('-varanasi', '').trim();
         return {
@@ -93,9 +93,12 @@ export default function sitemap() {
         priority: 0.8,
     }));
 
-    const propertyDetailRoutes = staticFeaturedProperties.map((prop) => ({
+    const properties = await getInitialProperties();
+    const allPropertiesList = (properties && properties.length > 0) ? properties : staticFeaturedProperties;
+
+    const propertyDetailRoutes = allPropertiesList.map((prop) => ({
         url: `https://propertypass.in/property/${prop.id}`,
-        lastModified: new Date(prop.createdAt || Date.now()),
+        lastModified: new Date(prop.createdAt || prop.created_at || Date.now()),
         changeFrequency: 'daily',
         priority: 0.9,
     }));

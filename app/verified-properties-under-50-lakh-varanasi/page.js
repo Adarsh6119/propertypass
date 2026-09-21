@@ -5,6 +5,7 @@ import FAQSchema from '@/app/components/FAQSchema';
 import PriceSection from '@/app/components/PriceSection';
 import { localities } from '@/app/data/localities';
 import { vdaLocalities } from '@/app/data/vda-localities';
+import { getInitialProperties } from '@/app/data/properties-data';
 import LivePropertyGrid from '@/app/components/LivePropertyGrid';
 import Link from 'next/link';
 import { Shield, CheckCircle, Smartphone, MapPin } from 'lucide-react';
@@ -22,7 +23,8 @@ export async function generateMetadata() {
     };
 }
 
-export default function Under50LakhPropertiesPage() {
+export default async function Under50LakhPropertiesPage() {
+    const initialProperties = await getInitialProperties({ maxPrice: 5000000 });
     const propertyTypes = [
         { title: "2 BHK Under 50 Lakh", count: "12+ Verified Projects" },
         { title: "Plots Under 30 Lakh", count: "25+ Custom Sizes" },
@@ -80,7 +82,7 @@ export default function Under50LakhPropertiesPage() {
                 <PriceSection localityName="Varanasi" />
 
                 {/* Live Admin Verified Properties Grid (Under 50 Lakh) */}
-                <LivePropertyGrid maxPrice={5000000} localityName="Varanasi (Under 50 Lakh)" />
+                <LivePropertyGrid maxPrice={5000000} localityName="Varanasi (Under 50 Lakh)" initialProperties={initialProperties} />
 
                 {/* Locality Grid */}
                 <section className="py-20 bg-gray-50 border-t border-slate-100">

@@ -60,6 +60,7 @@ const iconMap = {
 
 import { vdaLocalities } from '@/app/data/vda-localities'
 import { localities } from '@/app/data/localities'
+import { getInitialProperties } from '@/app/data/properties-data'
 
 function getVdaLocalityData(rawSlug) {
     if (!rawSlug) return null
@@ -169,7 +170,7 @@ export async function generateMetadata({ params }) {
     }
 }
 
-export default function DynamicLocalityPage({ params }) {
+export default async function DynamicLocalityPage({ params }) {
     const { slug } = params
     const data = getVdaLocalityData(slug)
 
@@ -178,6 +179,7 @@ export default function DynamicLocalityPage({ params }) {
     }
 
     const cleanSlug = slug.replace('-varanasi', '').trim()
+    const initialProps = await getInitialProperties({ locality: cleanSlug })
     const lastUpdated = "25 February 2026"
 
     return (
@@ -324,78 +326,9 @@ export default function DynamicLocalityPage({ params }) {
             {/* Listings Grid */}
             <section className="py-20 bg-white">
                 <div className="container mx-auto px-4">
-                    <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-12">
-                        {data.listings.map((listing) => (
-                            <Card key={listing.id} className="group overflow-hidden border border-gray-100 hover:border-green-600 hover:shadow-2xl transition-all duration-500 flex flex-col rounded-3xl bg-white shadow-sm">
-                                <div className="relative h-64 overflow-hidden">
-                                    <img src={listing.image} alt={listing.title} className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
-                                    <div className="absolute top-6 left-6 flex flex-wrap gap-2">
-                                        <Badge className="bg-gray-900/80 backdrop-blur-md text-white border-none px-4 py-1.5 font-bold tracking-widest text-[10px] uppercase rounded-full">NEAR HIGHWAY</Badge>
-                                        <Badge className="bg-gray-900/80 backdrop-blur-md text-white border-none px-4 py-1.5 font-bold tracking-widest text-[10px] uppercase rounded-full">VERIFIED</Badge>
-                                    </div>
-                                    <div className="absolute top-6 right-6">
-                                        <div className="bg-white/90 backdrop-blur-md p-3 rounded-2xl shadow-xl border border-white/20">
-                                            <Shield className="h-5 w-5 text-green-600" />
-                                        </div>
-                                    </div>
-                                </div>
-                                <CardContent className="p-8 flex-1 flex flex-col space-y-6">
-                                    <div className="space-y-2">
-                                        <h3 className="text-2xl font-bold text-gray-900 group-hover:text-green-600 transition-colors tracking-tighter leading-tight">{listing.title}</h3>
-                                        <div className="flex items-center gap-2 text-slate-400 font-bold text-xs">
-                                            <MapPin className="h-4 w-4 text-green-600" />
-                                            <span className="uppercase tracking-widest">{data.name}, Varanasi</span>
-                                        </div>
-                                    </div>
-
-                                    <div className="grid grid-cols-2 gap-4 py-6 border-y border-slate-100 italic">
-                                        <div className="space-y-1">
-                                            <p className="text-[10px] uppercase font-black text-slate-400 tracking-widest">Pricing Guide</p>
-                                            <p className="text-lg font-black text-gray-900">{listing.price}</p>
-                                        </div>
-                                        <div className="space-y-1 border-l pl-4">
-                                            <p className="text-[10px] uppercase font-black text-slate-400 tracking-widest">Plot Size</p>
-                                            <p className="text-lg font-black text-gray-900">{listing.size}</p>
-                                        </div>
-                                    </div>
-
-                                    <div className="space-y-3">
-                                        <div className="flex items-center justify-between">
-                                            <span className="text-[10px] text-slate-400 font-black uppercase tracking-widest">VDA Signal Date:</span>
-                                            <Badge variant="outline" className="text-green-600 border-green-200 bg-green-50 font-black px-3">{listing.approvalDate}</Badge>
-                                        </div>
-                                        <div className="flex items-center justify-between">
-                                            <span className="text-[10px] text-slate-400 font-black uppercase tracking-widest">Verified ID:</span>
-                                            <span className="text-gray-900 font-black text-xs">PP-{data.name.substring(0, 4).toUpperCase()}-00{listing.id}</span>
-                                        </div>
-                                    </div>
-
-                                    <div className="pt-4 flex flex-col gap-4">
-                                        <Button className="w-full bg-green-600 hover:bg-green-700 h-14 text-sm font-bold rounded-xl gap-2 shadow-lg shadow-green-500/20">
-                                            <MessageCircle className="h-5 w-5" /> WHATSAPP BUILDER
-                                        </Button>
-                                        <div className="grid grid-cols-2 gap-3">
-                                            <Button variant="outline" className="border-slate-200 hover:bg-slate-50 text-[11px] font-black h-12 uppercase tracking-widest rounded-xl">
-                                                <Navigation className="h-4 w-4 mr-2" /> Maps
-                                            </Button>
-                                            <Button variant="secondary" className="bg-gray-900 text-white hover:bg-gray-800 text-[11px] font-black h-12 uppercase tracking-widest rounded-xl">
-                                                Details
-                                            </Button>
-                                        </div>
-                                    </div>
-                                </CardContent>
-                                <div className="px-8 py-4 bg-slate-50 border-t border-slate-100 flex items-center justify-center gap-2">
-                                    <CheckCircle2 className="h-3 w-3 text-green-600" />
-                                    <span className="text-[9px] font-black text-slate-400 uppercase tracking-widest">Direct vdavns.com Verification</span>
-                                </div>
-                            </Card>
-                        ))}
-                    </div>
+                    <LivePropertyGrid locality={cleanSlug} localityName={data.name} showHeading={false} initialProperties={initialProps} />
                 </div>
             </section>
-
-            {/* Live Properties from Admin Dashboard */}
-            <LivePropertyGrid locality={slug} localityName={data.name} />
 
             {/* Illegal Colony Warning Section */}
             <section className="py-12 bg-red-50 border-y border-red-100">
