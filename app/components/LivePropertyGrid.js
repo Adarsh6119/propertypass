@@ -1,6 +1,6 @@
 'use client'
 
-import React, { useState, useEffect } from 'react'
+import React, { useState, useEffect, useRef } from 'react'
 import Link from 'next/link'
 import {
     Shield,
@@ -20,10 +20,18 @@ import { Card, CardContent } from '@/components/ui/card'
 import { trackAndOpenWhatsApp } from '@/app/components/WhatsAppTracker'
 
 export default function LivePropertyGrid({ locality, localityName, maxPrice, showHeading = true, featuredOnly = false, initialProperties = null }) {
+    // CRITICAL FOR SEO: Never show loading state when initialProperties are provided.
+    // Googlebot must always see the server-rendered property listings in the initial HTML.
+    // The useEffect only silently refreshes data in the background without disrupting visible content.
+    const hasInitial = initialProperties && initialProperties.length > 0
     const [properties, setProperties] = useState(initialProperties || [])
-    const [loading, setLoading] = useState(initialProperties ? false : true)
+    const [loading, setLoading] = useState(hasInitial ? false : true)
+    const hasFetchedRef = useRef(false)
 
     useEffect(() => {
+        // Skip duplicate fetches on re-render
+        if (hasFetchedRef.current) return
+        hasFetchedRef.current = true
         fetchProperties()
     }, [locality, featuredOnly, maxPrice])
 
@@ -49,6 +57,7 @@ export default function LivePropertyGrid({ locality, localityName, maxPrice, sho
                     }
                 }
 
+                // Only update state if we got real data — never clear existing server-rendered properties
                 if (list.length > 0) {
                     if (initialProperties && initialProperties.length > 0) {
                         const fetchedIds = new Set(list.map(p => p.id))
@@ -58,8 +67,10 @@ export default function LivePropertyGrid({ locality, localityName, maxPrice, sho
                         setProperties(list)
                     }
                 }
+                // If API returned empty but we have initialProperties, keep showing them
             }
         } catch (err) {
+            // On error, keep showing whatever we already have (initialProperties or previously fetched)
             console.error('Failed to fetch live properties:', err)
         } finally {
             setLoading(false)
@@ -73,7 +84,10 @@ export default function LivePropertyGrid({ locality, localityName, maxPrice, sho
         return `₹${price?.toLocaleString('en-IN')}`
     }
 
-    if (loading) {
+    // CRITICAL SEO FIX: Only show loading spinner if we have NO initial server-rendered data.
+    // If initialProperties were provided (SSR), we ALWAYS render them immediately — 
+    // Googlebot and other crawlers will see full property listings in the initial HTML.
+    if (loading && !hasInitial) {
         return (
             <section className="py-12 bg-white">
                 <div className="container mx-auto px-4 flex justify-center">

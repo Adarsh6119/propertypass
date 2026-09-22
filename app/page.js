@@ -14,6 +14,7 @@ import AuthRedirect from '@/components/AuthRedirect'
 import InteractiveFeatures from '@/components/InteractiveFeatures'
 import { ScrollToAuthButton, ScrollToHowItWorksButton } from '@/components/ScrollButtons'
 import LivePropertyGrid from '@/app/components/LivePropertyGrid'
+import StaticPropertyList from '@/app/components/StaticPropertyList'
 import { getInitialProperties } from '@/app/data/properties-data'
 
 export const metadata = {
@@ -375,6 +376,10 @@ export default async function HomePage() {
             showHeading={false}
             initialProperties={featuredProperties}
           />
+          {/* SEO: Server-rendered property listings visible to crawlers without JS */}
+          <noscript>
+            <StaticPropertyList properties={featuredProperties} localityName="Featured Verified Plots in Varanasi" />
+          </noscript>
         </div>
       </section>
 

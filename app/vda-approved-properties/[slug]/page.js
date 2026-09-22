@@ -40,6 +40,7 @@ import StickyLeadBar from '@/app/components/StickyLeadBar'
 import FloatingWhatsAppCTA from '@/app/components/FloatingWhatsAppCTA'
 import PriceSection from '@/app/components/PriceSection'
 import LivePropertyGrid from '@/app/components/LivePropertyGrid'
+import StaticPropertyList from '@/app/components/StaticPropertyList'
 import FAQSchema from '@/app/components/FAQSchema'
 import Link from 'next/link'
 
@@ -328,6 +329,10 @@ export default async function DynamicLocalityPage({ params }) {
             <section className="py-20 bg-white">
                 <div className="container mx-auto px-4">
                     <LivePropertyGrid locality={cleanSlug} localityName={data.name} showHeading={false} initialProperties={initialProps} />
+                    {/* SEO: Server-rendered listings visible to crawlers without JS */}
+                    <noscript>
+                        <StaticPropertyList properties={initialProps} localityName={data.name} />
+                    </noscript>
                 </div>
             </section>
 

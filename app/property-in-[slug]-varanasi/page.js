@@ -16,6 +16,7 @@ import BuyerLeadForm from '@/app/components/BuyerLeadForm'
 import StickyLeadBar from '@/app/components/StickyLeadBar'
 import FloatingWhatsAppCTA from '@/app/components/FloatingWhatsAppCTA'
 import LivePropertyGrid from '@/app/components/LivePropertyGrid'
+import StaticPropertyList from '@/app/components/StaticPropertyList'
 import FAQSchema from '@/app/components/FAQSchema'
 import { getInitialProperties } from '@/app/data/properties-data'
 
@@ -401,6 +402,10 @@ export default async function PropertyInLocalityPage({ params }) {
                         <h2 className="text-3xl font-bold text-gray-900 tracking-tight">Active Real Estate Listings in {data.name}</h2>
                     </div>
                     <LivePropertyGrid locality={cleanSlug} localityName={data.name} showHeading={false} initialProperties={initialProps} />
+                    {/* SEO: Server-rendered listings visible to crawlers without JS */}
+                    <noscript>
+                        <StaticPropertyList properties={initialProps} localityName={data.name} />
+                    </noscript>
                 </div>
             </section>
 

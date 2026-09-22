@@ -17,6 +17,7 @@ import BuyerLeadForm from '@/app/components/BuyerLeadForm'
 import StickyLeadBar from '@/app/components/StickyLeadBar'
 import FloatingWhatsAppCTA from '@/app/components/FloatingWhatsAppCTA'
 import LivePropertyGrid from '@/app/components/LivePropertyGrid'
+import StaticPropertyList from '@/app/components/StaticPropertyList'
 import FAQSchema from '@/app/components/FAQSchema'
 import { getInitialProperties } from '@/app/data/properties-data'
 
@@ -362,6 +363,10 @@ export default async function RootDynamicPage({ params }) {
                             </div>
                         </div>
                         <LivePropertyGrid maxPrice={data.maxPrice} localityName={`Plots Under ${data.displayBudget}`} showHeading={false} initialProperties={initialProperties} />
+                        {/* SEO: Server-rendered property listings visible to crawlers without JS */}
+                        <noscript>
+                            <StaticPropertyList properties={initialProperties} localityName={`Plots Under ${data.displayBudget}`} />
+                        </noscript>
                     </div>
                 </section>
 
@@ -608,6 +613,10 @@ export default async function RootDynamicPage({ params }) {
                             </div>
                         </div>
                         <LivePropertyGrid locality={cleanSlug} localityName={localityName} showHeading={false} initialProperties={initialProperties} />
+                        {/* SEO: Server-rendered property listings visible to crawlers without JS */}
+                        <noscript>
+                            <StaticPropertyList properties={initialProperties} localityName={localityName} />
+                        </noscript>
                     </div>
                 </section>
 
