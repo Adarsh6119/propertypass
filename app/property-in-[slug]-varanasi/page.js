@@ -138,6 +138,10 @@ export async function generateMetadata({ params }) {
     const data = getLocalityHub(params.slug)
     if (!data) return {}
 
+    const cleanSlug = params.slug.replace(/^property-in-/, '').replace('-varanasi', '').trim()
+    const initialProps = await getInitialProperties({ locality: cleanSlug })
+    const hasListings = initialProps && initialProps.length > 0
+
     return {
         title: data.title,
         description: data.description,
@@ -147,6 +151,7 @@ export async function generateMetadata({ params }) {
             `flats and plots in ${data.name.toLowerCase()}`,
             `property rates in ${data.name.toLowerCase()} varanasi`
         ],
+        robots: hasListings ? { index: true, follow: true } : { index: false, follow: true },
         alternates: { canonical: `https://propertypass.in/${params.slug}` },
         openGraph: {
             title: data.title,
