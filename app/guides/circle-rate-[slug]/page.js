@@ -4,7 +4,7 @@ import { ArrowRight, MapPin, TrendingUp, ShieldCheck, Calculator, HelpCircle, Ph
 
 // Generate all circle-rate pages at build time
 export async function generateStaticParams() {
-    return localities.map((loc) => ({
+    return localities.slice(0, 20).map((loc) => ({
         slug: loc.name.toLowerCase().replace(/\s+/g, '-'),
     }));
 }

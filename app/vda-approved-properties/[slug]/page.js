@@ -142,7 +142,7 @@ export async function generateStaticParams() {
 
     Object.keys(vdaLocalities).forEach(k => paramsMap.set(k, { slug: k }))
 
-    localities.forEach(loc => {
+    localities.slice(0, 20).forEach(loc => {
         const clean = loc.slug.replace('-varanasi', '').trim()
         if (clean) {
             paramsMap.set(clean, { slug: clean })

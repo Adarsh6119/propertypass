@@ -32,7 +32,7 @@ function findLocality(areaSlug) {
 // Generate all circle-rate-{area} pages at build time
 export async function generateStaticParams() {
     const params = [];
-    localities.forEach((loc) => {
+    localities.slice(0, 20).forEach((loc) => {
         const baseSlug = loc.name.toLowerCase().replace(/\s+/g, '-');
         params.push({ slug: `circle-rate-${baseSlug}` });
         if (loc.slug && loc.slug.endsWith('-varanasi')) {
