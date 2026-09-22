@@ -157,10 +157,6 @@ export async function generateMetadata({ params }) {
     const data = getVdaLocalityData(params.slug)
     if (!data) return {}
 
-    const cleanSlug = params.slug.replace('-varanasi', '').trim()
-    const initialProps = await getInitialProperties({ locality: cleanSlug })
-    const hasListings = initialProps && initialProps.length > 0
-
     return {
         title: `Verified VDA Plots in ${data.name} Varanasi 2026 | Approved Land & Houses`,
         description: `Looking for VDA approved plots in ${data.name} Varanasi? Browse 100% VDA verified residential layouts, check approval numbers, RERA registration & buy directly.`,
@@ -170,7 +166,7 @@ export async function generateMetadata({ params }) {
             `vda layout approval ${data.name}`,
             `plots for sale in ${data.name} varanasi`
         ],
-        robots: hasListings ? { index: true, follow: true } : { index: false, follow: true },
+        robots: { index: true, follow: true, 'max-image-preview': 'large', 'max-snippet': -1, 'max-video-preview': -1 },
         openGraph: { images: [{ url: `/og/vda-${params.slug}.png` }] },
     }
 }

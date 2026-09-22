@@ -118,6 +118,7 @@ export const staticFeaturedProperties = [
 let isMongoDisabled = false;
 
 export async function getInitialProperties({ featuredOnly = false, locality = '', maxPrice = null } = {}) {
+    let list = []
     try {
         if (!isMongoDisabled && process.env.MONGO_URL) {
             const { MongoClient } = await import('mongodb')
@@ -162,7 +163,7 @@ export async function getInitialProperties({ featuredOnly = false, locality = ''
             await client.close()
 
             if (properties && properties.length > 0) {
-                return properties.map(({ _id, ...rest }) => rest)
+                list = properties.map(({ _id, ...rest }) => rest)
             }
         }
     } catch (err) {
@@ -170,11 +171,23 @@ export async function getInitialProperties({ featuredOnly = false, locality = ''
         console.warn('MongoDB query failed in getInitialProperties, falling back to static:', err.message)
     }
 
-    // Static fallback
-    let list = [...staticFeaturedProperties]
-    if (maxPrice) {
-        list = list.filter(p => p.price <= parseInt(maxPrice))
+    // Static fallback: filter by locality if available, otherwise return all static featured properties
+    if (!list || list.length === 0) {
+        let staticList = [...staticFeaturedProperties]
+        if (locality && locality !== 'all') {
+            const clean = locality.toLowerCase().replace('-varanasi', '').replace(/-/g, ' ').trim()
+            const filtered = staticList.filter(p =>
+                (p.locality && p.locality.toLowerCase().includes(clean)) ||
+                (p.location && p.location.toLowerCase().includes(clean))
+            )
+            if (filtered.length > 0) staticList = filtered
+        }
+        if (maxPrice) {
+            staticList = staticList.filter(p => p.price <= parseInt(maxPrice))
+        }
+        list = staticList
     }
+
     return list
 }
 

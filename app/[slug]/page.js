@@ -160,14 +160,12 @@ export async function generateMetadata({ params }) {
     if (slug.startsWith('plots-under-') || slug.startsWith('plot-under-')) {
         const data = parseBudgetSlug(slug)
         if (!data) return {}
-        const initialProperties = await getInitialProperties({ maxPrice: data.maxPrice })
-        const hasListings = initialProperties && initialProperties.length > 0
 
         return {
             title: `Plots for Sale in Varanasi Under ${data.titleAmount} (2026) | Verified Land`,
             description: `${data.description} Direct owner listings, zero fraud risk & bank loan assistance.`,
             keywords: [`plots under ${data.titleAmount.toLowerCase()} in varanasi`, `cheap plots in varanasi under ${data.titleAmount.toLowerCase()}`, `budget plots in varanasi`, `plots for sale in varanasi under ${data.titleAmount.toLowerCase()}`],
-            robots: hasListings ? { index: true, follow: true } : { index: false, follow: true },
+            robots: { index: true, follow: true, 'max-image-preview': 'large', 'max-snippet': -1, 'max-video-preview': -1 },
             alternates: { canonical: `https://propertypass.in/${slug}` }
         }
     }
@@ -176,15 +174,12 @@ export async function generateMetadata({ params }) {
         const data = getLocalityData(slug)
         if (!data) return {}
         const localityName = data.name || 'Varanasi'
-        const cleanSlug = slug.replace(/^plots-for-sale-in-/, '').replace(/^plot-for-sale-in-/, '').replace('-varanasi', '').trim()
-        const initialProperties = await getInitialProperties({ locality: cleanSlug })
-        const hasListings = initialProperties && initialProperties.length > 0
 
         return {
             title: `Plots & Land Property in ${localityName} Varanasi (2026) | Buy VDA Approved Land`,
             description: `Looking for land or property in ${localityName}, Varanasi? Browse verified residential plots for sale, VDA layout approvals & current circle rates with zero brokerage.`,
             keywords: [`plots for sale in ${localityName} varanasi`, `property in ${localityName} varanasi`, `buy plot in ${localityName} varanasi`, `land for sale in ${localityName}`, `vda approved plots in ${localityName}`],
-            robots: hasListings ? { index: true, follow: true } : { index: false, follow: true },
+            robots: { index: true, follow: true, 'max-image-preview': 'large', 'max-snippet': -1, 'max-video-preview': -1 },
             alternates: { canonical: `https://propertypass.in/${slug}` },
             openGraph: {
                 title: `Plots & Land Property in ${localityName} Varanasi | Verified Listings`,

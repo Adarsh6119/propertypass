@@ -7,28 +7,17 @@ export default async function sitemap() {
     const properties = await getInitialProperties();
     const allPropertiesList = (properties && properties.length > 0) ? properties : staticFeaturedProperties;
 
-    // Collect localities that actually have active property listings
-    const activeLocalitySlugs = new Set([
-        'pindra', 'shivpur', 'sarnath', 'babatpur', 'harahua', 'sigra', 'lanka', 'mahmoorganj', 'paharia', 'rohania', 'ramnagar', 'sunderpur', 'dlw-colony',
-        ...allPropertiesList.map(p => (p.locality || p.location || '').toLowerCase().replace('-varanasi', '').replace(/ /g, '-'))
-    ]);
+    const commercialPlotRoutes = localities.map((loc) => {
+        const cleanSlug = loc.slug.replace('-varanasi', '').trim();
+        return {
+            url: `https://propertypass.in/plots-for-sale-in-${cleanSlug}-varanasi`,
+            lastModified: new Date(),
+            changeFrequency: 'daily',
+            priority: 0.9,
+        };
+    });
 
-    const commercialPlotRoutes = localities
-        .filter(loc => {
-            const clean = loc.slug.replace('-varanasi', '').trim();
-            return activeLocalitySlugs.has(clean);
-        })
-        .map((loc) => {
-            const cleanSlug = loc.slug.replace('-varanasi', '').trim();
-            return {
-                url: `https://propertypass.in/plots-for-sale-in-${cleanSlug}-varanasi`,
-                lastModified: new Date(),
-                changeFrequency: 'daily',
-                priority: 0.9,
-            };
-        });
-
-    const localityRoutes = localities.slice(0, 30).map((loc) => ({
+    const localityRoutes = localities.map((loc) => ({
         url: `https://propertypass.in/plot-verification/${loc.slug}`,
         lastModified: new Date(),
         changeFrequency: 'weekly',
@@ -42,20 +31,15 @@ export default async function sitemap() {
         priority: 0.9,
     }));
 
-    const vdaRoutes = localities
-        .filter(loc => {
-            const clean = loc.slug.replace('-varanasi', '').trim();
-            return activeLocalitySlugs.has(clean);
-        })
-        .map((loc) => {
-            const cleanSlug = loc.slug.replace('-varanasi', '').trim();
-            return {
-                url: `https://propertypass.in/vda-approved-properties/${cleanSlug}`,
-                lastModified: new Date(),
-                changeFrequency: 'weekly',
-                priority: 0.9,
-            };
-        });
+    const vdaRoutes = localities.map((loc) => {
+        const cleanSlug = loc.slug.replace('-varanasi', '').trim();
+        return {
+            url: `https://propertypass.in/vda-approved-properties/${cleanSlug}`,
+            lastModified: new Date(),
+            changeFrequency: 'weekly',
+            priority: 0.9,
+        };
+    });
 
     const budgetRoutes = [
         '10-lakh',
