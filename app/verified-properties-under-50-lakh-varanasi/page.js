@@ -7,6 +7,7 @@ import { localities } from '@/app/data/localities';
 import { vdaLocalities } from '@/app/data/vda-localities';
 import { getInitialProperties } from '@/app/data/properties-data';
 import LivePropertyGrid from '@/app/components/LivePropertyGrid';
+import StaticPropertyList from '@/app/components/StaticPropertyList';
 import Link from 'next/link';
 import { Shield, CheckCircle, Smartphone, MapPin } from 'lucide-react';
 import BuyerLeadForm from '@/app/components/BuyerLeadForm';
@@ -83,6 +84,7 @@ export default async function Under50LakhPropertiesPage() {
 
                 {/* Live Admin Verified Properties Grid (Under 50 Lakh) */}
                 <LivePropertyGrid maxPrice={5000000} localityName="Varanasi (Under 50 Lakh)" initialProperties={initialProperties} />
+                <StaticPropertyList properties={initialProperties} localityName="Varanasi (Under 50 Lakh)" />
 
                 {/* Locality Grid */}
                 <section className="py-20 bg-gray-50 border-t border-slate-100">

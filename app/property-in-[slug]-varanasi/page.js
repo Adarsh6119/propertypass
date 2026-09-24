@@ -131,8 +131,10 @@ function getLocalityHub(rawSlug) {
 }
 
 export async function generateStaticParams() {
-    const slugs = ['shivpur', 'paharia', 'lanka', 'sigra', 'rohania', 'sarnath', 'pindra', 'babatpur']
-    return slugs.map(clean => ({ slug: `property-in-${clean}-varanasi` }))
+    return localities.map(loc => {
+        const cleanSlug = loc.slug.replace('-varanasi', '').trim();
+        return { slug: `property-in-${cleanSlug}-varanasi` };
+    });
 }
 
 export async function generateMetadata({ params }) {
@@ -402,10 +404,8 @@ export default async function PropertyInLocalityPage({ params }) {
                         <h2 className="text-3xl font-bold text-gray-900 tracking-tight">Active Real Estate Listings in {data.name}</h2>
                     </div>
                     <LivePropertyGrid locality={cleanSlug} localityName={data.name} showHeading={false} initialProperties={initialProps} />
-                    {/* SEO: Server-rendered listings visible to crawlers without JS */}
-                    <noscript>
-                        <StaticPropertyList properties={initialProps} localityName={data.name} />
-                    </noscript>
+                    {/* SEO: Server-rendered listings visible to crawlers */}
+                    <StaticPropertyList properties={initialProps} localityName={data.name} />
                 </div>
             </section>
 

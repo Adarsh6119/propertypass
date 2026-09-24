@@ -119,7 +119,7 @@ function getLocalityData(rawSlug) {
 export async function generateStaticParams() {
     const paramsMap = new Map()
 
-    localities.slice(0, 20).forEach(loc => {
+    localities.forEach(loc => {
         const cleanSlug = loc.slug.replace('-varanasi', '').trim()
         if (cleanSlug) {
             paramsMap.set(`plots-for-sale-in-${cleanSlug}-varanasi`, { slug: `plots-for-sale-in-${cleanSlug}-varanasi` })
@@ -363,10 +363,8 @@ export default async function RootDynamicPage({ params }) {
                             </div>
                         </div>
                         <LivePropertyGrid maxPrice={data.maxPrice} localityName={`Plots Under ${data.displayBudget}`} showHeading={false} initialProperties={initialProperties} />
-                        {/* SEO: Server-rendered property listings visible to crawlers without JS */}
-                        <noscript>
-                            <StaticPropertyList properties={initialProperties} localityName={`Plots Under ${data.displayBudget}`} />
-                        </noscript>
+                        {/* SEO: Server-rendered static fallback for crawlers */}
+                        <StaticPropertyList properties={initialProperties} localityName={`Plots Under ${data.displayBudget}`} />
                     </div>
                 </section>
 
@@ -613,10 +611,8 @@ export default async function RootDynamicPage({ params }) {
                             </div>
                         </div>
                         <LivePropertyGrid locality={cleanSlug} localityName={localityName} showHeading={false} initialProperties={initialProperties} />
-                        {/* SEO: Server-rendered property listings visible to crawlers without JS */}
-                        <noscript>
-                            <StaticPropertyList properties={initialProperties} localityName={localityName} />
-                        </noscript>
+                        {/* SEO: Server-rendered static fallback for crawlers */}
+                        <StaticPropertyList properties={initialProperties} localityName={localityName} />
                     </div>
                 </section>
 

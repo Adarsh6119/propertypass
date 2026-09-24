@@ -180,12 +180,14 @@ export async function getInitialProperties({ featuredOnly = false, locality = ''
                 (p.locality && p.locality.toLowerCase().includes(clean)) ||
                 (p.location && p.location.toLowerCase().includes(clean))
             )
-            if (filtered.length > 0) staticList = filtered
+            // If specific locality matches exist, use them; otherwise use full static list so page is never empty
+            list = filtered.length > 0 ? filtered : staticList
+        } else {
+            list = staticList
         }
         if (maxPrice) {
-            staticList = staticList.filter(p => p.price <= parseInt(maxPrice))
+            list = list.filter(p => p.price <= parseInt(maxPrice))
         }
-        list = staticList
     }
 
     return list

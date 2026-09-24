@@ -3,9 +3,16 @@ import { vdaLocalities } from './data/vda-localities';
 import { staticBlogPosts } from './data/blog-posts';
 import { staticFeaturedProperties, getInitialProperties } from './data/properties-data';
 
+export const revalidate = 3600;
+export const dynamic = 'force-dynamic';
+
 export default async function sitemap() {
-    const properties = await getInitialProperties();
-    const allPropertiesList = (properties && properties.length > 0) ? properties : staticFeaturedProperties;
+    const dbProperties = await getInitialProperties();
+    const propertyMap = new Map();
+    [...staticFeaturedProperties, ...(dbProperties || [])].forEach(p => {
+        if (p && p.id) propertyMap.set(p.id, p);
+    });
+    const allPropertiesList = Array.from(propertyMap.values());
 
     const commercialPlotRoutes = localities.map((loc) => {
         const cleanSlug = loc.slug.replace('-varanasi', '').trim();
@@ -24,12 +31,15 @@ export default async function sitemap() {
         priority: 0.9,
     }));
 
-    const propertyInLocalityRoutes = ['shivpur', 'paharia', 'lanka', 'sigra', 'sarnath', 'babatpur', 'rohania'].map((cleanSlug) => ({
-        url: `https://propertypass.in/property-in-${cleanSlug}-varanasi`,
-        lastModified: new Date(),
-        changeFrequency: 'weekly',
-        priority: 0.9,
-    }));
+    const propertyInLocalityRoutes = localities.map((loc) => {
+        const cleanSlug = loc.slug.replace('-varanasi', '').trim();
+        return {
+            url: `https://propertypass.in/property-in-${cleanSlug}-varanasi`,
+            lastModified: new Date(),
+            changeFrequency: 'weekly',
+            priority: 0.9,
+        };
+    });
 
     const vdaRoutes = localities.map((loc) => {
         const cleanSlug = loc.slug.replace('-varanasi', '').trim();

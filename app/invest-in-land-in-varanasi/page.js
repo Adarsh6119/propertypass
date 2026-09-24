@@ -3,6 +3,7 @@ import Link from 'next/link';
 import Header from '@/app/components/Header';
 import Footer from '@/app/components/Footer';
 import LivePropertyGrid from '@/app/components/LivePropertyGrid';
+import StaticPropertyList from '@/app/components/StaticPropertyList';
 import StickyLeadBar from '@/app/components/StickyLeadBar';
 import FloatingWhatsAppCTA from '@/app/components/FloatingWhatsAppCTA';
 import OutstationInvestorForm from '@/app/components/OutstationInvestorForm';
@@ -435,6 +436,7 @@ export default async function InvestInLandVaranasiPage() {
                         initialProperties={initialProps}
                         showHeading={false}
                     />
+                    <StaticPropertyList properties={initialProps} localityName="Varanasi Land Investment" />
                 </div>
 
                 {/* REMOTE REGISTRY WORKFLOW FOR OUTSTATION BUYERS */}

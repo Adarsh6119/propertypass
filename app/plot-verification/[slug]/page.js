@@ -31,7 +31,7 @@ const LocalInsights = dynamic(() => import('@/app/components/LocalInsights'));
 const StickyLeadBar = dynamic(() => import('@/app/components/StickyLeadBar'));
 
 export async function generateStaticParams() {
-    return localities.slice(0, 20).map((loc) => ({ slug: loc.slug }));
+    return localities.map((loc) => ({ slug: loc.slug }));
 }
 
 export async function generateMetadata({ params }) {

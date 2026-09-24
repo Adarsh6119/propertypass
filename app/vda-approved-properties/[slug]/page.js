@@ -143,7 +143,7 @@ export async function generateStaticParams() {
 
     Object.keys(vdaLocalities).forEach(k => paramsMap.set(k, { slug: k }))
 
-    localities.slice(0, 20).forEach(loc => {
+    localities.forEach(loc => {
         const clean = loc.slug.replace('-varanasi', '').trim()
         if (clean) {
             paramsMap.set(clean, { slug: clean })
@@ -329,10 +329,8 @@ export default async function DynamicLocalityPage({ params }) {
             <section className="py-20 bg-white">
                 <div className="container mx-auto px-4">
                     <LivePropertyGrid locality={cleanSlug} localityName={data.name} showHeading={false} initialProperties={initialProps} />
-                    {/* SEO: Server-rendered listings visible to crawlers without JS */}
-                    <noscript>
-                        <StaticPropertyList properties={initialProps} localityName={data.name} />
-                    </noscript>
+                    {/* SEO: Server-rendered listings visible to crawlers */}
+                    <StaticPropertyList properties={initialProps} localityName={data.name} />
                 </div>
             </section>
 

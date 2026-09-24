@@ -3,6 +3,7 @@ import Link from 'next/link';
 import Header from '@/app/components/Header';
 import Footer from '@/app/components/Footer';
 import LivePropertyGrid from '@/app/components/LivePropertyGrid';
+import StaticPropertyList from '@/app/components/StaticPropertyList';
 import BuyerLeadForm from '@/app/components/BuyerLeadForm';
 import StickyLeadBar from '@/app/components/StickyLeadBar';
 import FloatingWhatsAppCTA from '@/app/components/FloatingWhatsAppCTA';
@@ -150,6 +151,7 @@ export default async function CommercialPlotPage() {
                         initialProperties={commercialProps.length > 0 ? commercialProps : initialProps}
                         showHeading={true}
                     />
+                    <StaticPropertyList properties={commercialProps.length > 0 ? commercialProps : initialProps} localityName="Varanasi (Commercial Plots)" />
                 </div>
 
                 {/* Commercial Corridors Table */}

@@ -376,10 +376,8 @@ export default async function HomePage() {
             showHeading={false}
             initialProperties={featuredProperties}
           />
-          {/* SEO: Server-rendered property listings visible to crawlers without JS */}
-          <noscript>
-            <StaticPropertyList properties={featuredProperties} localityName="Featured Verified Plots in Varanasi" />
-          </noscript>
+          {/* SEO: Server-rendered property listings visible to crawlers */}
+          <StaticPropertyList properties={featuredProperties} localityName="Featured Verified Plots in Varanasi" />
         </div>
       </section>
 

@@ -22,6 +22,7 @@ import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/com
 import Navbar from '@/components/Navbar'
 import Footer from '@/components/Footer'
 import LivePropertyGrid from '@/app/components/LivePropertyGrid'
+import StaticPropertyList from '@/app/components/StaticPropertyList'
 import BuyerLeadForm from '@/app/components/BuyerLeadForm'
 import StickyLeadBar from '@/app/components/StickyLeadBar'
 import { getInitialProperties } from '@/app/data/properties-data'
@@ -223,6 +224,7 @@ export default async function VDAApprovedHub() {
 
       {/* Live Admin Verified Properties Grid */}
       <LivePropertyGrid locality="" localityName="Varanasi (All Localities)" initialProperties={initialProperties} />
+      <StaticPropertyList properties={initialProperties} localityName="Varanasi (All Localities)" />
 
       {/* Why Choose VDA Section */}
       <section className="py-24 bg-white">
