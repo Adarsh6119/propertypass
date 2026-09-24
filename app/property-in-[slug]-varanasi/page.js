@@ -131,7 +131,7 @@ function getLocalityHub(rawSlug) {
 }
 
 export async function generateStaticParams() {
-    return localities.map(loc => {
+    return localities.slice(0, 15).map(loc => {
         const cleanSlug = loc.slug.replace('-varanasi', '').trim();
         return { slug: `property-in-${cleanSlug}-varanasi` };
     });
