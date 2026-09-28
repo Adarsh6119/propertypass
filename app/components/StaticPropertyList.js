@@ -25,7 +25,8 @@ export default function StaticPropertyList({ properties, localityName }) {
     if (!properties || properties.length === 0) return null
 
     return (
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div className="sr-only" aria-hidden="true">
+            <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
             {properties.map((prop) => (
                 <article
                     key={prop.id}
@@ -137,5 +138,6 @@ export default function StaticPropertyList({ properties, localityName }) {
                 </article>
             ))}
         </div>
-    )
+    </div>
+)
 }

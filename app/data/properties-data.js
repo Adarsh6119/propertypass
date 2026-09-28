@@ -13,6 +13,7 @@ export const staticFeaturedProperties = [
         is_featured: true,
         owner_contact: '+91 8400565666',
         description: 'Affordable 100% VDA approved residential plot with 30ft wide road.',
+        photos: ['https://images.unsplash.com/photo-1500382017468-9049fed747ef?q=80&w=1000&auto=format&fit=crop'],
         createdAt: new Date().toISOString()
     },
     {
@@ -29,6 +30,7 @@ export const staticFeaturedProperties = [
         is_featured: true,
         owner_contact: '+91 8400565666',
         description: 'Gated VDA approved layout plot in Shivpur with electricity, drainage & parks.',
+        photos: ['https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=1000&auto=format&fit=crop'],
         createdAt: new Date().toISOString()
     },
     {
@@ -45,6 +47,7 @@ export const staticFeaturedProperties = [
         is_featured: true,
         owner_contact: '+91 8400565666',
         description: '100% VDA approved residential plot near Varanasi International Airport.',
+        photos: ['https://images.unsplash.com/photo-1524813686514-a57563d77965?q=80&w=1000&auto=format&fit=crop'],
         createdAt: new Date().toISOString()
     },
     {
@@ -61,24 +64,24 @@ export const staticFeaturedProperties = [
         is_featured: true,
         owner_contact: '+91 8400565666',
         description: 'Peaceful residential plot near Sarnath Stupa with VDA sanctioned layout.',
+        photos: ['https://images.unsplash.com/photo-1592595896551-12b371d546d5?q=80&w=1000&auto=format&fit=crop'],
         createdAt: new Date().toISOString()
     },
     {
         id: 'prop-static-2',
-        title: 'Varuna View Residency (2 BHK Flat)',
-        location: 'Main Road, Shivpur, Varanasi',
+        title: 'VDA Approved Residential Plot in Shivpur (Tarna)',
+        location: 'Tarna Crossing, Shivpur, Varanasi',
         locality: 'shivpur',
-        property_type: 'flat',
+        property_type: 'plot',
         price: 3800000,
-        size: '1150 sq.ft',
-        bedrooms: '2',
-        bathrooms: '2',
+        size: '1400 sq.ft',
         vda_approval_number: 'VDA/2026/0312',
         verification_status: 'verified',
         is_published: true,
         is_featured: true,
         owner_contact: '+91 8400565666',
-        description: 'Modern 2 BHK apartment with lift, parking, and 24/7 security in Shivpur.',
+        description: 'Corner VDA approved residential plot with 30ft metalled road access and immediate registry.',
+        photos: ['https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?q=80&w=1000&auto=format&fit=crop'],
         createdAt: new Date().toISOString()
     },
     {
@@ -95,6 +98,7 @@ export const staticFeaturedProperties = [
         is_featured: true,
         owner_contact: '+91 8400565666',
         description: 'Prime commercial road-facing plot ideal for warehouse, office, or showroom.',
+        photos: ['https://images.unsplash.com/photo-1500382017468-9049fed747ef?q=80&w=1000&auto=format&fit=crop'],
         createdAt: new Date().toISOString()
     },
     {
@@ -111,6 +115,7 @@ export const staticFeaturedProperties = [
         is_featured: true,
         owner_contact: '+91 8400565666',
         description: 'Premium corner VDA sanctioned plot on Ring Road with high growth potential.',
+        photos: ['https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=1000&auto=format&fit=crop'],
         createdAt: new Date().toISOString()
     }
 ]

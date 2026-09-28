@@ -123,13 +123,14 @@ export default function LivePropertyGrid({ locality, localityName, maxPrice, sho
 
                 <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
                     {properties.map((prop) => (
-                        <Card key={prop.id} className="group overflow-hidden border border-gray-100 hover:border-green-500 hover:shadow-2xl transition-all duration-500 flex flex-col rounded-3xl bg-white shadow-sm">
+                        <Card key={prop.id} className="group overflow-hidden border border-gray-100 hover:border-green-500 hover:shadow-2xl transition-all duration-500 flex flex-col rounded-3xl bg-white shadow-sm" itemScope itemType="https://schema.org/RealEstateListing">
                             {/* Image */}
                             <div className="relative h-56 overflow-hidden bg-gray-100">
                                 {prop.photos && prop.photos.length > 0 ? (
                                     <img
                                         src={prop.photos[0]}
                                         alt={prop.title}
+                                        itemProp="image"
                                         className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
                                     />
                                 ) : (
@@ -161,19 +162,19 @@ export default function LivePropertyGrid({ locality, localityName, maxPrice, sho
                             {/* Content */}
                             <CardContent className="p-6 flex-1 flex flex-col space-y-4">
                                 <div className="space-y-1.5">
-                                    <h2 className="text-xl font-bold text-gray-900 group-hover:text-green-600 transition-colors tracking-tight leading-tight line-clamp-2">
+                                    <h2 itemProp="name" className="text-xl font-bold text-gray-900 group-hover:text-green-600 transition-colors tracking-tight leading-tight line-clamp-2">
                                         {prop.title}
                                     </h2>
                                     <div className="flex items-center gap-2 text-slate-500 font-medium text-xs">
                                         <MapPin className="h-3.5 w-3.5 text-green-600 flex-shrink-0" />
-                                        <span className="truncate">{prop.location}</span>
+                                        <span itemProp="address" className="truncate">{prop.location}</span>
                                     </div>
                                 </div>
 
                                 <div className="grid grid-cols-2 gap-3 py-4 border-y border-slate-100">
                                     <div className="space-y-0.5">
                                         <p className="text-xs uppercase font-bold text-slate-500 tracking-wider">Price</p>
-                                        <p className="text-lg font-black text-gray-900">{formatPrice(prop.price)}</p>
+                                        <p itemProp="price" className="text-lg font-black text-gray-900">{formatPrice(prop.price)}</p>
                                     </div>
                                     <div className="space-y-0.5 border-l pl-3">
                                         <p className="text-xs uppercase font-bold text-slate-500 tracking-wider">Size</p>

@@ -29,23 +29,23 @@ const inMemoryStore = {
       is_published: true,
       owner_contact: '+91 8400565666',
       description: '100% VDA approved plot near Varanasi International Airport.',
+      photos: ['https://images.unsplash.com/photo-1524813686514-a57563d77965?q=80&w=1000&auto=format&fit=crop'],
       createdAt: new Date().toISOString()
     },
     {
       id: 'prop-static-2',
-      title: 'Varuna View Residency (2 BHK Flat)',
-      location: 'Main Road, Shivpur, Varanasi',
+      title: 'VDA Approved Residential Plot in Shivpur (Tarna)',
+      location: 'Tarna Crossing, Shivpur, Varanasi',
       locality: 'shivpur',
-      property_type: 'flat',
+      property_type: 'plot',
       price: 3800000,
-      size: '1150 sq.ft',
-      bedrooms: '2',
-      bathrooms: '2',
+      size: '1400 sq.ft',
       vda_approval_number: 'VDA/2026/0312',
       verification_status: 'verified',
       is_published: true,
       owner_contact: '+91 8400565666',
-      description: 'Modern 2 BHK apartment with lift, parking, and 24/7 security in Shivpur.',
+      description: 'Corner VDA approved residential plot with 30ft metalled road access and immediate registry.',
+      photos: ['https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?q=80&w=1000&auto=format&fit=crop'],
       createdAt: new Date().toISOString()
     }
   ],
@@ -829,9 +829,9 @@ async function handleRoute(request, { params }) {
       let query = {
         $or: [
           { verification_status: 'verified' },
-          { is_published: true },
-          { verification_status: { $ne: 'rejected' } }
-        ]
+          { is_published: true }
+        ],
+        verification_status: { $ne: 'rejected' }
       }
 
       if (featuredOnly) {
