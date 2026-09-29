@@ -24,13 +24,56 @@ function formatPrice(price) {
 export default function StaticPropertyList({ properties, localityName }) {
     if (!properties || properties.length === 0) return null
 
+    const schemaData = {
+        "@context": "https://schema.org",
+        "@type": "ItemList",
+        "name": `Verified Properties in ${localityName || 'Varanasi'}`,
+        "numberOfItems": properties.length,
+        "itemListElement": properties.map((prop, index) => ({
+            "@type": "ListItem",
+            "position": index + 1,
+            "item": {
+                "@type": "RealEstateListing",
+                "name": prop.title,
+                "description": prop.description || `Verified plot for sale in ${prop.location}`,
+                "url": `https://propertypass.in/property/${prop.id}`,
+                "price": prop.price,
+                "priceCurrency": "INR",
+                "address": {
+                    "@type": "PostalAddress",
+                    "addressLocality": prop.location || localityName || "Varanasi",
+                    "addressRegion": "UP",
+                    "addressCountry": "IN"
+                }
+            }
+        }))
+    };
+
     return (
-        <div className="sr-only" aria-hidden="true">
+        <section aria-label={`Verified Catalog Index ${localityName || 'Varanasi'}`} className="mt-10 pt-8 border-t border-slate-200">
+            <script
+                type="application/ld+json"
+                dangerouslySetInnerHTML={{ __html: JSON.stringify(schemaData) }}
+            />
+            <div className="mb-6 flex items-center justify-between">
+                <div>
+                    <span className="text-xs font-bold text-green-700 uppercase tracking-wider bg-green-50 border border-green-200 px-3 py-1 rounded-full">
+                        🔍 Search Engine Index Catalog
+                    </span>
+                    <h3 className="text-xl font-bold text-gray-900 mt-2">
+                        Official Listing Directory — {localityName || 'Varanasi'}
+                    </h3>
+                </div>
+                <span className="text-xs font-semibold text-gray-500 hidden sm:inline">
+                    {properties.length} Verified Records Listed
+                </span>
+            </div>
+
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
             {properties.map((prop) => (
                 <article
                     key={prop.id}
-                    className="group overflow-hidden border border-gray-100 hover:border-green-500 hover:shadow-2xl transition-all duration-500 flex flex-col rounded-3xl bg-white shadow-sm"
+                    className="group overflow-hidden border border-gray-200 hover:border-green-500 hover:shadow-2xl transition-all duration-500 flex flex-col rounded-3xl bg-white shadow-sm"
                     itemScope
                     itemType="https://schema.org/RealEstateListing"
                 >
@@ -138,6 +181,6 @@ export default function StaticPropertyList({ properties, localityName }) {
                 </article>
             ))}
         </div>
-    </div>
+    </section>
 )
 }

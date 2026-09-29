@@ -36,6 +36,13 @@ export async function generateMetadata() {
             "plots in shivpur varanasi",
             "plots in rohania varanasi"
         ],
+        robots: {
+            index: true,
+            follow: true,
+            'max-image-preview': 'large',
+            'max-snippet': -1,
+            'max-video-preview': -1,
+        },
         alternates: {
             canonical: pageUrl,
         },

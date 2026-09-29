@@ -35,6 +35,13 @@ export async function generateMetadata() {
             "sigra lanka sunderpur sarnath nagar nigam plots",
             "rajatalab ramnagar plots varanasi"
         ],
+        robots: {
+            index: true,
+            follow: true,
+            'max-image-preview': 'large',
+            'max-snippet': -1,
+            'max-video-preview': -1,
+        },
         alternates: {
             canonical: pageUrl,
         },

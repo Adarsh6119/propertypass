@@ -31,6 +31,13 @@ export const metadata = {
     title: 'VDA Approved Properties Varanasi 2026 | 474 New Layouts Verified | PropertyPass',
     description: 'Browse 100% VDA approved plots, flats & land in Varanasi. 474 new layout approvals verified from official vdavns.com records. Zero fraud risk. Direct owner contact.',
     keywords: ['vda approved plots varanasi', 'vda approved properties varanasi 2026', 'varanasi development authority plots', 'vda layout varanasi'],
+    robots: {
+        index: true,
+        follow: true,
+        'max-image-preview': 'large',
+        'max-snippet': -1,
+        'max-video-preview': -1,
+    },
     alternates: {
         canonical: 'https://propertypass.in/vda-approved-hub',
     },

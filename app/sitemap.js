@@ -57,12 +57,20 @@ export default async function sitemap() {
         '30-lakh',
         '50-lakh',
         '1-crore'
-    ].map((b) => ({
-        url: `https://propertypass.in/plots-under-${b}-varanasi`,
-        lastModified: new Date(),
-        changeFrequency: 'daily',
-        priority: 0.9,
-    }));
+    ].flatMap((b) => [
+        {
+            url: `https://propertypass.in/plots-under-${b}-varanasi`,
+            lastModified: new Date(),
+            changeFrequency: 'daily',
+            priority: 0.9,
+        },
+        ...(b.endsWith('-lakh') ? [{
+            url: `https://propertypass.in/plots-under-${b}s-varanasi`,
+            lastModified: new Date(),
+            changeFrequency: 'daily',
+            priority: 0.9,
+        }] : [])
+    ]);
 
     const guideRoutes = [
         'circle-rate-varanasi-2026',

@@ -119,7 +119,7 @@ function getLocalityData(rawSlug) {
 export async function generateStaticParams() {
     const paramsMap = new Map()
 
-    localities.slice(0, 15).forEach(loc => {
+    localities.forEach(loc => {
         const cleanSlug = loc.slug.replace('-varanasi', '').trim()
         if (cleanSlug) {
             paramsMap.set(`plots-for-sale-in-${cleanSlug}-varanasi`, { slug: `plots-for-sale-in-${cleanSlug}-varanasi` })

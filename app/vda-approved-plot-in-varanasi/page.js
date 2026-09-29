@@ -34,6 +34,13 @@ export async function generateMetadata() {
             "vda approved plots in babatpur",
             "vda approved plots in shivpur"
         ],
+        robots: {
+            index: true,
+            follow: true,
+            'max-image-preview': 'large',
+            'max-snippet': -1,
+            'max-video-preview': -1,
+        },
         alternates: {
             canonical: pageUrl,
         },
