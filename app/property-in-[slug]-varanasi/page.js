@@ -403,7 +403,6 @@ export default async function PropertyInLocalityPage({ params }) {
                         </div>
                         <h2 className="text-3xl font-bold text-gray-900 tracking-tight">Active Real Estate Listings in {data.name}</h2>
                     </div>
-                    <LivePropertyGrid locality={cleanSlug} localityName={data.name} showHeading={false} initialProperties={initialProps} />
                     {/* SEO: Server-rendered listings visible to crawlers */}
                     <StaticPropertyList properties={initialProps} localityName={data.name} />
                 </div>

@@ -229,8 +229,7 @@ export default async function VDAApprovedHub() {
         </div>
       </section>
 
-      {/* Live Admin Verified Properties Grid */}
-      <LivePropertyGrid locality="" localityName="Varanasi (All Localities)" initialProperties={initialProperties} />
+      {/* Server-rendered Property List with SEO Schema */}
       <StaticPropertyList properties={initialProperties} localityName="Varanasi (All Localities)" />
 
       {/* Why Choose VDA Section */}

@@ -261,11 +261,6 @@ export default async function NagarNigamPlotsPage() {
                         </Link>
                     </div>
 
-                    <LivePropertyGrid
-                        localityName="Varanasi Nagar Nigam Limits"
-                        initialProperties={vdaProps.length > 0 ? vdaProps : initialProps}
-                        showHeading={false}
-                    />
                     <StaticPropertyList properties={vdaProps.length > 0 ? vdaProps : initialProps} localityName="Varanasi Nagar Nigam Limits" />
                 </div>
 

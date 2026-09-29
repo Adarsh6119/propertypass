@@ -151,13 +151,8 @@ export default async function CommercialPlotPage() {
                     </div>
                 </section>
 
-                {/* Live Property Grid */}
+                {/* Server-rendered Property Listings */}
                 <div className="container mx-auto px-4 max-w-6xl">
-                    <LivePropertyGrid
-                        localityName="Varanasi (Commercial Plots)"
-                        initialProperties={commercialProps.length > 0 ? commercialProps : initialProps}
-                        showHeading={true}
-                    />
                     <StaticPropertyList properties={commercialProps.length > 0 ? commercialProps : initialProps} localityName="Varanasi (Commercial Plots)" />
                 </div>
 

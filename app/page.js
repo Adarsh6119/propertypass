@@ -370,12 +370,6 @@ export default async function HomePage() {
             </p>
           </div>
 
-          <LivePropertyGrid
-            featuredOnly={true}
-            localityName="Featured Verified Plots in Varanasi"
-            showHeading={false}
-            initialProperties={featuredProperties}
-          />
           {/* SEO: Server-rendered property listings visible to crawlers */}
           <StaticPropertyList properties={featuredProperties} localityName="Featured Verified Plots in Varanasi" />
         </div>

@@ -150,13 +150,7 @@ export default async function ResidentialPlotPage() {
                     </div>
                 </section>
 
-                {/* Live Property Grid (Featured Plots) */}
                 <div className="container mx-auto px-4 max-w-6xl">
-                    <LivePropertyGrid
-                        localityName="Varanasi (Residential Plots)"
-                        initialProperties={residentialProps}
-                        showHeading={true}
-                    />
                     <StaticPropertyList properties={residentialProps} localityName="Varanasi (Residential Plots)" />
                 </div>
 

@@ -328,7 +328,6 @@ export default async function DynamicLocalityPage({ params }) {
             {/* Listings Grid */}
             <section className="py-20 bg-white">
                 <div className="container mx-auto px-4">
-                    <LivePropertyGrid locality={cleanSlug} localityName={data.name} showHeading={false} initialProperties={initialProps} />
                     {/* SEO: Server-rendered listings visible to crawlers */}
                     <StaticPropertyList properties={initialProps} localityName={data.name} />
                 </div>

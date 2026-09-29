@@ -109,8 +109,7 @@ export default async function Under50LakhPropertiesPage() {
                 {/* Price Section directly integrated */}
                 <PriceSection localityName="Varanasi" />
 
-                {/* Live Admin Verified Properties Grid (Under 50 Lakh) */}
-                <LivePropertyGrid maxPrice={5000000} localityName="Varanasi (Under 50 Lakh)" initialProperties={initialProperties} />
+                {/* Server-rendered Property List with SEO Schema */}
                 <StaticPropertyList properties={initialProperties} localityName="Varanasi (Under 50 Lakh)" />
 
                 {/* Locality Grid */}

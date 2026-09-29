@@ -438,11 +438,6 @@ export default async function InvestInLandVaranasiPage() {
                         </Link>
                     </div>
 
-                    <LivePropertyGrid
-                        localityName="Varanasi Land Investment"
-                        initialProperties={initialProps}
-                        showHeading={false}
-                    />
                     <StaticPropertyList properties={initialProps} localityName="Varanasi Land Investment" />
                 </div>
 

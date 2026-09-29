@@ -147,13 +147,8 @@ export default async function VDAApprovedPlotPage() {
                     </div>
                 </section>
 
-                {/* Live Property Grid featuring VDA Approved Plots */}
+                {/* Server-rendered Property Listings (SEO-critical: visible to crawlers without JS) */}
                 <div className="container mx-auto px-4 max-w-6xl">
-                    <LivePropertyGrid
-                        localityName="Varanasi (VDA Approved Plots)"
-                        initialProperties={vdaProps.length > 0 ? vdaProps : initialProps}
-                        showHeading={true}
-                    />
                     <StaticPropertyList properties={vdaProps.length > 0 ? vdaProps : initialProps} localityName="Varanasi (VDA Approved Plots)" />
                 </div>
 

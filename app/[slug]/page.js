@@ -362,8 +362,7 @@ export default async function RootDynamicPage({ params }) {
                                 <p className="text-gray-500 font-medium">Every plot below has been physically inspected and legally verified by PropertyPass team.</p>
                             </div>
                         </div>
-                        <LivePropertyGrid maxPrice={data.maxPrice} localityName={`Plots Under ${data.displayBudget}`} showHeading={false} initialProperties={initialProperties} />
-                        {/* SEO: Server-rendered static fallback for crawlers */}
+                        {/* SEO: Server-rendered static property list */}
                         <StaticPropertyList properties={initialProperties} localityName={`Plots Under ${data.displayBudget}`} />
                     </div>
                 </section>
@@ -610,8 +609,7 @@ export default async function RootDynamicPage({ params }) {
                                 <p className="text-gray-500 font-medium">Every listing has been physically inspected and legally verified by PropertyPass.</p>
                             </div>
                         </div>
-                        <LivePropertyGrid locality={cleanSlug} localityName={localityName} showHeading={false} initialProperties={initialProperties} />
-                        {/* SEO: Server-rendered static fallback for crawlers */}
+                        {/* SEO: Server-rendered static property list */}
                         <StaticPropertyList properties={initialProperties} localityName={localityName} />
                     </div>
                 </section>
