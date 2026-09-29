@@ -1,4 +1,4 @@
-import { localities } from './localities';
+import { localities } from './localities.js';
 
 export const staticFeaturedProperties = [
     {
@@ -16,7 +16,7 @@ export const staticFeaturedProperties = [
         owner_contact: '+91 8400565666',
         description: 'Affordable 100% VDA approved residential plot with 30ft wide road in Pindra corridor.',
         photos: ['https://images.unsplash.com/photo-1500382017468-9049fed747ef?q=80&w=1000&auto=format&fit=crop'],
-        createdAt: new Date().toISOString()
+        createdAt: '2026-01-15T10:00:00.000Z'
     },
     {
         id: 'prop-vda-2',
@@ -33,7 +33,7 @@ export const staticFeaturedProperties = [
         owner_contact: '+91 8400565666',
         description: 'Gated VDA approved layout plot in Shivpur with electricity, drainage & parks.',
         photos: ['https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=1000&auto=format&fit=crop'],
-        createdAt: new Date().toISOString()
+        createdAt: '2026-01-15T10:00:00.000Z'
     },
     {
         id: 'prop-static-1',
@@ -50,7 +50,7 @@ export const staticFeaturedProperties = [
         owner_contact: '+91 8400565666',
         description: '100% VDA approved residential plot near Varanasi International Airport.',
         photos: ['https://images.unsplash.com/photo-1524813686514-a57563d77965?q=80&w=1000&auto=format&fit=crop'],
-        createdAt: new Date().toISOString()
+        createdAt: '2026-01-15T10:00:00.000Z'
     },
     {
         id: 'prop-vda-4',
@@ -67,7 +67,7 @@ export const staticFeaturedProperties = [
         owner_contact: '+91 8400565666',
         description: 'Peaceful residential plot near Sarnath Stupa with VDA sanctioned layout.',
         photos: ['https://images.unsplash.com/photo-1592595896551-12b371d546d5?q=80&w=1000&auto=format&fit=crop'],
-        createdAt: new Date().toISOString()
+        createdAt: '2026-01-15T10:00:00.000Z'
     },
     {
         id: 'prop-static-2',
@@ -84,7 +84,7 @@ export const staticFeaturedProperties = [
         owner_contact: '+91 8400565666',
         description: 'Corner VDA approved residential plot with 30ft metalled road access and immediate registry.',
         photos: ['https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?q=80&w=1000&auto=format&fit=crop'],
-        createdAt: new Date().toISOString()
+        createdAt: '2026-01-15T10:00:00.000Z'
     },
     {
         id: 'prop-static-3',
@@ -101,7 +101,7 @@ export const staticFeaturedProperties = [
         owner_contact: '+91 8400565666',
         description: 'Prime commercial road-facing plot ideal for warehouse, office, or showroom.',
         photos: ['https://images.unsplash.com/photo-1500382017468-9049fed747ef?q=80&w=1000&auto=format&fit=crop'],
-        createdAt: new Date().toISOString()
+        createdAt: '2026-01-15T10:00:00.000Z'
     },
     {
         id: 'prop-vda-6',
@@ -118,7 +118,7 @@ export const staticFeaturedProperties = [
         owner_contact: '+91 8400565666',
         description: 'Premium corner VDA sanctioned plot on Ring Road with high growth potential.',
         photos: ['https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=1000&auto=format&fit=crop'],
-        createdAt: new Date().toISOString()
+        createdAt: '2026-01-15T10:00:00.000Z'
     }
 ]
 
@@ -132,8 +132,9 @@ async function getMongoDb() {
         if (!cachedClient) {
             const { MongoClient } = await import('mongodb');
             cachedClient = new MongoClient(process.env.MONGO_URL, {
-                serverSelectionTimeoutMS: 2000,
-                connectTimeoutMS: 2000,
+                serverSelectionTimeoutMS: 5000,
+                connectTimeoutMS: 5000,
+                socketTimeoutMS: 10000,
                 maxPoolSize: 10,
             });
             await cachedClient.connect();
@@ -148,6 +149,16 @@ async function getMongoDb() {
     }
 }
 
+// Simple deterministic hash so every crawl sees the same VDA number for a given locality
+function localityHash(str) {
+    let hash = 0;
+    for (let i = 0; i < str.length; i++) {
+        hash = ((hash << 5) - hash) + str.charCodeAt(i);
+        hash |= 0;
+    }
+    return Math.abs(hash);
+}
+
 // Generate dynamic locality-specific static properties so EVERY locality has tailored listing content for crawlers
 function generateLocalityProperties(cleanLocality) {
     const foundLoc = localities.find(l => {
@@ -157,6 +168,7 @@ function generateLocalityProperties(cleanLocality) {
 
     const locName = foundLoc ? foundLoc.name : cleanLocality.split('-').map(w => w.charAt(0).toUpperCase() + w.slice(1)).join(' ');
     const avgPrice = foundLoc?.priceTrend?.avgPrice || 3500;
+    const hash = localityHash(cleanLocality);
 
     return [
         {
@@ -167,14 +179,14 @@ function generateLocalityProperties(cleanLocality) {
             property_type: 'plot',
             price: Math.round((avgPrice * 1200) / 100000) * 100000,
             size: '1200 sq.ft',
-            vda_approval_number: `VDA/2026/${Math.floor(100 + Math.random() * 800)}`,
+            vda_approval_number: `VDA/2026/${String(100 + (hash % 800)).padStart(4, '0')}`,
             verification_status: 'verified',
             is_published: true,
             is_featured: true,
             owner_contact: '+91 8400565666',
             description: `100% VDA approved residential plot for sale in ${locName}, Varanasi with 30ft wide metalled road and clear title.`,
             photos: ['https://images.unsplash.com/photo-1500382017468-9049fed747ef?q=80&w=1000&auto=format&fit=crop'],
-            createdAt: new Date().toISOString()
+            createdAt: '2026-01-15T10:00:00.000Z'
         },
         {
             id: `prop-${cleanLocality}-vda-2`,
@@ -184,16 +196,27 @@ function generateLocalityProperties(cleanLocality) {
             property_type: 'plot',
             price: Math.round((avgPrice * 1500) / 100000) * 100000,
             size: '1500 sq.ft',
-            vda_approval_number: `VDA/2026/${Math.floor(100 + Math.random() * 800)}`,
+            vda_approval_number: `VDA/2026/${String(100 + ((hash + 137) % 800)).padStart(4, '0')}`,
             verification_status: 'verified',
             is_published: true,
             is_featured: true,
             owner_contact: '+91 8400565666',
             description: `Verified freehold land in ${locName} eligible for SBI/HDFC home loans. Zero demolition risk.`,
             photos: ['https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=1000&auto=format&fit=crop'],
-            createdAt: new Date().toISOString()
+            createdAt: '2026-01-15T10:00:00.000Z'
         }
     ];
+}
+
+function sanitizePropertyPhotos(prop) {
+    if (!prop) return prop;
+    const cleanPhotos = (prop.photos || []).map(p => {
+        if (typeof p === 'string' && (p.startsWith('data:image/') || p.length > 500)) {
+            return 'https://images.unsplash.com/photo-1500382017468-9049fed747ef?q=80&w=1000&auto=format&fit=crop';
+        }
+        return p;
+    });
+    return { ...prop, photos: cleanPhotos };
 }
 
 export async function getInitialProperties({ featuredOnly = false, locality = '', maxPrice = null } = {}) {
@@ -233,7 +256,7 @@ export async function getInitialProperties({ featuredOnly = false, locality = ''
                 .toArray()
 
             if (properties && properties.length > 0) {
-                list = properties.map(({ _id, ...rest }) => rest)
+                list = properties.map(({ _id, ...rest }) => sanitizePropertyPhotos(rest))
             }
         }
     } catch (err) {
@@ -259,7 +282,7 @@ export async function getInitialProperties({ featuredOnly = false, locality = ''
         }
     }
 
-    return list
+    return list.map(sanitizePropertyPhotos)
 }
 
 export async function getVdaPlotsLowToHigh() {

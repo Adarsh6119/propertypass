@@ -7,7 +7,12 @@ export const revalidate = 3600;
 export const dynamic = 'force-dynamic';
 
 export default async function sitemap() {
-    const dbProperties = await getInitialProperties();
+    let dbProperties = [];
+    try {
+        dbProperties = await getInitialProperties();
+    } catch (err) {
+        console.warn('Sitemap: DB fetch failed, using static properties only:', err.message);
+    }
     const propertyMap = new Map();
     [...staticFeaturedProperties, ...(dbProperties || [])].forEach(p => {
         if (p && p.id) propertyMap.set(p.id, p);

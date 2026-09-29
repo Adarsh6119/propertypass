@@ -18,7 +18,7 @@ import {
     CheckSquare, ShieldCheck, AlertCircle
 } from 'lucide-react';
 
-export const dynamic = 'force-static';
+export const revalidate = 3600; // ISR 1 hour — DO NOT use force-static here, it breaks async DB fetching
 
 export async function generateMetadata() {
     const title = "Investing in Land in Varanasi | Guide for Outstation & Non-Resident Buyers";

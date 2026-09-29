@@ -17,10 +17,37 @@ import FloatingWhatsAppCTA from '@/app/components/FloatingWhatsAppCTA';
 export const revalidate = 3600; // ISR 1 hour
 
 export async function generateMetadata() {
+    const title = "Verified 2 BHK Flats & Plots Under 50 Lakh in Varanasi | PropertyPass";
+    const description = "2 BHK under 50 lakh, plots under 20-30 lakh, affordable housing in Varanasi. 100% VDA verified, QR code safe, zero brokerage. Free verification for first 87 buyers.";
+    const pageUrl = "https://propertypass.in/verified-properties-under-50-lakh-varanasi";
+
     return {
-        title: "Verified 2 BHK Flats & Plots Under 50 Lakh in Varanasi | PropertyPass",
-        description: "2 BHK under 50 lakh, plots under 20-30 lakh, affordable housing in Varanasi. 100% VDA verified, QR code safe, zero brokerage. Free verification for first 87 buyers.",
+        title,
+        description,
         keywords: ["2 bhk under 50 lakh in varanasi price", "plot under 20 lakh varanasi", "affordable housing in varanasi", "वाराणसी में 50 लाख से कम 2BHK"],
+        robots: {
+            index: true,
+            follow: true,
+            'max-image-preview': 'large',
+            'max-snippet': -1,
+            'max-video-preview': -1,
+        },
+        alternates: {
+            canonical: pageUrl,
+        },
+        openGraph: {
+            title,
+            description,
+            url: pageUrl,
+            siteName: "PropertyPass",
+            locale: "en_IN",
+            type: "website",
+        },
+        twitter: {
+            card: "summary_large_image",
+            title,
+            description,
+        },
     };
 }
 
