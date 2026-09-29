@@ -11,7 +11,8 @@ import {
     MapPin,
     Building2,
     Home,
-    Eye
+    Eye,
+    MessageCircle
 } from 'lucide-react'
 
 function formatPrice(price) {
@@ -55,17 +56,20 @@ export default function StaticPropertyList({ properties, localityName }) {
                 type="application/ld+json"
                 dangerouslySetInnerHTML={{ __html: JSON.stringify(schemaData) }}
             />
-            <div className="mb-6 flex items-center justify-between">
+            <div className="mb-8 flex flex-col md:flex-row md:items-center justify-between gap-4">
                 <div>
-                    <span className="text-xs font-bold text-green-700 uppercase tracking-wider bg-green-50 border border-green-200 px-3 py-1 rounded-full">
-                        🔍 Search Engine Index Catalog
+                    <span className="text-xs font-bold text-green-700 uppercase tracking-wider bg-green-100 border border-green-200 px-3.5 py-1.5 rounded-full inline-flex items-center gap-1.5">
+                        <CheckCircle2 className="h-3.5 w-3.5 text-green-600" /> 100% Verified Properties
                     </span>
-                    <h3 className="text-xl font-bold text-gray-900 mt-2">
-                        Official Listing Directory — {localityName || 'Varanasi'}
+                    <h3 className="text-2xl md:text-3xl font-extrabold text-gray-900 mt-2.5 tracking-tight">
+                        Verified Plots & Land for Sale — <span className="text-green-600">{localityName || 'Varanasi'}</span>
                     </h3>
+                    <p className="text-sm text-gray-500 font-medium mt-1">
+                        Physically inspected and legally verified property listings with complete document checks.
+                    </p>
                 </div>
-                <span className="text-xs font-semibold text-gray-500 hidden sm:inline">
-                    {properties.length} Verified Records Listed
+                <span className="text-xs font-bold text-gray-600 bg-slate-100 border border-slate-200 px-3 py-1.5 rounded-xl self-start md:self-auto shrink-0">
+                    {properties.length} Verified Properties
                 </span>
             </div>
 
@@ -166,10 +170,19 @@ export default function StaticPropertyList({ properties, localityName }) {
                         {/* CTA */}
                         <div className="pt-3 flex items-center gap-2 mt-auto">
                             <Link href={`/property/${prop.id}`} className="flex-1">
-                                <span className="w-full bg-green-600 hover:bg-green-700 text-white h-11 text-sm font-semibold rounded-xl gap-1.5 shadow-sm flex items-center justify-center">
+                                <span className="w-full bg-green-600 hover:bg-green-700 text-white h-11 text-sm font-semibold rounded-xl gap-1.5 shadow-sm flex items-center justify-center transition-colors">
                                     <Eye className="h-4 w-4 mr-1.5" /> View Details
                                 </span>
                             </Link>
+                            <a
+                                href={`https://wa.me/918400565666?text=${encodeURIComponent(`Hi, I am interested in: ${prop.title} (${formatPrice(prop.price)}) — ID: PP-${prop.id?.substring(0, 8).toUpperCase()}`)}`}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                aria-label="Enquire on WhatsApp"
+                                className="h-11 w-11 border border-green-200 text-green-700 hover:bg-green-50 rounded-xl flex items-center justify-center flex-shrink-0 transition-colors"
+                            >
+                                <MessageCircle className="h-5 w-5 text-green-600" />
+                            </a>
                         </div>
                     </div>
 
