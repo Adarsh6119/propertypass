@@ -18,6 +18,7 @@ import { Button } from '@/components/ui/button'
 import { Badge } from '@/components/ui/badge'
 import { Card, CardContent } from '@/components/ui/card'
 import { trackAndOpenWhatsApp } from '@/app/components/WhatsAppTracker'
+import { getDefaultPropertyImage } from '@/lib/utils'
 
 export default function LivePropertyGrid({ locality, localityName, maxPrice, showHeading = true, featuredOnly = false, initialProperties = null }) {
     // CRITICAL FOR SEO: Never show loading state when initialProperties are provided.
@@ -122,26 +123,22 @@ export default function LivePropertyGrid({ locality, localityName, maxPrice, sho
                 )}
 
                 <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-                    {properties.map((prop) => (
+                    {properties.map((prop) => {
+                        const photoSrc = (prop.photos && prop.photos.length > 0 && prop.photos[0])
+                            ? prop.photos[0]
+                            : getDefaultPropertyImage(prop.locality || prop.property_type);
+
+                        return (
                         <Card key={prop.id} className="group overflow-hidden border border-gray-100 hover:border-green-500 hover:shadow-2xl transition-all duration-500 flex flex-col rounded-3xl bg-white shadow-sm" itemScope itemType="https://schema.org/RealEstateListing">
                             {/* Image */}
                             <div className="relative h-56 overflow-hidden bg-gray-100">
-                                {prop.photos && prop.photos.length > 0 ? (
-                                    <img
-                                        src={prop.photos[0]}
-                                        alt={prop.title}
-                                        itemProp="image"
-                                        className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
-                                    />
-                                ) : (
-                                    <div className="w-full h-full flex items-center justify-center bg-gradient-to-br from-green-50 to-emerald-100">
-                                        {prop.property_type === 'flat' ? (
-                                            <Building2 className="h-16 w-16 text-green-300" />
-                                        ) : (
-                                            <Home className="h-16 w-16 text-green-300" />
-                                        )}
-                                    </div>
-                                )}
+                                <img
+                                    src={photoSrc}
+                                    alt={prop.title}
+                                    itemProp="image"
+                                    loading="lazy"
+                                    className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+                                />
                                 <div className="absolute top-4 left-4 flex flex-wrap gap-2">
                                     <Badge className="bg-gray-900/80 backdrop-blur-md text-white border-none px-3 py-1 font-bold tracking-widest text-[10px] uppercase rounded-full">
                                         {prop.property_type === 'flat' ? 'FLAT' : prop.property_type === 'house' ? 'HOUSE' : 'PLOT'}
@@ -241,7 +238,8 @@ export default function LivePropertyGrid({ locality, localityName, maxPrice, sho
                                 <span className="text-xs font-bold text-slate-600">PropertyPass Admin Verified</span>
                             </div>
                         </Card>
-                    ))}
+                        )
+                    })}
                 </div>
             </div>
         </section>

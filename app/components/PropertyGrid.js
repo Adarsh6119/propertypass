@@ -79,7 +79,7 @@ export default function PropertyGrid({ localityName, localitySlug }) {
                                 <Link href={`/property/${prop.id}`}>
                                     <div className="relative aspect-video overflow-hidden bg-gray-100 cursor-pointer">
                                         <img
-                                            src={(prop.photos && prop.photos.length > 0) ? prop.photos[0] : getDefaultPropertyImage(prop.property_type)}
+                                            src={(prop.photos && prop.photos.length > 0) ? prop.photos[0] : getDefaultPropertyImage(prop.locality || prop.property_type)}
                                             alt={prop.title}
                                             className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                                         />

@@ -15,6 +15,8 @@ import {
     MessageCircle
 } from 'lucide-react'
 
+import { getDefaultPropertyImage } from '@/lib/utils'
+
 function formatPrice(price) {
     if (!price) return 'Price on Request'
     if (price >= 10000000) return `₹${(price / 10000000).toFixed(2)} Cr`
@@ -74,7 +76,12 @@ export default function StaticPropertyList({ properties, localityName }) {
             </div>
 
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-            {properties.map((prop) => (
+            {properties.map((prop) => {
+                const photoSrc = (prop.photos && prop.photos.length > 0 && prop.photos[0])
+                    ? prop.photos[0]
+                    : getDefaultPropertyImage(prop.locality || prop.property_type);
+
+                return (
                 <article
                     key={prop.id}
                     className="group overflow-hidden border border-gray-200 hover:border-green-500 hover:shadow-2xl transition-all duration-500 flex flex-col rounded-3xl bg-white shadow-sm"
@@ -83,23 +90,13 @@ export default function StaticPropertyList({ properties, localityName }) {
                 >
                     {/* Image */}
                     <div className="relative h-56 overflow-hidden bg-gray-100">
-                        {prop.photos && prop.photos.length > 0 ? (
-                            <img
-                                src={prop.photos[0]}
-                                alt={prop.title}
-                                className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
-                                loading="lazy"
-                                itemProp="image"
-                            />
-                        ) : (
-                            <div className="w-full h-full flex items-center justify-center bg-gradient-to-br from-green-50 to-emerald-100">
-                                {prop.property_type === 'flat' ? (
-                                    <Building2 className="h-16 w-16 text-green-300" />
-                                ) : (
-                                    <Home className="h-16 w-16 text-green-300" />
-                                )}
-                            </div>
-                        )}
+                        <img
+                            src={photoSrc}
+                            alt={prop.title}
+                            className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+                            loading="lazy"
+                            itemProp="image"
+                        />
                         <div className="absolute top-4 left-4 flex flex-wrap gap-2">
                             <span className="bg-gray-900/80 backdrop-blur-md text-white border-none px-3 py-1 font-bold tracking-widest text-[10px] uppercase rounded-full inline-flex items-center">
                                 {prop.property_type === 'flat' ? 'FLAT' : prop.property_type === 'house' ? 'HOUSE' : 'PLOT'}
@@ -192,7 +189,8 @@ export default function StaticPropertyList({ properties, localityName }) {
                         <span className="text-xs font-bold text-slate-600">PropertyPass Admin Verified</span>
                     </div>
                 </article>
-            ))}
+                )
+            })}
         </div>
     </section>
 )
