@@ -1,4 +1,4 @@
-﻿export const staticBlogPosts = [
+export const staticBlogPosts = [
     {
         id: 'blog-vda-plot-vs-private-colony-plot-varanasi-investment-guide',
         slug: 'vda-plot-vs-private-colony-plot-varanasi-investment-guide',
@@ -14861,6 +14861,389 @@
             </div>
         `
     },
+    {
+        id: 'blog-building-house-agricultural-land-without-vda-approval-varanasi',
+        slug: 'building-house-agricultural-land-without-vda-approval-varanasi',
+        title: "Building a House on Agricultural Land Without VDA Approval in Varanasi: Penalties, Risks & Legal Solutions",
+        excerpt: "Built a house on agricultural land in Varanasi without VDA approval? Learn the legal consequences, demolition risks, penalties, and how to regularise it.",
+        category: 'VDA Approvals & Townships',
+        author: 'PropertyPass Legal Desk',
+        published_at: '2026-09-22T00:00:00.000Z',
+        created_at: '2026-09-22T00:00:00.000Z',
+        coverImage: '/images/blog/building-house-agricultural-land-without-vda-approval-varanasi.png',
+        imageAlt: 'Building House on Agricultural Land Without VDA Approval Varanasi Penalties Risks Legal Solutions 2026',
+        tags: [
+            'VDA approval Varanasi',
+            'building on agricultural land in Varanasi',
+            'unauthorized construction Varanasi',
+            'VDA map approval',
+            'land use change Varanasi',
+            'VDA demolition notice',
+            'compounding of illegal construction',
+            'kheti ki zameen par ghar banana'
+        ],
+        faqs: [
+            {
+                q: "Is VDA approval required for every house in Varanasi?",
+                a: "Generally, yes, for construction inside VDA's development area. Check with VDA whether your plot falls within its jurisdiction."
+            },
+            {
+                q: "Can I build a farmhouse on agricultural land in Varanasi?",
+                a: "Limited farm-related structures may be allowed under specific rules, but a residential house generally needs land use conversion and approvals. Confirm with VDA and the revenue department."
+            },
+            {
+                q: "Will VDA demolish my house for sure?",
+                a: "Not always. Demolition depends on the nature of the violation. Compoundable violations may be regularised with a fee, but non-compoundable ones risk demolition."
+            },
+            {
+                q: "How do I check if my land is agricultural?",
+                a: "Check the khatauni/khasra records through the UP Bhulekh portal or the Tehsil office, and verify the Master Plan zone with VDA."
+            },
+            {
+                q: "Can I get an electricity connection without a VDA-approved map?",
+                a: "Policies vary, and approvals may be required. Unauthorised construction can cause delays or rejection."
+            },
+            {
+                q: "Can I sell a house built without VDA approval?",
+                a: "Legally you may be able to transfer ownership, but finding buyers and getting financing is very difficult."
+            },
+            {
+                q: "Is a bank loan possible for unapproved construction?",
+                a: "Almost never. Banks require approved maps and clear land use status."
+            },
+            {
+                q: "Who should I contact for help?",
+                a: "The VDA office in Varanasi, the local Tehsil/SDM office, and a qualified property lawyer."
+            }
+        ],
+        content: `
+            <div className="mb-6 p-4 bg-gray-50 border border-gray-200 rounded-2xl text-xs text-gray-500 font-semibold flex items-center justify-between">
+                <span>ðŸ“… <strong>Last updated:</strong> September 2026</span>
+                <span>ðŸ›¡ï¸ <strong>Reviewed by:</strong> PropertyPass Legal Desk</span>
+            </div>
+
+            <p className="lead text-lg text-gray-800 font-medium leading-relaxed mb-6">
+                Varanasi is growing fast. Land prices around <strong>Sarnath, Ramnagar, Lanka, Sultanpur Road, Mirzamurad, Ring Road,</strong> and the <strong>Babatpur corridor</strong> keep rising. Many buyers find plots that look cheap, and many of those plots are classified as <strong>agricultural land</strong>.
+            </p>
+
+            <p className="text-gray-700 leading-relaxed mb-6">
+                Buying a plot and building on it without checking its land use is one of the most expensive mistakes a homebuyer can make. If you build on agricultural land without approval from the <strong>Varanasi Development Authority (VDA)</strong>, you can face notices, sealing, fines, or even demolition.
+            </p>
+
+            <p className="text-gray-700 leading-relaxed mb-6">
+                This guide explains what happens, why, and what you can do about it.
+            </p>
+
+            <div className="p-5 bg-amber-50 border border-amber-200 rounded-2xl text-xs text-amber-900 leading-relaxed my-6">
+                <p className="font-bold text-amber-950 mb-1">âš ï¸ Disclaimer</p>
+                This blog is for general information only. Laws, bye-laws, and VDA procedures change. Consult a qualified property lawyer and verify details with VDA before making decisions.
+            </div>
+
+            <div className="p-6 bg-emerald-50 border border-emerald-200 rounded-3xl mb-8 space-y-3">
+                <h3 className="text-xl font-extrabold text-emerald-950">âš¡ Key Takeaways</h3>
+                <ul className="text-xs text-emerald-900 font-medium space-y-2 list-disc list-inside">
+                    <li>Building on <strong>agricultural land without VDA approval</strong> is illegal and can lead to demolition, sealing, and fines.</li>
+                    <li>You need <strong>two separate permissions</strong>: land use conversion (Tehsil/SDM) + VDA building map approval.</li>
+                    <li>Consequences include: VDA notice â†’ stop-work â†’ sealing â†’ demolition order â†’ penalty/prosecution.</li>
+                    <li>Some violations can be <strong>regularised through compounding</strong> (Section 32) if bylaws allow.</li>
+                    <li>Banks will <strong>not finance</strong> and buyers will <strong>not purchase</strong> unapproved construction.</li>
+                    <li>Always verify <strong>khatauni, Master Plan zone, and land use status</strong> before buying any plot.</li>
+                </ul>
+            </div>
+
+            <img src="/images/blog/building-house-agricultural-land-without-vda-approval-varanasi.png" alt="Building House on Agricultural Land Without VDA Approval Varanasi Penalties Risks Legal Solutions 2026" className="w-full h-auto rounded-3xl border border-gray-200 shadow-xl my-8" />
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Why VDA Approval Matters</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                VDA is the planning and development authority for Varanasi. Under the <strong>Uttar Pradesh Urban Planning and Development Act, 1973</strong>, no person may carry out development or construction within a development area without prior permission from the authority.
+            </p>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                VDA approval ensures that:
+            </p>
+            <ul className="list-disc list-inside text-gray-700 space-y-2 mb-6 ml-4">
+                <li>The <strong>land use matches the Varanasi Master Plan</strong> (residential, commercial, green belt, agricultural, etc.).</li>
+                <li>The building follows rules on <strong>setbacks, height, FAR (floor area ratio), and ground coverage</strong>.</li>
+                <li><strong>Road width, fire safety, and structural norms</strong> are met.</li>
+                <li>The construction doesn't violate rules for <strong>flood zones, water bodies, or heritage and regulated areas</strong> â€” which matter in Varanasi because of the Ganga and the ghat areas.</li>
+            </ul>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Two Separate Permissions You Need</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                Many people confuse these. Building legally on agricultural land generally requires <strong>both</strong>.
+            </p>
+
+            <div className="space-y-4 my-6">
+                <div className="p-5 bg-blue-50 border border-blue-200 rounded-2xl">
+                    <h4 className="font-bold text-blue-900 text-base mb-2">1. Change of Land Use (Agricultural to Non-Agricultural/Residential)</h4>
+                    <p className="text-sm text-blue-800">Agricultural land must be formally declared for non-agricultural (abadi/residential) use under the <strong>UP Revenue Code, 2006</strong> (earlier covered by Section 143 of the UPZA & LR Act). This is handled through the revenue department (<strong>Tehsil/SDM</strong>).</p>
+                </div>
+                <div className="p-5 bg-blue-50 border border-blue-200 rounded-2xl">
+                    <h4 className="font-bold text-blue-900 text-base mb-2">2. Building Map Approval from VDA</h4>
+                    <p className="text-sm text-blue-800">Even after land use conversion, you must get your building plan sanctioned by VDA before construction if the land falls within VDA's jurisdiction.</p>
+                </div>
+            </div>
+
+            <div className="p-5 bg-red-50 border border-red-200 rounded-2xl my-6">
+                <p className="text-sm text-red-900 font-semibold">
+                    ðŸš« <strong>Skipping either step can make your construction unauthorised.</strong> Both permissions are mandatory for legal construction on agricultural land in Varanasi.
+                </p>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">What Happens If You Build Without VDA Approval?</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                Here are the real consequences â€” each one more severe than the last:
+            </p>
+
+            <div className="space-y-4 my-6">
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">1. Notice From VDA</h4>
+                    <p className="text-sm text-gray-600">The most common first step is a show-cause notice or notice of unauthorised construction. VDA officials inspect sites and can identify illegal construction through field surveys, satellite monitoring (Geotrics), and complaints from neighbours.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">2. Stop-Work Order or Sealing</h4>
+                    <p className="text-sm text-gray-600">VDA can order you to stop construction immediately. If you continue, the authority may seal the property â€” physically lock and stamp the premises so it cannot be used or occupied.</p>
+                </div>
+                <div className="p-5 bg-red-50 rounded-2xl border border-red-200">
+                    <h4 className="font-bold text-red-900 text-base mb-1">3. Demolition Order</h4>
+                    <p className="text-sm text-red-800">Under the UP Urban Planning and Development Act (Section 27), the authority can order demolition of unauthorised construction if it cannot be regularised. Demolition cost may be recovered from the owner.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">4. Penalty and Prosecution</h4>
+                    <p className="text-sm text-gray-600">Unauthorised development is a punishable offence under the Act, with penalties that can include fines (up to â‚¹50,000 under Section 26) and, in some cases, imprisonment. The exact penalty depends on the violation and the section invoked.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">5. Difficulty Selling the Property</h4>
+                    <p className="text-sm text-gray-600">Buyers, lawyers, and banks check approvals. A house without a sanctioned map or land use conversion is hard to sell, and buyers will demand a steep discount â€” if they buy at all.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">6. No Bank Loan</h4>
+                    <p className="text-sm text-gray-600">Banks and housing finance companies will not finance a property that lacks a sanctioned map or has a land use problem. This effectively cuts off 70-80% of potential buyers.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">7. Utility and Civic Problems</h4>
+                    <p className="text-sm text-gray-600">Getting an electricity connection, water connection, or a mutation/house tax entry can become complicated or be rejected if the structure is unauthorised.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">8. Legal Disputes and Loss of Investment</h4>
+                    <p className="text-sm text-gray-600">Neighbours, rival claimants, or officials may file complaints. Legal fights over unauthorised construction can take years and cost more than the original house.</p>
+                </div>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Can an Unauthorised House Be Regularised?</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                Sometimes, yes. Options commonly available include:
+            </p>
+
+            <div className="space-y-4 my-6">
+                <div className="p-5 bg-emerald-50 border border-emerald-200 rounded-2xl">
+                    <h4 className="font-bold text-emerald-900 text-base mb-2">âœ… Compounding (Regularisation) â€” Section 32</h4>
+                    <p className="text-sm text-emerald-800">Minor deviations â€” such as small excess coverage or setback violations within permissible limits â€” can often be compounded by paying a compounding fee to VDA. Major violations, or construction on land that can never be used for housing (green belt, water body, road alignment), usually <strong>cannot</strong> be compounded.</p>
+                </div>
+                <div className="p-5 bg-emerald-50 border border-emerald-200 rounded-2xl">
+                    <h4 className="font-bold text-emerald-900 text-base mb-2">âœ… Apply for Land Use Change First</h4>
+                    <p className="text-sm text-emerald-800">If the land is agricultural but sits in a zone where residential use is permitted under the Master Plan, you can apply for land use conversion through the Tehsil/SDM and then seek map approval or regularisation from VDA.</p>
+                </div>
+                <div className="p-5 bg-emerald-50 border border-emerald-200 rounded-2xl">
+                    <h4 className="font-bold text-emerald-900 text-base mb-2">âœ… Appeal</h4>
+                    <p className="text-sm text-emerald-800">If VDA issues a demolition or sealing order, you generally have the right to appeal within 30 days to the Divisional Commissioner, Varanasi and present your case along with a stay application.</p>
+                </div>
+                <div className="p-5 bg-emerald-50 border border-emerald-200 rounded-2xl">
+                    <h4 className="font-bold text-emerald-900 text-base mb-2">âœ… Legal Representation</h4>
+                    <p className="text-sm text-emerald-800">A property lawyer can challenge defective notices, argue for compounding, or seek relief from the High Court (Allahabad High Court, Lucknow Bench) where justified.</p>
+                </div>
+            </div>
+
+            <div className="p-5 bg-amber-50 border border-amber-200 rounded-2xl my-6">
+                <p className="text-sm text-amber-900 font-semibold">
+                    âš ï¸ <strong>Important:</strong> Whether your house can be regularised depends on the Master Plan zone, the nature of the violation, and the current VDA bye-laws. Not every unauthorised construction can be compounded.
+                </p>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Step-by-Step: What to Do If You Already Built Without Approval</h2>
+
+            <div className="space-y-4 my-6">
+                <div className="p-5 bg-blue-50 border border-blue-200 rounded-2xl">
+                    <h4 className="font-bold text-blue-900 text-base mb-2">Step 1: Stop Further Construction</h4>
+                    <p className="text-sm text-blue-800">Continuing makes your position worse. Every additional floor, wall, or structure adds to the violation and potential penalty.</p>
+                </div>
+                <div className="p-5 bg-blue-50 border border-blue-200 rounded-2xl">
+                    <h4 className="font-bold text-blue-900 text-base mb-2">Step 2: Collect All Documents</h4>
+                    <p className="text-sm text-blue-800">Gather your sale deed, khatauni, khasra, revenue records, tax receipts, and photographs with dates. These will be needed for any application or legal defence.</p>
+                </div>
+                <div className="p-5 bg-blue-50 border border-blue-200 rounded-2xl">
+                    <h4 className="font-bold text-blue-900 text-base mb-2">Step 3: Check the Land Use in the Varanasi Master Plan</h4>
+                    <p className="text-sm text-blue-800">Visit the VDA office or check the official portal to see what zone your plot falls in â€” residential, green belt, agricultural, or other.</p>
+                </div>
+                <div className="p-5 bg-blue-50 border border-blue-200 rounded-2xl">
+                    <h4 className="font-bold text-blue-900 text-base mb-2">Step 4: Consult a Property Lawyer</h4>
+                    <p className="text-sm text-blue-800">Engage a lawyer who handles VDA matters. They can assess your specific situation and advise whether compounding is possible.</p>
+                </div>
+                <div className="p-5 bg-blue-50 border border-blue-200 rounded-2xl">
+                    <h4 className="font-bold text-blue-900 text-base mb-2">Step 5: Apply for Land Use Change</h4>
+                    <p className="text-sm text-blue-800">If the zone allows it, apply for land use conversion (agricultural to residential/abadi) through the Tehsil/SDM office.</p>
+                </div>
+                <div className="p-5 bg-blue-50 border border-blue-200 rounded-2xl">
+                    <h4 className="font-bold text-blue-900 text-base mb-2">Step 6: Apply for Regularisation/Compounding</h4>
+                    <p className="text-sm text-blue-800">Submit a compounding application to VDA with revised maps prepared by a VDA-registered architect and pay the applicable compounding fee.</p>
+                </div>
+                <div className="p-5 bg-red-50 border border-red-200 rounded-2xl">
+                    <h4 className="font-bold text-red-900 text-base mb-2">Step 7: Respond to Any VDA Notice on Time</h4>
+                    <p className="text-sm text-red-800">Ignoring a VDA notice is the fastest route to demolition. File a written reply before the deadline and attend every hearing.</p>
+                </div>
+                <div className="p-5 bg-blue-50 border border-blue-200 rounded-2xl">
+                    <h4 className="font-bold text-blue-900 text-base mb-2">Step 8: Get a Completion/Occupancy Certificate</h4>
+                    <p className="text-sm text-blue-800">Once regularised, apply for a completion certificate from VDA. This is your final proof of legal construction.</p>
+                </div>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">How to Avoid the Problem When Buying Land in Varanasi</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                Before you buy <strong>any</strong> plot, check the following. <strong>Never rely on a broker's verbal assurance. Verify everything on paper.</strong>
+            </p>
+
+            <div className="overflow-hidden rounded-3xl border border-gray-200 shadow-lg my-8">
+                <table className="w-full text-sm">
+                    <thead>
+                        <tr className="bg-gray-900 text-white">
+                            <th className="text-left p-4 font-bold">Check</th>
+                            <th className="text-left p-4 font-bold">What to Verify</th>
+                            <th className="text-left p-4 font-bold">Where to Check</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr className="border-b border-gray-100">
+                            <td className="p-4 font-semibold text-gray-900 bg-gray-50">Khatauni/Khasra</td>
+                            <td className="p-4 text-gray-700">Is it recorded as agricultural (krishi) land?</td>
+                            <td className="p-4 text-gray-700">UP Bhulekh portal / Tehsil office</td>
+                        </tr>
+                        <tr className="border-b border-gray-100">
+                            <td className="p-4 font-semibold text-gray-900 bg-gray-50">Master Plan Zone</td>
+                            <td className="p-4 text-gray-700">Is the plot in a residential zone, green belt, or agricultural zone?</td>
+                            <td className="p-4 text-gray-700">VDA office / VDA portal</td>
+                        </tr>
+                        <tr className="border-b border-gray-100">
+                            <td className="p-4 font-semibold text-gray-900 bg-gray-50">Land Use Conversion</td>
+                            <td className="p-4 text-gray-700">Has it been declared non-agricultural?</td>
+                            <td className="p-4 text-gray-700">Tehsil/SDM office</td>
+                        </tr>
+                        <tr className="border-b border-gray-100">
+                            <td className="p-4 font-semibold text-gray-900 bg-gray-50">Approved Layout</td>
+                            <td className="p-4 text-gray-700">If it's a colony, is the layout approved by VDA?</td>
+                            <td className="p-4 text-gray-700">VDA office</td>
+                        </tr>
+                        <tr className="border-b border-gray-100">
+                            <td className="p-4 font-semibold text-gray-900 bg-gray-50">Title & Encumbrance</td>
+                            <td className="p-4 text-gray-700">Get a legal title search and encumbrance certificate</td>
+                            <td className="p-4 text-gray-700">Sub-Registrar office / Advocate</td>
+                        </tr>
+                        <tr className="border-b border-gray-100">
+                            <td className="p-4 font-semibold text-gray-900 bg-gray-50">Flood & Regulated Zones</td>
+                            <td className="p-4 text-gray-700">Especially near the Ganga, Varuna, or ghat areas</td>
+                            <td className="p-4 text-gray-700">VDA / Irrigation Dept</td>
+                        </tr>
+                        <tr>
+                            <td className="p-4 font-semibold text-gray-900 bg-gray-50">Road Access & Width</td>
+                            <td className="p-4 text-gray-700">Required for VDA map sanction</td>
+                            <td className="p-4 text-gray-700">VDA / PWD</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Common Myths â€” Exposed</h2>
+
+            <div className="space-y-4 my-6">
+                <div className="p-5 bg-red-50 rounded-2xl border border-red-200">
+                    <h4 className="font-bold text-red-900 text-base mb-1">âŒ Myth 1: "If I own the land, I can build anything."</h4>
+                    <p className="text-sm text-red-800">Ownership doesn't override land use rules and planning laws. You own the land, but what you build on it is regulated by VDA and the Master Plan.</p>
+                </div>
+                <div className="p-5 bg-red-50 rounded-2xl border border-red-200">
+                    <h4 className="font-bold text-red-900 text-base mb-1">âŒ Myth 2: "Everyone in the area has built without a map, so it's fine."</h4>
+                    <p className="text-sm text-red-800">Enforcement can be selective and sudden â€” especially with Geotrics satellite monitoring. Others' violations don't protect you.</p>
+                </div>
+                <div className="p-5 bg-red-50 rounded-2xl border border-red-200">
+                    <h4 className="font-bold text-red-900 text-base mb-1">âŒ Myth 3: "A registered sale deed makes the construction legal."</h4>
+                    <p className="text-sm text-red-800">Registration proves ownership transfer, not construction legality. A sale deed does not substitute for VDA map approval or land use conversion.</p>
+                </div>
+                <div className="p-5 bg-red-50 rounded-2xl border border-red-200">
+                    <h4 className="font-bold text-red-900 text-base mb-1">âŒ Myth 4: "I can build first and get approval later."</h4>
+                    <p className="text-sm text-red-800">It's possible in limited cases through compounding, but it is risky, costly, and never guaranteed. VDA may refuse compounding if the violation is severe.</p>
+                </div>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Frequently Asked Questions</h2>
+            <div className="space-y-4 my-6">
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">Q1. Is VDA approval required for every house in Varanasi?</h4>
+                    <p className="text-sm text-gray-600">Generally, yes, for construction inside VDA's development area (~793 sq. km). Check with VDA whether your plot falls within its jurisdiction.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">Q2. Can I build a farmhouse on agricultural land in Varanasi?</h4>
+                    <p className="text-sm text-gray-600">Limited farm-related structures may be allowed under specific rules, but a residential house generally needs land use conversion and approvals. Confirm with VDA and the revenue department.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">Q3. Will VDA demolish my house for sure?</h4>
+                    <p className="text-sm text-gray-600">Not always. Demolition depends on the nature of the violation. Compoundable violations may be regularised with a fee, but non-compoundable ones (green belt, water body, road alignment) risk demolition.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">Q4. How do I check if my land is agricultural?</h4>
+                    <p className="text-sm text-gray-600">Check the khatauni/khasra records through the UP Bhulekh portal (upbhulekh.gov.in) or the Tehsil office, and verify the Master Plan zone with VDA.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">Q5. Can I get an electricity connection without a VDA-approved map?</h4>
+                    <p className="text-sm text-gray-600">Policies vary, and approvals may be required. Unauthorised construction can cause delays or rejection of utility connections.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">Q6. Can I sell a house built without VDA approval?</h4>
+                    <p className="text-sm text-gray-600">Legally you may be able to transfer ownership through a registered sale deed, but finding buyers and getting financing is very difficult. Most informed buyers and banks will refuse.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">Q7. Is a bank loan possible for unapproved construction?</h4>
+                    <p className="text-sm text-gray-600">Almost never. Banks require approved maps and clear land use status before sanctioning a home loan.</p>
+                </div>
+                <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
+                    <h4 className="font-bold text-gray-900 text-base mb-1">Q8. Who should I contact for help?</h4>
+                    <p className="text-sm text-gray-600">The VDA office in Varanasi, the local Tehsil/SDM office for land use conversion, and a qualified property lawyer who handles VDA matters.</p>
+                </div>
+            </div>
+
+            <h2 className="text-2xl font-extrabold text-gray-900 mt-10 mb-4">Conclusion</h2>
+            <p className="text-gray-700 leading-relaxed mb-4">
+                Building on agricultural land in Varanasi without VDA approval can turn your dream home into a legal and financial burden. Notices, sealing, fines, demolition risk, resale trouble, and loan rejection are all real consequences.
+            </p>
+            <p className="text-gray-700 leading-relaxed mb-6">
+                The smartest approach is to <strong>verify land use, convert it if needed, get your map sanctioned, and only then build</strong>. If you have already built, act quickly â€” stop construction, consult a lawyer, and explore compounding or regularisation before VDA acts.
+            </p>
+            <p className="text-gray-800 leading-relaxed mb-6 font-semibold text-lg">
+                A little paperwork today can save you lakhs â€” and your home â€” tomorrow.
+            </p>
+
+            <div className="p-5 bg-gray-50 border border-gray-200 rounded-2xl text-xs text-gray-600 leading-relaxed my-6">
+                <p className="font-bold text-gray-900 mb-1">ðŸ“œ Legal Disclaimer</p>
+                This guide is for general educational and informational purposes only and does not constitute formal legal advice. Laws, municipal bylaws, and authority guidelines are updated regularly. Always consult a qualified High Court advocate or VDA legal expert for specific advice on your property.
+            </div>
+
+            {/* End-Article Legal Desk CTA */}
+            <div className="my-12 p-8 md:p-10 bg-gradient-to-br from-green-900 via-emerald-950 to-slate-900 text-white rounded-3xl shadow-2xl border border-green-800/40 relative overflow-hidden text-center md:text-left">
+                <div className="flex flex-col md:flex-row items-center justify-between gap-8">
+                    <div className="space-y-3 max-w-2xl">
+                        <span className="inline-block bg-green-500/20 text-green-300 border border-green-500/30 text-xs font-bold px-3.5 py-1 rounded-full uppercase tracking-wider">PropertyPass Legal Desk</span>
+                        <h3 className="text-2xl md:text-3xl font-extrabold text-white">Built on Agricultural Land Without VDA Approval?</h3>
+                        <p className="text-sm text-gray-300 leading-relaxed">
+                            Connect with PropertyPass Legal Team for land use conversion, VDA compounding applications, and notice defence in Varanasi.
+                        </p>
+                    </div>
+                    <div className="shrink-0 flex flex-col gap-3 w-full md:w-auto">
+                        <a href="https://wa.me/918400565666?text=Hi%20Legal%20Desk,%20I%20built%20on%20agricultural%20land%20without%20VDA%20approval%20in%20Varanasi%20and%20need%20help." target="_blank" rel="noopener noreferrer" className="bg-green-500 hover:bg-green-600 text-gray-950 font-black text-base px-8 py-4 rounded-2xl flex items-center justify-center gap-2 transition-all shadow-xl shadow-green-500/20">
+                            ðŸ’¬ WhatsApp Legal Desk (+91 8400565666)
+                        </a>
+                        <p className="text-[11px] text-gray-400 text-center">Fast response within 30 mins â€¢ Land Use & VDA Compliance Experts</p>
+                    </div>
+                </div>
+            </div>
+        `
+    },
+
 ];
 
 // Only these fields are sent to the blog listing page to keep the ISR payload small
