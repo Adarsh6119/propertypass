@@ -14,6 +14,7 @@ import { getBlogPostBySlug, staticBlogPosts } from '@/app/data/blog-posts'
 import { getVdaPlotsLowToHigh } from '@/app/data/properties-data'
 import BuyerLeadForm from '@/app/components/BuyerLeadForm'
 import VdaPlotSidebar from '@/app/components/VdaPlotSidebar'
+import RelatedContent from '@/components/seo/RelatedContent'
 
 export const dynamic = 'force-static'
 export const dynamicParams = true
@@ -249,6 +250,9 @@ export default async function BlogPostDetail({ params }) {
                                     </p>
                                 </div>
                             </div>
+
+                            {/* Related Articles Section */}
+                            <RelatedContent currentSlug={post.slug} tags={post.tags} limitedTo={6} />
                         </article>
 
                         {/* VDA Plots Sidebar (Only VDA Plots, Sorted Low to High Price) */}

@@ -5,7 +5,7 @@ import Link from 'next/link'
 import { ArrowRight, BookOpen } from 'lucide-react'
 import { Skeleton } from '@/components/ui/skeleton'
 
-export default function RelatedContent({ currentSlug, tags = [], limitedTo = 3 }) {
+export default function RelatedContent({ currentSlug, tags = [], limitedTo = 6 }) {
     const [posts, setPosts] = useState([])
     const [loading, setLoading] = useState(true)
 
