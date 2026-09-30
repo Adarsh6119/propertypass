@@ -15913,7 +15913,9 @@ function pickListingFields(post) {
 let isMongoDisabled = false
 
 export function getStaticBlogListingPosts() {
-    return staticBlogPosts.map(pickListingFields)
+    return [...staticBlogPosts]
+        .sort((a, b) => new Date(b.published_at || b.created_at || 0) - new Date(a.published_at || a.created_at || 0))
+        .map(pickListingFields)
 }
 
 export async function getBlogPosts() {
@@ -15965,6 +15967,8 @@ export async function getBlogPosts() {
         isMongoDisabled = true
         console.warn('MongoDB query failed in getBlogPosts, falling back to static posts:', err.message)
     }
+
+    posts = [...posts].sort((a, b) => new Date(b.published_at || b.created_at || 0) - new Date(a.published_at || a.created_at || 0))
 
     return posts.map(pickListingFields)
 }

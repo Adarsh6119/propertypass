@@ -12,7 +12,8 @@ import {
 } from 'lucide-react'
 
 export default function BlogFilterUI({ initialPosts = [] }) {
-    const [posts, setPosts] = useState(initialPosts)
+    const sortedInitial = [...initialPosts].sort((a, b) => new Date(b.published_at || b.created_at || 0) - new Date(a.published_at || a.created_at || 0))
+    const [posts, setPosts] = useState(sortedInitial)
     const [activeCategory, setActiveCategory] = useState('All')
     const [searchQuery, setSearchQuery] = useState('')
 
@@ -24,8 +25,10 @@ export default function BlogFilterUI({ initialPosts = [] }) {
                 if (data?.posts && data.posts.length > 0) {
                     // Merge: API posts take priority, then fill in any static-only posts
                     const apiSlugs = new Set(data.posts.map(p => p.slug))
-                    const staticOnly = initialPosts.filter(p => !apiSlugs.has(p.slug))
-                    setPosts([...data.posts, ...staticOnly])
+                    const staticOnly = sortedInitial.filter(p => !apiSlugs.has(p.slug))
+                    const combined = [...data.posts, ...staticOnly]
+                    combined.sort((a, b) => new Date(b.published_at || b.created_at || 0) - new Date(a.published_at || a.created_at || 0))
+                    setPosts(combined)
                 }
             })
             .catch(() => { /* keep initial static posts on error */ })

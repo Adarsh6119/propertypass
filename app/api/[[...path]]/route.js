@@ -4,6 +4,7 @@ import { NextResponse } from 'next/server'
 import { cookies } from 'next/headers'
 import { createServerClient } from '@supabase/ssr'
 import nodemailer from 'nodemailer'
+import { getBlogPosts } from '@/app/data/blog-posts'
 
 import dns from 'dns'
 
@@ -1817,11 +1818,7 @@ async function handleRoute(request, { params }) {
 
     // GET /api/blog/posts (Public listing)
     if (route === '/blog/posts' && method === 'GET') {
-      const posts = await db.collection('blog_posts')
-        .find({ status: 'published' }, { projection: { _id: 0, content: 0 } })
-        .sort({ published_at: -1 })
-        .toArray()
-
+      const posts = await getBlogPosts()
       return handleCORS(NextResponse.json({ posts }))
     }
 
