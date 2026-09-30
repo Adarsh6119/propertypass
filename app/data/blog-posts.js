@@ -15244,6 +15244,394 @@ export const staticBlogPosts = [
         `
     },
 
+    {
+      id: 'check-vda-property-legal-status-varanasi-khasra-khatauni',
+      slug: 'check-vda-property-legal-status-varanasi-khasra-khatauni',
+      title: 'How to Check the Legal Status of VDA Property in Varanasi: Khasra & Khatauni Verification Guide (2026)',
+      excerpt: 'Step-by-step guide to verify VDA property in Varanasi: check Khasra/Khatauni on UP Bhulekh, VDA approval, encumbrance, mutation, and land-use status before you buy.',
+      category: 'VDA Approvals & Townships',
+      author: 'PropertyPass Legal Desk',
+      published_at: '2026-09-30',
+      created_at: '2026-09-30',
+      coverImage: '/images/blog/check-vda-property-legal-status-varanasi-khasra-khatauni.png',
+      imageAlt: 'How to Check VDA Property Legal Status in Varanasi Khasra Khatauni Verification Guide',
+      tags: ['VDA property legal status Varanasi', 'Khasra Khatauni verification', 'Varanasi property verification', 'UP Bhulekh Varanasi', 'VDA approval check', 'Land mutation Varanasi'],
+      faqs: [
+        {
+          q: 'Is a Khatauni proof of ownership?',
+          a: 'Not by itself. It is strong evidence of possession and revenue records, but legal title depends on the registered sale deed and the complete 30-year ownership chain.'
+        },
+        {
+          q: 'How can I check Khasra/Gata details online in Varanasi?',
+          a: 'Use the UP Bhulekh portal (upbhulekh.gov.in), choose Varanasi district, select the relevant Tehsil (Sadar, Pindra, Rajatalab) and village, then search by Khata number, Gata (Khasra) number, or owner name.'
+        },
+        {
+          q: 'Is VDA approval mandatory for buying a plot in Varanasi?',
+          a: 'For properties inside the VDA jurisdiction, layout and building approvals are required for lawful development. Unapproved layouts can face demolition notices, sealing, and loan rejection.'
+        },
+        {
+          q: 'Can I buy agricultural land in Varanasi and build a house?',
+          a: 'Only after the land use is legally changed to non-agricultural (Section 80 declaration under UP Revenue Code) and after obtaining required VDA layout/building plan approval where applicable.'
+        },
+        {
+          q: 'What is the difference between Khasra and Khatauni?',
+          a: 'Khasra (Gata) number identifies a specific physical land parcel, while Khatauni is the record of rights listing owners, Khata numbers, area, tenure, and all Gata numbers held under that Khata.'
+        },
+        {
+          q: 'How do I know if a property is under dispute?',
+          a: 'Check eCourts and revenue court (Rajaswa Nyayalaya) records, obtain a 30-year Encumbrance Certificate (Bhar-mukt Praman Patra), inspect the site, talk to neighbours, and publish a public notice in a local newspaper.'
+        },
+        {
+          q: 'Is mutation (Dakhil-Kharij) necessary after buying?',
+          a: 'Yes. Without mutation, revenue records still display the previous owner name, which causes severe problems during resale, bank loan applications, and legal disputes.'
+        },
+        {
+          q: 'Can a bank loan be taken on unapproved VDA property?',
+          a: 'Generally, nationalised and major private banks strictly avoid properties lacking clear title and VDA approvals. Proper VDA layout and map approval documents significantly enhance loan eligibility.'
+        }
+      ],
+      content: `
+        <div class="space-y-8 text-slate-800 dark:text-slate-200">
+          <!-- Executive Summary Callout -->
+          <div class="p-6 rounded-2xl bg-gradient-to-r from-emerald-900/10 via-teal-900/10 to-emerald-900/10 border border-emerald-500/30 dark:border-emerald-500/20">
+            <h3 class="text-xl font-bold text-emerald-700 dark:text-emerald-400 mb-3 flex items-center gap-2">
+              <span>ðŸ“Œ</span> Quick Legal Summary: Buyer Beware in Varanasi
+            </h3>
+            <p class="text-slate-700 dark:text-slate-300 leading-relaxed">
+              Buying a plot or house in Varanasi is exciting, especially with the city's rapid growth around the <strong>Ring Road, Sarnath, Babatpur, Ramnagar, Rajatalab, and Sultanpur Road</strong> corridors. But it is also risky. Disputed land, unapproved layouts, double sales, and forged papers are widespread. Verifying a property's legal status, Khasra/Khatauni revenue records, and Varanasi Development Authority (VDA) approvals before paying an advance is non-negotiable.
+            </p>
+          </div>
+
+          <!-- Section 1: What Is VDA -->
+          <section class="space-y-4">
+            <h2 class="text-2xl font-bold text-slate-900 dark:text-white border-b border-slate-200 dark:border-slate-800 pb-2">
+              What Is VDA, and Why Does It Matter?
+            </h2>
+            <p class="leading-relaxed">
+              The <strong>Varanasi Development Authority (VDA)</strong> plans and regulates urban development in Varanasi city and its surrounding notified master plan areas. VDA is responsible for:
+            </p>
+            <ul class="list-disc pl-6 space-y-2 text-slate-700 dark:text-slate-300">
+              <li>Preparing and enforcing the <strong>Varanasi Master Plan</strong> (land-use zoning: residential, commercial, green belt, industrial, etc.).</li>
+              <li>Approving residential colony layouts and building architectural maps.</li>
+              <li>Taking strict legal action (notices, sealing, demolition) against unauthorised construction and illegal unapproved colonies.</li>
+              <li>Developing its own planned housing schemes and selling residential plots and flats.</li>
+            </ul>
+            <div class="p-4 bg-amber-500/10 border-l-4 border-amber-500 rounded-r-xl text-amber-900 dark:text-amber-200 font-medium">
+              âš ï¸ <strong>Critical Risk:</strong> A property located inside the VDA jurisdiction that lacks VDA layout approval can face demolition notices, refusal of bank loans, municipal disconnects, and severe difficulty during future resale or registration.
+            </div>
+          </section>
+
+          <!-- Section 2: Key Terms You Must Know -->
+          <section class="space-y-4">
+            <h2 class="text-2xl font-bold text-slate-900 dark:text-white border-b border-slate-200 dark:border-slate-800 pb-2">
+              Key Terms You Must Know Before Verifying Land Records
+            </h2>
+            <div class="overflow-x-auto">
+              <table class="w-full text-left border-collapse rounded-xl overflow-hidden shadow-sm border border-slate-200 dark:border-slate-800">
+                <thead>
+                  <tr class="bg-slate-900 text-white dark:bg-slate-800">
+                    <th class="p-3 font-semibold w-1/3 border-b border-slate-700">Term</th>
+                    <th class="p-3 font-semibold border-b border-slate-700">Meaning & Significance</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-slate-200 dark:divide-slate-800 bg-white dark:bg-slate-900/50">
+                  <tr>
+                    <td class="p-3 font-bold text-emerald-600 dark:text-emerald-400">Khasra / Gata Number</td>
+                    <td class="p-3">The unique survey/parcel number assigned to a specific plot of land in a village or ward revenue record.</td>
+                  </tr>
+                  <tr>
+                    <td class="p-3 font-bold text-emerald-600 dark:text-emerald-400">Khata Number</td>
+                    <td class="p-3">A account number grouping all land parcels (Gata numbers) held by one specific owner or joint co-owners.</td>
+                  </tr>
+                  <tr>
+                    <td class="p-3 font-bold text-emerald-600 dark:text-emerald-400">Khatauni</td>
+                    <td class="p-3">The official Record of Rights (RoR) listing land owners, Khata numbers, Gata numbers, exact area, and tenure type.</td>
+                  </tr>
+                  <tr>
+                    <td class="p-3 font-bold text-emerald-600 dark:text-emerald-400">Bhu-naksha</td>
+                    <td class="p-3">The official digital geo-referenced land map showing physical plot shapes, boundaries, and road access.</td>
+                  </tr>
+                  <tr>
+                    <td class="p-3 font-bold text-emerald-600 dark:text-emerald-400">Dakhil-Kharij (Mutation)</td>
+                    <td class="p-3">The legal process of transferring the owner name in revenue records after a property sale, inheritance, or gift.</td>
+                  </tr>
+                  <tr>
+                    <td class="p-3 font-bold text-emerald-600 dark:text-emerald-400">Bhar-mukt Praman Patra</td>
+                    <td class="p-3">Encumbrance Certificate showing registered loans, mortgages, prior sales, or legal liabilities on the property.</td>
+                  </tr>
+                  <tr>
+                    <td class="p-3 font-bold text-emerald-600 dark:text-emerald-400">Bhumidhar</td>
+                    <td class="p-3">A landholder tenure category under UP Revenue Code (either with transferable rights or non-transferable rights).</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <!-- Section 3: 10-Step Guide -->
+          <section class="space-y-6">
+            <h2 class="text-2xl font-bold text-slate-900 dark:text-white border-b border-slate-200 dark:border-slate-800 pb-2">
+              Step-by-Step: How to Verify a VDA Property in Varanasi
+            </h2>
+
+            <!-- Step 1 -->
+            <div class="p-5 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 space-y-3">
+              <div class="flex items-center gap-3">
+                <span class="w-8 h-8 rounded-full bg-blue-600 text-white font-bold flex items-center justify-center text-sm">1</span>
+                <h3 class="text-lg font-bold text-slate-900 dark:text-white">Collect Basic Documents from the Seller</h3>
+              </div>
+              <p class="text-slate-700 dark:text-slate-300">Before initiating legal checks, insist on receiving full readable copies of:</p>
+              <ul class="list-disc pl-6 space-y-1 text-sm text-slate-600 dark:text-slate-400">
+                <li>Registered Sale Deed (Baynama) along with complete chain of prior title deeds (30 years).</li>
+                <li>Latest Khatauni copy with Khasra / Gata number clearly stated.</li>
+                <li>VDA-approved layout map (for plots in colonies) or sanctioned building plan.</li>
+                <li>Completion / Occupancy Certificate (for constructed houses or flats).</li>
+                <li>Latest municipal house tax receipt and electricity bill.</li>
+                <li>Seller's government ID proof matching exact name on revenue records.</li>
+                <li>Mutation (Dakhil-Kharij) order copy.</li>
+                <li>Bhar-mukt Praman Patra (Encumbrance Certificate).</li>
+              </ul>
+              <p class="text-xs text-rose-500 font-semibold mt-2">ðŸš© Red Flag: If the seller hesitates, makes excuses, or refuses to provide original paper copies, stop negotiations immediately.</p>
+            </div>
+
+            <!-- Step 2 -->
+            <div class="p-5 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 space-y-3">
+              <div class="flex items-center gap-3">
+                <span class="w-8 h-8 rounded-full bg-blue-600 text-white font-bold flex items-center justify-center text-sm">2</span>
+                <h3 class="text-lg font-bold text-slate-900 dark:text-white">Verify Khasra/Khatauni on UP Bhulekh Portal</h3>
+              </div>
+              <p class="text-slate-700 dark:text-slate-300">Uttar Pradesh's official land records portal is <strong>UP Bhulekh (upbhulekh.gov.in)</strong>. Follow these steps:</p>
+              <ol class="list-decimal pl-6 space-y-1 text-sm text-slate-600 dark:text-slate-400">
+                <li>Visit <strong>upbhulekh.gov.in</strong> and select <em>"Khatauni / Jamabandi Nakal"</em>.</li>
+                <li>Select District: <strong>Varanasi</strong>, then select your Tehsil (e.g., <strong>Sadar, Pindra, Rajatalab</strong>) and Village/Ward.</li>
+                <li>Search using Khata number, Gata (Khasra) number, or Owner Name.</li>
+                <li>Examine the digital record and verify: Owner name, Father/Husband name, exact Area (in hectares/sq.m), Land type, and Remarks column (look for court orders, bank mortgages, or Stay orders).</li>
+              </ol>
+              <div class="p-3 bg-blue-500/10 border-l-4 border-blue-500 text-xs text-blue-900 dark:text-blue-200">
+                ðŸ’¡ <strong>Pro Tip:</strong> Always cross-reference the digital map on <strong>Bhu-naksha UP</strong> (upbhulekh.gov.in/bhunaksha) to ensure plot shape, physical dimensions, and access roads match ground reality. Obtain a certified Nakal from Tehsil for court/bank purposes.
+              </div>
+            </div>
+
+            <!-- Step 3 -->
+            <div class="p-5 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 space-y-3">
+              <div class="flex items-center gap-3">
+                <span class="w-8 h-8 rounded-full bg-blue-600 text-white font-bold flex items-center justify-center text-sm">3</span>
+                <h3 class="text-lg font-bold text-slate-900 dark:text-white">Check Land Type and Revenue Category</h3>
+              </div>
+              <p class="text-slate-700 dark:text-slate-300">The Khatauni explicitly declares the statutory land type. Watch out for dangerous categories:</p>
+              <ul class="list-disc pl-6 space-y-2 text-sm text-slate-600 dark:text-slate-400">
+                <li><strong>Agricultural Land:</strong> Cannot legally be used for residential building unless formally converted to non-agricultural status via <strong>Section 80 declaration</strong> under UP Revenue Code.</li>
+                <li><strong>Gram Samaj / Govt Land:</strong> Public land like ponds (Talab), pasture (Chakroad), graveyards (Kabristan), or barren land (Usar) which cannot be privately bought or sold.</li>
+                <li><strong>Nazul Land:</strong> Government-owned leased property. Only lease rights transfer with explicit prior government permission.</li>
+                <li><strong>Ceiling Surplus Land:</strong> Excess land seized under land ceiling ceiling acts. Selling it is illegal.</li>
+                <li><strong>Bhumidhar Without Transfer Rights:</strong> Restricted tenure where owners cannot freely sell or transfer ownership.</li>
+              </ul>
+            </div>
+
+            <!-- Step 4 -->
+            <div class="p-5 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 space-y-3">
+              <div class="flex items-center gap-3">
+                <span class="w-8 h-8 rounded-full bg-blue-600 text-white font-bold flex items-center justify-center text-sm">4</span>
+                <h3 class="text-lg font-bold text-slate-900 dark:text-white">Confirm Ownership Chain (30-Year Title Search)</h3>
+              </div>
+              <p class="text-slate-700 dark:text-slate-300">A clean current owner is not enough. You must establish an unbroken title chain:</p>
+              <ul class="list-disc pl-6 space-y-1 text-sm text-slate-600 dark:text-slate-400">
+                <li>Trace property transfers back at least 30 years through registered sale deeds.</li>
+                <li>Verify every inheritance, gift deed, or power of attorney sale was legally valid and recorded in revenue registers.</li>
+                <li>Watch out for minor's share sales made without District Court approval.</li>
+              </ul>
+            </div>
+
+            <!-- Step 5 -->
+            <div class="p-5 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 space-y-3">
+              <div class="flex items-center gap-3">
+                <span class="w-8 h-8 rounded-full bg-blue-600 text-white font-bold flex items-center justify-center text-sm">5</span>
+                <h3 class="text-lg font-bold text-slate-900 dark:text-white">Obtain Encumbrance Certificate (Bhar-mukt Praman Patra)</h3>
+              </div>
+              <p class="text-slate-700 dark:text-slate-300">
+                The Encumbrance Certificate proves whether the plot is free from registered bank mortgages, financial liens, court attachments, or prior sale agreements. Apply through the <strong>IGRSUP portal (igrsup.gov.in)</strong> or at the Varanasi Sub-Registrar office.
+              </p>
+            </div>
+
+            <!-- Step 6 -->
+            <div class="p-5 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 space-y-3">
+              <div class="flex items-center gap-3">
+                <span class="w-8 h-8 rounded-full bg-blue-600 text-white font-bold flex items-center justify-center text-sm">6</span>
+                <h3 class="text-lg font-bold text-slate-900 dark:text-white">Check VDA Approval & Master Plan Status</h3>
+              </div>
+              <p class="text-slate-700 dark:text-slate-300">Specific to the Varanasi Development Authority jurisdiction:</p>
+              <ul class="list-disc pl-6 space-y-1 text-sm text-slate-600 dark:text-slate-400">
+                <li>Check Master Plan land-use zoning. If designated as Green Belt, Park, Road Expansion, or Commercial, residential approval will be rejected.</li>
+                <li>For private builder colonies: Ask for VDA-sanctioned layout plan number and cross-verify with VDA Town Planning section.</li>
+                <li>For buildings: Compare actual floor construction with VDA sanctioned map to ensure no illegal extra floors or setback violations exist.</li>
+                <li>For VDA schemes: Cross-verify allotment letter and payment receipts directly at VDA head office in Varanasi.</li>
+              </ul>
+            </div>
+
+            <!-- Step 7 -->
+            <div class="p-5 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 space-y-3">
+              <div class="flex items-center gap-3">
+                <span class="w-8 h-8 rounded-full bg-blue-600 text-white font-bold flex items-center justify-center text-sm">7</span>
+                <h3 class="text-lg font-bold text-slate-900 dark:text-white">Verify UP RERA Registration (For Builder Projects)</h3>
+              </div>
+              <p class="text-slate-700 dark:text-slate-300">
+                If purchasing a plot or flat in a commercial or builder colony project (over 500 sq.m or 8 units), check the project on <strong>UP RERA (up-rera.in)</strong>. Verify RERA registration number, promoter history, complaint status, and approved completion timeline.
+              </p>
+            </div>
+
+            <!-- Step 8 -->
+            <div class="p-5 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 space-y-3">
+              <div class="flex items-center gap-3">
+                <span class="w-8 h-8 rounded-full bg-blue-600 text-white font-bold flex items-center justify-center text-sm">8</span>
+                <h3 class="text-lg font-bold text-slate-900 dark:text-white">Check for Court Disputes & Litigation</h3>
+              </div>
+              <p class="text-slate-700 dark:text-slate-300">
+                Search pending court disputes via <strong>eCourts Varanasi</strong> for civil suits and check the <strong>Rajaswa Nyayalaya (Revenue Court)</strong> portal for Khatauni mutation stay orders. Issue a public notice in local Hindi newspapers (Dainik Jagran, Amar Ujala) through a lawyer to invite potential third-party claims.
+              </p>
+            </div>
+
+            <!-- Step 9 -->
+            <div class="p-5 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 space-y-3">
+              <div class="flex items-center gap-3">
+                <span class="w-8 h-8 rounded-full bg-blue-600 text-white font-bold flex items-center justify-center text-sm">9</span>
+                <h3 class="text-lg font-bold text-slate-900 dark:text-white">Physical Demarcation & Site Inspection</h3>
+              </div>
+              <p class="text-slate-700 dark:text-slate-300">
+                Never buy based solely on paper documents. Hire a licensed Lekhpal or private surveyor to conduct a physical <em>Nishan-dehi</em> (demarcation) of Gata boundaries on the ground. Check actual physical possession, road width access, and talk to neighbouring plot owners.
+              </p>
+            </div>
+
+            <!-- Step 10 -->
+            <div class="p-5 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 space-y-3">
+              <div class="flex items-center gap-3">
+                <span class="w-8 h-8 rounded-full bg-blue-600 text-white font-bold flex items-center justify-center text-sm">10</span>
+                <h3 class="text-lg font-bold text-slate-900 dark:text-white">Verify Municipal & Utility Dues</h3>
+              </div>
+              <p class="text-slate-700 dark:text-slate-300">
+                Check for pending dues with Varanasi Nagar Nigam (property tax), UPVCL (electricity bills), Jal Sansthan (water/sewer charges), and VDA lease rent. Unpaid liabilities often fall upon the new property buyer.
+              </p>
+            </div>
+          </section>
+
+          <!-- Red Flags Grid -->
+          <section class="space-y-4">
+            <h2 class="text-2xl font-bold text-slate-900 dark:text-white border-b border-slate-200 dark:border-slate-800 pb-2">
+              Common Red Flags in Varanasi Property Deals
+            </h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+              <div class="p-4 rounded-xl bg-rose-500/10 border border-rose-500/30 text-rose-900 dark:text-rose-200 text-sm space-y-1">
+                <div class="font-bold flex items-center gap-2 text-rose-600 dark:text-rose-400">
+                  <span>ðŸš¨</span> Seller Not Recorded Owner
+                </div>
+                <p>Selling via Power of Attorney (GPA) or unregistered family agreement without clear Khatauni entry.</p>
+              </div>
+              <div class="p-4 rounded-xl bg-rose-500/10 border border-rose-500/30 text-rose-900 dark:text-rose-200 text-sm space-y-1">
+                <div class="font-bold flex items-center gap-2 text-rose-600 dark:text-rose-400">
+                  <span>ðŸš¨</span> Unconverted Agricultural Land
+                </div>
+                <p>Khatauni lists Krishi land, but developer advertises as "Ready Residential Plots" without Section 80.</p>
+              </div>
+              <div class="p-4 rounded-xl bg-rose-500/10 border border-rose-500/30 text-rose-900 dark:text-rose-200 text-sm space-y-1">
+                <div class="font-bold flex items-center gap-2 text-rose-600 dark:text-rose-400">
+                  <span>ðŸš¨</span> Stamp Paper Sale Agreement
+                </div>
+                <p>Seller offers plot on â‚¹100 stamp paper or Notary agreement instead of a legally registered sale deed.</p>
+              </div>
+              <div class="p-4 rounded-xl bg-rose-500/10 border border-rose-500/30 text-rose-900 dark:text-rose-200 text-sm space-y-1">
+                <div class="font-bold flex items-center gap-2 text-rose-600 dark:text-rose-400">
+                  <span>ðŸš¨</span> Suspiciously Low Price & Cash Demands
+                </div>
+                <p>Pressure to pay cash advance quickly at rates far below prevailing circle rates or market value.</p>
+              </div>
+            </div>
+          </section>
+
+          <!-- Quick Verification Checklist -->
+          <section class="space-y-4">
+            <h2 class="text-2xl font-bold text-slate-900 dark:text-white border-b border-slate-200 dark:border-slate-800 pb-2">
+              Quick Verification Checklist for Buyers
+            </h2>
+            <div class="p-6 rounded-2xl bg-emerald-950/20 border border-emerald-500/30 space-y-3 text-sm">
+              <div class="flex items-center gap-3">
+                <span class="text-emerald-500 font-bold text-lg">âœ“</span>
+                <span>Seller identity matches Khatauni and registered sale deed exactly.</span>
+              </div>
+              <div class="flex items-center gap-3">
+                <span class="text-emerald-500 font-bold text-lg">âœ“</span>
+                <span>Khasra/Gata number and plot area match between physical survey, deed, and Bhulekh.</span>
+              </div>
+              <div class="flex items-center gap-3">
+                <span class="text-emerald-500 font-bold text-lg">âœ“</span>
+                <span>Section 80 non-agricultural land use conversion order verified.</span>
+              </div>
+              <div class="flex items-center gap-3">
+                <span class="text-emerald-500 font-bold text-lg">âœ“</span>
+                <span>Not Gram Samaj / Nazul / Ceiling / Pond land category.</span>
+              </div>
+              <div class="flex items-center gap-3">
+                <span class="text-emerald-500 font-bold text-lg">âœ“</span>
+                <span>30-year complete title chain verified by legal advocate.</span>
+              </div>
+              <div class="flex items-center gap-3">
+                <span class="text-emerald-500 font-bold text-lg">âœ“</span>
+                <span>Encumbrance Certificate (Bhar-mukt Praman Patra) obtained from Sub-Registrar.</span>
+              </div>
+              <div class="flex items-center gap-3">
+                <span class="text-emerald-500 font-bold text-lg">âœ“</span>
+                <span>VDA Layout / Building map approval verified with VDA Town Planning section.</span>
+              </div>
+              <div class="flex items-center gap-3">
+                <span class="text-emerald-500 font-bold text-lg">âœ“</span>
+                <span>UP RERA registration verified for builder projects.</span>
+              </div>
+              <div class="flex items-center gap-3">
+                <span class="text-emerald-500 font-bold text-lg">âœ“</span>
+                <span>No litigation found on eCourts or Rajaswa Nyayalaya portals.</span>
+              </div>
+              <div class="flex items-center gap-3">
+                <span class="text-emerald-500 font-bold text-lg">âœ“</span>
+                <span>Physical demarcation completed by Lekhpal/surveyor on site.</span>
+              </div>
+              <div class="flex items-center gap-3">
+                <span class="text-emerald-500 font-bold text-lg">âœ“</span>
+                <span>Municipal house tax, electricity, and VDA dues cleared.</span>
+              </div>
+              <div class="flex items-center gap-3">
+                <span class="text-emerald-500 font-bold text-lg">âœ“</span>
+                <span>Sale deed registered with full bank transfer payment & Dakhil-Kharij applied.</span>
+              </div>
+            </div>
+          </section>
+
+          <!-- Disclaimer & Final Thoughts -->
+          <section class="space-y-4 pt-4">
+            <h2 class="text-2xl font-bold text-slate-900 dark:text-white border-b border-slate-200 dark:border-slate-800 pb-2">
+              Final Thoughts & Disclaimer
+            </h2>
+            <p class="leading-relaxed text-slate-700 dark:text-slate-300">
+              Verifying a VDA property in Varanasi takes a few days, but it saves you from years of legal battles, court cases, and severe financial loss. Always match the Khasra and Khatauni to the registered sale deed, verify VDA approvals, inspect the site in person, and consult a qualified local property advocate before handing over any advance payment.
+            </p>
+            <div class="p-4 rounded-xl bg-slate-100 dark:bg-slate-800 text-xs text-slate-500 dark:text-slate-400 space-y-1">
+              <p><strong>Legal Disclaimer:</strong> This article is for general educational information only and does not constitute formal legal advice. Portal interfaces, revenue circle rates, municipal dues, and VDA rules change periodically. Always verify records directly on official UP Bhulekh, IGRSUP, VDA, and UP RERA websites or with a qualified legal advocate prior to purchasing property.</p>
+            </div>
+          </section>
+
+          <!-- Bottom CTA Block -->
+          <div class="p-8 rounded-3xl bg-gradient-to-br from-emerald-600 via-teal-600 to-emerald-800 text-white text-center space-y-4 shadow-xl">
+            <h3 class="text-2xl font-black">Need Professional Property Verification in Varanasi?</h3>
+            <p class="text-emerald-100 max-w-xl mx-auto text-sm leading-relaxed">
+              Don't risk your hard-earned money on disputed or unapproved plots. Let PropertyPass legal experts conduct complete title searches, UP Bhulekh checks, and VDA layout verification for you.
+            </p>
+            <div class="pt-2">
+              <a href="https://wa.me/918400565666?text=Hi%20PropertyPass,%20I%20need%20help%20verifying%20a%20VDA%20property%20legal%20status%20in%20Varanasi." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-8 py-3.5 bg-white text-emerald-700 font-bold rounded-xl shadow-lg hover:bg-emerald-50 transition duration-300 transform hover:-translate-y-0.5">
+                <span>ðŸ’¬</span> Connect on WhatsApp (+91 8400565666)
+              </a>
+            </div>
+          </div>
+        </div>
+      `
+    },
+
 ];
 
 // Only these fields are sent to the blog listing page to keep the ISR payload small
