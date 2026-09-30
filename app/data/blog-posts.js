@@ -15632,6 +15632,271 @@ export const staticBlogPosts = [
       `
     },
 
+    {
+      id: 'vda-board-meeting-decisions-2026-land-policy-varanasi',
+      slug: 'vda-board-meeting-decisions-2026-land-policy-varanasi',
+      title: "VDA Board Meeting Decisions 2026: What Changed in Varanasi's Land Policy?",
+      excerpt: "VDA's 134th Board Meeting approved a Land Pooling Policy, colony regularisation, land-use changes and new parking rules. Here's what it means for you.",
+      category: 'VDA Approvals & Townships',
+      author: 'PropertyPass Legal Desk',
+      published_at: '2026-09-30',
+      created_at: '2026-09-30',
+      coverImage: '/images/blog/vda-board-meeting-decisions-2026-land-policy-varanasi.png',
+      imageAlt: 'VDA Board Meeting Decisions 2026 Land Policy Varanasi Land Pooling Policy',
+      tags: ['VDA board meeting decisions 2026', 'VDA land pooling policy', 'Varanasi land policy 2026', 'VDA land use change', 'VDA colony regularisation', 'VDA approved layout', 'Kashi township Varanasi'],
+      faqs: [
+        {
+          q: 'What is the VDA land pooling policy?',
+          a: 'It lets landowners voluntarily hand over land to VDA. In return, VDA develops full civic infrastructure (roads, sewer, electricity, drainage) and returns a developed plot: 30% as a fully developed plot for holdings under 10 acres, and 50% as semi-developed land for holdings above 10 acres.'
+        },
+        {
+          q: 'Which areas does VDA land pooling cover in Varanasi?',
+          a: 'The policy covers major Master Plan 2031 development corridors, including Kallipur (Anand Kashi City), Madhani (Rudra Vihar), and Ganjari (Sports City).'
+        },
+        {
+          q: 'Do I pay development charges on a land-pooling plot?',
+          a: 'No. According to VDA, development charges are completely waived when obtaining building map approval for plots returned under the Land Pooling Policy.'
+        },
+        {
+          q: 'How many colonies are up for regularisation in Varanasi?',
+          a: 'VDA has identified 355 unapproved colonies for regularisation under UP state government orders. At the 134th meeting, Shyam Nagar Colony and Gautam Garden Colony were formally approved.'
+        },
+        {
+          q: 'Where can I check official VDA board decisions?',
+          a: 'Official announcements are published on the official VDA website (vdavns.com) under News & Press Releases, or can be verified directly at the VDA office in Varanasi.'
+        }
+      ],
+      content: `
+        <div class="space-y-8 text-slate-800 dark:text-slate-200">
+          <!-- Executive Summary Callout -->
+          <div class="p-6 rounded-2xl bg-gradient-to-r from-blue-900/10 via-indigo-900/10 to-blue-900/10 border border-blue-500/30 dark:border-blue-500/20">
+            <h3 class="text-xl font-bold text-blue-700 dark:text-blue-400 mb-3 flex items-center gap-2">
+              <span>ðŸ“¢</span> Executive Summary: VDA 134th Board Meeting (29 June 2026)
+            </h3>
+            <p class="text-slate-700 dark:text-slate-300 leading-relaxed">
+              If you own land, plan to buy a plot, or invest in real estate in Varanasi, decisions made by the <strong>Varanasi Development Authority (VDA)</strong> directly impact your property value, legal approvals, and construction safety. In 2026, the board approved a landmark <strong>Land Pooling Policy</strong>, regularised two major unapproved colonies, approved land-use changes in Master Plan 2031, cleared new parking bylaws for multi-storey buildings, and reviewed progress on new township schemes at Kallipur and Madhani.
+            </p>
+          </div>
+
+          <!-- Section: About the Meeting -->
+          <section class="space-y-4">
+            <h2 class="text-2xl font-bold text-slate-900 dark:text-white border-b border-slate-200 dark:border-slate-800 pb-2">
+              About the 134th VDA Board Meeting
+            </h2>
+            <p class="leading-relaxed">
+              The 134th VDA Board Meeting was chaired by <strong>S. Rajalingam</strong> (Divisional Commissioner and VDA Chairman). Key attendees included the District Magistrate, VDA Vice Chairman <strong>Purna Borah</strong>, nominated board members, and senior officials. VDA Secretary <strong>Dr. Ved Prakash Mishra</strong> presented the board agenda.
+            </p>
+            <p class="leading-relaxed text-slate-700 dark:text-slate-300">
+              The board reviewed compliance on past decisions, progress on smart city development projects, and ongoing enforcement actions against illegal construction and unauthorized land plotting across Varanasi.
+            </p>
+          </section>
+
+          <!-- Decision 1: Land Pooling Policy -->
+          <section class="space-y-4">
+            <div class="p-6 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 space-y-4">
+              <div class="flex items-center gap-3">
+                <span class="px-3 py-1 text-xs font-black uppercase tracking-wider text-white bg-blue-600 rounded-full">Decision 1</span>
+                <h2 class="text-xl font-bold text-slate-900 dark:text-white">Land Pooling Policy Approved (The Headline Change)</h2>
+              </div>
+              <p class="leading-relaxed text-slate-700 dark:text-slate-300">
+                The headline decision of the meeting was the formal approval of the <strong>Land Pooling Policy</strong>, framed in alignment with the UP Land Pooling Policy 2021, the UP Urban Planning & Development Act 1973, and the Model Land Pooling Act 2016.
+              </p>
+              
+              <div class="space-y-3 pt-2">
+                <h3 class="text-lg font-bold text-blue-600 dark:text-blue-400">What Is Land Pooling?</h3>
+                <p class="text-sm leading-relaxed text-slate-600 dark:text-slate-400">
+                  Under land pooling, landowners voluntarily transfer their land parcels to VDA. VDA consolidates the area, builds full civic infrastructure (wide roads, sewerage network, underground electricity, parks, and drainage), and returns a high-value developed plot back to the original owner. <strong>No compulsory land acquisition is involved.</strong>
+                </p>
+              </div>
+
+              <!-- Table: How much land do owners get back -->
+              <div class="overflow-x-auto pt-2">
+                <table class="w-full text-left border-collapse rounded-xl overflow-hidden shadow-sm border border-slate-200 dark:border-slate-800">
+                  <thead>
+                    <tr class="bg-slate-900 text-white dark:bg-slate-800 text-sm">
+                      <th class="p-3 font-semibold w-1/2 border-b border-slate-700">Land Contributed by Owner</th>
+                      <th class="p-3 font-semibold border-b border-slate-700">What the Owner Receives Back</th>
+                    </tr>
+                  </thead>
+                  <tbody class="divide-y divide-slate-200 dark:divide-slate-800 bg-white dark:bg-slate-900/50 text-sm">
+                    <tr>
+                      <td class="p-3 font-semibold text-slate-900 dark:text-white">Less than 10 Acres</td>
+                      <td class="p-3 text-emerald-600 dark:text-emerald-400 font-bold">30% as a fully developed, prime plot</td>
+                    </tr>
+                    <tr>
+                      <td class="p-3 font-semibold text-slate-900 dark:text-white">More than 10 Acres</td>
+                      <td class="p-3 text-emerald-600 dark:text-emerald-400 font-bold">50% as semi-developed land parcel</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+
+              <!-- Key Benefits List -->
+              <div class="space-y-2 pt-2">
+                <h4 class="font-bold text-slate-900 dark:text-white text-sm">Key Benefits Announced for Landowners:</h4>
+                <ul class="list-disc pl-6 space-y-1.5 text-sm text-slate-600 dark:text-slate-400">
+                  <li><strong>Zero Compulsory Acquisition:</strong> Voluntary participation eliminates long court disputes over compensation.</li>
+                  <li><strong>Automatic Land-Use Change:</strong> Pooled agricultural land automatically gets converted to residential/commercial status.</li>
+                  <li><strong>Clear RERA Ownership:</strong> Guarantee of clear title and RERA-approved township status.</li>
+                  <li><strong>Full Civic Infrastructure:</strong> Returned plots feature wide roads, sewer connections, streetlights, and parks.</li>
+                  <li><strong>Development Charges Waived:</strong> VDA waives map approval development charges on returned plots.</li>
+                </ul>
+              </div>
+
+              <!-- Target Corridors -->
+              <div class="p-4 bg-emerald-500/10 border-l-4 border-emerald-500 rounded-r-xl text-xs text-emerald-900 dark:text-emerald-200">
+                ðŸ“Œ <strong>Target Corridors:</strong> Covers Master Plan 2031 expansion zones: <strong>Kallipur (Anand Kashi City)</strong>, <strong>Madhani (Rudra Vihar)</strong>, and <strong>Ganjari (Sports City)</strong>. VDA reported over 55 acres already pooled!
+              </div>
+            </div>
+          </section>
+
+          <!-- Decision 2: Colony Regularisation -->
+          <section class="space-y-4">
+            <div class="p-6 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 space-y-3">
+              <div class="flex items-center gap-3">
+                <span class="px-3 py-1 text-xs font-black uppercase tracking-wider text-white bg-blue-600 rounded-full">Decision 2</span>
+                <h2 class="text-xl font-bold text-slate-900 dark:text-white">Two Colonies Approved for Regularisation</h2>
+              </div>
+              <p class="text-slate-700 dark:text-slate-300 leading-relaxed">
+                Out of 355 unapproved colonies identified by VDA under UP state guidelines, the board officially approved regularising two colonies:
+              </p>
+              <ul class="list-disc pl-6 space-y-1 text-emerald-600 dark:text-emerald-400 font-bold">
+                <li>Shyam Nagar Colony</li>
+                <li>Gautam Garden Colony</li>
+              </ul>
+              <p class="text-sm text-slate-600 dark:text-slate-400">
+                <strong>Why it matters:</strong> Regularisation provides residents with legal property status, enabling official VDA map approvals, municipal utility connections, bank loan eligibility, and smooth resale registration.
+              </p>
+            </div>
+          </section>
+
+          <!-- Decision 3: Land Use Changes -->
+          <section class="space-y-4">
+            <div class="p-6 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 space-y-3">
+              <div class="flex items-center gap-3">
+                <span class="px-3 py-1 text-xs font-black uppercase tracking-wider text-white bg-blue-600 rounded-full">Decision 3</span>
+                <h2 class="text-xl font-bold text-slate-900 dark:text-white">Master Plan 2031 Land-Use Changes</h2>
+              </div>
+              <ul class="list-disc pl-6 space-y-2 text-slate-700 dark:text-slate-300">
+                <li><strong>Arazi No. 475, Mauza Ganeshpur (Tehsil Sadar):</strong> Land use changed from <em>"Services & Small Industry"</em> to <strong>"Residential"</strong>.</li>
+                <li><strong>Arazi No. 281, Mauza Dhanesari (Tehsil Pindra):</strong> Proposal placed before the board to change from <em>"Agriculture"</em> to <strong>"Residential"</strong>.</li>
+              </ul>
+              <div class="p-3 bg-amber-500/10 border-l-4 border-amber-500 text-xs text-amber-900 dark:text-amber-200 font-medium">
+                ðŸ’¡ <strong>Buyer Tip:</strong> Always verify exact Master Plan 2031 land use before purchasing a plot. Building map approvals are strictly governed by designated land use.
+              </div>
+            </div>
+          </section>
+
+          <!-- Decision 4 & 5: Parking Rules & Other Approvals -->
+          <section class="space-y-4">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+              <div class="p-5 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 space-y-2">
+                <div class="flex items-center gap-2">
+                  <span class="px-2.5 py-0.5 text-xs font-black text-white bg-blue-600 rounded-full">Decision 4</span>
+                  <h3 class="font-bold text-slate-900 dark:text-white">New Parking Bylaws Implementation</h3>
+                </div>
+                <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
+                  Cleared practical implementation rules for total parking capacity in multi-storey residential and commercial projects under clause 3.3.4.1 Note (1) of <strong>UP Building and Development Bylaws 2025</strong>. Prevents map rejections for commercial developers.
+                </p>
+              </div>
+
+              <div class="p-5 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 space-y-2">
+                <div class="flex items-center gap-2">
+                  <span class="px-2.5 py-0.5 text-xs font-black text-white bg-blue-600 rounded-full">Decision 5</span>
+                  <h3 class="font-bold text-slate-900 dark:text-white">Lalpur Scheme & Other Approvals</h3>
+                </div>
+                <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
+                  Approved changing 548 sq m plot in <strong>Lalpur Scheme (Phase 1)</strong> from "Fire Station" use to a medical facility (OPD, clinic, diagnostic center). Approved cattle colony transfers (Chhitanpur & Cholapur) and DIG Colony VDA staff housing.
+                </p>
+              </div>
+            </div>
+          </section>
+
+          <!-- Other 2026 VDA Developments -->
+          <section class="space-y-4">
+            <h2 class="text-2xl font-bold text-slate-900 dark:text-white border-b border-slate-200 dark:border-slate-800 pb-2">
+              Other 2026 VDA Initiatives Buyers Should Know
+            </h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div class="p-4 rounded-xl bg-blue-950/20 border border-blue-500/30 text-sm space-y-1">
+                <div class="font-bold text-blue-600 dark:text-blue-400">âš¡ 83 Colony Layouts Approved</div>
+                <p class="text-xs text-slate-600 dark:text-slate-400">VDA approved 83 private colony layout plans in the last 6 months alone.</p>
+              </div>
+              <div class="p-4 rounded-xl bg-blue-950/20 border border-blue-500/30 text-sm space-y-1">
+                <div class="font-bold text-blue-600 dark:text-blue-400">â±ï¸ Fast-Track 7-Day Approval</div>
+                <p class="text-xs text-slate-600 dark:text-slate-400">Fast-track layout and map approval within 7 days for compliant submissions.</p>
+              </div>
+              <div class="p-4 rounded-xl bg-blue-950/20 border border-blue-500/30 text-sm space-y-1">
+                <div class="font-bold text-blue-600 dark:text-blue-400">ðŸ  Self-Certification Scheme</div>
+                <p class="text-xs text-slate-600 dark:text-slate-400">Self-certification available for small plots (100 sq m residential / 30 sq m commercial).</p>
+              </div>
+              <div class="p-4 rounded-xl bg-blue-950/20 border border-blue-500/30 text-sm space-y-1">
+                <div class="font-bold text-blue-600 dark:text-blue-400">ðŸš« Zero Development Charges</div>
+                <p class="text-xs text-slate-600 dark:text-slate-400">No development charge at map approval for plots bought inside VDA-approved layouts.</p>
+              </div>
+            </div>
+          </section>
+
+          <!-- Buyer Checklist -->
+          <section class="space-y-4">
+            <h2 class="text-2xl font-bold text-slate-900 dark:text-white border-b border-slate-200 dark:border-slate-800 pb-2">
+              Practical Checklist for Property Buyers After These Decisions
+            </h2>
+            <div class="p-6 rounded-2xl bg-emerald-950/20 border border-emerald-500/30 space-y-3 text-sm">
+              <div class="flex items-center gap-3">
+                <span class="text-emerald-500 font-bold text-lg">âœ“</span>
+                <span>Check VDA Approved Layout list before signing any plot purchase contract.</span>
+              </div>
+              <div class="flex items-center gap-3">
+                <span class="text-emerald-500 font-bold text-lg">âœ“</span>
+                <span>Verify Master Plan 2031 land use zoning for the specific Gata number.</span>
+              </div>
+              <div class="flex items-center gap-3">
+                <span class="text-emerald-500 font-bold text-lg">âœ“</span>
+                <span>Check colony status: approved, regularised, or flagged as illegal colony.</span>
+              </div>
+              <div class="flex items-center gap-3">
+                <span class="text-emerald-500 font-bold text-lg">âœ“</span>
+                <span>Verify UP RERA registration for developer projects and townships.</span>
+              </div>
+              <div class="flex items-center gap-3">
+                <span class="text-emerald-500 font-bold text-lg">âœ“</span>
+                <span>Confirm seller title deeds and Khatauni mutation records on UP Bhulekh.</span>
+              </div>
+              <div class="flex items-center gap-3">
+                <span class="text-emerald-500 font-bold text-lg">âœ“</span>
+                <span>Confirm sanctioned map layout approval number directly on official VDA portal.</span>
+              </div>
+            </div>
+          </section>
+
+          <!-- Disclaimer & Sources -->
+          <section class="space-y-4 pt-4">
+            <h2 class="text-2xl font-bold text-slate-900 dark:text-white border-b border-slate-200 dark:border-slate-800 pb-2">
+              Sources & Official Disclaimer
+            </h2>
+            <div class="p-4 rounded-xl bg-slate-100 dark:bg-slate-800 text-xs text-slate-500 dark:text-slate-400 space-y-2">
+              <p><strong>Sources:</strong> Varanasi Development Authority press releases (vdavns.com), 134th VDA Board Meeting official report, and UP Land Pooling Policy guidelines (July 2026).</p>
+              <p><strong>Disclaimer:</strong> This article is for general informational purposes based on public VDA announcements. Policy guidelines, eligibility criteria, and circle rates are subject to change. Always verify official notifications directly with the VDA office (Vice-Chairman Office: 0542-2282455) or consult a legal professional prior to entering land transactions.</p>
+            </div>
+          </section>
+
+          <!-- Bottom CTA Block -->
+          <div class="p-8 rounded-3xl bg-gradient-to-br from-blue-600 via-indigo-600 to-blue-800 text-white text-center space-y-4 shadow-xl">
+            <h3 class="text-2xl font-black">Want to Verify VDA Approvals or Land Pooling Status?</h3>
+            <p class="text-blue-100 max-w-xl mx-auto text-sm leading-relaxed">
+              PropertyPass provides expert VDA map verification, Master Plan 2031 land-use reports, and complete legal due diligence for property buyers in Varanasi.
+            </p>
+            <div class="pt-2">
+              <a href="https://wa.me/918400565666?text=Hi%20PropertyPass,%20I%20want%20to%20verify%20VDA%20approval%20and%20land%20use%20for%20a%20property%20in%20Varanasi." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-8 py-3.5 bg-white text-blue-700 font-bold rounded-xl shadow-lg hover:bg-blue-50 transition duration-300 transform hover:-translate-y-0.5">
+                <span>ðŸ’¬</span> Connect on WhatsApp (+91 8400565666)
+              </a>
+            </div>
+          </div>
+        </div>
+      `
+    },
+
 ];
 
 // Only these fields are sent to the blog listing page to keep the ISR payload small
