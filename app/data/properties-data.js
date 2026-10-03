@@ -145,14 +145,16 @@ async function getMongoDb() {
         if (!cachedClient) {
             const { MongoClient } = await import('mongodb');
             cachedClient = new MongoClient(process.env.MONGO_URL, {
-                serverSelectionTimeoutMS: 5000,
-                connectTimeoutMS: 5000,
-                socketTimeoutMS: 10000,
-                maxPoolSize: 10,
+                serverSelectionTimeoutMS: 10000,
+                connectTimeoutMS: 10000,
+                socketTimeoutMS: 30000,
+                maxPoolSize: 25,
             });
             await cachedClient.connect();
         }
-        cachedDb = cachedClient.db(process.env.DB_NAME || 'propertypass');
+        const testDb = cachedClient.db(process.env.DB_NAME || 'propertypass');
+        await testDb.command({ ping: 1 });
+        cachedDb = testDb;
         return cachedDb;
     } catch (err) {
         cachedClient = null;
@@ -161,6 +163,7 @@ async function getMongoDb() {
         return null;
     }
 }
+
 
 // Simple deterministic hash so every crawl sees the same VDA number for a given locality
 function localityHash(str) {
@@ -247,45 +250,57 @@ function sanitizePropertyPhotos(prop) {
     return { ...prop, photos: cleanPhotos };
 }
 
+let allDbPropertiesCache = null;
+let lastCacheTime = 0;
+const CACHE_TTL_MS = 60000; // 1 minute in-memory cache
+
+async function getAllDbProperties() {
+    const now = Date.now();
+    if (allDbPropertiesCache && (now - lastCacheTime < CACHE_TTL_MS)) {
+        return allDbPropertiesCache;
+    }
+    const db = await getMongoDb();
+    if (!db) return null;
+    const properties = await db.collection('properties')
+        .find({
+            $or: [
+                { verification_status: 'verified' },
+                { is_published: true }
+            ]
+        })
+        .sort({ is_featured: -1, created_at: -1 })
+        .toArray();
+
+    if (properties && properties.length > 0) {
+        allDbPropertiesCache = properties.map(({ _id, ...rest }) => sanitizePropertyPhotos(rest));
+        lastCacheTime = Date.now();
+        return allDbPropertiesCache;
+    }
+    return null;
+}
+
 export async function getInitialProperties({ featuredOnly = false, locality = '', maxPrice = null } = {}) {
     let list = []
     try {
-        const db = await getMongoDb();
-        if (db) {
-            let query = {
-                $or: [
-                    { verification_status: 'verified' },
-                    { is_published: true }
-                ]
+        const allProps = await getAllDbProperties();
+        if (allProps && allProps.length > 0) {
+            let filtered = [...allProps];
+            if (featuredOnly) {
+                filtered = filtered.filter(p => p.is_featured);
             }
-
-            if (featuredOnly) query.is_featured = true
-
             if (locality && locality !== 'all') {
-                const clean = locality.toLowerCase().replace('-varanasi', '').replace(/-/g, ' ').trim()
+                const clean = locality.toLowerCase().replace('-varanasi', '').replace(/-/g, ' ').trim();
                 if (clean) {
-                    query.$and = [{
-                        $or: [
-                            { locality: { $regex: new RegExp(clean, 'i') } },
-                            { location: { $regex: new RegExp(clean, 'i') } }
-                        ]
-                    }]
+                    filtered = filtered.filter(p =>
+                        (p.locality && p.locality.toLowerCase().includes(clean)) ||
+                        (p.location && p.location.toLowerCase().includes(clean))
+                    );
                 }
             }
-
             if (maxPrice) {
-                if (!query.$and) query.$and = []
-                query.$and.push({ price: { $lte: parseInt(maxPrice) } })
+                filtered = filtered.filter(p => p.price <= parseInt(maxPrice));
             }
-
-            const properties = await db.collection('properties')
-                .find(query)
-                .sort({ is_featured: -1, created_at: -1 })
-                .toArray()
-
-            if (properties && properties.length > 0) {
-                list = properties.map(({ _id, ...rest }) => sanitizePropertyPhotos(rest))
-            }
+            list = filtered;
         }
     } catch (err) {
         console.warn('MongoDB fetch error in getInitialProperties:', err.message)

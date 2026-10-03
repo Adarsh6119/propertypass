@@ -176,7 +176,13 @@ let cachedDb = null
 
 async function connectToMongo() {
   if (cachedDb) {
-    return cachedDb
+    try {
+      await cachedDb.command({ ping: 1 })
+      return cachedDb
+    } catch {
+      cachedDb = null
+      cachedClient = null
+    }
   }
 
   if (!process.env.MONGO_URL) {
@@ -186,23 +192,26 @@ async function connectToMongo() {
   try {
     if (!cachedClient) {
       cachedClient = new MongoClient(process.env.MONGO_URL, {
-        serverSelectionTimeoutMS: 2000,
-        connectTimeoutMS: 2000,
-        socketTimeoutMS: 10000,
-        maxPoolSize: 10,
+        serverSelectionTimeoutMS: 10000,
+        connectTimeoutMS: 10000,
+        socketTimeoutMS: 30000,
+        maxPoolSize: 20,
       })
       await cachedClient.connect()
     }
 
-    cachedDb = cachedClient.db(process.env.DB_NAME || 'propertypass')
+    const testDb = cachedClient.db(process.env.DB_NAME || 'propertypass')
+    await testDb.command({ ping: 1 })
+    cachedDb = testDb
     return cachedDb
   } catch (error) {
     console.warn('MongoDB connection error, falling back to in-memory store:', error.message)
     cachedClient = null
-    cachedDb = createInMemoryDb()
-    return cachedDb
+    cachedDb = null
+    return createInMemoryDb()
   }
 }
+
 
 // ─── Supabase Server Client (created fresh per-request) ─────────────────────
 function createSupabaseServer(cookieStore) {
@@ -863,10 +872,20 @@ async function handleRoute(request, { params }) {
         query.$and.push({ price: { $lte: parseInt(maxPrice) } })
       }
 
-      const properties = await db.collection('properties')
-        .find(query)
-        .sort({ is_featured: -1, created_at: -1 })
-        .toArray()
+      let properties = []
+      try {
+        properties = await db.collection('properties')
+          .find(query)
+          .sort({ is_featured: -1, created_at: -1 })
+          .toArray()
+      } catch (dbErr) {
+        console.warn('MongoDB query failed in /properties/public, falling back to in-memory store:', dbErr.message)
+        const fallbackDb = createInMemoryDb()
+        properties = await fallbackDb.collection('properties')
+          .find(query)
+          .sort({ is_featured: -1, created_at: -1 })
+          .toArray()
+      }
 
       const cleaned = properties.map(({ _id, ...rest }) => rest)
       return handleCORS(NextResponse.json({ properties: cleaned }))
