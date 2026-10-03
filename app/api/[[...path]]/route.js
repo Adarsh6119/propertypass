@@ -192,10 +192,10 @@ async function connectToMongo() {
   try {
     if (!cachedClient) {
       cachedClient = new MongoClient(process.env.MONGO_URL, {
-        serverSelectionTimeoutMS: 10000,
-        connectTimeoutMS: 10000,
-        socketTimeoutMS: 30000,
-        maxPoolSize: 20,
+        serverSelectionTimeoutMS: 2000,
+        connectTimeoutMS: 2000,
+        socketTimeoutMS: 10000,
+        maxPoolSize: 10,
       })
       await cachedClient.connect()
     }

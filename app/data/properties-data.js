@@ -137,18 +137,20 @@ export const staticFeaturedProperties = [
 
 let cachedClient = null;
 let cachedDb = null;
+let isMongoDisabled = false;
 
 async function getMongoDb() {
+    if (isMongoDisabled) return null;
     if (cachedDb) return cachedDb;
     if (!process.env.MONGO_URL) return null;
     try {
         if (!cachedClient) {
             const { MongoClient } = await import('mongodb');
             cachedClient = new MongoClient(process.env.MONGO_URL, {
-                serverSelectionTimeoutMS: 10000,
-                connectTimeoutMS: 10000,
-                socketTimeoutMS: 30000,
-                maxPoolSize: 25,
+                serverSelectionTimeoutMS: 2000,
+                connectTimeoutMS: 2000,
+                socketTimeoutMS: 5000,
+                maxPoolSize: 10,
             });
             await cachedClient.connect();
         }
@@ -159,11 +161,11 @@ async function getMongoDb() {
     } catch (err) {
         cachedClient = null;
         cachedDb = null;
+        isMongoDisabled = true;
         console.warn('MongoDB query failed in properties-data, using static fallback:', err.message);
         return null;
     }
 }
-
 
 // Simple deterministic hash so every crawl sees the same VDA number for a given locality
 function localityHash(str) {
@@ -261,20 +263,25 @@ async function getAllDbProperties() {
     }
     const db = await getMongoDb();
     if (!db) return null;
-    const properties = await db.collection('properties')
-        .find({
-            $or: [
-                { verification_status: 'verified' },
-                { is_published: true }
-            ]
-        })
-        .sort({ is_featured: -1, created_at: -1 })
-        .toArray();
+    try {
+        const properties = await db.collection('properties')
+            .find({
+                $or: [
+                    { verification_status: 'verified' },
+                    { is_published: true }
+                ]
+            })
+            .sort({ is_featured: -1, created_at: -1 })
+            .toArray();
 
-    if (properties && properties.length > 0) {
-        allDbPropertiesCache = properties.map(({ _id, ...rest }) => sanitizePropertyPhotos(rest));
-        lastCacheTime = Date.now();
-        return allDbPropertiesCache;
+        if (properties && properties.length > 0) {
+            allDbPropertiesCache = properties.map(({ _id, ...rest }) => sanitizePropertyPhotos(rest));
+            lastCacheTime = Date.now();
+            return allDbPropertiesCache;
+        }
+    } catch (err) {
+        isMongoDisabled = true;
+        console.warn('getAllDbProperties query error:', err.message);
     }
     return null;
 }
@@ -331,26 +338,11 @@ export async function getInitialProperties({ featuredOnly = false, locality = ''
 export async function getVdaPlotsLowToHigh() {
     let properties = []
     try {
-        const db = await getMongoDb();
-        if (db) {
-            properties = await db.collection('properties')
-                .find({
-                    $and: [
-                        { property_type: 'plot' },
-                        {
-                            $or: [
-                                { vda_approval_number: { $exists: true, $ne: '' } },
-                                { title: { $regex: /VDA/i } },
-                                { description: { $regex: /VDA/i } }
-                            ]
-                        }
-                    ]
-                })
-                .sort({ price: 1 })
-                .toArray()
-
-            if (properties && properties.length > 0) {
-                return properties.map(({ _id, ...rest }) => rest)
+        const allProps = await getAllDbProperties();
+        if (allProps && allProps.length > 0) {
+            properties = allProps.filter(p => p.property_type === 'plot' && (p.vda_approval_number || (p.title && p.title.toLowerCase().includes('vda'))));
+            if (properties.length > 0) {
+                return properties.sort((a, b) => (a.price || 0) - (b.price || 0));
             }
         }
     } catch (err) {
@@ -366,19 +358,17 @@ export async function getPropertyById(id) {
     if (!id) return null
 
     try {
-        const db = await getMongoDb();
-        if (db) {
-            const prop = await db.collection('properties').findOne({ id })
-            if (prop) {
-                const { _id, ...cleaned } = prop
-                return cleaned
-            }
+        const allProps = await getAllDbProperties();
+        if (allProps && allProps.length > 0) {
+            const found = allProps.find(p => String(p.id) === String(id));
+            if (found) return sanitizePropertyPhotos(found);
         }
     } catch (err) {
         console.warn('MongoDB query failed in getPropertyById:', err.message)
     }
 
-    return staticFeaturedProperties.find(p => p.id === id) || null
+    const staticMatch = staticFeaturedProperties.find(p => String(p.id) === String(id));
+    return staticMatch ? sanitizePropertyPhotos(staticMatch) : null;
 }
 
 
