@@ -11,13 +11,14 @@ import { Badge } from '@/components/ui/badge'
 import Header from '@/app/components/Header'
 import Footer from '@/app/components/Footer'
 import PropertyGallery from '@/components/property/PropertyGallery'
-import { getPropertyById, getInitialProperties } from '@/app/data/properties-data'
+import { getPropertyById, staticFeaturedProperties } from '@/app/data/properties-data'
 
 export const revalidate = 3600
+export const dynamicParams = true
 
 export async function generateStaticParams() {
-    const properties = await getInitialProperties()
-    return (properties || []).map((prop) => ({
+    // Use only static properties for build — DB properties render on-demand via ISR
+    return staticFeaturedProperties.map((prop) => ({
         id: String(prop.id),
     }))
 }

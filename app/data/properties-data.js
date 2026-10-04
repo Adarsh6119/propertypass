@@ -154,6 +154,7 @@ function getTargetDbName() {
 }
 
 async function getMongoDb() {
+    if (process.env.NEXT_PHASE === 'phase-production-build') return null;
     if (cachedDb) return cachedDb;
     if (!process.env.MONGO_URL) return null;
     try {
