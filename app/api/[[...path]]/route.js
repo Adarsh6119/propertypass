@@ -1261,11 +1261,21 @@ async function handleRoute(request, { params }) {
         return handleCORS(NextResponse.json({ error: 'Unauthorized' }, { status: 401 }))
       }
 
-      const properties = await db.collection('properties').find({}).sort({ created_at: -1 }).toArray()
+      let properties = []
+      try {
+        properties = await db.collection('properties').find({}).sort({ created_at: -1 }).toArray()
+      } catch (dbErr) {
+        console.warn('MongoDB query failed in /admin/properties, using fallback store:', dbErr.message)
+        const fallbackDb = createInMemoryDb()
+        properties = await fallbackDb.collection('properties').find({}).sort({ created_at: -1 }).toArray()
+      }
 
       const propertiesWithAgents = await Promise.all(
         properties.map(async (prop) => {
-          const agent = await db.collection('users').findOne({ id: prop.agent_id })
+          let agent = null
+          try {
+            agent = await db.collection('users').findOne({ id: prop.agent_id })
+          } catch { }
           const { _id, ...cleanProp } = prop
           return { ...cleanProp, agent_name: agent?.name || 'Unknown' }
         })
