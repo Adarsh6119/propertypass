@@ -1,4 +1,11 @@
 import { localities } from './localities.js';
+import dns from 'dns';
+
+try {
+    dns.setServers(['8.8.8.8', '1.1.1.1', '8.8.4.4']);
+} catch (e) {
+    // Ignore DNS errors if unsupported
+}
 
 const VARIED_PLOT_PHOTOS = [
     'https://images.unsplash.com/photo-1500382017468-9049fed747ef?q=75&w=800&auto=format&fit=crop',
@@ -137,32 +144,43 @@ export const staticFeaturedProperties = [
 
 let cachedClient = null;
 let cachedDb = null;
-let isMongoDisabled = false;
+
+function getTargetDbName() {
+    if (process.env.DB_NAME) return process.env.DB_NAME;
+    const url = process.env.MONGO_URL || '';
+    const match = url.match(/\/([a-zA-Z0-9_-]+)\?/);
+    if (match && match[1]) return match[1];
+    return 'test';
+}
 
 async function getMongoDb() {
-    if (isMongoDisabled) return null;
     if (cachedDb) return cachedDb;
     if (!process.env.MONGO_URL) return null;
     try {
+        try {
+            const dns = await import('dns');
+            dns.setServers(['8.8.8.8', '1.1.1.1', '8.8.4.4']);
+        } catch (e) {}
+
         if (!cachedClient) {
             const { MongoClient } = await import('mongodb');
             cachedClient = new MongoClient(process.env.MONGO_URL, {
-                serverSelectionTimeoutMS: 2000,
-                connectTimeoutMS: 2000,
-                socketTimeoutMS: 5000,
+                serverSelectionTimeoutMS: 10000,
+                connectTimeoutMS: 10000,
+                socketTimeoutMS: 30000,
                 maxPoolSize: 10,
             });
             await cachedClient.connect();
         }
-        const testDb = cachedClient.db(process.env.DB_NAME || 'propertypass');
+        const dbName = getTargetDbName();
+        const testDb = cachedClient.db(dbName);
         await testDb.command({ ping: 1 });
         cachedDb = testDb;
         return cachedDb;
     } catch (err) {
         cachedClient = null;
         cachedDb = null;
-        isMongoDisabled = true;
-        console.warn('MongoDB query failed in properties-data, using static fallback:', err.message);
+        console.warn('MongoDB connection warning in properties-data:', err.message);
         return null;
     }
 }
@@ -280,7 +298,6 @@ async function getAllDbProperties() {
             return allDbPropertiesCache;
         }
     } catch (err) {
-        isMongoDisabled = true;
         console.warn('getAllDbProperties query error:', err.message);
     }
     return null;
