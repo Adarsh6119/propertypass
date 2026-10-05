@@ -8,16 +8,16 @@ try {
 }
 
 const VARIED_PLOT_PHOTOS = [
-    'https://images.unsplash.com/photo-1500382017468-9049fed747ef?q=75&w=800&auto=format&fit=crop',
-    'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=75&w=800&auto=format&fit=crop',
-    'https://images.unsplash.com/photo-1524813686514-a57563d77965?q=75&w=800&auto=format&fit=crop',
-    'https://images.unsplash.com/photo-1592595896551-12b371d546d5?q=75&w=800&auto=format&fit=crop',
-    'https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?q=75&w=800&auto=format&fit=crop',
-    'https://images.unsplash.com/photo-1500076656116-558758c991c1?q=75&w=800&auto=format&fit=crop',
-    'https://images.unsplash.com/photo-1513836279014-a89f7a76ae86?q=75&w=800&auto=format&fit=crop',
-    'https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=75&w=800&auto=format&fit=crop',
-    'https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?q=75&w=800&auto=format&fit=crop',
-    'https://images.unsplash.com/photo-1506744038136-46273834b3fb?q=75&w=800&auto=format&fit=crop'
+    '/images/blog/rudra-vihar-township-guide.png',
+    '/images/blog/anand-kashi-township-guide.png',
+    '/images/blog/vda-kallipur-residential-plot-scheme-guide.png',
+    '/images/blog/vda-lalpur-housing-scheme-guide.png',
+    '/images/blog/sports-city-ganjari-guide.png',
+    '/images/blog/plot-verification-checklist.png',
+    '/images/blog/vda-group-housing-flats.png',
+    '/images/blog/vda-transport-nagar-scheme-guide.png',
+    '/images/blog/building-house-agricultural-land-without-vda-approval.png',
+    '/images/blog/vda-plot-vs-private-colony-plot-varanasi-guide.png'
 ];
 
 export const staticFeaturedProperties = [
