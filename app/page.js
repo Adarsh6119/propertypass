@@ -17,6 +17,8 @@ import LivePropertyGrid from '@/app/components/LivePropertyGrid'
 import StaticPropertyList from '@/app/components/StaticPropertyList'
 import { getInitialProperties } from '@/app/data/properties-data'
 
+export const revalidate = 60; // ISR: revalidate every 60 seconds so new DB properties show up quickly
+
 export const metadata = {
   title: 'Plot Verification in Varanasi | RERA & VDA Approved Property Check — PropertyPass',
   description: 'Free plot verification in Varanasi ✅ Check VDA approval, RERA status, circle rate & land records online. 500+ plots verified. Protect your investment with PropertyPass — Varanasi\'s #1 property verification service.',

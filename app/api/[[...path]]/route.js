@@ -804,11 +804,15 @@ async function handleRoute(request, { params }) {
       const featuredOnly = searchParams.get('featured') === 'true'
 
       let query = {
-        $or: [
-          { verification_status: 'verified' },
-          { is_published: true }
-        ],
-        verification_status: { $ne: 'rejected' }
+        $and: [
+          {
+            $or: [
+              { verification_status: 'verified' },
+              { is_published: true }
+            ]
+          },
+          { verification_status: { $ne: 'rejected' } }
+        ]
       }
 
       if (featuredOnly) {
@@ -849,11 +853,15 @@ async function handleRoute(request, { params }) {
         // Fallback: If no matching property for this specific locality filter, fetch all DB properties
         if ((!properties || properties.length === 0) && locality && locality !== 'all') {
           const fallbackQuery = {
-            $or: [
-              { verification_status: 'verified' },
-              { is_published: true }
-            ],
-            verification_status: { $ne: 'rejected' }
+            $and: [
+              {
+                $or: [
+                  { verification_status: 'verified' },
+                  { is_published: true }
+                ]
+              },
+              { verification_status: { $ne: 'rejected' } }
+            ]
           }
           properties = await db.collection('properties')
             .find(fallbackQuery)
@@ -917,11 +925,13 @@ async function handleRoute(request, { params }) {
         location,
         price: parseInt(price),
         description: description || '',
+        property_type: 'plot',
         docs: docs || [],
         photos: photos || [],
         locality: locality || '',
         size: size || '',
         verification_status: 'pending',
+        is_published: true,
         qr_url: `${baseUrl}/verify/${propertyId}`,
         created_at: new Date(),
         updated_at: new Date(),

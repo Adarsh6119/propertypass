@@ -360,108 +360,95 @@ async function getAllDbProperties() {
 }
 
 export async function getInitialProperties({ featuredOnly = false, locality = '', maxPrice = null } = {}) {
-    let list = []
-    let allProps = []
+    let dbProps = []
     try {
-        allProps = await getAllDbProperties() || [];
-        if (allProps.length > 0) {
-            let filtered = [...allProps];
-            if (featuredOnly) {
-                filtered = filtered.filter(p => p.is_featured);
-            }
-            if (locality && locality !== 'all') {
-                const clean = locality.toLowerCase().replace('-varanasi', '').replace(/-/g, ' ').trim();
-                if (clean) {
-                    filtered = filtered.filter(p =>
-                        (p.locality && p.locality.toLowerCase().includes(clean)) ||
-                        (p.location && p.location.toLowerCase().includes(clean)) ||
-                        (p.title && p.title.toLowerCase().includes(clean))
-                    );
-                }
-            }
-            if (maxPrice) {
-                filtered = filtered.filter(p => p.price <= parseInt(maxPrice));
-            }
-            list = filtered;
-        }
+        dbProps = await getAllDbProperties() || [];
     } catch (err) {
         console.warn('MongoDB fetch error in getInitialProperties:', err.message)
     }
 
-    // Fallback 1: If no specific locality match found, return all DB properties
-    if ((!list || list.length === 0) && allProps.length > 0) {
-        list = [...allProps];
-        if (maxPrice) {
-            list = list.filter(p => p.price <= parseInt(maxPrice));
+    // ALWAYS merge DB properties + static hardcoded properties (deduplicate by ID)
+    const dbIds = new Set(dbProps.map(p => p.id));
+    const extraStaticProps = staticFeaturedProperties.filter(p => !dbIds.has(p.id));
+    let allProps = [...dbProps, ...extraStaticProps];
+
+    // Apply filters
+    let filtered = [...allProps];
+
+    if (featuredOnly) {
+        const featuredFiltered = filtered.filter(p => p.is_featured);
+        // Only apply featured filter if it returns results, otherwise show all
+        if (featuredFiltered.length > 0) {
+            filtered = featuredFiltered;
         }
     }
 
-    // Fallback 2: If DB returned nothing at all, use hardcoded staticFeaturedProperties
-    if (!list || list.length === 0) {
-        let staticList = [...staticFeaturedProperties];
-        if (featuredOnly) {
-            staticList = staticList.filter(p => p.is_featured);
-        }
-        if (locality && locality !== 'all') {
-            const clean = locality.toLowerCase().replace('-varanasi', '').replace(/-/g, ' ').trim();
-            if (clean) {
-                const localityFiltered = staticList.filter(p =>
-                    (p.locality && p.locality.toLowerCase().includes(clean)) ||
-                    (p.location && p.location.toLowerCase().includes(clean)) ||
-                    (p.title && p.title.toLowerCase().includes(clean))
-                );
-                if (localityFiltered.length > 0) staticList = localityFiltered;
+    if (locality && locality !== 'all') {
+        const clean = locality.toLowerCase().replace('-varanasi', '').replace(/-/g, ' ').trim();
+        if (clean) {
+            const localityFiltered = filtered.filter(p =>
+                (p.locality && p.locality.toLowerCase().includes(clean)) ||
+                (p.location && p.location.toLowerCase().includes(clean)) ||
+                (p.title && p.title.toLowerCase().includes(clean))
+            );
+            // Only apply locality filter if it returns results, otherwise show all
+            if (localityFiltered.length > 0) {
+                filtered = localityFiltered;
             }
         }
-        if (maxPrice) {
-            staticList = staticList.filter(p => p.price <= parseInt(maxPrice));
-        }
-        list = staticList;
     }
 
-    return (list || []).map(sanitizePropertyPhotos)
+    if (maxPrice) {
+        filtered = filtered.filter(p => p.price <= parseInt(maxPrice));
+    }
+
+    // Sort: featured first, then by date
+    filtered.sort((a, b) => {
+        if (a.is_featured && !b.is_featured) return -1;
+        if (!a.is_featured && b.is_featured) return 1;
+        return new Date(b.created_at || 0) - new Date(a.created_at || 0);
+    });
+
+    return (filtered || []).map(sanitizePropertyPhotos)
 }
 
 export async function getVdaPlotsLowToHigh() {
-    let properties = []
+    let dbProps = []
     try {
-        const allProps = await getAllDbProperties() || [];
-        if (allProps.length > 0) {
-            properties = allProps.filter(p => p.property_type === 'plot' || (p.title && p.title.toLowerCase().includes('vda')));
-            if (properties.length > 0) {
-                return properties.sort((a, b) => (a.price || 0) - (b.price || 0));
-            }
-            return allProps.sort((a, b) => (a.price || 0) - (b.price || 0));
-        }
+        dbProps = await getAllDbProperties() || [];
     } catch (err) {
         console.warn('MongoDB query failed in getVdaPlotsLowToHigh:', err.message)
     }
 
-    // Fallback: use hardcoded properties if DB is unavailable
-    const staticPlots = staticFeaturedProperties.filter(p => p.property_type === 'plot' || (p.title && p.title.toLowerCase().includes('vda')));
-    if (staticPlots.length > 0) return staticPlots.sort((a, b) => (a.price || 0) - (b.price || 0));
-    return staticFeaturedProperties.sort((a, b) => (a.price || 0) - (b.price || 0))
+    // Merge DB + static (deduplicate by ID)
+    const dbIds = new Set(dbProps.map(p => p.id));
+    const extraStatic = staticFeaturedProperties.filter(p => !dbIds.has(p.id));
+    const allProps = [...dbProps, ...extraStatic];
+
+    const vdaPlots = allProps.filter(p => p.property_type === 'plot' || (p.title && p.title.toLowerCase().includes('vda')));
+    if (vdaPlots.length > 0) {
+        return vdaPlots.sort((a, b) => (a.price || 0) - (b.price || 0));
+    }
+    return allProps.sort((a, b) => (a.price || 0) - (b.price || 0));
 }
 
 export async function getPropertyById(id) {
     if (!id) return null
 
     try {
-        const allProps = await getAllDbProperties() || [];
-        if (allProps.length > 0) {
-            const found = allProps.find(p => String(p.id) === String(id));
+        const dbProps = await getAllDbProperties() || [];
+        if (dbProps.length > 0) {
+            const found = dbProps.find(p => String(p.id) === String(id));
             if (found) return sanitizePropertyPhotos(found);
         }
     } catch (err) {
         console.warn('MongoDB query failed in getPropertyById:', err.message)
     }
 
-    // Fallback: search in hardcoded properties if DB is unavailable
+    // Also search in hardcoded properties
     const staticFound = staticFeaturedProperties.find(p => String(p.id) === String(id));
     if (staticFound) return sanitizePropertyPhotos(staticFound);
 
     return null
 }
-
-
 
