@@ -1,11 +1,5 @@
 import { localities } from './localities.js';
-import dns from 'dns';
 
-try {
-    dns.setServers(['8.8.8.8', '1.1.1.1', '8.8.4.4']);
-} catch (e) {
-    // Ignore DNS errors if unsupported
-}
 
 const VARIED_PLOT_PHOTOS = [
     '/images/plots/5b241077-1652-48de-9806-068144868be6-0.jpg',
@@ -332,7 +326,7 @@ const CACHE_TTL_MS = 10000; // 10 seconds cache
 
 async function getAllDbProperties() {
     const now = Date.now();
-    if (allDbPropertiesCache && (now - lastCacheTime < CACHE_TTL_MS)) {
+    if (allDbPropertiesCache && allDbPropertiesCache.length > 0 && (now - lastCacheTime < CACHE_TTL_MS)) {
         return allDbPropertiesCache;
     }
     const db = await getMongoDb();
@@ -353,8 +347,14 @@ async function getAllDbProperties() {
             lastCacheTime = Date.now();
             return allDbPropertiesCache;
         }
+        // DB returned empty — do NOT cache null, return null so static fallback kicks in
+        return null;
     } catch (err) {
         console.warn('getAllDbProperties query error:', err.message);
+        // On error do NOT clear the cache — keep serving stale data if we have it
+        if (allDbPropertiesCache && allDbPropertiesCache.length > 0) {
+            return allDbPropertiesCache;
+        }
     }
     return null;
 }

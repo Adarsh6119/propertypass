@@ -5,6 +5,7 @@ import { cookies } from 'next/headers'
 import { createServerClient } from '@supabase/ssr'
 import nodemailer from 'nodemailer'
 import { getBlogPosts } from '@/app/data/blog-posts'
+import { staticFeaturedProperties } from '@/app/data/properties-data'
 
 import dns from 'dns'
 
@@ -843,15 +844,15 @@ async function handleRoute(request, { params }) {
         query.$and.push({ price: { $lte: parseInt(maxPrice) } })
       }
 
-      let properties = []
+      let dbProperties = []
       try {
-        properties = await db.collection('properties')
+        dbProperties = await db.collection('properties')
           .find(query)
           .sort({ is_featured: -1, created_at: -1 })
           .toArray()
 
         // Fallback: If no matching property for this specific locality filter, fetch all DB properties
-        if ((!properties || properties.length === 0) && locality && locality !== 'all') {
+        if ((!dbProperties || dbProperties.length === 0) && locality && locality !== 'all') {
           const fallbackQuery = {
             $and: [
               {
@@ -863,22 +864,50 @@ async function handleRoute(request, { params }) {
               { verification_status: { $ne: 'rejected' } }
             ]
           }
-          properties = await db.collection('properties')
+          dbProperties = await db.collection('properties')
             .find(fallbackQuery)
             .sort({ is_featured: -1, created_at: -1 })
             .toArray()
         }
       } catch (dbErr) {
-        console.warn('MongoDB query failed in /properties/public, falling back to in-memory store:', dbErr.message)
-        const fallbackDb = createInMemoryDb()
-        properties = await fallbackDb.collection('properties')
-          .find(query)
-          .sort({ is_featured: -1, created_at: -1 })
-          .toArray()
+        console.warn('MongoDB query failed in /properties/public:', dbErr.message)
+        dbProperties = []
       }
 
-      const cleaned = properties.map(({ _id, ...rest }) => rest)
-      return handleCORS(NextResponse.json({ properties: cleaned }))
+      // ALWAYS merge DB properties with static hardcoded properties (deduplicate by id)
+      const cleaned = dbProperties.map(({ _id, ...rest }) => rest)
+      const dbIds = new Set(cleaned.map(p => p.id))
+      const extraStatic = staticFeaturedProperties.filter(p => !dbIds.has(p.id))
+      let allProperties = [...cleaned, ...extraStatic]
+
+      // Re-apply filters on the merged set (static props need filtering too)
+      if (featuredOnly) {
+        const featuredFiltered = allProperties.filter(p => p.is_featured)
+        if (featuredFiltered.length > 0) allProperties = featuredFiltered
+      }
+      if (locality && locality !== 'all' && locality.trim() !== '') {
+        const cleanLoc = locality.toLowerCase().replace('-varanasi', '').replace(/-/g, ' ').trim()
+        if (cleanLoc && cleanLoc !== 'all' && cleanLoc !== 'general') {
+          const locFiltered = allProperties.filter(p =>
+            (p.locality && p.locality.toLowerCase().includes(cleanLoc)) ||
+            (p.location && p.location.toLowerCase().includes(cleanLoc)) ||
+            (p.title && p.title.toLowerCase().includes(cleanLoc))
+          )
+          if (locFiltered.length > 0) allProperties = locFiltered
+        }
+      }
+      if (maxPrice) {
+        allProperties = allProperties.filter(p => (p.price || 0) <= parseInt(maxPrice))
+      }
+
+      // Sort: featured first, then newest
+      allProperties.sort((a, b) => {
+        if (a.is_featured && !b.is_featured) return -1
+        if (!a.is_featured && b.is_featured) return 1
+        return new Date(b.created_at || 0) - new Date(a.created_at || 0)
+      })
+
+      return handleCORS(NextResponse.json({ properties: allProperties }))
     }
 
     // GET /api/properties/[id] — Public single property detail
