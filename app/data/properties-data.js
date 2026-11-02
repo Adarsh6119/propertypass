@@ -1,5 +1,11 @@
 import { localities } from './localities.js';
+import dns from 'dns';
 
+try {
+    dns.setServers(['8.8.8.8', '1.1.1.1', '8.8.4.4']);
+} catch (e) {
+    // Ignore DNS errors if unsupported
+}
 
 const VARIED_PLOT_PHOTOS = [
     '/images/plots/5b241077-1652-48de-9806-068144868be6-0.jpg',
@@ -256,188 +262,6 @@ export const staticFeaturedProperties = [
     "qr_url": "https://www.propertypass.in/verify/907e5eae-0efd-4be3-9239-a175d472acb7",
     "created_at": "2026-08-10T11:33:15.425Z",
     "updated_at": "2026-08-10T17:00:55.820Z"
-  },
-  {
-    "id": "c5f5a1c2-4987-4f2f-96f8-3c2505cbf958",
-    "agent_id": "admin",
-    "agent_name": "Admin",
-    "title": "Duplex in Susuwahi, Hyderabad Gate",
-    "property_type": "house",
-    "price": 8700000,
-    "size": "600",
-    "location": "Susuwahi, Hyderabad Gate",
-    "locality": "susuwahi",
-    "description": "A great opportunity to own a residential plot in Susuwahi, near Hyderabad Gate, Varanasi. Ideal for building your dream home or making a long-term property investment, with convenient access to nearby residential areas and local amenities.",
-    "bedrooms": "",
-    "bathrooms": "",
-    "vda_approval_number": "",
-    "verification_status": "verified",
-    "is_published": true,
-    "is_featured": true,
-    "photos": [
-      "/images/plots/c5f5a1c2-4987-4f2f-96f8-3c2505cbf958-0.jpg"
-    ],
-    "owner_contact": "8400565666",
-    "verified_by_admin": true,
-    "qr_url": "https://www.propertypass.in/verify/c5f5a1c2-4987-4f2f-96f8-3c2505cbf958",
-    "created_at": "2026-10-22T11:50:46.477Z",
-    "updated_at": "2026-10-22T11:50:46.477Z"
-  },
-  {
-    "id": "80fa09e4-af2f-4e72-92b4-a74e8f901fac",
-    "agent_id": "admin",
-    "agent_name": "Admin",
-    "title": "Plot in Durgakund",
-    "property_type": "plot",
-    "price": 95500000,
-    "size": "3403",
-    "location": "Saket mandap, Durgakund",
-    "locality": "durgakund",
-    "description": "Premium residential plot available in Varanasi, offering an excellent opportunity for investment or building your dream home. The property spans 2.5 biswa, with a total asking price of ₹9,55,00,000. Ideal for buyers looking for valuable residential land in a prime location.",
-    "bedrooms": "",
-    "bathrooms": "",
-    "vda_approval_number": "",
-    "verification_status": "verified",
-    "is_published": true,
-    "is_featured": true,
-    "photos": [
-      "/images/plots/80fa09e4-af2f-4e72-92b4-a74e8f901fac-0.jpg"
-    ],
-    "owner_contact": "8400565666",
-    "verified_by_admin": true,
-    "qr_url": "https://www.propertypass.in/verify/80fa09e4-af2f-4e72-92b4-a74e8f901fac",
-    "created_at": "2026-10-22T11:25:03.666Z",
-    "updated_at": "2026-10-22T11:25:03.666Z"
-  },
-  {
-    "id": "51a4fb43-9b48-4ce8-8173-4fe050d85aed",
-    "agent_id": "admin",
-    "agent_name": "Admin",
-    "title": "Plot in Saket Nagar, Lanka",
-    "property_type": "plot",
-    "price": 60000000,
-    "size": "2220",
-    "location": "Saket Nagar",
-    "locality": "lanka",
-    "description": "Saket Nagar, Lanka, Varanasi is a residential locality offering a promising opportunity for homebuyers and property investors. With 2,220 plots, it provides options for those looking to build their dream home or invest in residential land in Varanasi.",
-    "bedrooms": "",
-    "bathrooms": "",
-    "vda_approval_number": "",
-    "verification_status": "verified",
-    "is_published": true,
-    "is_featured": true,
-    "photos": [
-      "/images/plots/51a4fb43-9b48-4ce8-8173-4fe050d85aed-0.jpg"
-    ],
-    "owner_contact": "8400565666",
-    "verified_by_admin": true,
-    "qr_url": "https://www.propertypass.in/verify/51a4fb43-9b48-4ce8-8173-4fe050d85aed",
-    "created_at": "2026-10-22T11:20:58.436Z",
-    "updated_at": "2026-10-22T11:20:58.436Z"
-  },
-  {
-    "id": "25e11460-c7ca-4dc6-979c-56dcbfa1e5fd",
-    "agent_id": "admin",
-    "agent_name": "Admin",
-    "title": "Luxurious Bungalow in Varanasi",
-    "property_type": "house",
-    "price": 140000000,
-    "size": "5890",
-    "location": "Varanasi",
-    "locality": "varanasi-cantt",
-    "description": "Experience luxury living in this beautiful bungalow in Varanasi, featuring elegant architecture, spacious interiors, lush greenery, and a peaceful environment. Perfect for those seeking comfort, privacy, and a premium lifestyle.",
-    "bedrooms": "",
-    "bathrooms": "",
-    "vda_approval_number": "",
-    "verification_status": "verified",
-    "is_published": true,
-    "is_featured": true,
-    "photos": [
-      "/images/plots/25e11460-c7ca-4dc6-979c-56dcbfa1e5fd-0.jpg"
-    ],
-    "owner_contact": "8400565655",
-    "verified_by_admin": true,
-    "qr_url": "https://www.propertypass.in/verify/25e11460-c7ca-4dc6-979c-56dcbfa1e5fd",
-    "created_at": "2026-10-22T11:13:57.126Z",
-    "updated_at": "2026-10-22T11:13:57.126Z"
-  },
-  {
-    "id": "62b807aa-8af3-473f-9e82-581460abfc74",
-    "agent_id": "admin",
-    "agent_name": "Admin",
-    "title": "VDA Approved plot in Rohania",
-    "property_type": "plot",
-    "price": 3600,
-    "size": "1000",
-    "location": "Darekhu, near Rudra Aadharshila Apartment, Rohaniya",
-    "locality": "rohania",
-    "description": "Rohania has potential for future growth due to Varanasi's urban expansion, improved road connectivity, residential development, and the Ganjari International Cricket Stadium. Over the next 3–6 years, demand for residential plots, housing, shops, and commercial properties may increase. However, actual growth and property appreciation will depend on infrastructure development and local demand.",
-    "bedrooms": "",
-    "bathrooms": "",
-    "vda_approval_number": "",
-    "verification_status": "verified",
-    "is_published": true,
-    "is_featured": true,
-    "photos": [
-      "/images/plots/62b807aa-8af3-473f-9e82-581460abfc74-0.jpg"
-    ],
-    "owner_contact": "8400565666",
-    "verified_by_admin": true,
-    "qr_url": "https://www.propertypass.in/verify/62b807aa-8af3-473f-9e82-581460abfc74",
-    "created_at": "2026-10-22T11:07:28.014Z",
-    "updated_at": "2026-10-22T11:07:28.014Z"
-  },
-  {
-    "id": "81cc3167-1739-430c-935c-acfd338034cd",
-    "agent_id": "admin",
-    "agent_name": "Admin",
-    "title": "VDA Approved plot in Gangapur, Rohania",
-    "property_type": "plot",
-    "price": 4200,
-    "size": "1000",
-    "location": "Gangapur, Rohania",
-    "locality": "rohania",
-    "description": "Gangapur has potential for future growth due to Varanasi's urban expansion, improved road connectivity, residential development, and the Ganjari International Cricket Stadium. Over the next 2–5 years, demand for residential plots, housing, shops, and commercial properties may increase. However, actual growth and property appreciation will depend on infrastructure development and local demand.",
-    "bedrooms": "",
-    "bathrooms": "",
-    "vda_approval_number": "",
-    "verification_status": "verified",
-    "is_published": true,
-    "is_featured": true,
-    "photos": [
-      "/images/plots/81cc3167-1739-430c-935c-acfd338034cd-0.jpg"
-    ],
-    "owner_contact": "8400565666",
-    "verified_by_admin": true,
-    "qr_url": "https://www.propertypass.in/verify/81cc3167-1739-430c-935c-acfd338034cd",
-    "created_at": "2026-10-22T09:39:30.901Z",
-    "updated_at": "2026-10-22T10:39:11.244Z"
-  },
-  {
-    "id": "c3827703-882b-4f39-9d37-239ac475b784",
-    "agent_id": "admin",
-    "agent_name": "Admin",
-    "title": "Plot in Ramnagar",
-    "property_type": "plot",
-    "price": 2000000,
-    "size": "1350",
-    "location": "Akauni, Ramnagar",
-    "locality": "ramnagar",
-    "description": "A well-located residential plot is available for sale at an attractive price of ₹20 Lakh (Twenty Lakh Rupees). The plot is suitable for building your dream home or as a long-term investment. Surrounded by a developing residential area with good connectivity and future growth potential.",
-    "bedrooms": "",
-    "bathrooms": "",
-    "vda_approval_number": "",
-    "verification_status": "verified",
-    "is_published": true,
-    "is_featured": true,
-    "photos": [
-      "/images/plots/c3827703-882b-4f39-9d37-239ac475b784-0.jpg"
-    ],
-    "owner_contact": "8400565666",
-    "verified_by_admin": true,
-    "qr_url": "https://www.propertypass.in/verify/c3827703-882b-4f39-9d37-239ac475b784",
-    "created_at": "2026-08-20T10:01:45.966Z",
-    "updated_at": "2026-08-20T10:01:45.966Z"
   }
 ];
 
@@ -508,7 +332,7 @@ const CACHE_TTL_MS = 10000; // 10 seconds cache
 
 async function getAllDbProperties() {
     const now = Date.now();
-    if (allDbPropertiesCache && allDbPropertiesCache.length > 0 && (now - lastCacheTime < CACHE_TTL_MS)) {
+    if (allDbPropertiesCache && (now - lastCacheTime < CACHE_TTL_MS)) {
         return allDbPropertiesCache;
     }
     const db = await getMongoDb();
@@ -529,108 +353,115 @@ async function getAllDbProperties() {
             lastCacheTime = Date.now();
             return allDbPropertiesCache;
         }
-        // DB returned empty — do NOT cache null, return null so static fallback kicks in
-        return null;
     } catch (err) {
         console.warn('getAllDbProperties query error:', err.message);
-        // On error do NOT clear the cache — keep serving stale data if we have it
-        if (allDbPropertiesCache && allDbPropertiesCache.length > 0) {
-            return allDbPropertiesCache;
-        }
     }
     return null;
 }
 
 export async function getInitialProperties({ featuredOnly = false, locality = '', maxPrice = null } = {}) {
-    let dbProps = []
+    let list = []
+    let allProps = []
     try {
-        dbProps = await getAllDbProperties() || [];
+        allProps = await getAllDbProperties() || [];
+        if (allProps.length > 0) {
+            let filtered = [...allProps];
+            if (featuredOnly) {
+                filtered = filtered.filter(p => p.is_featured);
+            }
+            if (locality && locality !== 'all') {
+                const clean = locality.toLowerCase().replace('-varanasi', '').replace(/-/g, ' ').trim();
+                if (clean) {
+                    filtered = filtered.filter(p =>
+                        (p.locality && p.locality.toLowerCase().includes(clean)) ||
+                        (p.location && p.location.toLowerCase().includes(clean)) ||
+                        (p.title && p.title.toLowerCase().includes(clean))
+                    );
+                }
+            }
+            if (maxPrice) {
+                filtered = filtered.filter(p => p.price <= parseInt(maxPrice));
+            }
+            list = filtered;
+        }
     } catch (err) {
         console.warn('MongoDB fetch error in getInitialProperties:', err.message)
     }
 
-    // ALWAYS merge DB properties + static hardcoded properties (deduplicate by ID)
-    const dbIds = new Set(dbProps.map(p => p.id));
-    const extraStaticProps = staticFeaturedProperties.filter(p => !dbIds.has(p.id));
-    let allProps = [...dbProps, ...extraStaticProps];
-
-    // Apply filters
-    let filtered = [...allProps];
-
-    if (featuredOnly) {
-        const featuredFiltered = filtered.filter(p => p.is_featured);
-        // Only apply featured filter if it returns results, otherwise show all
-        if (featuredFiltered.length > 0) {
-            filtered = featuredFiltered;
+    // Fallback 1: If no specific locality match found, return all DB properties
+    if ((!list || list.length === 0) && allProps.length > 0) {
+        list = [...allProps];
+        if (maxPrice) {
+            list = list.filter(p => p.price <= parseInt(maxPrice));
         }
     }
 
-    if (locality && locality !== 'all') {
-        const clean = locality.toLowerCase().replace('-varanasi', '').replace(/-/g, ' ').trim();
-        if (clean) {
-            const localityFiltered = filtered.filter(p =>
-                (p.locality && p.locality.toLowerCase().includes(clean)) ||
-                (p.location && p.location.toLowerCase().includes(clean)) ||
-                (p.title && p.title.toLowerCase().includes(clean))
-            );
-            // Only apply locality filter if it returns results, otherwise show all
-            if (localityFiltered.length > 0) {
-                filtered = localityFiltered;
+    // Fallback 2: If DB returned nothing at all, use hardcoded staticFeaturedProperties
+    if (!list || list.length === 0) {
+        let staticList = [...staticFeaturedProperties];
+        if (featuredOnly) {
+            staticList = staticList.filter(p => p.is_featured);
+        }
+        if (locality && locality !== 'all') {
+            const clean = locality.toLowerCase().replace('-varanasi', '').replace(/-/g, ' ').trim();
+            if (clean) {
+                const localityFiltered = staticList.filter(p =>
+                    (p.locality && p.locality.toLowerCase().includes(clean)) ||
+                    (p.location && p.location.toLowerCase().includes(clean)) ||
+                    (p.title && p.title.toLowerCase().includes(clean))
+                );
+                if (localityFiltered.length > 0) staticList = localityFiltered;
             }
         }
+        if (maxPrice) {
+            staticList = staticList.filter(p => p.price <= parseInt(maxPrice));
+        }
+        list = staticList;
     }
 
-    if (maxPrice) {
-        filtered = filtered.filter(p => p.price <= parseInt(maxPrice));
-    }
-
-    // Sort: featured first, then by date
-    filtered.sort((a, b) => {
-        if (a.is_featured && !b.is_featured) return -1;
-        if (!a.is_featured && b.is_featured) return 1;
-        return new Date(b.created_at || 0) - new Date(a.created_at || 0);
-    });
-
-    return (filtered || []).map(sanitizePropertyPhotos)
+    return (list || []).map(sanitizePropertyPhotos)
 }
 
 export async function getVdaPlotsLowToHigh() {
-    let dbProps = []
+    let properties = []
     try {
-        dbProps = await getAllDbProperties() || [];
+        const allProps = await getAllDbProperties() || [];
+        if (allProps.length > 0) {
+            properties = allProps.filter(p => p.property_type === 'plot' || (p.title && p.title.toLowerCase().includes('vda')));
+            if (properties.length > 0) {
+                return properties.sort((a, b) => (a.price || 0) - (b.price || 0));
+            }
+            return allProps.sort((a, b) => (a.price || 0) - (b.price || 0));
+        }
     } catch (err) {
         console.warn('MongoDB query failed in getVdaPlotsLowToHigh:', err.message)
     }
 
-    // Merge DB + static (deduplicate by ID)
-    const dbIds = new Set(dbProps.map(p => p.id));
-    const extraStatic = staticFeaturedProperties.filter(p => !dbIds.has(p.id));
-    const allProps = [...dbProps, ...extraStatic];
-
-    const vdaPlots = allProps.filter(p => p.property_type === 'plot' || (p.title && p.title.toLowerCase().includes('vda')));
-    if (vdaPlots.length > 0) {
-        return vdaPlots.sort((a, b) => (a.price || 0) - (b.price || 0));
-    }
-    return allProps.sort((a, b) => (a.price || 0) - (b.price || 0));
+    // Fallback: use hardcoded properties if DB is unavailable
+    const staticPlots = staticFeaturedProperties.filter(p => p.property_type === 'plot' || (p.title && p.title.toLowerCase().includes('vda')));
+    if (staticPlots.length > 0) return staticPlots.sort((a, b) => (a.price || 0) - (b.price || 0));
+    return staticFeaturedProperties.sort((a, b) => (a.price || 0) - (b.price || 0))
 }
 
 export async function getPropertyById(id) {
     if (!id) return null
 
     try {
-        const dbProps = await getAllDbProperties() || [];
-        if (dbProps.length > 0) {
-            const found = dbProps.find(p => String(p.id) === String(id));
+        const allProps = await getAllDbProperties() || [];
+        if (allProps.length > 0) {
+            const found = allProps.find(p => String(p.id) === String(id));
             if (found) return sanitizePropertyPhotos(found);
         }
     } catch (err) {
         console.warn('MongoDB query failed in getPropertyById:', err.message)
     }
 
-    // Also search in hardcoded properties
+    // Fallback: search in hardcoded properties if DB is unavailable
     const staticFound = staticFeaturedProperties.find(p => String(p.id) === String(id));
     if (staticFound) return sanitizePropertyPhotos(staticFound);
 
     return null
 }
+
+
 

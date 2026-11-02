@@ -51,6 +51,7 @@ import { PieChart, Pie, Cell, Tooltip, Legend, ResponsiveContainer } from 'recha
 
 import { localities as allLocalitiesData } from '@/app/data/localities'
 import { compressImage } from '@/lib/imageCompressor'
+import BuyerLeadsCRM from '@/components/admin/BuyerLeadsCRM'
 
 // Clean and deduplicate locality list for admin dropdown (240+ localities)
 const ALL_LOCALITIES_LIST = Array.from(
@@ -121,24 +122,42 @@ export default function AdminDashboardPage() {
     }
   }
 
-  const handleUpdateBuyerLeadStatus = async (leadId, newStatus, notes, priority, followUpDate) => {
+  const handleUpdateBuyerLead = async (leadId, patchData) => {
+    // Optimistic state update so UI responds instantly
+    setBuyerLeads(prev => prev.map(l => {
+      if (l.id === leadId) {
+        const updated = { ...l, ...patchData }
+        if (patchData.new_call_log) {
+          updated.call_logs = [patchData.new_call_log, ...(Array.isArray(l.call_logs) ? l.call_logs : [])]
+        }
+        return updated
+      }
+      return l
+    }))
+
     try {
       const res = await fetch(`/api/admin/buyer-leads/${leadId}`, {
         method: 'PUT',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({
-          status: newStatus,
-          admin_notes: notes,
-          priority: priority,
-          follow_up_date: followUpDate
-        })
+        body: JSON.stringify(patchData)
       })
-      if (res.ok) {
+      if (!res.ok) {
+        console.error('Failed to update buyer lead on server:', await res.text())
         loadBuyerLeads()
       }
     } catch (err) {
-      console.error('Failed to update buyer lead status:', err)
+      console.error('Failed to update buyer lead:', err)
+      loadBuyerLeads()
     }
+  }
+
+  const handleUpdateBuyerLeadStatus = async (leadId, newStatus, notes, priority, followUpDate) => {
+    return handleUpdateBuyerLead(leadId, {
+      status: newStatus,
+      admin_notes: notes,
+      priority: priority,
+      follow_up_date: followUpDate
+    })
   }
 
   // Global Delete/Confirm Dialog State
@@ -1172,13 +1191,26 @@ export default function AdminDashboardPage() {
                                 {lead.sizeBudget}
                               </TableCell>
                               <TableCell>
-                                <Badge className={
-                                  lead.status === 'converted' ? 'bg-emerald-500/20 text-emerald-400 border-none' :
-                                  lead.status === 'contacted' ? 'bg-blue-500/20 text-blue-400 border-none' :
-                                  'bg-amber-500/20 text-amber-300 border-none'
-                                }>
-                                  {lead.status ? lead.status.toUpperCase() : 'NEW'}
-                                </Badge>
+                                <div className="flex items-center gap-1.5 flex-wrap">
+                                  <Badge className={
+                                    lead.status === 'converted' ? 'bg-emerald-500/20 text-emerald-400 border-none text-[10px]' :
+                                    lead.status === 'contacted' ? 'bg-blue-500/20 text-blue-400 border-none text-[10px]' :
+                                    lead.status === 'site_visit' ? 'bg-purple-500/20 text-purple-300 border-none text-[10px]' :
+                                    'bg-amber-500/20 text-amber-300 border-none text-[10px]'
+                                  }>
+                                    {lead.status ? lead.status.toUpperCase() : 'NEW'}
+                                  </Badge>
+                                  {lead.priority === 'hot' && (
+                                    <Badge className="bg-rose-500/20 text-rose-300 border-rose-500/30 text-[9px] px-1 py-0">
+                                      🔥 HOT
+                                    </Badge>
+                                  )}
+                                  {lead.priority === 'important' && (
+                                    <Badge className="bg-amber-500/20 text-amber-300 border-amber-500/30 text-[9px] px-1 py-0">
+                                      ⭐ VIP
+                                    </Badge>
+                                  )}
+                                </div>
                               </TableCell>
                             </TableRow>
                           ))
@@ -1911,273 +1943,21 @@ export default function AdminDashboardPage() {
             </Card>
           </TabsContent>
 
-          {/* Buyer Leads Tab — Full Locality Form CRM */}
-          <TabsContent value="buyer-leads" className="space-y-6">
-            {/* Stat Cards Row */}
-            {(() => {
-              const total = buyerLeads.length
-              const newLeads = buyerLeads.filter(l => !l.status || l.status === 'new').length
-              const contacted = buyerLeads.filter(l => l.status === 'contacted').length
-              const siteVisits = buyerLeads.filter(l => l.wantsSiteVisit || l.status === 'site_visit').length
-              const converted = buyerLeads.filter(l => l.status === 'converted').length
-
-              return (
-                <div className="grid grid-cols-2 md:grid-cols-5 gap-3">
-                  <Card className="bg-slate-900 border-slate-800">
-                    <CardContent className="p-3.5 text-center">
-                      <Phone className="h-5 w-5 mx-auto text-cyan-400 mb-1" />
-                      <p className="text-xl font-black text-white">{total}</p>
-                      <p className="text-[9px] font-bold uppercase tracking-wider text-slate-400">Total Buyer Leads</p>
-                    </CardContent>
-                  </Card>
-                  <Card className="bg-slate-900 border-yellow-500/40">
-                    <CardContent className="p-3.5 text-center">
-                      <Clock className="h-5 w-5 mx-auto text-yellow-400 mb-1" />
-                      <p className="text-xl font-black text-yellow-300">{newLeads}</p>
-                      <p className="text-[9px] font-bold uppercase tracking-wider text-yellow-400/80">New / Uncontacted</p>
-                    </CardContent>
-                  </Card>
-                  <Card className="bg-slate-900 border-blue-500/40">
-                    <CardContent className="p-3.5 text-center">
-                      <Users className="h-5 w-5 mx-auto text-blue-400 mb-1" />
-                      <p className="text-xl font-black text-blue-300">{contacted}</p>
-                      <p className="text-[9px] font-bold uppercase tracking-wider text-blue-400/80">Contacted / In Progress</p>
-                    </CardContent>
-                  </Card>
-                  <Card className="bg-slate-900 border-purple-500/40">
-                    <CardContent className="p-3.5 text-center">
-                      <MapPin className="h-5 w-5 mx-auto text-purple-400 mb-1" />
-                      <p className="text-xl font-black text-purple-300">{siteVisits}</p>
-                      <p className="text-[9px] font-bold uppercase tracking-wider text-purple-400/80">Site Visit Requested</p>
-                    </CardContent>
-                  </Card>
-                  <Card className="bg-slate-900 border-emerald-500/40">
-                    <CardContent className="p-3.5 text-center">
-                      <CheckCircle2 className="h-5 w-5 mx-auto text-emerald-400 mb-1" />
-                      <p className="text-xl font-black text-emerald-300">{converted}</p>
-                      <p className="text-[9px] font-bold uppercase tracking-wider text-emerald-400/80">Converted Deals</p>
-                    </CardContent>
-                  </Card>
-                </div>
-              )
-            })()}
-
-            {/* Search, Filters & Export */}
-            <Card className="bg-slate-900 border-slate-800">
-              <CardContent className="p-4">
-                <div className="flex flex-col md:flex-row gap-3 items-center">
-                  <div className="relative flex-1 w-full">
-                    <Search className="absolute left-3 top-1/2 -translate-y-1/2 h-4 w-4 text-slate-400" />
-                    <Input
-                      placeholder="Search by buyer name, phone, locality, requirement..."
-                      className="pl-10 bg-slate-950 border-slate-700 text-white placeholder:text-slate-500"
-                      value={buyerSearchTerm}
-                      onChange={(e) => setBuyerSearchTerm(e.target.value)}
-                    />
-                  </div>
-                  <Select value={buyerStatusFilter} onValueChange={setBuyerStatusFilter}>
-                    <SelectTrigger className="w-full md:w-[180px] bg-slate-950 border-slate-700 text-white">
-                      <SelectValue placeholder="Filter Status" />
-                    </SelectTrigger>
-                    <SelectContent className="bg-slate-900 border-slate-800 text-white">
-                      <SelectItem value="all">All Statuses</SelectItem>
-                      <SelectItem value="new">🟡 New</SelectItem>
-                      <SelectItem value="contacted">🔵 Contacted</SelectItem>
-                      <SelectItem value="site_visit">🟣 Site Visit Done</SelectItem>
-                      <SelectItem value="converted">🟢 Converted</SelectItem>
-                      <SelectItem value="lost">🔴 Lost</SelectItem>
-                    </SelectContent>
-                  </Select>
-                  <Button
-                    variant="outline"
-                    className="border-green-600 text-green-400 hover:bg-green-600/20 whitespace-nowrap gap-2"
-                    onClick={() => {
-                      window.open('/api/admin/buyer-leads?format=csv', '_blank')
-                    }}
-                  >
-                    <Download className="h-4 w-4" /> Export CSV
-                  </Button>
-                  <Button
-                    variant="ghost"
-                    className="text-slate-400 hover:text-white"
-                    onClick={loadBuyerLeads}
-                  >
-                    <Loader2 className="h-4 w-4 mr-1" /> Refresh
-                  </Button>
-                </div>
-              </CardContent>
-            </Card>
-
-            {/* Buyer Leads Table */}
-            <Card className="bg-slate-900 border-slate-800">
-              <CardContent className="p-0">
-                <div className="overflow-x-auto">
-                  <Table>
-                    <TableHeader>
-                      <TableRow className="border-slate-700 hover:bg-slate-900">
-                        <TableHead className="text-slate-400 font-black text-[10px] uppercase tracking-widest">Buyer Info</TableHead>
-                        <TableHead className="text-slate-400 font-black text-[10px] uppercase tracking-widest">Contact</TableHead>
-                        <TableHead className="text-slate-400 font-black text-[10px] uppercase tracking-widest">Locality & Budget</TableHead>
-                        <TableHead className="text-slate-400 font-black text-[10px] uppercase tracking-widest">Requirement</TableHead>
-                        <TableHead className="text-slate-400 font-black text-[10px] uppercase tracking-widest">Site Visit</TableHead>
-                        <TableHead className="text-slate-400 font-black text-[10px] uppercase tracking-widest">Status</TableHead>
-                        <TableHead className="text-slate-400 font-black text-[10px] uppercase tracking-widest">Admin Notes</TableHead>
-                        <TableHead className="text-slate-400 font-black text-[10px] uppercase tracking-widest text-right">Actions</TableHead>
-                      </TableRow>
-                    </TableHeader>
-                    <TableBody>
-                      {buyerLeads
-                        .filter(lead => {
-                          const search = buyerSearchTerm.toLowerCase()
-                          const matchSearch = !search ||
-                            (lead.fullName || '').toLowerCase().includes(search) ||
-                            (lead.mobile || '').toLowerCase().includes(search) ||
-                            (lead.locality || '').toLowerCase().includes(search) ||
-                            (lead.requirement || '').toLowerCase().includes(search)
-
-                          let matchStatus = true
-                          if (buyerStatusFilter !== 'all') {
-                            matchStatus = (lead.status || 'new') === buyerStatusFilter
-                          }
-                          return matchSearch && matchStatus
-                        })
-                        .map(lead => {
-                          const statusColor = {
-                            'new': 'bg-yellow-500/20 text-yellow-300',
-                            'contacted': 'bg-blue-500/20 text-blue-300',
-                            'site_visit': 'bg-purple-500/20 text-purple-300',
-                            'converted': 'bg-green-500/20 text-green-300',
-                            'lost': 'bg-red-500/20 text-red-400'
-                          }
-
-                          return (
-                            <TableRow key={lead.id} className="border-slate-700 hover:bg-slate-800/50">
-                              <TableCell>
-                                <div className="space-y-0.5">
-                                  <p className="font-bold text-sm text-white flex items-center gap-1.5">
-                                    {lead.fullName}
-                                    {lead.wantsSiteVisit && (
-                                      <span className="text-[9px] bg-purple-500/30 text-purple-300 border border-purple-500/40 px-1 rounded font-black">
-                                        VISIT REQ
-                                      </span>
-                                    )}
-                                  </p>
-                                  <p className="text-[10px] text-slate-500">Submitted: {formatDate(lead.created_at)}</p>
-                                </div>
-                              </TableCell>
-                              <TableCell>
-                                <div className="space-y-1 text-xs">
-                                  <a href={`tel:+91${lead.mobile}`} className="text-slate-300 hover:text-green-400 flex items-center gap-1 font-mono">
-                                    <Phone className="h-3 w-3 text-slate-500" /> +91 {lead.mobile}
-                                  </a>
-                                  {lead.whatsapp && (
-                                    <a href={`https://wa.me/91${lead.whatsapp}`} target="_blank" rel="noopener noreferrer" className="text-green-400 hover:underline flex items-center gap-1 font-mono text-[11px]">
-                                      <MessageCircle className="h-3 w-3" /> +91 {lead.whatsapp}
-                                    </a>
-                                  )}
-                                </div>
-                              </TableCell>
-                              <TableCell>
-                                <div className="space-y-1">
-                                  <Badge className="bg-cyan-500/20 text-cyan-300 border-cyan-500/30 text-[10px] uppercase font-bold">
-                                    {lead.locality}
-                                  </Badge>
-                                  <p className="text-xs text-slate-300 font-bold">{lead.sizeBudget}</p>
-                                </div>
-                              </TableCell>
-                              <TableCell className="max-w-[200px]">
-                                <p className="text-xs text-slate-300 line-clamp-2">{lead.requirement || '—'}</p>
-                              </TableCell>
-                              <TableCell>
-                                {lead.wantsSiteVisit ? (
-                                  <Badge className="bg-purple-600 text-white font-bold text-[10px]">
-                                    Yes (Requested)
-                                  </Badge>
-                                ) : (
-                                  <span className="text-xs text-slate-500">No</span>
-                                )}
-                              </TableCell>
-                              <TableCell>
-                                <Select
-                                  value={lead.status || 'new'}
-                                  onValueChange={(val) => handleUpdateBuyerLeadStatus(lead.id, val, lead.admin_notes)}
-                                >
-                                  <SelectTrigger className={`w-[130px] h-7 text-[10px] font-bold uppercase border-none ${statusColor[lead.status || 'new'] || statusColor['new']}`}>
-                                    <SelectValue />
-                                  </SelectTrigger>
-                                  <SelectContent className="bg-slate-900 border-slate-800 text-white">
-                                    <SelectItem value="new">🟡 New</SelectItem>
-                                    <SelectItem value="contacted">🔵 Contacted</SelectItem>
-                                    <SelectItem value="site_visit">🟣 Site Visit Done</SelectItem>
-                                    <SelectItem value="converted">🟢 Converted</SelectItem>
-                                    <SelectItem value="lost">🔴 Lost</SelectItem>
-                                  </SelectContent>
-                                </Select>
-                              </TableCell>
-                              <TableCell className="max-w-[180px]">
-                                <Input
-                                  className="bg-slate-950 border-slate-700 text-xs text-slate-300 h-7 placeholder:text-slate-600"
-                                  placeholder="Add notes..."
-                                  defaultValue={lead.admin_notes || ''}
-                                  onBlur={(e) => {
-                                    if (e.target.value !== (lead.admin_notes || '')) {
-                                      handleUpdateBuyerLeadStatus(lead.id, lead.status || 'new', e.target.value)
-                                    }
-                                  }}
-                                  onKeyDown={(e) => {
-                                    if (e.key === 'Enter') {
-                                      handleUpdateBuyerLeadStatus(lead.id, lead.status || 'new', e.target.value)
-                                      e.target.blur()
-                                    }
-                                  }}
-                                />
-                              </TableCell>
-                              <TableCell className="text-right">
-                                <div className="flex items-center justify-end gap-1.5">
-                                  <Button
-                                    size="sm"
-                                    className="bg-green-600 hover:bg-green-700 h-7 text-[10px] gap-1 font-bold"
-                                    onClick={() => {
-                                      const phone = lead.whatsapp || lead.mobile || '918400565666'
-                                      const clean = phone.replace(/\D/g, '')
-                                      window.open(`https://wa.me/${clean.startsWith('91') ? clean : '91' + clean}`, '_blank')
-                                    }}
-                                  >
-                                    <MessageCircle className="h-3 w-3" /> Chat
-                                  </Button>
-                                  <Button
-                                    size="sm"
-                                    variant="ghost"
-                                    className="text-red-400 hover:text-red-300 hover:bg-red-500/10 h-7 w-7 p-0"
-                                    onClick={() => setConfirmDialog({
-                                      type: 'lead',
-                                      id: lead.id,
-                                      title: 'Delete Buyer Lead',
-                                      description: `Are you sure you want to delete lead for ${lead.fullName}?`,
-                                      endpoint: `/api/admin/buyer-leads/${lead.id}`
-                                    })}
-                                  >
-                                    <Trash2 className="h-3.5 w-3.5" />
-                                  </Button>
-                                </div>
-                              </TableCell>
-                            </TableRow>
-                          )
-                        })}
-                      {buyerLeads.length === 0 && (
-                        <TableRow>
-                          <TableCell colSpan={8} className="text-center py-16">
-                            <Phone className="h-12 w-12 mx-auto text-slate-600 mb-3" />
-                            <p className="text-slate-400 font-bold">No buyer leads yet</p>
-                            <p className="text-slate-500 text-xs mt-1">Leads will appear here when buyers fill out the locality enquiry form</p>
-                          </TableCell>
-                        </TableRow>
-                      )}
-                    </TableBody>
-                  </Table>
-                </div>
-              </CardContent>
-            </Card>
+          {/* Buyer Leads Tab — Full CRM Pipeline & Direct Management */}
+          <TabsContent value="buyer-leads">
+            <BuyerLeadsCRM
+              leads={buyerLeads}
+              onRefresh={loadBuyerLeads}
+              onUpdateLead={handleUpdateBuyerLead}
+              onDeleteLead={(lead) => setConfirmDialog({
+                type: 'lead',
+                id: lead.id,
+                title: 'Delete Buyer Lead',
+                description: `Are you sure you want to delete lead for ${lead.fullName}?`,
+                endpoint: `/api/admin/buyer-leads/${lead.id}`
+              })}
+              localitiesList={ALL_LOCALITIES_LIST}
+            />
           </TabsContent>
 
           {/* Blog Tab */}

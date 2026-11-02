@@ -21,6 +21,137 @@ const inMemoryStore = {
   users: [],
   otps: [],
   leads: [],
+  buyer_leads: [
+    {
+      id: 'bl-101',
+      fullName: 'Vikramaditya Pandey',
+      mobile: '9839123456',
+      whatsapp: '9839123456',
+      email: 'vikram.pandey@gmail.com',
+      locality: 'Shivpur',
+      sizeBudget: '1500 sq ft • ₹45-50 Lakh',
+      requirement: 'Immediate requirement for residential plot near Ring Road Phase 1. Registry within 15 days.',
+      wantsSiteVisit: true,
+      status: 'contacted',
+      priority: 'hot',
+      call_status: 'connected',
+      follow_up_date: new Date(Date.now() + 86400000).toISOString(),
+      admin_notes: 'Spoke on call. Very serious buyer. Requested site visit for Saturday morning 11 AM.',
+      tags: ['Immediate Buyer', 'Site Visit Ready', 'Budget ₹50L'],
+      call_logs: [
+        {
+          id: 'log-1',
+          timestamp: new Date(Date.now() - 3600000 * 4).toISOString(),
+          note: 'Spoke with Mr. Pandey. Works in Indian Railways. Budget is firm 50L. Saturday site visit confirmed.',
+          call_status: 'connected'
+        }
+      ],
+      created_at: new Date(Date.now() - 3600000 * 6).toISOString()
+    },
+    {
+      id: 'bl-102',
+      fullName: 'Dr. Anand Srivastava',
+      mobile: '9415098765',
+      whatsapp: '9415098765',
+      email: 'anand.srivastava@bhu.ac.in',
+      locality: 'Pindra',
+      sizeBudget: '2000 sq ft • ₹60-70 Lakh',
+      requirement: 'Looking for verified plot near Airport highway. Need 30 ft wide road and clear title.',
+      wantsSiteVisit: true,
+      status: 'new',
+      priority: 'important',
+      call_status: 'pending',
+      follow_up_date: new Date().toISOString(),
+      admin_notes: 'BHU Senior Doctor. High intent. Wants VDA approved only.',
+      tags: ['VIP / Doctor', 'Airport Road', 'High Budget'],
+      call_logs: [],
+      created_at: new Date(Date.now() - 3600000 * 1).toISOString()
+    },
+    {
+      id: 'bl-103',
+      fullName: 'Sunil Kumar Gupta',
+      mobile: '9120456789',
+      whatsapp: '9120456789',
+      email: 'sunilgupta78@gmail.com',
+      locality: 'Babatpur',
+      sizeBudget: 'Under ₹30 Lakh | Small Plot',
+      requirement: 'Exploring investment options for retirement plot. No hurry, planning for next year.',
+      wantsSiteVisit: false,
+      status: 'follow_up',
+      priority: 'cold',
+      call_status: 'callback_requested',
+      follow_up_date: new Date(Date.now() + 86400000 * 4).toISOString(),
+      admin_notes: 'Budget is around 22-25L. Follow up next week after salary credit.',
+      tags: ['Low Budget', 'Future Plan'],
+      call_logs: [
+        {
+          id: 'log-2',
+          timestamp: new Date(Date.now() - 3600000 * 20).toISOString(),
+          note: 'Called him. In meeting, asked to follow up next week.',
+          call_status: 'callback_requested'
+        }
+      ],
+      created_at: new Date(Date.now() - 3600000 * 26).toISOString()
+    },
+    {
+      id: 'bl-104',
+      fullName: 'Amitabh Jaiswal',
+      mobile: '9335678901',
+      whatsapp: '9335678901',
+      email: 'amitabh.jaiswal@outlook.com',
+      locality: 'Rohania',
+      sizeBudget: '₹50 Lakh – ₹1 Cr | Residential Plot',
+      requirement: 'Wants 2500 sq ft corner plot in gated society near NH-19.',
+      wantsSiteVisit: true,
+      status: 'site_visit',
+      priority: 'hot',
+      call_status: 'connected',
+      follow_up_date: new Date(Date.now() + 3600000 * 5).toISOString(),
+      admin_notes: 'Site visit completed yesterday. Liked Rohania project plot #14. Negotiation on price pending.',
+      tags: ['Corner Plot', 'Negotiation Phase', 'Hot Lead'],
+      call_logs: [
+        {
+          id: 'log-3',
+          timestamp: new Date(Date.now() - 3600000 * 28).toISOString(),
+          note: 'Initial call done. Scheduled site visit.',
+          call_status: 'connected'
+        },
+        {
+          id: 'log-4',
+          timestamp: new Date(Date.now() - 3600000 * 5).toISOString(),
+          note: 'Site visit done with agent Rajesh. Buyer offered 62L. Seller asking 65L.',
+          call_status: 'connected'
+        }
+      ],
+      created_at: new Date(Date.now() - 3600000 * 48).toISOString()
+    },
+    {
+      id: 'bl-105',
+      fullName: 'Pradeep Verma',
+      mobile: '9794123890',
+      whatsapp: '9794123890',
+      email: 'pverma_ramnagar@gmail.com',
+      locality: 'Ramnagar',
+      sizeBudget: '₹30 Lakh – ₹50 Lakh',
+      requirement: 'Commercial or semi-commercial plot near main road.',
+      wantsSiteVisit: false,
+      status: 'converted',
+      priority: 'warm',
+      call_status: 'connected',
+      follow_up_date: '',
+      admin_notes: 'Deal finalized! Token amount ₹1,00,000 received. Registry scheduled for 10th.',
+      tags: ['Token Done', 'Deal Closed'],
+      call_logs: [
+        {
+          id: 'log-5',
+          timestamp: new Date(Date.now() - 3600000 * 72).toISOString(),
+          note: 'Token signed. Token receipt generated.',
+          call_status: 'connected'
+        }
+      ],
+      created_at: new Date(Date.now() - 3600000 * 96).toISOString()
+    }
+  ],
   whatsapp_leads: [
     {
       id: 'wa-lead-1',
@@ -124,6 +255,12 @@ function createInMemoryDb() {
           }
           if (item && update.$set) {
             Object.assign(item, update.$set)
+          }
+          if (item && update.$push) {
+            for (let k in update.$push) {
+              if (!Array.isArray(item[k])) item[k] = []
+              item[k].push(update.$push[k])
+            }
           }
           return { modifiedCount: 1 }
         },
@@ -1605,18 +1742,23 @@ async function handleRoute(request, { params }) {
 
       const format = request.nextUrl.searchParams.get('format')
       if (format === 'csv') {
-        let csv = 'ID,Full Name,Mobile,WhatsApp,Locality,Size & Budget,Requirement,Wants Site Visit,Status,Admin Notes,Created At\n'
+        let csv = 'ID,Full Name,Mobile,WhatsApp,Email,Locality,Size & Budget,Requirement,Wants Site Visit,Status,Priority,Call Status,Next Follow-up,Tags,Admin Notes,Created At\n'
         leads.forEach(l => {
           const row = [
             `"${l.id || ''}"`,
             `"${(l.fullName || '').replace(/"/g, '""')}"`,
             `"${l.mobile || ''}"`,
             `"${l.whatsapp || ''}"`,
+            `"${l.email || ''}"`,
             `"${(l.locality || '').replace(/"/g, '""')}"`,
             `"${(l.sizeBudget || '').replace(/"/g, '""')}"`,
             `"${(l.requirement || '').replace(/"/g, '""')}"`,
             `"${l.wantsSiteVisit ? 'Yes' : 'No'}"`,
             `"${l.status || 'new'}"`,
+            `"${l.priority || 'warm'}"`,
+            `"${l.call_status || 'pending'}"`,
+            `"${l.follow_up_date || ''}"`,
+            `"${(Array.isArray(l.tags) ? l.tags.join('; ') : '').replace(/"/g, '""')}"`,
             `"${(l.admin_notes || '').replace(/"/g, '""')}"`,
             `"${l.created_at || ''}"`
           ].join(',')
@@ -1635,7 +1777,46 @@ async function handleRoute(request, { params }) {
       return handleCORS(NextResponse.json({ leads: cleaned }))
     }
 
-    // PUT /api/admin/buyer-leads/[id] — update buyer lead status & notes
+    // POST /api/admin/buyer-leads — create new buyer lead directly from admin panel
+    if (route === '/admin/buyer-leads' && method === 'POST') {
+      const session = getAdminSession(cookieStore)
+      if (!session) {
+        return handleCORS(NextResponse.json({ error: 'Unauthorized' }, { status: 401 }))
+      }
+
+      const body = await safeJson(request)
+      if (!body.fullName || !body.mobile) {
+        return handleCORS(NextResponse.json({ error: 'Full name and mobile number are required' }, { status: 400 }))
+      }
+
+      const newLead = {
+        id: uuidv4(),
+        fullName: String(body.fullName).trim(),
+        mobile: String(body.mobile).trim(),
+        whatsapp: String(body.whatsapp || body.mobile).trim(),
+        email: String(body.email || '').trim(),
+        locality: body.locality || 'Shivpur',
+        sizeBudget: body.sizeBudget || '₹30 Lakh – ₹50 Lakh',
+        requirement: body.requirement || '',
+        wantsSiteVisit: Boolean(body.wantsSiteVisit),
+        status: body.status || 'new',
+        priority: body.priority || 'warm',
+        call_status: body.call_status || 'pending',
+        follow_up_date: body.follow_up_date || '',
+        admin_notes: body.admin_notes || '',
+        tags: Array.isArray(body.tags) ? body.tags : [],
+        call_logs: Array.isArray(body.call_logs) ? body.call_logs : [],
+        source: 'Admin Direct Entry',
+        created_at: new Date().toISOString(),
+        updated_at: new Date().toISOString()
+      }
+
+      await db.collection('buyer_leads').insertOne(newLead)
+      const { _id, ...cleaned } = newLead
+      return handleCORS(NextResponse.json({ success: true, lead: cleaned }))
+    }
+
+    // PUT /api/admin/buyer-leads/[id] — update buyer lead status, priority, notes & full details
     if (route.match(/^\/admin\/buyer-leads\/[^/]+$/) && method === 'PUT') {
       const session = getAdminSession(cookieStore)
       if (!session) {
@@ -1649,8 +1830,26 @@ async function handleRoute(request, { params }) {
       if (body.admin_notes !== undefined) updateData.admin_notes = body.admin_notes
       if (body.priority !== undefined) updateData.priority = body.priority
       if (body.follow_up_date !== undefined) updateData.follow_up_date = body.follow_up_date
+      if (body.call_status !== undefined) updateData.call_status = body.call_status
+      if (body.last_called_at !== undefined) updateData.last_called_at = body.last_called_at
+      if (body.tags !== undefined) updateData.tags = body.tags
+      if (body.call_logs !== undefined) updateData.call_logs = body.call_logs
+      if (body.fullName !== undefined) updateData.fullName = body.fullName
+      if (body.mobile !== undefined) updateData.mobile = body.mobile
+      if (body.whatsapp !== undefined) updateData.whatsapp = body.whatsapp
+      if (body.email !== undefined) updateData.email = body.email
+      if (body.locality !== undefined) updateData.locality = body.locality
+      if (body.sizeBudget !== undefined) updateData.sizeBudget = body.sizeBudget
+      if (body.requirement !== undefined) updateData.requirement = body.requirement
+      if (body.wantsSiteVisit !== undefined) updateData.wantsSiteVisit = body.wantsSiteVisit
+      updateData.updated_at = new Date().toISOString()
 
-      await db.collection('buyer_leads').updateOne({ id: leadId }, { $set: updateData })
+      const updateOp = { $set: updateData }
+      if (body.new_call_log) {
+        updateOp.$push = { call_logs: body.new_call_log }
+      }
+
+      await db.collection('buyer_leads').updateOne({ id: leadId }, updateOp)
       return handleCORS(NextResponse.json({ success: true, message: 'Lead updated successfully' }))
     }
 
