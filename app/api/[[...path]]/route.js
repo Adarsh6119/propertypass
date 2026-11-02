@@ -1842,6 +1842,9 @@ async function handleRoute(request, { params }) {
       if (body.sizeBudget !== undefined) updateData.sizeBudget = body.sizeBudget
       if (body.requirement !== undefined) updateData.requirement = body.requirement
       if (body.wantsSiteVisit !== undefined) updateData.wantsSiteVisit = body.wantsSiteVisit
+      if (body.admin_guidance !== undefined) updateData.admin_guidance = body.admin_guidance
+      if (body.assigned_to !== undefined) updateData.assigned_to = body.assigned_to
+      if (body.quoted_rate !== undefined) updateData.quoted_rate = body.quoted_rate
       updateData.updated_at = new Date().toISOString()
 
       const updateOp = { $set: updateData }
