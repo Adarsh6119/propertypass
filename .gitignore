@@ -22,8 +22,11 @@ node_modules/
 # Next.js
 /.next/
 /out/
+.open-next/
+.wrangler/
 next-env.d.ts
 *.tsbuildinfo
+temp_props.js
 
 # Production builds
 /build
