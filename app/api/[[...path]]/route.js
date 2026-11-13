@@ -274,19 +274,19 @@ let lastMongoError = null
 let lastMongoAttempt = null
 
 async function getMongoConfig() {
-  let url = process.env.MONGO_URL || process.env.MONGODB_URI || process.env.MONGO_URI || ''
+  let rawUrl = process.env.MONGO_URL || process.env.MONGODB_URI || process.env.MONGO_URI || ''
   let dbName = process.env.DB_NAME || ''
-  let source = url ? 'process.env' : ''
+  let source = rawUrl ? 'process.env' : ''
 
   // Fallback to OpenNext Cloudflare Worker bindings if process.env is empty
-  if (!url) {
+  if (!rawUrl) {
     try {
       const { getCloudflareContext } = await import('@opennextjs/cloudflare')
       const cfCtx = await getCloudflareContext({ async: true })
       if (cfCtx?.env) {
-        url = cfCtx.env.MONGO_URL || cfCtx.env.MONGODB_URI || cfCtx.env.MONGO_URI || ''
+        rawUrl = cfCtx.env.MONGO_URL || cfCtx.env.MONGODB_URI || cfCtx.env.MONGO_URI || ''
         dbName = cfCtx.env.DB_NAME || dbName
-        if (url) source = 'cloudflare-env'
+        if (rawUrl) source = 'cloudflare-env'
       }
     } catch {
       // Ignore if not in Cloudflare context or getCloudflareContext not available
@@ -294,33 +294,36 @@ async function getMongoConfig() {
   }
 
   // Resolve target database:
-  // If not set, extract from URI path (e.g. mongodb+srv://.../test?...)
-  if (!dbName && url) {
-    const match = url.match(/\/([a-zA-Z0-9_-]+)(\?|$)/)
+  if (!dbName && rawUrl) {
+    const match = rawUrl.match(/\/([a-zA-Z0-9_-]+)(\?|$)/)
     if (match && match[1] && match[1] !== 'admin') {
       dbName = match[1]
     }
   }
-  // Default to 'test' (actual Atlas database with data) instead of 'propertypass'
   if (!dbName) {
     dbName = 'test'
   }
 
-  // Cloudflare Workers (workerd runtime) cannot resolve SRV/TXT DNS records for mongodb+srv://
-  // Automatically convert cluster0.uen24gj.mongodb.net to direct non-SRV replicaSet URI:
-  if (url.startsWith('mongodb+srv://') && url.includes('cluster0.uen24gj.mongodb.net')) {
-    url = url
-      .replace('mongodb+srv://', 'mongodb://')
-      .replace(
-        'cluster0.uen24gj.mongodb.net',
-        'ac-slfzu4r-shard-00-00.uen24gj.mongodb.net:27017,ac-slfzu4r-shard-00-01.uen24gj.mongodb.net:27017,ac-slfzu4r-shard-00-02.uen24gj.mongodb.net:27017'
+  // Build candidate URLs ordered by highest probability of fast connection:
+  // 1. Direct connection to Primary node (Shard 02) with directConnection=true
+  // 2. Direct connection to Shard 00
+  // 3. Direct connection to Shard 01
+  // 4. Raw connection string
+  const candidateUrls = []
+  const authMatch = rawUrl.match(/^mongodb(?:\+srv)?:\/\/([^:]+:[^@]+)@/)
+  if (rawUrl.includes('uen24gj.mongodb.net') && authMatch) {
+    const creds = authMatch[1]
+    for (const s of ['02', '00', '01']) {
+      candidateUrls.push(
+        `mongodb://${creds}@ac-slfzu4r-shard-00-${s}.uen24gj.mongodb.net:27017/${dbName}?ssl=true&authSource=admin&directConnection=true`
       )
-    if (!url.includes('replicaSet=')) {
-      url += (url.includes('?') ? '&' : '?') + 'ssl=true&replicaSet=atlas-svlhml-shard-0&authSource=admin'
     }
   }
+  if (rawUrl) {
+    candidateUrls.push(rawUrl)
+  }
 
-  return { url, dbName, source }
+  return { rawUrl, candidateUrls, dbName, source }
 }
 
 async function connectToMongo() {
@@ -334,10 +337,10 @@ async function connectToMongo() {
     }
   }
 
-  const { url, dbName, source } = await getMongoConfig()
-  lastMongoAttempt = { time: new Date().toISOString(), hasUrl: !!url, dbName, source }
+  const { candidateUrls, dbName, source } = await getMongoConfig()
+  lastMongoAttempt = { time: new Date().toISOString(), candidateCount: candidateUrls.length, dbName, source }
 
-  if (!url) {
+  if (candidateUrls.length === 0) {
     lastMongoError = {
       message: 'No MongoDB URI found in process.env or Cloudflare env (checked MONGO_URL, MONGODB_URI, MONGO_URI)',
       time: new Date().toISOString()
@@ -346,37 +349,37 @@ async function connectToMongo() {
     return createInMemoryDb()
   }
 
-  try {
-    if (!cachedClient) {
-      cachedClient = new MongoClient(url, {
-        serverSelectionTimeoutMS: 20000,
-        connectTimeoutMS: 20000,
-        socketTimeoutMS: 45000,
+  let lastErr = null
+  for (const candidateUrl of candidateUrls) {
+    try {
+      const client = new MongoClient(candidateUrl, {
+        serverSelectionTimeoutMS: 4000,
+        connectTimeoutMS: 4000,
+        socketTimeoutMS: 30000,
         maxPoolSize: 1,
         minPoolSize: 0,
-        family: 4,
-        tls: true,
       })
-      await cachedClient.connect()
+      await client.connect()
+      const db = client.db(dbName)
+      await db.command({ ping: 1 })
+      cachedClient = client
+      cachedDb = db
+      lastMongoError = null
+      return cachedDb
+    } catch (err) {
+      lastErr = err
+      console.warn(`[MongoDB] Candidate failed (${candidateUrl.replace(/:[^:]+@/, ':****@')}): ${err.message}`)
     }
-
-    const testDb = cachedClient.db(dbName)
-    await testDb.command({ ping: 1 })
-    cachedDb = testDb
-    lastMongoError = null
-    return cachedDb
-  } catch (error) {
-    lastMongoError = {
-      message: error.message,
-      name: error.name,
-      code: error.code,
-      time: new Date().toISOString()
-    }
-    console.warn(`[MongoDB] Connection failed to "${dbName}": ${error.message}. Falling back to in-memory store.`)
-    cachedClient = null
-    cachedDb = null
-    return createInMemoryDb()
   }
+
+  lastMongoError = {
+    message: lastErr ? lastErr.message : 'All connection candidates failed',
+    name: lastErr?.name || 'MongoError',
+    time: new Date().toISOString()
+  }
+  cachedClient = null
+  cachedDb = null
+  return createInMemoryDb()
 }
 
 
@@ -642,50 +645,61 @@ async function handleRoute(request, { params }) {
   const route = `/${path.join('/')}`
   const method = request.method
 
-  try {
-    const db = await connectToMongo()
+  // ═══════ FAST DIAGNOSTIC ROUTE: /api/mongo-status ══════════════════════════
+  if ((route === '/mongo-status' || route === '/admin/mongo-status') && method === 'GET') {
+    const { rawUrl, candidateUrls, dbName, source } = await getMongoConfig()
+    const result = {
+      success: false,
+      source: source || 'none',
+      hasUrl: !!rawUrl,
+      targetDatabase: dbName,
+      collections: {},
+      candidateResults: [],
+      lastError: lastMongoError,
+      lastAttempt: lastMongoAttempt,
+    }
 
-    // ═══════ DIAGNOSTIC ROUTE: /api/mongo-status ══════════════════════════════
-    if ((route === '/mongo-status' || route === '/admin/mongo-status') && method === 'GET') {
-      const { url, dbName, source } = await getMongoConfig()
-      const result = {
-        success: false,
-        source: source || 'none',
-        hasUrl: !!url,
-        urlMasked: url ? url.replace(/:\/\/([^:]+):([^@]+)@/, '://$1:****@') : null,
-        targetDatabase: dbName,
-        collections: {},
-        lastError: lastMongoError,
-        lastAttempt: lastMongoAttempt,
-      }
-
-      if (!url) {
-        result.error = 'No MongoDB URI found. Please set MONGO_URL or MONGODB_URI in Cloudflare Secrets/Environment Variables.'
-        return handleCORS(NextResponse.json(result, { status: 200 }))
-      }
-
-      if (lastMongoError) {
-        result.error = lastMongoError.message
-        result.errorDetails = lastMongoError
-        return handleCORS(NextResponse.json(result, { status: 200 }))
-      }
-
-      try {
-        const cols = await db.listCollections().toArray()
-        for (const col of cols) {
-          try {
-            result.collections[col.name] = await db.collection(col.name).countDocuments()
-          } catch {}
-        }
-        result.success = true
-        result.message = `Successfully connected to database "${dbName}"!`
-      } catch (err) {
-        result.success = false
-        result.error = err.message
-      }
-
+    if (!rawUrl) {
+      result.error = 'No MongoDB URI found in environment.'
       return handleCORS(NextResponse.json(result, { status: 200 }))
     }
+
+    const { MongoClient: MC } = await import('mongodb')
+    for (const cUrl of candidateUrls) {
+      const masked = cUrl.replace(/:\/\/([^:]+):([^@]+)@/, '://$1:****@')
+      const t0 = Date.now()
+      try {
+        const testClient = new MC(cUrl, {
+          serverSelectionTimeoutMS: 4000,
+          connectTimeoutMS: 4000,
+          maxPoolSize: 1,
+        })
+        await testClient.connect()
+        const testDb = testClient.db(dbName)
+        await testDb.command({ ping: 1 })
+
+        result.success = true
+        result.connectedVia = masked
+        result.message = `Successfully connected to database "${dbName}"!`
+        const cols = await testDb.listCollections().toArray()
+        for (const col of cols) {
+          try {
+            result.collections[col.name] = await testDb.collection(col.name).countDocuments()
+          } catch {}
+        }
+        await testClient.close()
+        result.candidateResults.push({ url: masked, success: true, durationMs: Date.now() - t0 })
+        break
+      } catch (err) {
+        result.candidateResults.push({ url: masked, success: false, error: err.message, durationMs: Date.now() - t0 })
+      }
+    }
+
+    return handleCORS(NextResponse.json(result, { status: 200 }))
+  }
+
+  try {
+    const db = await connectToMongo()
 
     // ═══════ OTP ROUTES ══════════════════════════════════════════════════════
 

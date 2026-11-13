@@ -452,16 +452,12 @@ let cachedDb = null;
 
 function getMongoUri() {
     let url = process.env.MONGO_URL || process.env.MONGODB_URI || process.env.MONGO_URI || '';
-    if (url.startsWith('mongodb+srv://') && url.includes('cluster0.uen24gj.mongodb.net')) {
-        url = url
-            .replace('mongodb+srv://', 'mongodb://')
-            .replace(
-                'cluster0.uen24gj.mongodb.net',
-                'ac-slfzu4r-shard-00-00.uen24gj.mongodb.net:27017,ac-slfzu4r-shard-00-01.uen24gj.mongodb.net:27017,ac-slfzu4r-shard-00-02.uen24gj.mongodb.net:27017'
-            );
-        if (!url.includes('replicaSet=')) {
-            url += (url.includes('?') ? '&' : '?') + 'ssl=true&replicaSet=atlas-svlhml-shard-0&authSource=admin';
-        }
+    if (!url) return '';
+    const authMatch = url.match(/^mongodb(?:\+srv)?:\/\/([^:]+:[^@]+)@/);
+    const dbMatch = url.match(/\/([a-zA-Z0-9_-]+)(\?|$)/);
+    const db = (dbMatch && dbMatch[1] && dbMatch[1] !== 'admin') ? dbMatch[1] : (process.env.DB_NAME || 'test');
+    if (url.includes('uen24gj.mongodb.net') && authMatch) {
+        return `mongodb://${authMatch[1]}@ac-slfzu4r-shard-00-02.uen24gj.mongodb.net:27017/${db}?ssl=true&authSource=admin&directConnection=true`;
     }
     return url;
 }
@@ -483,12 +479,11 @@ async function getMongoDb() {
         if (!cachedClient) {
             const { MongoClient } = await import('mongodb');
             cachedClient = new MongoClient(mongoUrl, {
-                serverSelectionTimeoutMS: 20000,
-                connectTimeoutMS: 20000,
-                socketTimeoutMS: 45000,
+                serverSelectionTimeoutMS: 5000,
+                connectTimeoutMS: 5000,
+                socketTimeoutMS: 30000,
                 maxPoolSize: 1,
                 minPoolSize: 0,
-                family: 4,
                 tls: true,
             });
             await cachedClient.connect();
