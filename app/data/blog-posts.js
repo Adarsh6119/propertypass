@@ -15919,6 +15919,22 @@ function pickListingFields(post) {
 
 let isMongoDisabled = false
 
+function getNormalizedMongoUrl() {
+    let url = process.env.MONGO_URL || process.env.MONGODB_URI || process.env.MONGO_URI || ''
+    if (url.startsWith('mongodb+srv://') && url.includes('cluster0.uen24gj.mongodb.net')) {
+        url = url
+            .replace('mongodb+srv://', 'mongodb://')
+            .replace(
+                'cluster0.uen24gj.mongodb.net',
+                'ac-slfzu4r-shard-00-00.uen24gj.mongodb.net:27017,ac-slfzu4r-shard-00-01.uen24gj.mongodb.net:27017,ac-slfzu4r-shard-00-02.uen24gj.mongodb.net:27017'
+            )
+        if (!url.includes('replicaSet=')) {
+            url += (url.includes('?') ? '&' : '?') + 'ssl=true&replicaSet=atlas-svlhml-shard-0&authSource=admin'
+        }
+    }
+    return url
+}
+
 export function getStaticBlogListingPosts() {
     return [...staticBlogPosts]
         .sort((a, b) => new Date(b.published_at || b.created_at || 0) - new Date(a.published_at || a.created_at || 0))
@@ -15929,7 +15945,7 @@ export async function getBlogPosts() {
     let posts = staticBlogPosts
 
     try {
-        const mongoUrl = process.env.MONGO_URL || process.env.MONGODB_URI || process.env.MONGO_URI
+        const mongoUrl = getNormalizedMongoUrl()
         if (!isMongoDisabled && mongoUrl) {
             const { MongoClient } = await import('mongodb')
             const client = new MongoClient(mongoUrl, {
@@ -15985,7 +16001,7 @@ export async function getBlogPostBySlug(slug) {
     if (!slug) return null
 
     try {
-        const mongoUrl = process.env.MONGO_URL || process.env.MONGODB_URI || process.env.MONGO_URI
+        const mongoUrl = getNormalizedMongoUrl()
         if (!isMongoDisabled && mongoUrl) {
             const { MongoClient } = await import('mongodb')
             const client = new MongoClient(mongoUrl, {

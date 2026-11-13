@@ -306,6 +306,20 @@ async function getMongoConfig() {
     dbName = 'test'
   }
 
+  // Cloudflare Workers (workerd runtime) cannot resolve SRV/TXT DNS records for mongodb+srv://
+  // Automatically convert cluster0.uen24gj.mongodb.net to direct non-SRV replicaSet URI:
+  if (url.startsWith('mongodb+srv://') && url.includes('cluster0.uen24gj.mongodb.net')) {
+    url = url
+      .replace('mongodb+srv://', 'mongodb://')
+      .replace(
+        'cluster0.uen24gj.mongodb.net',
+        'ac-slfzu4r-shard-00-00.uen24gj.mongodb.net:27017,ac-slfzu4r-shard-00-01.uen24gj.mongodb.net:27017,ac-slfzu4r-shard-00-02.uen24gj.mongodb.net:27017'
+      )
+    if (!url.includes('replicaSet=')) {
+      url += (url.includes('?') ? '&' : '?') + 'ssl=true&replicaSet=atlas-svlhml-shard-0&authSource=admin'
+    }
+  }
+
   return { url, dbName, source }
 }
 
@@ -338,7 +352,8 @@ async function connectToMongo() {
         serverSelectionTimeoutMS: 15000,
         connectTimeoutMS: 15000,
         socketTimeoutMS: 45000,
-        maxPoolSize: 10,
+        maxPoolSize: 1,
+        minPoolSize: 0,
       })
       await cachedClient.connect()
     }

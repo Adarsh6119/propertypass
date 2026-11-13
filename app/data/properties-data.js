@@ -451,7 +451,19 @@ let cachedClient = null;
 let cachedDb = null;
 
 function getMongoUri() {
-    return process.env.MONGO_URL || process.env.MONGODB_URI || process.env.MONGO_URI || '';
+    let url = process.env.MONGO_URL || process.env.MONGODB_URI || process.env.MONGO_URI || '';
+    if (url.startsWith('mongodb+srv://') && url.includes('cluster0.uen24gj.mongodb.net')) {
+        url = url
+            .replace('mongodb+srv://', 'mongodb://')
+            .replace(
+                'cluster0.uen24gj.mongodb.net',
+                'ac-slfzu4r-shard-00-00.uen24gj.mongodb.net:27017,ac-slfzu4r-shard-00-01.uen24gj.mongodb.net:27017,ac-slfzu4r-shard-00-02.uen24gj.mongodb.net:27017'
+            );
+        if (!url.includes('replicaSet=')) {
+            url += (url.includes('?') ? '&' : '?') + 'ssl=true&replicaSet=atlas-svlhml-shard-0&authSource=admin';
+        }
+    }
+    return url;
 }
 
 function getTargetDbName() {
