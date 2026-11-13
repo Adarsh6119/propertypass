@@ -2,10 +2,9 @@
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "propertypass",
   "main": ".open-next/worker.js",
-  "compatibility_date": "2026-09-23",
+  "compatibility_date": "2024-12-30",
   "compatibility_flags": [
-    "nodejs_compat",
-    "nodejs_compat_v2"
+    "nodejs_compat"
   ],
   "assets": {
     "directory": ".open-next/assets",
