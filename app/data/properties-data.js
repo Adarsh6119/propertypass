@@ -450,30 +450,30 @@ export const staticFeaturedProperties = [
 let cachedClient = null;
 let cachedDb = null;
 
+function getMongoUri() {
+    return process.env.MONGO_URL || process.env.MONGODB_URI || process.env.MONGO_URI || '';
+}
+
 function getTargetDbName() {
     if (process.env.DB_NAME) return process.env.DB_NAME;
-    const url = process.env.MONGO_URL || '';
-    const match = url.match(/\/([a-zA-Z0-9_-]+)\?/);
-    if (match && match[1]) return match[1];
+    const url = getMongoUri();
+    const match = url.match(/\/([a-zA-Z0-9_-]+)(\?|$)/);
+    if (match && match[1] && match[1] !== 'admin') return match[1];
     return 'test';
 }
 
 async function getMongoDb() {
     if (process.env.NEXT_PHASE === 'phase-production-build') return null;
     if (cachedDb) return cachedDb;
-    if (!process.env.MONGO_URL) return null;
+    const mongoUrl = getMongoUri();
+    if (!mongoUrl) return null;
     try {
-        try {
-            const dns = await import('dns');
-            dns.setServers(['8.8.8.8', '1.1.1.1', '8.8.4.4']);
-        } catch (e) {}
-
         if (!cachedClient) {
             const { MongoClient } = await import('mongodb');
-            cachedClient = new MongoClient(process.env.MONGO_URL, {
-                serverSelectionTimeoutMS: 5000,
-                connectTimeoutMS: 5000,
-                socketTimeoutMS: 30000,
+            cachedClient = new MongoClient(mongoUrl, {
+                serverSelectionTimeoutMS: 15000,
+                connectTimeoutMS: 15000,
+                socketTimeoutMS: 45000,
                 maxPoolSize: 10,
             });
             await cachedClient.connect();

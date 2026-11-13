@@ -7,14 +7,6 @@ import nodemailer from 'nodemailer'
 import { getBlogPosts } from '@/app/data/blog-posts'
 import { staticFeaturedProperties } from '@/app/data/properties-data'
 
-import dns from 'dns'
-
-try {
-  dns.setServers(['8.8.8.8', '1.1.1.1', '8.8.4.4'])
-} catch (e) {
-  // Ignore DNS setServers error if not supported in environment
-}
-
 // ─── In-Memory Store Fallback for high-availability ───────────────────────────
 const inMemoryStore = {
   properties: [],
@@ -278,6 +270,44 @@ function createInMemoryDb() {
 // ─── MongoDB connection (serverless-safe pooling) ───────────────────────────
 let cachedClient = null
 let cachedDb = null
+let lastMongoError = null
+let lastMongoAttempt = null
+
+async function getMongoConfig() {
+  let url = process.env.MONGO_URL || process.env.MONGODB_URI || process.env.MONGO_URI || ''
+  let dbName = process.env.DB_NAME || ''
+  let source = url ? 'process.env' : ''
+
+  // Fallback to OpenNext Cloudflare Worker bindings if process.env is empty
+  if (!url) {
+    try {
+      const { getCloudflareContext } = await import('@opennextjs/cloudflare')
+      const cfCtx = await getCloudflareContext({ async: true })
+      if (cfCtx?.env) {
+        url = cfCtx.env.MONGO_URL || cfCtx.env.MONGODB_URI || cfCtx.env.MONGO_URI || ''
+        dbName = cfCtx.env.DB_NAME || dbName
+        if (url) source = 'cloudflare-env'
+      }
+    } catch {
+      // Ignore if not in Cloudflare context or getCloudflareContext not available
+    }
+  }
+
+  // Resolve target database:
+  // If not set, extract from URI path (e.g. mongodb+srv://.../test?...)
+  if (!dbName && url) {
+    const match = url.match(/\/([a-zA-Z0-9_-]+)(\?|$)/)
+    if (match && match[1] && match[1] !== 'admin') {
+      dbName = match[1]
+    }
+  }
+  // Default to 'test' (actual Atlas database with data) instead of 'propertypass'
+  if (!dbName) {
+    dbName = 'test'
+  }
+
+  return { url, dbName, source }
+}
 
 async function connectToMongo() {
   if (cachedDb) {
@@ -290,27 +320,42 @@ async function connectToMongo() {
     }
   }
 
-  if (!process.env.MONGO_URL) {
+  const { url, dbName, source } = await getMongoConfig()
+  lastMongoAttempt = { time: new Date().toISOString(), hasUrl: !!url, dbName, source }
+
+  if (!url) {
+    lastMongoError = {
+      message: 'No MongoDB URI found in process.env or Cloudflare env (checked MONGO_URL, MONGODB_URI, MONGO_URI)',
+      time: new Date().toISOString()
+    }
+    console.warn('[MongoDB] No MONGO_URL found, falling back to in-memory store')
     return createInMemoryDb()
   }
 
   try {
     if (!cachedClient) {
-      cachedClient = new MongoClient(process.env.MONGO_URL, {
-        serverSelectionTimeoutMS: 2000,
-        connectTimeoutMS: 2000,
-        socketTimeoutMS: 10000,
+      cachedClient = new MongoClient(url, {
+        serverSelectionTimeoutMS: 15000,
+        connectTimeoutMS: 15000,
+        socketTimeoutMS: 45000,
         maxPoolSize: 10,
       })
       await cachedClient.connect()
     }
 
-    const testDb = cachedClient.db(process.env.DB_NAME || 'propertypass')
+    const testDb = cachedClient.db(dbName)
     await testDb.command({ ping: 1 })
     cachedDb = testDb
+    lastMongoError = null
     return cachedDb
   } catch (error) {
-    console.warn('MongoDB connection error, falling back to in-memory store:', error.message)
+    lastMongoError = {
+      message: error.message,
+      name: error.name,
+      code: error.code,
+      time: new Date().toISOString()
+    }
+    console.warn(`[MongoDB] Connection failed to "${dbName}": ${error.message}. Falling back to in-memory store.`)
     cachedClient = null
     cachedDb = null
     return createInMemoryDb()
@@ -582,6 +627,48 @@ async function handleRoute(request, { params }) {
 
   try {
     const db = await connectToMongo()
+
+    // ═══════ DIAGNOSTIC ROUTE: /api/mongo-status ══════════════════════════════
+    if ((route === '/mongo-status' || route === '/admin/mongo-status') && method === 'GET') {
+      const { url, dbName, source } = await getMongoConfig()
+      const result = {
+        success: false,
+        source: source || 'none',
+        hasUrl: !!url,
+        urlMasked: url ? url.replace(/:\/\/([^:]+):([^@]+)@/, '://$1:****@') : null,
+        targetDatabase: dbName,
+        collections: {},
+        lastError: lastMongoError,
+        lastAttempt: lastMongoAttempt,
+      }
+
+      if (!url) {
+        result.error = 'No MongoDB URI found. Please set MONGO_URL or MONGODB_URI in Cloudflare Secrets/Environment Variables.'
+        return handleCORS(NextResponse.json(result, { status: 200 }))
+      }
+
+      if (lastMongoError) {
+        result.error = lastMongoError.message
+        result.errorDetails = lastMongoError
+        return handleCORS(NextResponse.json(result, { status: 200 }))
+      }
+
+      try {
+        const cols = await db.listCollections().toArray()
+        for (const col of cols) {
+          try {
+            result.collections[col.name] = await db.collection(col.name).countDocuments()
+          } catch {}
+        }
+        result.success = true
+        result.message = `Successfully connected to database "${dbName}"!`
+      } catch (err) {
+        result.success = false
+        result.error = err.message
+      }
+
+      return handleCORS(NextResponse.json(result, { status: 200 }))
+    }
 
     // ═══════ OTP ROUTES ══════════════════════════════════════════════════════
 
