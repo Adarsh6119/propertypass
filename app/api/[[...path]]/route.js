@@ -349,11 +349,13 @@ async function connectToMongo() {
   try {
     if (!cachedClient) {
       cachedClient = new MongoClient(url, {
-        serverSelectionTimeoutMS: 15000,
-        connectTimeoutMS: 15000,
+        serverSelectionTimeoutMS: 20000,
+        connectTimeoutMS: 20000,
         socketTimeoutMS: 45000,
         maxPoolSize: 1,
         minPoolSize: 0,
+        family: 4,
+        tls: true,
       })
       await cachedClient.connect()
     }

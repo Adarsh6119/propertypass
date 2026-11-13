@@ -483,10 +483,13 @@ async function getMongoDb() {
         if (!cachedClient) {
             const { MongoClient } = await import('mongodb');
             cachedClient = new MongoClient(mongoUrl, {
-                serverSelectionTimeoutMS: 15000,
-                connectTimeoutMS: 15000,
+                serverSelectionTimeoutMS: 20000,
+                connectTimeoutMS: 20000,
                 socketTimeoutMS: 45000,
-                maxPoolSize: 10,
+                maxPoolSize: 1,
+                minPoolSize: 0,
+                family: 4,
+                tls: true,
             });
             await cachedClient.connect();
         }

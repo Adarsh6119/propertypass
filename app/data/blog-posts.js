@@ -15949,8 +15949,10 @@ export async function getBlogPosts() {
         if (!isMongoDisabled && mongoUrl) {
             const { MongoClient } = await import('mongodb')
             const client = new MongoClient(mongoUrl, {
-                serverSelectionTimeoutMS: 15000,
-                connectTimeoutMS: 15000,
+                serverSelectionTimeoutMS: 20000,
+                connectTimeoutMS: 20000,
+                family: 4,
+                tls: true,
             })
             await client.connect()
             const dbName = process.env.DB_NAME || (mongoUrl.match(/\/([a-zA-Z0-9_-]+)(\?|$)/) ? mongoUrl.match(/\/([a-zA-Z0-9_-]+)(\?|$)/)[1] : 'test')
@@ -16005,8 +16007,10 @@ export async function getBlogPostBySlug(slug) {
         if (!isMongoDisabled && mongoUrl) {
             const { MongoClient } = await import('mongodb')
             const client = new MongoClient(mongoUrl, {
-                serverSelectionTimeoutMS: 15000,
-                connectTimeoutMS: 15000,
+                serverSelectionTimeoutMS: 20000,
+                connectTimeoutMS: 20000,
+                family: 4,
+                tls: true,
             })
             await client.connect()
             const dbName = process.env.DB_NAME || (mongoUrl.match(/\/([a-zA-Z0-9_-]+)(\?|$)/) ? mongoUrl.match(/\/([a-zA-Z0-9_-]+)(\?|$)/)[1] : 'test')
