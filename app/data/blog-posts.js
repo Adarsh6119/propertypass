@@ -15938,69 +15938,11 @@ export function getStaticBlogListingPosts() {
 }
 
 export async function getBlogPosts() {
-    let posts = staticBlogPosts
-
-    try {
-        if (!isMongoDisabled) {
-            const { getAppDatabase } = await import('@/lib/db')
-            const db = await getAppDatabase()
-
-            const listingProjection = {
-                _id: 0,
-                id: 1,
-                slug: 1,
-                title: 1,
-                excerpt: 1,
-                category: 1,
-                author: 1,
-                published_at: 1,
-                created_at: 1,
-                coverImage: 1,
-                tags: 1,
-            }
-
-            const dbPosts = await db.collection('blog_posts')
-                .find({ status: 'published' }, { projection: listingProjection })
-                .sort({ published_at: -1 })
-                .toArray()
-
-            if (dbPosts && dbPosts.length > 0) {
-                const existingSlugs = new Set(dbPosts.map(p => p.slug))
-                const merged = [...dbPosts]
-                staticBlogPosts.forEach(sp => {
-                    if (!existingSlugs.has(sp.slug)) {
-                        merged.push(sp)
-                    }
-                })
-                posts = merged
-            }
-        }
-    } catch (err) {
-        console.warn('Database query failed in getBlogPosts, falling back to static posts:', err.message)
-    }
-
-    posts = [...posts].sort((a, b) => new Date(b.published_at || b.created_at || 0) - new Date(a.published_at || a.created_at || 0))
-
+    let posts = [...staticBlogPosts].sort((a, b) => new Date(b.published_at || b.created_at || 0) - new Date(a.published_at || a.created_at || 0))
     return posts.map(pickListingFields)
 }
 
 export async function getBlogPostBySlug(slug) {
     if (!slug) return null
-
-    try {
-        if (!isMongoDisabled) {
-            const { getAppDatabase } = await import('@/lib/db')
-            const db = await getAppDatabase()
-            const post = await db.collection('blog_posts').findOne({ slug, status: 'published' })
-
-            if (post) {
-                const { _id, ...cleaned } = post
-                return cleaned
-            }
-        }
-    } catch (err) {
-        console.warn('Database query failed in getBlogPostBySlug, checking static posts:', err.message)
-    }
-
     return staticBlogPosts.find(p => p.slug === slug) || null
 }

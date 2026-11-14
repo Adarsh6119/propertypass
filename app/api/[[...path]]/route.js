@@ -638,31 +638,10 @@ async function handleRoute(request, { params }) {
       await d1.prepare(`CREATE INDEX IF NOT EXISTS idx_documents_col ON documents(collection)`).run()
       await d1.prepare(`CREATE INDEX IF NOT EXISTS idx_documents_col_date ON documents(collection, created_at DESC)`).run()
 
-      const seedData = (await import('@/app/data/d1-seed-data.json')).default
-      const stmts = []
-      for (const [col, docs] of Object.entries(seedData)) {
-        for (const doc of docs) {
-          const id = doc.id || (doc._id ? String(doc._id) : uuidv4())
-          const cleanDoc = { ...doc, id }
-          delete cleanDoc._id
-          const now = new Date().toISOString()
-          const created = cleanDoc.created_at || cleanDoc.createdAt || now
-          const updated = cleanDoc.updated_at || cleanDoc.updatedAt || created
-          stmts.push(
-            d1.prepare(
-              `INSERT OR REPLACE INTO documents (collection, id, data, created_at, updated_at) VALUES (?, ?, ?, ?, ?)`
-            ).bind(col, String(id), JSON.stringify(cleanDoc), created, updated)
-          )
-        }
-      }
-      for (let i = 0; i < stmts.length; i += 50) {
-        await d1.batch(stmts.slice(i, i + 50))
-      }
       return handleCORS(NextResponse.json({
         success: true,
-        message: `Successfully seeded ${stmts.length} documents into Cloudflare D1!`,
+        message: 'Cloudflare D1 tables initialized successfully.',
         d1DatabaseId: 'c578e28a-a884-42b1-a1fe-cde494208d1a',
-        counts: Object.fromEntries(Object.entries(seedData).map(([k, v]) => [k, v.length]))
       }, { status: 200 }))
     } catch (err) {
       return handleCORS(NextResponse.json({ success: false, error: err.message }, { status: 500 }))
