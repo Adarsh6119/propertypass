@@ -44,7 +44,7 @@ export default function Navbar() {
     }
 
     const navLinks = [
-        { href: '/#buyer-leads', label: 'Buyer Leads 🔥' },
+        { href: '/#featured-plots', label: 'Verified Plots 🏡' },
         { href: '/vda-approved-hub', label: 'VDA Hub' },
         { href: '/guides/circle-rate-varanasi-2026', label: 'Circle Rate 2026' },
         { href: '/tools/stamp-duty-calculator', label: 'Calculator' },

@@ -13,7 +13,8 @@ import HomeAuthSection from '@/components/HomeAuthSection'
 import AuthRedirect from '@/components/AuthRedirect'
 import InteractiveFeatures from '@/components/InteractiveFeatures'
 import { ScrollToAuthButton, ScrollToHowItWorksButton } from '@/components/ScrollButtons'
-import BuyerLeadsSection from '@/app/components/BuyerLeadsSection'
+import StaticPropertyList from '@/app/components/StaticPropertyList'
+import { getInitialProperties } from '@/app/data/properties-data'
 import BuyerLeadForm from '@/app/components/BuyerLeadForm'
 
 export const revalidate = 60; // ISR: revalidate every 60 seconds so new DB properties show up quickly
@@ -156,7 +157,8 @@ const serviceSchema = {
   }
 }
 
-export default function HomePage() {
+export default async function HomePage() {
+  const featuredProperties = await getInitialProperties({ featuredOnly: true })
 
   return (
     <div className="min-h-screen bg-white">
@@ -355,8 +357,25 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Active Buyer Leads Section with WhatsApp Connect */}
-      <BuyerLeadsSection />
+      {/* Featured Properties Section (Hardcoded Static Plots with WhatsApp) */}
+      <section id="featured-plots" className="py-16 bg-slate-900 text-white border-t border-b border-slate-800">
+        <div className="container mx-auto px-4">
+          <div className="text-center mb-10">
+            <Badge className="bg-amber-500/20 text-amber-400 border border-amber-500/30 mb-3 px-3 py-1 font-semibold text-xs uppercase tracking-wider">
+              ⭐ Featured Plots & Land
+            </Badge>
+            <h2 className="text-3xl md:text-4xl font-extrabold text-white mb-3">
+              100% Verified Plots in Varanasi
+            </h2>
+            <p className="text-slate-400 max-w-2xl mx-auto text-sm md:text-base">
+              Explore handpicked, document-checked plots and land listings across prime locations in Varanasi.
+            </p>
+          </div>
+
+          {/* Server-rendered static property listings with direct WhatsApp connect */}
+          <StaticPropertyList properties={featuredProperties} localityName="Featured Verified Plots in Varanasi" />
+        </div>
+      </section>
 
       {/* Buyer Lead Form - Allows new buyers to submit requirements directly into DB */}
       <BuyerLeadForm localityName="Varanasi" />
