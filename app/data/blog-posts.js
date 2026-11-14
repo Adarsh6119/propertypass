@@ -16004,6 +16004,3 @@ export async function getBlogPostBySlug(slug) {
 
     return staticBlogPosts.find(p => p.slug === slug) || null
 }
-
-    return staticBlogPosts.find(p => p.slug === slug) || null
-}
