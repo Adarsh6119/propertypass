@@ -15941,18 +15941,9 @@ export async function getBlogPosts() {
     let posts = staticBlogPosts
 
     try {
-        const mongoUrl = getNormalizedMongoUrl()
-        if (!isMongoDisabled && mongoUrl) {
-            const { MongoClient } = await import('mongodb')
-            const client = new MongoClient(mongoUrl, {
-                serverSelectionTimeoutMS: 5000,
-                connectTimeoutMS: 5000,
-                socketTimeoutMS: 30000,
-                tls: true,
-            })
-            await client.connect()
-            const dbName = process.env.DB_NAME || (mongoUrl.match(/\/([a-zA-Z0-9_-]+)(\?|$)/) ? mongoUrl.match(/\/([a-zA-Z0-9_-]+)(\?|$)/)[1] : 'test')
-            const db = client.db(dbName || 'test')
+        if (!isMongoDisabled) {
+            const { getAppDatabase } = await import('@/lib/db')
+            const db = await getAppDatabase()
 
             const listingProjection = {
                 _id: 0,
@@ -15973,8 +15964,6 @@ export async function getBlogPosts() {
                 .sort({ published_at: -1 })
                 .toArray()
 
-            await client.close()
-
             if (dbPosts && dbPosts.length > 0) {
                 const existingSlugs = new Set(dbPosts.map(p => p.slug))
                 const merged = [...dbPosts]
@@ -15987,7 +15976,7 @@ export async function getBlogPosts() {
             }
         }
     } catch (err) {
-        console.warn('MongoDB query failed in getBlogPosts, falling back to static posts:', err.message)
+        console.warn('Database query failed in getBlogPosts, falling back to static posts:', err.message)
     }
 
     posts = [...posts].sort((a, b) => new Date(b.published_at || b.created_at || 0) - new Date(a.published_at || a.created_at || 0))
@@ -15999,20 +15988,10 @@ export async function getBlogPostBySlug(slug) {
     if (!slug) return null
 
     try {
-        const mongoUrl = getNormalizedMongoUrl()
-        if (!isMongoDisabled && mongoUrl) {
-            const { MongoClient } = await import('mongodb')
-            const client = new MongoClient(mongoUrl, {
-                serverSelectionTimeoutMS: 5000,
-                connectTimeoutMS: 5000,
-                socketTimeoutMS: 30000,
-                tls: true,
-            })
-            await client.connect()
-            const dbName = process.env.DB_NAME || (mongoUrl.match(/\/([a-zA-Z0-9_-]+)(\?|$)/) ? mongoUrl.match(/\/([a-zA-Z0-9_-]+)(\?|$)/)[1] : 'test')
-            const db = client.db(dbName || 'test')
+        if (!isMongoDisabled) {
+            const { getAppDatabase } = await import('@/lib/db')
+            const db = await getAppDatabase()
             const post = await db.collection('blog_posts').findOne({ slug, status: 'published' })
-            await client.close()
 
             if (post) {
                 const { _id, ...cleaned } = post
@@ -16020,8 +15999,11 @@ export async function getBlogPostBySlug(slug) {
             }
         }
     } catch (err) {
-        console.warn('MongoDB query failed in getBlogPostBySlug, checking static posts:', err.message)
+        console.warn('Database query failed in getBlogPostBySlug, checking static posts:', err.message)
     }
+
+    return staticBlogPosts.find(p => p.slug === slug) || null
+}
 
     return staticBlogPosts.find(p => p.slug === slug) || null
 }

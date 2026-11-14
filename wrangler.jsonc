@@ -9,5 +9,12 @@
   "assets": {
     "directory": ".open-next/assets",
     "binding": "ASSETS"
-  }
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "propertypass-db",
+      "database_id": "c578e28a-a884-42b1-a1fe-cde494208d1a"
+    }
+  ]
 }

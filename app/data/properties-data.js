@@ -472,31 +472,11 @@ function getTargetDbName() {
 
 async function getMongoDb() {
     if (process.env.NEXT_PHASE === 'phase-production-build') return null;
-    if (cachedDb) return cachedDb;
-    const mongoUrl = getMongoUri();
-    if (!mongoUrl) return null;
     try {
-        if (!cachedClient) {
-            const { MongoClient } = await import('mongodb');
-            cachedClient = new MongoClient(mongoUrl, {
-                serverSelectionTimeoutMS: 5000,
-                connectTimeoutMS: 5000,
-                socketTimeoutMS: 30000,
-                maxPoolSize: 1,
-                minPoolSize: 0,
-                tls: true,
-            });
-            await cachedClient.connect();
-        }
-        const dbName = getTargetDbName();
-        const testDb = cachedClient.db(dbName);
-        await testDb.command({ ping: 1 });
-        cachedDb = testDb;
-        return cachedDb;
+        const { getAppDatabase } = await import('@/lib/db');
+        return await getAppDatabase();
     } catch (err) {
-        cachedClient = null;
-        cachedDb = null;
-        console.warn('MongoDB connection warning in properties-data:', err.message);
+        console.warn('Database error in properties-data:', err.message);
         return null;
     }
 }

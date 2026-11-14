@@ -327,59 +327,8 @@ async function getMongoConfig() {
 }
 
 async function connectToMongo() {
-  if (cachedDb) {
-    try {
-      await cachedDb.command({ ping: 1 })
-      return cachedDb
-    } catch {
-      cachedDb = null
-      cachedClient = null
-    }
-  }
-
-  const { candidateUrls, dbName, source } = await getMongoConfig()
-  lastMongoAttempt = { time: new Date().toISOString(), candidateCount: candidateUrls.length, dbName, source }
-
-  if (candidateUrls.length === 0) {
-    lastMongoError = {
-      message: 'No MongoDB URI found in process.env or Cloudflare env (checked MONGO_URL, MONGODB_URI, MONGO_URI)',
-      time: new Date().toISOString()
-    }
-    console.warn('[MongoDB] No MONGO_URL found, falling back to in-memory store')
-    return createInMemoryDb()
-  }
-
-  let lastErr = null
-  for (const candidateUrl of candidateUrls) {
-    try {
-      const client = new MongoClient(candidateUrl, {
-        serverSelectionTimeoutMS: 4000,
-        connectTimeoutMS: 4000,
-        socketTimeoutMS: 30000,
-        maxPoolSize: 1,
-        minPoolSize: 0,
-      })
-      await client.connect()
-      const db = client.db(dbName)
-      await db.command({ ping: 1 })
-      cachedClient = client
-      cachedDb = db
-      lastMongoError = null
-      return cachedDb
-    } catch (err) {
-      lastErr = err
-      console.warn(`[MongoDB] Candidate failed (${candidateUrl.replace(/:[^:]+@/, ':****@')}): ${err.message}`)
-    }
-  }
-
-  lastMongoError = {
-    message: lastErr ? lastErr.message : 'All connection candidates failed',
-    name: lastErr?.name || 'MongoError',
-    time: new Date().toISOString()
-  }
-  cachedClient = null
-  cachedDb = null
-  return createInMemoryDb()
+  const { getAppDatabase } = await import('@/lib/db')
+  return await getAppDatabase()
 }
 
 
@@ -645,57 +594,79 @@ async function handleRoute(request, { params }) {
   const route = `/${path.join('/')}`
   const method = request.method
 
-  // ═══════ FAST DIAGNOSTIC ROUTE: /api/mongo-status ══════════════════════════
-  if ((route === '/mongo-status' || route === '/admin/mongo-status') && method === 'GET') {
-    const { rawUrl, candidateUrls, dbName, source } = await getMongoConfig()
-    const result = {
-      success: false,
-      source: source || 'none',
-      hasUrl: !!rawUrl,
-      targetDatabase: dbName,
-      collections: {},
-      candidateResults: [],
-      lastError: lastMongoError,
-      lastAttempt: lastMongoAttempt,
-    }
-
-    if (!rawUrl) {
-      result.error = 'No MongoDB URI found in environment.'
-      return handleCORS(NextResponse.json(result, { status: 200 }))
-    }
-
-    const { MongoClient: MC } = await import('mongodb')
-    for (const cUrl of candidateUrls) {
-      const masked = cUrl.replace(/:\/\/([^:]+):([^@]+)@/, '://$1:****@')
-      const t0 = Date.now()
+  // ═══════ FAST DIAGNOSTIC ROUTE: /api/mongo-status & /api/db-status ═════════
+  if ((route === '/mongo-status' || route === '/admin/mongo-status' || route === '/db-status') && method === 'GET') {
+    const { getAppDatabase } = await import('@/lib/db')
+    const db = await getAppDatabase()
+    const cols = await db.listCollections()
+    const counts = {}
+    for (const c of cols) {
       try {
-        const testClient = new MC(cUrl, {
-          serverSelectionTimeoutMS: 4000,
-          connectTimeoutMS: 4000,
-          maxPoolSize: 1,
-        })
-        await testClient.connect()
-        const testDb = testClient.db(dbName)
-        await testDb.command({ ping: 1 })
-
-        result.success = true
-        result.connectedVia = masked
-        result.message = `Successfully connected to database "${dbName}"!`
-        const cols = await testDb.listCollections().toArray()
-        for (const col of cols) {
-          try {
-            result.collections[col.name] = await testDb.collection(col.name).countDocuments()
-          } catch {}
-        }
-        await testClient.close()
-        result.candidateResults.push({ url: masked, success: true, durationMs: Date.now() - t0 })
-        break
-      } catch (err) {
-        result.candidateResults.push({ url: masked, success: false, error: err.message, durationMs: Date.now() - t0 })
-      }
+        counts[c.name] = await db.collection(c.name).countDocuments()
+      } catch {}
     }
 
-    return handleCORS(NextResponse.json(result, { status: 200 }))
+    return handleCORS(NextResponse.json({
+      success: true,
+      engine: db.engine,
+      message: `Database connected via ${db.engine === 'd1' ? 'Cloudflare D1 (Native)' : db.engine}!`,
+      d1DatabaseId: 'c578e28a-a884-42b1-a1fe-cde494208d1a',
+      collections: counts,
+      time: new Date().toISOString()
+    }, { status: 200 }))
+  }
+
+  // ═══════ MANUAL D1 SEED / SYNC ROUTE: /api/admin/d1-seed ══════════════════
+  if (route === '/admin/d1-seed' && (method === 'GET' || method === 'POST')) {
+    try {
+      const { getCloudflareContext } = await import('@opennextjs/cloudflare')
+      const cfCtx = await getCloudflareContext({ async: true })
+      if (!cfCtx?.env?.DB) {
+        return handleCORS(NextResponse.json({ success: false, error: 'Cloudflare D1 binding (DB) not found in environment' }, { status: 400 }))
+      }
+      const d1 = cfCtx.env.DB
+      await d1.prepare(`
+        CREATE TABLE IF NOT EXISTS documents (
+          collection TEXT NOT NULL,
+          id TEXT NOT NULL,
+          data JSON NOT NULL,
+          created_at TEXT,
+          updated_at TEXT,
+          PRIMARY KEY (collection, id)
+        )
+      `).run()
+      await d1.prepare(`CREATE INDEX IF NOT EXISTS idx_documents_col ON documents(collection)`).run()
+      await d1.prepare(`CREATE INDEX IF NOT EXISTS idx_documents_col_date ON documents(collection, created_at DESC)`).run()
+
+      const seedData = (await import('@/app/data/d1-seed-data.json')).default
+      const stmts = []
+      for (const [col, docs] of Object.entries(seedData)) {
+        for (const doc of docs) {
+          const id = doc.id || (doc._id ? String(doc._id) : uuidv4())
+          const cleanDoc = { ...doc, id }
+          delete cleanDoc._id
+          const now = new Date().toISOString()
+          const created = cleanDoc.created_at || cleanDoc.createdAt || now
+          const updated = cleanDoc.updated_at || cleanDoc.updatedAt || created
+          stmts.push(
+            d1.prepare(
+              `INSERT OR REPLACE INTO documents (collection, id, data, created_at, updated_at) VALUES (?, ?, ?, ?, ?)`
+            ).bind(col, String(id), JSON.stringify(cleanDoc), created, updated)
+          )
+        }
+      }
+      for (let i = 0; i < stmts.length; i += 50) {
+        await d1.batch(stmts.slice(i, i + 50))
+      }
+      return handleCORS(NextResponse.json({
+        success: true,
+        message: `Successfully seeded ${stmts.length} documents into Cloudflare D1!`,
+        d1DatabaseId: 'c578e28a-a884-42b1-a1fe-cde494208d1a',
+        counts: Object.fromEntries(Object.entries(seedData).map(([k, v]) => [k, v.length]))
+      }, { status: 200 }))
+    } catch (err) {
+      return handleCORS(NextResponse.json({ success: false, error: err.message }, { status: 500 }))
+    }
   }
 
   try {
