@@ -103,6 +103,28 @@ export default function DashboardPage() {
       <Navbar />
 
       <main className="flex-1 container mx-auto px-4 py-8">
+        {/* Agent Partner Banner */}
+        <div className="bg-gradient-to-r from-green-600 to-emerald-700 text-white rounded-2xl p-5 mb-6 flex flex-col md:flex-row md:items-center justify-between gap-4 shadow-md">
+          <div>
+            <p className="text-xs font-bold uppercase tracking-wider text-green-100">
+              Partner Agent Portal • {user?.agency_name || 'Verified Partner'}
+            </p>
+            <h1 className="text-xl md:text-2xl font-bold mt-0.5">
+              Welcome, {user?.name || 'Agent'}
+            </h1>
+            <p className="text-xs text-green-100 mt-1">
+              Public listings display PropertyPass Desk (<span className="font-bold text-white">+91 8400565666</span>). All buyer leads for your listings are tracked to you and forwarded to <span className="font-bold text-white">{user?.phone || user?.email}</span>.
+            </p>
+          </div>
+          <Button
+            className="bg-white text-green-700 hover:bg-green-50 font-bold shrink-0"
+            onClick={() => router.push('/add-property')}
+          >
+            <Plus className="h-4 w-4 mr-2" />
+            Register New Property
+          </Button>
+        </div>
+
         {/* Stats Cards */}
         <div className="grid grid-cols-1 md:grid-cols-4 gap-4 mb-8">
           <Card>
@@ -221,6 +243,11 @@ export default function DashboardPage() {
                       <span className="font-medium">
                         {property.docs?.filter(d => d.uploaded).length || 0}/5 uploaded
                       </span>
+                    </div>
+
+                    <div className="flex items-center justify-between text-xs bg-slate-50 px-2.5 py-1.5 rounded-lg border border-slate-100">
+                      <span className="text-gray-500">Public Contact</span>
+                      <span className="font-bold text-green-700">+91 8400565666</span>
                     </div>
 
                     <div className="flex gap-2 pt-2">

@@ -11,6 +11,7 @@ import { Badge } from '@/components/ui/badge'
 import Header from '@/app/components/Header'
 import Footer from '@/app/components/Footer'
 import PropertyGallery from '@/components/property/PropertyGallery'
+import PropertyEnquiryActions from '@/components/property/PropertyEnquiryActions'
 import { getPropertyById, staticFeaturedProperties } from '@/app/data/properties-data'
 
 export const revalidate = 3600
@@ -255,25 +256,11 @@ export default async function PropertyDetailPage({ params }) {
                                         )}
                                     </div>
 
-                                    {/* Primary CTA — WhatsApp */}
-                                    <a
-                                        href={whatsappUrl}
-                                        target="_blank"
-                                        rel="noopener noreferrer"
-                                        className="w-full bg-green-600 hover:bg-green-700 h-14 text-base font-black rounded-2xl gap-3 shadow-lg shadow-green-500/20 flex items-center justify-center text-white transition-colors"
-                                    >
-                                        <MessageCircle className="h-5 w-5" /> WhatsApp Enquiry
-                                    </a>
-
-                                    {/* Secondary CTA — Call */}
-                                    {property.owner_contact && (
-                                        <a
-                                            href={`tel:${property.owner_contact}`}
-                                            className="w-full border border-gray-200 hover:bg-gray-50 h-12 text-sm font-bold rounded-2xl gap-2 flex items-center justify-center text-gray-700 transition-colors"
-                                        >
-                                            <Phone className="h-4 w-4 text-green-600" /> Call Now — {property.owner_contact}
-                                        </a>
-                                    )}
+                                    {/* Tracked WhatsApp, Official Call (+91 8400565666) & Quick Callback Form */}
+                                    <PropertyEnquiryActions
+                                        property={property}
+                                        formattedPrice={formatPrice(property.price)}
+                                    />
 
                                     <p className="text-[10px] text-gray-400 text-center font-medium">
                                         By contacting, you agree to PropertyPass Terms of Service

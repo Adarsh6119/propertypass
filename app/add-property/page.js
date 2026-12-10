@@ -17,7 +17,7 @@ import {
 } from 'lucide-react'
 import Navbar from '@/components/Navbar'
 import Footer from '@/components/Footer'
-import { compressImage } from '@/lib/imageCompressor'
+import { uploadMediaFile } from '@/lib/mediaUpload'
 
 const DOCUMENT_TYPES = [
   { id: 'sale_deed', name: 'Sale Deed', description: 'Original sale deed document', required: true },
@@ -38,6 +38,7 @@ export default function AddPropertyPage() {
 
   const [formData, setFormData] = useState({
     title: '',
+    property_type: 'plot',
     location: '',
     price: '',
     description: '',
@@ -101,33 +102,24 @@ export default function AddPropertyPage() {
     setError('')
 
     try {
-      // Convert to base64
-      const reader = new FileReader()
-      reader.onload = () => {
-        const base64 = reader.result
-        setDocuments(docs =>
-          docs.map(doc =>
-            doc.id === docId
-              ? {
-                ...doc,
-                uploaded: true,
-                file: file.name,
-                fileData: base64,
-                fileSize: file.size,
-                mimeType: file.type
-              }
-              : doc
-          )
+      setDocuments(docs =>
+        docs.map(doc =>
+          doc.id === docId
+            ? {
+              ...doc,
+              uploaded: true,
+              file: file.name,
+              rawFile: file,
+              fileData: null,
+              fileSize: file.size,
+              mimeType: file.type
+            }
+            : doc
         )
-        setUploadingDoc(null)
-      }
-      reader.onerror = () => {
-        setError('Failed to read file')
-        setUploadingDoc(null)
-      }
-      reader.readAsDataURL(file)
+      )
     } catch (err) {
       setError('Failed to process file')
+    } finally {
       setUploadingDoc(null)
     }
   }
@@ -145,11 +137,11 @@ export default function AddPropertyPage() {
           if (!file.type.startsWith('image/')) {
             throw new Error(`File ${file.name} is not an image.`)
           }
-          const compressedData = await compressImage(file)
+          const mediaUrl = await uploadMediaFile(file, { folder: 'properties' })
           return {
             id: uuidv4(),
             name: file.name,
-            data: compressedData,
+            data: mediaUrl,
             size: file.size,
             type: file.type
           }
@@ -164,6 +156,7 @@ export default function AddPropertyPage() {
       setError(err.message)
     } finally {
       setLoading(false)
+      e.target.value = ''
     }
   }
 
@@ -178,7 +171,7 @@ export default function AddPropertyPage() {
     setDocuments(docs =>
       docs.map(doc =>
         doc.id === docId
-          ? { ...doc, uploaded: false, file: null, fileData: null, fileSize: null, mimeType: null }
+          ? { ...doc, uploaded: false, file: null, rawFile: null, fileData: null, fileSize: null, mimeType: null }
           : doc
       )
     )
@@ -212,6 +205,7 @@ export default function AddPropertyPage() {
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
           title: formData.title,
+          property_type: formData.property_type,
           location: formData.location,
           price: parseInt(formData.price),
           description: formData.description,
@@ -236,19 +230,27 @@ export default function AddPropertyPage() {
 
       const propertyId = data.property.id
 
-      // Upload each document with file data
+      // Upload each document to R2 and attach URL to property
       for (const doc of uploadedDocs) {
-        await fetch(`/api/properties/${propertyId}/upload-doc`, {
+        let fileUrl = doc.fileData
+        if (doc.rawFile) {
+          fileUrl = await uploadMediaFile(doc.rawFile, { folder: 'documents', compress: false })
+        }
+        const docRes = await fetch(`/api/properties/${propertyId}/upload-doc`, {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify({
             docType: doc.id,
             fileName: doc.file,
-            fileData: doc.fileData,
+            fileUrl,
             fileSize: doc.fileSize,
             mimeType: doc.mimeType
           })
         })
+        if (!docRes.ok) {
+          const docErr = await docRes.json().catch(() => ({}))
+          throw new Error(docErr.error || `Failed to attach document: ${doc.name}`)
+        }
       }
 
       setSuccess(true)
@@ -323,6 +325,19 @@ export default function AddPropertyPage() {
       <Navbar />
 
       <main className="flex-1 container mx-auto px-4 py-8 max-w-3xl">
+        {/* Official Listing Contact Policy Banner */}
+        <div className="mb-6 bg-green-50 border border-green-200 rounded-xl p-4 flex items-start gap-3">
+          <Shield className="h-5 w-5 text-green-600 flex-shrink-0 mt-0.5" />
+          <div className="text-sm">
+            <p className="font-bold text-green-900">
+              Official Listing Contact Number: +91 8400565666 (PropertyPass Desk)
+            </p>
+            <p className="text-green-800 text-xs mt-1">
+              Har listing par PropertyPass ka official number (+91 8400565666) hi show hoga. Aapko listing me apna personal number dalne ki zaroorat nahi hai — aapke Agent ID se sabhi buyer leads track hongi aur Admin aapko forward karega.
+            </p>
+          </div>
+        </div>
+
         <form onSubmit={handleSubmit} className="space-y-6">
           {/* Property Details Card */}
           <Card>
@@ -334,15 +349,30 @@ export default function AddPropertyPage() {
               <CardDescription>Enter the basic property information</CardDescription>
             </CardHeader>
             <CardContent className="space-y-4">
-              <div>
-                <Label htmlFor="title">Property Title *</Label>
-                <Input
-                  id="title"
-                  placeholder="e.g., 3BHK Apartment in Sigra"
-                  value={formData.title}
-                  onChange={(e) => setFormData({ ...formData, title: e.target.value })}
-                  required
-                />
+              <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+                <div className="md:col-span-2">
+                  <Label htmlFor="title">Property Title *</Label>
+                  <Input
+                    id="title"
+                    placeholder="e.g., VDA Approved Plot in Sigra"
+                    value={formData.title}
+                    onChange={(e) => setFormData({ ...formData, title: e.target.value })}
+                    required
+                  />
+                </div>
+                <div>
+                  <Label htmlFor="property_type">Property Type *</Label>
+                  <select
+                    id="property_type"
+                    className="flex h-10 w-full rounded-md border border-input bg-background px-3 py-2 text-sm ring-offset-background focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2"
+                    value={formData.property_type}
+                    onChange={(e) => setFormData({ ...formData, property_type: e.target.value })}
+                  >
+                    <option value="plot">Plot / Land</option>
+                    <option value="flat">Flat / Apartment</option>
+                    <option value="house">House / Villa</option>
+                  </select>
+                </div>
               </div>
 
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4">

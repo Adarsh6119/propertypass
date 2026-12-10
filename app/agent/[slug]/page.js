@@ -2,6 +2,7 @@
 
 import { useState, useEffect, useRef } from 'react'
 import { useParams } from 'next/navigation'
+import Link from 'next/link'
 import {
     Phone, MessageSquare, MapPin, Building2, CheckCircle2,
     ShieldCheck, Star, ArrowRight, Share2, Award, Users2, Calendar,
@@ -331,7 +332,7 @@ export default function AgentPortfolioPage() {
                     </h2>
                     <div className="portfolio-listings-grid">
                         {properties.map((prop, i) => (
-                            <div key={prop.id} className="portfolio-listing-card" data-aos>
+                            <Link key={prop.id} href={`/property/${prop.id}`} className="portfolio-listing-card block" data-aos>
                                 <div className="portfolio-listing-img-wrapper">
                                     <div className="portfolio-listing-verified-badge">
                                         <ShieldCheck className="w-4 h-4" />
@@ -356,7 +357,7 @@ export default function AgentPortfolioPage() {
                                         </div>
                                     </div>
                                 </div>
-                            </div>
+                            </Link>
                         ))}
                     </div>
                 </section>

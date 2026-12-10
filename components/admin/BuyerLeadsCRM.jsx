@@ -243,6 +243,7 @@ function getFollowUpStatus(dateStr) {
 // ─── Main Component ────────────────────────────────────────────────────────────
 export default function BuyerLeadsCRM({
   leads = [],
+  agents = [],
   onRefresh,
   onUpdateLead,
   onDeleteLead,
@@ -420,7 +421,9 @@ export default function BuyerLeadsCRM({
           const reqMatch = (lead.requirement || '').toLowerCase().includes(q)
           const noteMatch = (lead.admin_notes || '').toLowerCase().includes(q)
           const budgetMatch = (lead.sizeBudget || '').toLowerCase().includes(q)
-          if (!nameMatch && !mobileMatch && !whatsappMatch && !localityMatch && !reqMatch && !noteMatch && !budgetMatch) {
+          const propMatch = (lead.property_title || '').toLowerCase().includes(q)
+          const agentMatch = (lead.agent_name || '').toLowerCase().includes(q) || (lead.agent_phone || '').toLowerCase().includes(q)
+          if (!nameMatch && !mobileMatch && !whatsappMatch && !localityMatch && !reqMatch && !noteMatch && !budgetMatch && !propMatch && !agentMatch) {
             return false
           }
         }
@@ -789,14 +792,66 @@ export default function BuyerLeadsCRM({
                     </p>
                   </div>
 
-                  {/* Assigned Employee */}
+                  {/* Assigned Employee / Listing Agent */}
                   <div>
                     <p className="text-[10px] font-black uppercase tracking-widest text-slate-400">
-                      ASSIGNED EMPLOYEE
+                      LISTING AGENT / ASSIGNED TO
                     </p>
-                    <p className="text-sm font-bold text-white mt-1">
-                      {lead.assigned_to || 'Admin (PropertyPass)'}
+                    <p className="text-sm font-bold text-emerald-300 mt-1">
+                      {lead.agent_name
+                        ? `${lead.agent_name}${lead.agent_phone ? ` (${lead.agent_phone})` : ''}`
+                        : (lead.assigned_to || 'Admin (PropertyPass)')}
                     </p>
+                    {lead.property_title && (
+                      <p className="text-[11px] text-cyan-300 mt-0.5 truncate" title={lead.property_title}>
+                        Property: {lead.property_title}
+                      </p>
+                    )}
+                    {lead.agent_phone && (
+                      <Button
+                        size="sm"
+                        className="mt-2 bg-emerald-600 hover:bg-emerald-500 text-white h-7 text-[11px] font-bold gap-1"
+                        onClick={() => {
+                          const agPhone = lead.agent_phone.replace(/\D/g, '').slice(-10)
+                          const msg = `Hi ${lead.agent_name || 'Partner'}, new buyer lead from PropertyPass for your listing "${lead.property_title || lead.locality}":\nBuyer: ${lead.fullName}\nPhone: +91 ${lead.mobile}\nBudget/Size: ${lead.sizeBudget || 'N/A'}\nNote: ${lead.requirement || 'Wants details / site visit'}\nPlease contact and update.`
+                          window.open(`https://wa.me/91${agPhone}?text=${encodeURIComponent(msg)}`, '_blank')
+                        }}
+                      >
+                        <Send className="h-3 w-3" /> Send Lead to Agent
+                      </Button>
+                    )}
+                    {agents.length > 0 && (
+                      <div className="mt-2">
+                        <Select
+                          value={lead.agent_id || 'none'}
+                          onValueChange={async (val) => {
+                            if (val === 'none') return
+                            const picked = agents.find(a => a.id === val)
+                            if (!picked) return
+                            const patch = {
+                              agent_id: picked.id,
+                              agent_name: picked.name || picked.email,
+                              agent_phone: picked.phone || '',
+                              assigned_to: picked.name || picked.email,
+                            }
+                            await onUpdateLead(lead.id, patch)
+                            setActiveDetailLead(prev => ({ ...prev, ...patch }))
+                          }}
+                        >
+                          <SelectTrigger className="bg-slate-950 border-slate-800 text-[11px] h-7 text-slate-300">
+                            <SelectValue placeholder="Assign to Agent..." />
+                          </SelectTrigger>
+                          <SelectContent className="bg-slate-900 border-slate-800 text-white text-xs max-h-[220px]">
+                            <SelectItem value="none">Assign / Change Agent...</SelectItem>
+                            {agents.map(ag => (
+                              <SelectItem key={ag.id} value={ag.id}>
+                                {ag.name || ag.email} {ag.phone ? `(${ag.phone})` : ''}
+                              </SelectItem>
+                            ))}
+                          </SelectContent>
+                        </Select>
+                      </div>
+                    )}
                   </div>
 
                   {/* Site Visit Status */}
@@ -1570,6 +1625,16 @@ export default function BuyerLeadsCRM({
                           <p className="text-[11px] text-cyan-300 font-mono font-medium truncate">
                             {lead.sizeBudget || 'Budget not specified'}
                           </p>
+                          {lead.property_title && (
+                            <p className="text-[10px] text-amber-300 font-semibold truncate max-w-[175px]" title={lead.property_title}>
+                              🏠 {lead.property_title}
+                            </p>
+                          )}
+                          {lead.agent_name && (
+                            <p className="text-[10px] text-emerald-300 font-semibold truncate max-w-[175px]">
+                              👤 {lead.agent_name} {lead.agent_phone ? `(${lead.agent_phone})` : ''}
+                            </p>
+                          )}
                         </div>
                       </TableCell>
 

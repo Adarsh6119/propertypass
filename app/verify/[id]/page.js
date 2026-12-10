@@ -12,6 +12,10 @@ import {
 } from 'lucide-react'
 import Navbar from '@/components/Navbar'
 import Footer from '@/components/Footer'
+import { trackAndOpenWhatsApp } from '@/app/components/WhatsAppTracker'
+
+const PLATFORM_PHONE = '8400565666'
+const PLATFORM_WA = '918400565666'
 
 export default function VerifyPropertyPage() {
   const params = useParams()
@@ -49,18 +53,28 @@ export default function VerifyPropertyPage() {
   }
 
   const handleWhatsApp = () => {
-    const message = encodeURIComponent(
-      `Hi, I'm interested in this verified property:\n\n` +
+    const message =
+      `Hi PropertyPass, I'm interested in this verified property:\n\n` +
       `${property?.title}\n` +
       `Location: ${property?.location}\n` +
-      `Price: ${formatPrice(property?.price)}\n\n` +
+      `Price: ${formatPrice(property?.price)}\n` +
+      `ID: PP-${property?.id?.substring(0, 8).toUpperCase()}\n\n` +
       `PropertyPass Verified ✅`
-    )
-    window.open(`https://wa.me/${agent?.phone?.replace(/\D/g, '')}?text=${message}`, '_blank')
+    trackAndOpenWhatsApp({
+      sourcePage: `QR Verify Page (${property?.locality || 'Varanasi'})`,
+      message,
+      locality: property?.locality || property?.location || 'Varanasi',
+      waNumber: PLATFORM_WA,
+      metadata: {
+        propertyId: property?.id,
+        title: property?.title,
+        price: property?.price,
+      },
+    })
   }
 
   const handleCall = () => {
-    window.open(`tel:${agent?.phone}`, '_blank')
+    window.open(`tel:+91${PLATFORM_PHONE}`, '_self')
   }
 
   if (loading) {
@@ -222,7 +236,7 @@ export default function VerifyPropertyPage() {
             onClick={handleCall}
           >
             <Phone className="h-5 w-5 mr-2" />
-            Call Agent
+            Call PropertyPass Desk (+91 {PLATFORM_PHONE})
           </Button>
         </div>
 

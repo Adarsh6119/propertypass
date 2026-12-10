@@ -10,9 +10,9 @@ import {
   Building2, Loader2, KeyRound, RefreshCw
 } from 'lucide-react'
 
-export default function HomeAuthSection() {
+export default function HomeAuthSection({ initialMode = 'signin', standalone = false }) {
   const router = useRouter()
-  const [authMode, setAuthMode] = useState('signin')
+  const [authMode, setAuthMode] = useState(initialMode)
   const [loading, setLoading] = useState(false)
   const [error, setError] = useState('')
   const [success, setSuccess] = useState('')
@@ -237,23 +237,27 @@ export default function HomeAuthSection() {
   }
 
   return (
-    <section id="auth-section" className="py-20 bg-gradient-to-br from-green-600 via-green-700 to-emerald-800">
+    <section id="auth-section" className={`${standalone ? 'pt-28 pb-20 min-h-screen flex items-center' : 'py-20'} bg-gradient-to-br from-green-600 via-green-700 to-emerald-800`}>
       <div className="container mx-auto px-4">
         <div className="grid lg:grid-cols-2 gap-12 items-center">
           <div className="text-white">
+            <div className="inline-flex items-center gap-2 bg-white/15 backdrop-blur-sm px-3.5 py-1.5 rounded-full text-xs font-bold uppercase tracking-wider mb-4">
+              <Building2 className="h-3.5 w-3.5" />
+              Agent Partner Portal
+            </div>
             <h2 className="text-3xl md:text-4xl font-bold mb-6">
               {authMode === 'signin' ? 'Partner Login & Agent Portal' : 'Join PropertyPass Partner Network'}
             </h2>
             <p className="text-xl text-green-100 mb-8">
               {authMode === 'signin'
-                ? 'Sign in to access your verified property listings, track buyer enquiries, and manage document verification.'
-                : 'Join 150+ Varanasi agents closing deals faster with 100% verified legal documentation.'}
+                ? 'Sign in to register & manage your verified property listings. All buyer calls route through PropertyPass (+91 8400565666) and leads are forwarded directly to you.'
+                : 'Register as a partner agent, list your properties with document verification, and receive qualified buyer leads forwarded by our team.'}
             </p>
             <div className="space-y-4">
               {[
-                'Verified badge increases buyer trust by 73%',
-                'Agents report 40% faster deal closures',
-                'QR codes generate 5x more qualified leads'
+                'Register properties yourself — zero listing spam',
+                'Official PropertyPass number (+91 8400565666) shown on every listing',
+                'Your personal number stays private; Admin forwards verified leads to you'
               ].map((item, i) => (
                 <div key={i} className="flex items-center gap-3">
                   <div className="w-8 h-8 bg-white/20 rounded-lg flex items-center justify-center">
@@ -294,8 +298,8 @@ export default function HomeAuthSection() {
                   <div className="relative">
                     <Mail className="absolute left-3 top-3 h-5 w-5 text-gray-400" />
                     <Input
-                      type="email"
-                      placeholder="Email Address"
+                      type="text"
+                      placeholder="Email Address or Agent ID"
                       className="pl-10 h-12"
                       value={formData.email}
                       onChange={(e) => setFormData({ ...formData, email: e.target.value })}
@@ -469,13 +473,16 @@ export default function HomeAuthSection() {
                   <div className="relative">
                     <Phone className="absolute left-3 top-3 h-5 w-5 text-gray-400" />
                     <Input
-                      placeholder="Phone Number"
+                      placeholder="Your Mobile Number (private, for receiving leads)"
                       className="pl-10 h-12"
                       value={formData.phone}
                       onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
                       required
                     />
                   </div>
+                  <p className="text-[11px] text-gray-500 -mt-2 pl-1">
+                    Only visible to Admin for forwarding buyer leads. Public listings show +91 8400565666.
+                  </p>
                   <div className="relative">
                     <Lock className="absolute left-3 top-3 h-5 w-5 text-gray-400" />
                     <Input

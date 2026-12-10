@@ -3,7 +3,7 @@
 import React, { useState, useEffect } from 'react'
 import Link from 'next/link'
 import { useRouter, usePathname } from 'next/navigation'
-import { Shield, LogOut, LayoutDashboard, Menu, X, Calculator, Building, FileText, CheckCircle2 } from 'lucide-react'
+import { Shield, LogOut, LayoutDashboard, Menu, X, Plus, UserCheck } from 'lucide-react'
 import { Button } from '@/components/ui/button'
 
 export default function Navbar() {
@@ -93,6 +93,13 @@ export default function Navbar() {
                             user ? (
                                 <>
                                     <Link
+                                        href="/add-property"
+                                        className={`flex items-center gap-1.5 text-xs font-bold px-3.5 py-2 rounded-xl transition-all ${pathname === '/add-property' ? 'bg-green-600 text-white shadow-sm' : 'bg-green-50 text-green-700 hover:bg-green-100 border border-green-200'}`}
+                                    >
+                                        <Plus className="h-3.5 w-3.5" />
+                                        Add Property
+                                    </Link>
+                                    <Link
                                         href="/dashboard"
                                         className={`flex items-center gap-2 text-xs font-bold px-4 py-2 rounded-xl transition-all ${pathname === '/dashboard' ? 'bg-green-50 text-green-700 border border-green-200' : 'text-gray-700 hover:text-green-600 hover:bg-gray-50'}`}
                                     >
@@ -111,10 +118,11 @@ export default function Navbar() {
                                 </>
                             ) : (
                                 <Link
-                                    href="/#auth-section"
-                                    className="bg-green-600 hover:bg-green-500 text-white font-black text-xs px-5 py-2.5 rounded-xl shadow-md hover:shadow-lg transition-all"
+                                    href="/agent/login"
+                                    className="flex items-center gap-1.5 bg-green-600 hover:bg-green-500 text-white font-black text-xs px-5 py-2.5 rounded-xl shadow-md hover:shadow-lg transition-all"
                                 >
-                                    Get Started Free
+                                    <UserCheck className="h-3.5 w-3.5" />
+                                    Agent Login
                                 </Link>
                             )
                         )}
@@ -152,6 +160,12 @@ export default function Navbar() {
                         {user ? (
                             <>
                                 <Link
+                                    href="/add-property"
+                                    className="w-full text-center py-2.5 bg-green-600 text-white font-bold rounded-xl text-sm shadow-sm"
+                                >
+                                    + Add Property
+                                </Link>
+                                <Link
                                     href="/dashboard"
                                     className="w-full text-center py-2.5 bg-green-50 text-green-700 font-bold rounded-xl text-sm"
                                 >
@@ -166,10 +180,10 @@ export default function Navbar() {
                             </>
                         ) : (
                             <Link
-                                href="/#auth-section"
+                                href="/agent/login"
                                 className="w-full text-center py-3 bg-green-600 text-white font-black rounded-xl text-sm shadow-md"
                             >
-                                Get Started Free
+                                Agent Login / Register Property
                             </Link>
                         )}
                     </div>

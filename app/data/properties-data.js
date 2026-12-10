@@ -481,11 +481,14 @@ async function getMongoDb() {
     }
 }
 
+const PLATFORM_CONTACT_NUMBER = '8400565666';
+
 function sanitizePropertyPhotos(prop) {
     if (!prop) return prop;
+    const { _id, docs, agent_phone, agent_email, ...rest } = prop;
     let cleanPhotos = [];
-    if (Array.isArray(prop.photos) && prop.photos.length > 0) {
-        cleanPhotos = prop.photos.map(p => {
+    if (Array.isArray(rest.photos) && rest.photos.length > 0) {
+        cleanPhotos = rest.photos.map(p => {
             if (typeof p === 'string' && p.trim().length > 0) {
                 return p.trim();
             }
@@ -495,17 +498,50 @@ function sanitizePropertyPhotos(prop) {
     if (cleanPhotos.length === 0) {
         cleanPhotos = [VARIED_PLOT_PHOTOS[0]];
     }
-    return { ...prop, photos: cleanPhotos };
+    return {
+        ...rest,
+        photos: cleanPhotos,
+        owner_contact: PLATFORM_CONTACT_NUMBER,
+    };
+}
+
+async function fetchPublishedDbProperties() {
+    try {
+        const db = await getMongoDb();
+        if (!db) return [];
+        const dbProps = await db.collection('properties')
+            .find({
+                $and: [
+                    {
+                        $or: [
+                            { verification_status: 'verified' },
+                            { is_published: true }
+                        ]
+                    },
+                    { verification_status: { $ne: 'rejected' } }
+                ]
+            })
+            .sort({ is_featured: -1, created_at: -1 })
+            .toArray();
+        return Array.isArray(dbProps) ? dbProps : [];
+    } catch (err) {
+        console.warn('fetchPublishedDbProperties fallback:', err.message);
+        return [];
+    }
 }
 
 export async function getAllDbProperties() {
-    return staticFeaturedProperties.map(sanitizePropertyPhotos);
+    const dbProps = await fetchPublishedDbProperties();
+    const dbIds = new Set(dbProps.map(p => String(p.id)));
+    const extraStatic = staticFeaturedProperties.filter(p => !dbIds.has(String(p.id)));
+    return [...dbProps, ...extraStatic].map(sanitizePropertyPhotos);
 }
 
 export async function getInitialProperties({ featuredOnly = false, locality = '', maxPrice = null } = {}) {
-    let list = [...staticFeaturedProperties];
+    let list = await getAllDbProperties();
     if (featuredOnly) {
-        list = list.filter(p => p.is_featured);
+        const featured = list.filter(p => p.is_featured);
+        if (featured.length > 0) list = featured;
     }
     if (locality && locality !== 'all') {
         const clean = locality.toLowerCase().replace('-varanasi', '').replace(/-/g, ' ').trim();
@@ -525,13 +561,25 @@ export async function getInitialProperties({ featuredOnly = false, locality = ''
 }
 
 export async function getVdaPlotsLowToHigh() {
-    const staticPlots = staticFeaturedProperties.filter(p => p.property_type === 'plot' || (p.title && p.title.toLowerCase().includes('vda')));
-    if (staticPlots.length > 0) return staticPlots.sort((a, b) => (a.price || 0) - (b.price || 0)).map(sanitizePropertyPhotos);
-    return staticFeaturedProperties.sort((a, b) => (a.price || 0) - (b.price || 0)).map(sanitizePropertyPhotos);
+    const all = await getAllDbProperties();
+    const plots = all.filter(p => p.property_type === 'plot' || (p.title && p.title.toLowerCase().includes('vda')));
+    if (plots.length > 0) return plots.sort((a, b) => (a.price || 0) - (b.price || 0)).map(sanitizePropertyPhotos);
+    return all.sort((a, b) => (a.price || 0) - (b.price || 0)).map(sanitizePropertyPhotos);
 }
 
 export async function getPropertyById(id) {
     if (!id) return null;
+    try {
+        const db = await getMongoDb();
+        if (db) {
+            const dbFound = await db.collection('properties').findOne({ id: String(id) });
+            if (dbFound && dbFound.verification_status !== 'rejected') {
+                return sanitizePropertyPhotos(dbFound);
+            }
+        }
+    } catch (err) {
+        console.warn('getPropertyById db error:', err.message);
+    }
     const staticFound = staticFeaturedProperties.find(p => String(p.id) === String(id));
     if (staticFound) return sanitizePropertyPhotos(staticFound);
     return null;

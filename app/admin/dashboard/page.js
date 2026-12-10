@@ -14,7 +14,8 @@ import {
   Flag, AlertTriangle, FileWarning, Download, ExternalLink, Loader2,
   Plus, Trash2, Edit, FilePlus2, Megaphone, CreditCard, Code, Type,
   MessageCircle, Scale, MessageSquareText, ArrowUpDown, Hash,
-  ChevronRight, LayoutDashboard, Layers, Settings, Menu
+  ChevronRight, LayoutDashboard, Layers, Settings, Menu,
+  KeyRound, EyeOff, Copy, RefreshCw, UserPlus, Lock
 } from 'lucide-react'
 import {
   Table,
@@ -51,6 +52,7 @@ import { PieChart, Pie, Cell, Tooltip, Legend, ResponsiveContainer } from 'recha
 
 import { localities as allLocalitiesData } from '@/app/data/localities'
 import { compressImage } from '@/lib/imageCompressor'
+import { uploadMediaFile } from '@/lib/mediaUpload'
 import BuyerLeadsCRM from '@/components/admin/BuyerLeadsCRM'
 
 // Clean and deduplicate locality list for admin dropdown (240+ localities)
@@ -163,6 +165,30 @@ export default function AdminDashboardPage() {
   // Global Delete/Confirm Dialog State
   const [confirmDialog, setConfirmDialog] = useState(null)
 
+  // Admin Agent Creation & Password Reset States
+  const [agentModalOpen, setAgentModalOpen] = useState(false)
+  const [agentLoading, setAgentLoading] = useState(false)
+  const [agentFormError, setAgentFormError] = useState('')
+  const [showAgentPassword, setShowAgentPassword] = useState(true)
+  const [createdAgentCredentials, setCreatedAgentCredentials] = useState(null)
+  const [copiedCreds, setCopiedCreds] = useState(false)
+  const [agentFormData, setAgentFormData] = useState({
+    name: '',
+    email: '',
+    password: '',
+    phone: '',
+    agency_name: '',
+    subscription_status: 'active'
+  })
+
+  const [resetPasswordAgent, setResetPasswordAgent] = useState(null)
+  const [resetPasswordValue, setResetPasswordValue] = useState('')
+  const [showResetPassword, setShowResetPassword] = useState(true)
+  const [resetPasswordLoading, setResetPasswordLoading] = useState(false)
+  const [resetPasswordError, setResetPasswordError] = useState('')
+  const [resetPasswordSuccess, setResetPasswordSuccess] = useState(null)
+  const [copiedResetCreds, setCopiedResetCreds] = useState(false)
+
   // Admin Property Create/Edit States
   const [propertyModalOpen, setPropertyModalOpen] = useState(false)
   const [editingProperty, setEditingProperty] = useState(null)
@@ -170,6 +196,8 @@ export default function AdminDashboardPage() {
   const [propertyTypeFilter, setPropertyTypeFilter] = useState('all')
   const [localityFilter, setLocalityFilter] = useState('all')
   const [statusFilter, setStatusFilter] = useState('all')
+  const [agentFilter, setAgentFilter] = useState('all')
+  const [uploadingPhotos, setUploadingPhotos] = useState(false)
   const [propertyFormData, setPropertyFormData] = useState({
     title: '',
     property_type: 'plot',
@@ -320,6 +348,164 @@ export default function AdminDashboardPage() {
     } catch (err) {
       console.error('Subscription change failed:', err)
     }
+  }
+
+  const generateRandomPassword = () => {
+    const chars = 'ABCDEFGHJKLMNPQRSTUVWXYZabcdefghjkmnpqrstuvwxyz23456789'
+    let suffix = ''
+    for (let i = 0; i < 6; i++) {
+      suffix += chars.charAt(Math.floor(Math.random() * chars.length))
+    }
+    return `PP@${suffix}`
+  }
+
+  const generateAgentIdFromName = (name) => {
+    const slug = String(name || '')
+      .toLowerCase()
+      .replace(/[^a-z0-9]+/g, '.')
+      .replace(/(^\.|\.$)/g, '')
+    const rand = Math.floor(10 + Math.random() * 90)
+    return `${slug || 'agent'}${rand}@propertypass.in`
+  }
+
+  const handleOpenCreateAgentModal = () => {
+    setAgentFormData({
+      name: '',
+      email: '',
+      password: generateRandomPassword(),
+      phone: '',
+      agency_name: '',
+      subscription_status: 'active'
+    })
+    setAgentFormError('')
+    setCreatedAgentCredentials(null)
+    setCopiedCreds(false)
+    setShowAgentPassword(true)
+    setAgentModalOpen(true)
+  }
+
+  const handleCreateAgent = async (e) => {
+    e.preventDefault()
+    setAgentFormError('')
+
+    if (!agentFormData.name.trim() || !agentFormData.email.trim() || !agentFormData.phone.trim() || !agentFormData.password) {
+      setAgentFormError('Please fill Agent Name, Login ID/Email, Phone Number, and Password.')
+      return
+    }
+    if (agentFormData.password.length < 6) {
+      setAgentFormError('Password must be at least 6 characters.')
+      return
+    }
+
+    setAgentLoading(true)
+    try {
+      const res = await fetch('/api/admin/agents', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(agentFormData)
+      })
+      const data = await res.json().catch(() => ({}))
+      if (!res.ok) {
+        setAgentFormError(data.error || 'Failed to create agent account')
+        return
+      }
+
+      setCreatedAgentCredentials({
+        name: agentFormData.name.trim(),
+        email: data.agent?.email || agentFormData.email.trim().toLowerCase(),
+        password: agentFormData.password,
+        phone: agentFormData.phone.trim(),
+        agency_name: agentFormData.agency_name.trim(),
+        subscription_status: agentFormData.subscription_status
+      })
+      loadDashboardData()
+    } catch (err) {
+      setAgentFormError(err.message || 'Network error while creating agent')
+    } finally {
+      setAgentLoading(false)
+    }
+  }
+
+  const handleOpenResetPassword = (agent) => {
+    setResetPasswordAgent(agent)
+    setResetPasswordValue(generateRandomPassword())
+    setResetPasswordError('')
+    setResetPasswordSuccess(null)
+    setCopiedResetCreds(false)
+    setShowResetPassword(true)
+  }
+
+  const handleResetAgentPassword = async (e) => {
+    e.preventDefault()
+    if (!resetPasswordAgent) return
+    setResetPasswordError('')
+
+    if (!resetPasswordValue || resetPasswordValue.length < 6) {
+      setResetPasswordError('Password must be at least 6 characters.')
+      return
+    }
+
+    setResetPasswordLoading(true)
+    try {
+      const res = await fetch(`/api/admin/agents/${resetPasswordAgent.id}/reset-password`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ password: resetPasswordValue })
+      })
+      const data = await res.json().catch(() => ({}))
+      if (!res.ok) {
+        setResetPasswordError(data.error || 'Failed to update password')
+        return
+      }
+
+      setResetPasswordSuccess({
+        name: resetPasswordAgent.name,
+        email: resetPasswordAgent.email,
+        password: resetPasswordValue,
+        phone: resetPasswordAgent.phone
+      })
+    } catch (err) {
+      setResetPasswordError(err.message || 'Network error while updating password')
+    } finally {
+      setResetPasswordLoading(false)
+    }
+  }
+
+  const buildCredentialsMessage = (creds) => {
+    const loginUrl = typeof window !== 'undefined' ? `${window.location.origin}/agent/login` : 'https://propertypass.in/agent/login'
+    return [
+      `Namaste ${creds.name || 'Partner'},`,
+      `Your PropertyPass Agent Portal account is ready!`,
+      ``,
+      `Login URL: ${loginUrl}`,
+      `Login ID: ${creds.email}`,
+      `Password: ${creds.password}`,
+      ``,
+      `Please sign in and change/keep your password safe.`
+    ].join('\n')
+  }
+
+  const handleCopyCredentials = async (creds, isReset = false) => {
+    try {
+      await navigator.clipboard.writeText(buildCredentialsMessage(creds))
+      if (isReset) {
+        setCopiedResetCreds(true)
+        setTimeout(() => setCopiedResetCreds(false), 2500)
+      } else {
+        setCopiedCreds(true)
+        setTimeout(() => setCopiedCreds(false), 2500)
+      }
+    } catch {
+      // Fallback ignored if clipboard blocked
+    }
+  }
+
+  const getWhatsAppCredentialsUrl = (creds) => {
+    const digits = String(creds.phone || '').replace(/\D/g, '').slice(-10)
+    const msg = encodeURIComponent(buildCredentialsMessage(creds))
+    return digits.length === 10
+      ? `https://wa.me/91${digits}?text=${msg}`
+      : `https://wa.me/?text=${msg}`
   }
 
   const handleDelete = async (endpoint, itemDesc) => {
@@ -497,32 +683,29 @@ export default function AdminDashboardPage() {
     }
   }
 
-  const handleEditorImageUpload = (e) => {
-    const file = e.target.files[0]
+  const handleEditorImageUpload = async (e) => {
+    const file = e.target.files?.[0]
     if (!file) return
-
-    const reader = new FileReader()
-    reader.onloadend = () => {
-      // In a real app, we would upload to a server/S3
-      // For this demo, we can append it to the content or use base64
-      // BUT base64 makes the DB huge. Let's stick to a prompt for now or simple base64 for small ones.
-      const base64 = reader.result
+    try {
+      const url = await uploadMediaFile(file, { folder: 'blog' })
       setBlogFormData(prev => ({
         ...prev,
-        content: prev.content + `<br/><img src="${base64}" style="max-width: 100%; border-radius: 8px;"/><br/>`
+        content: prev.content + `<br/><img src="${url}" style="max-width: 100%; border-radius: 8px;"/><br/>`
       }))
+    } catch (err) {
+      alert(err.message || 'Failed to upload blog image')
     }
-    reader.readAsDataURL(file)
   }
 
-  const handleCoverImageUpload = (e) => {
-    const file = e.target.files[0]
+  const handleCoverImageUpload = async (e) => {
+    const file = e.target.files?.[0]
     if (!file) return
-    const reader = new FileReader()
-    reader.onloadend = () => {
-      setBlogFormData(prev => ({ ...prev, coverImage: reader.result }))
+    try {
+      const url = await uploadMediaFile(file, { folder: 'blog' })
+      setBlogFormData(prev => ({ ...prev, coverImage: url }))
+    } catch (err) {
+      alert(err.message || 'Failed to upload cover image')
     }
-    reader.readAsDataURL(file)
   }
 
   const handleDeletePost = async (id) => {
@@ -603,21 +786,28 @@ export default function AdminDashboardPage() {
     const files = Array.from(e.target.files || [])
     if (!files.length) return
 
-    for (const file of files) {
-      try {
-        const compressedBase64 = await compressImage(file)
-        setPropertyFormData(prev => {
-          const currentPhotos = Array.isArray(prev.photos)
-            ? prev.photos
-            : (prev.photos ? prev.photos.split(',').map(s => s.trim()).filter(Boolean) : [])
-          return {
-            ...prev,
-            photos: [...currentPhotos, compressedBase64]
-          }
-        })
-      } catch (err) {
-        console.error('Failed to compress photo:', err)
+    setUploadingPhotos(true)
+    try {
+      for (const file of files) {
+        try {
+          const mediaUrl = await uploadMediaFile(file, { folder: 'properties' })
+          setPropertyFormData(prev => {
+            const currentPhotos = Array.isArray(prev.photos)
+              ? prev.photos
+              : (prev.photos ? prev.photos.split(',').map(s => s.trim()).filter(Boolean) : [])
+            return {
+              ...prev,
+              photos: [...currentPhotos, mediaUrl]
+            }
+          })
+        } catch (err) {
+          console.error('Failed to upload photo to R2:', err)
+          alert(`Photo upload failed (${file.name}): ${err.message}`)
+        }
       }
+    } finally {
+      setUploadingPhotos(false)
+      e.target.value = ''
     }
   }
 
@@ -672,7 +862,7 @@ export default function AdminDashboardPage() {
         is_published: true,
         is_featured: false,
         photos: [],
-        owner_contact: ''
+        owner_contact: '8400565666'
       })
     }
     setPropertyModalOpen(true)
@@ -735,7 +925,9 @@ export default function AdminDashboardPage() {
 
   const filteredAgents = agents.filter(agent =>
     agent.name?.toLowerCase().includes(searchTerm.toLowerCase()) ||
-    agent.email?.toLowerCase().includes(searchTerm.toLowerCase())
+    agent.email?.toLowerCase().includes(searchTerm.toLowerCase()) ||
+    agent.phone?.toLowerCase().includes(searchTerm.toLowerCase()) ||
+    agent.agency_name?.toLowerCase().includes(searchTerm.toLowerCase())
   )
 
   const filteredProperties = properties.filter(prop => {
@@ -743,13 +935,17 @@ export default function AdminDashboardPage() {
       prop.title?.toLowerCase().includes(searchTerm.toLowerCase()) ||
       prop.location?.toLowerCase().includes(searchTerm.toLowerCase()) ||
       prop.locality?.toLowerCase().includes(searchTerm.toLowerCase()) ||
-      prop.vda_approval_number?.toLowerCase().includes(searchTerm.toLowerCase())
+      prop.vda_approval_number?.toLowerCase().includes(searchTerm.toLowerCase()) ||
+      prop.agent_name?.toLowerCase().includes(searchTerm.toLowerCase()) ||
+      prop.agent_phone?.toLowerCase().includes(searchTerm.toLowerCase()) ||
+      prop.agent_agency?.toLowerCase().includes(searchTerm.toLowerCase())
 
     const matchesType = propertyTypeFilter === 'all' || (prop.property_type || 'plot').toLowerCase() === propertyTypeFilter.toLowerCase()
     const matchesLocality = localityFilter === 'all' || (prop.locality || '').toLowerCase().includes(localityFilter.toLowerCase())
     const matchesStatus = statusFilter === 'all' || (prop.verification_status || 'pending').toLowerCase() === statusFilter.toLowerCase()
+    const matchesAgent = agentFilter === 'all' || (prop.agent_id || 'admin') === agentFilter
 
-    return matchesSearch && matchesType && matchesLocality && matchesStatus
+    return matchesSearch && matchesType && matchesLocality && matchesStatus && matchesAgent
   })
 
   const pendingProperties = properties.filter(p => p.verification_status === 'pending')
@@ -1300,6 +1496,22 @@ export default function AdminDashboardPage() {
                     </button>
 
                     <button
+                      onClick={() => {
+                        setActiveTab('agents')
+                        handleOpenCreateAgentModal()
+                      }}
+                      className="w-full flex items-center justify-between p-3 rounded-xl bg-slate-800/60 hover:bg-slate-800 border border-slate-700/60 transition-all group"
+                    >
+                      <div className="flex items-center gap-3">
+                        <div className="w-7 h-7 rounded-lg bg-emerald-500/20 text-emerald-400 flex items-center justify-center">
+                          <UserPlus className="h-3.5 w-3.5" />
+                        </div>
+                        <span className="text-xs font-bold text-slate-200 group-hover:text-white">Create Agent ID &amp; Password</span>
+                      </div>
+                      <ChevronRight className="h-4 w-4 text-slate-500 group-hover:text-white transition-colors" />
+                    </button>
+
+                    <button
                       onClick={() => setActiveTab('whatsapp-leads')}
                       className="w-full flex items-center justify-between p-3 rounded-xl bg-slate-800/60 hover:bg-slate-800 border border-slate-700/60 transition-all group"
                     >
@@ -1406,7 +1618,12 @@ export default function AdminDashboardPage() {
                           <p className="text-green-500 font-medium mt-1">{formatPrice(prop.price)}</p>
                         </div>
                         <div className="text-right">
-                          <p className="text-slate-400 text-sm">Agent: {prop.agent_name || 'Unknown'}</p>
+                          <p className="text-emerald-300 text-sm font-semibold">
+                            Agent: {prop.agent_name || 'Unknown'}
+                          </p>
+                          {prop.agent_phone && (
+                            <p className="text-cyan-300 text-xs font-mono">{prop.agent_phone}</p>
+                          )}
                           <p className="text-slate-500 text-xs">{formatDate(prop.created_at)}</p>
                         </div>
                       </div>
@@ -1636,16 +1853,33 @@ export default function AdminDashboardPage() {
           <TabsContent value="agents">
             <Card className="bg-slate-900 border-slate-800">
               <CardHeader>
-                <div className="flex items-center justify-between">
-                  <CardTitle className="text-white">Agent Management</CardTitle>
-                  <div className="relative w-64">
-                    <Search className="absolute left-3 top-3 h-4 w-4 text-slate-500" />
-                    <Input
-                      placeholder="Search agents..."
-                      className="pl-9 bg-slate-800 border-slate-700 text-white"
-                      value={searchTerm}
-                      onChange={(e) => setSearchTerm(e.target.value)}
-                    />
+                <div className="flex flex-col md:flex-row md:items-center justify-between gap-4">
+                  <div>
+                    <CardTitle className="text-white flex items-center gap-2">
+                      <Users className="h-5 w-5 text-blue-400" />
+                      Agent Management
+                    </CardTitle>
+                    <CardDescription className="text-slate-400">
+                      Create agent login IDs &amp; passwords directly, reset passwords, or manage agent subscriptions.
+                    </CardDescription>
+                  </div>
+                  <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3">
+                    <div className="relative w-full sm:w-64">
+                      <Search className="absolute left-3 top-3 h-4 w-4 text-slate-500" />
+                      <Input
+                        placeholder="Search name, ID, phone..."
+                        className="pl-9 bg-slate-800 border-slate-700 text-white"
+                        value={searchTerm}
+                        onChange={(e) => setSearchTerm(e.target.value)}
+                      />
+                    </div>
+                    <Button
+                      className="bg-green-600 hover:bg-green-700 text-white font-bold"
+                      onClick={handleOpenCreateAgentModal}
+                    >
+                      <UserPlus className="h-4 w-4 mr-2" />
+                      Create Agent ID &amp; Password
+                    </Button>
                   </div>
                 </div>
               </CardHeader>
@@ -1653,92 +1887,131 @@ export default function AdminDashboardPage() {
                 <Table>
                   <TableHeader>
                     <TableRow className="border-slate-700">
-                      <TableHead className="text-slate-400">Agent</TableHead>
+                      <TableHead className="text-slate-400">Agent &amp; Login ID</TableHead>
                       <TableHead className="text-slate-400">Contact</TableHead>
                       <TableHead className="text-slate-400">Properties</TableHead>
                       <TableHead className="text-slate-400">Subscription</TableHead>
                       <TableHead className="text-slate-400">Joined</TableHead>
-                      <TableHead className="text-slate-400">Actions</TableHead>
+                      <TableHead className="text-slate-400 text-right">Actions</TableHead>
                     </TableRow>
                   </TableHeader>
                   <TableBody>
-                    {filteredAgents.map(agent => (
-                      <TableRow key={agent.id} className="border-slate-700">
-                        <TableCell>
-                          <div className="flex items-center gap-3">
-                            <div className="w-10 h-10 bg-green-500 rounded-full flex items-center justify-center text-white font-bold">
-                              {agent.name?.charAt(0) || 'A'}
-                            </div>
-                            <div>
-                              <p className="font-medium text-white">{agent.name || 'Unknown'}</p>
-                              <p className="text-xs text-slate-400">{agent.email}</p>
-                            </div>
-                          </div>
-                        </TableCell>
-                        <TableCell>
-                          <p className="text-slate-300 flex items-center gap-1">
-                            <Phone className="h-3 w-3" />{agent.phone || 'N/A'}
-                          </p>
-                        </TableCell>
-                        <TableCell>
-                          <span className="text-white font-medium">{agent.property_count || 0}</span>
-                        </TableCell>
-                        <TableCell>
-                          {getSubscriptionBadge(agent.subscription_status)}
-                        </TableCell>
-                        <TableCell>
-                          <span className="text-slate-400 text-sm">{formatDate(agent.created_at)}</span>
-                        </TableCell>
-                        <TableCell>
-                          <DropdownMenu>
-                            <DropdownMenuTrigger asChild>
-                              <Button variant="ghost" size="icon" className="text-slate-400 hover:text-white">
-                                <MoreVertical className="h-4 w-4" />
-                              </Button>
-                            </DropdownMenuTrigger>
-                            <DropdownMenuContent className="bg-slate-900 border-slate-800">
-                              <div className="px-2 py-1.5 text-xs font-semibold text-slate-400 uppercase tracking-wider">Subscription</div>
-                              <DropdownMenuItem
-                                className="text-slate-300 focus:bg-slate-800"
-                                onClick={() => handleAgentSubscription(agent.id, 'trial')}
-                              >
-                                <Clock className="h-4 w-4 mr-2 text-blue-500" />
-                                Set Trial
-                              </DropdownMenuItem>
-                              <DropdownMenuItem
-                                className="text-slate-300 focus:bg-slate-800"
-                                onClick={() => handleAgentSubscription(agent.id, 'active')}
-                              >
-                                <CheckCircle2 className="h-4 w-4 mr-2 text-green-500" />
-                                Set Paid
-                              </DropdownMenuItem>
-                              <DropdownMenuItem
-                                className="text-slate-300 focus:bg-slate-800"
-                                onClick={() => handleAgentSubscription(agent.id, 'expired')}
-                              >
-                                <XCircle className="h-4 w-4 mr-2 text-orange-500" />
-                                Set Expired
-                              </DropdownMenuItem>
-                              <div className="h-px bg-slate-800 my-1" />
-                              <div className="px-2 py-1.5 text-xs font-semibold text-slate-400 uppercase tracking-wider">Danger Zone</div>
-                              <DropdownMenuItem
-                                className="text-red-400 focus:bg-red-500/10 focus:text-red-300"
-                                onClick={() => setConfirmDialog({
-                                  type: 'agent',
-                                  id: agent.id,
-                                  title: 'Delete Agent',
-                                  description: `Are you sure you want to delete ${agent.name}? This will permanently delete their account, all their properties, portfolio leads, and data. This action cannot be undone.`,
-                                  endpoint: `/api/admin/agents/${agent.id}`
-                                })}
-                              >
-                                <Trash2 className="h-4 w-4 mr-2" />
-                                Delete Agent
-                              </DropdownMenuItem>
-                            </DropdownMenuContent>
-                          </DropdownMenu>
+                    {filteredAgents.length === 0 ? (
+                      <TableRow className="border-slate-700">
+                        <TableCell colSpan={6} className="text-center text-slate-500 py-10">
+                          No agents found. Click &quot;Create Agent ID &amp; Password&quot; to add an agent.
                         </TableCell>
                       </TableRow>
-                    ))}
+                    ) : (
+                      filteredAgents.map(agent => (
+                        <TableRow key={agent.id} className="border-slate-700">
+                          <TableCell>
+                            <div className="flex items-center gap-3">
+                              <div className="w-10 h-10 bg-green-500 rounded-full flex items-center justify-center text-white font-bold shrink-0">
+                                {agent.name?.charAt(0)?.toUpperCase() || 'A'}
+                              </div>
+                              <div>
+                                <div className="flex items-center gap-2">
+                                  <p className="font-medium text-white">{agent.name || 'Unknown'}</p>
+                                  {agent.created_by_admin && (
+                                    <Badge className="bg-blue-500/20 text-blue-300 border-blue-500/30 text-[10px] px-1.5 py-0">
+                                      Admin Created
+                                    </Badge>
+                                  )}
+                                </div>
+                                <p className="text-xs text-slate-400 font-mono">{agent.email}</p>
+                                {agent.agency_name && (
+                                  <p className="text-[11px] text-slate-500">{agent.agency_name}</p>
+                                )}
+                              </div>
+                            </div>
+                          </TableCell>
+                          <TableCell>
+                            <p className="text-slate-300 flex items-center gap-1">
+                              <Phone className="h-3 w-3" />{agent.phone || 'N/A'}
+                            </p>
+                          </TableCell>
+                          <TableCell>
+                            <span className="text-white font-medium">{agent.property_count || 0}</span>
+                          </TableCell>
+                          <TableCell>
+                            {getSubscriptionBadge(agent.subscription_status)}
+                          </TableCell>
+                          <TableCell>
+                            <span className="text-slate-400 text-sm">{formatDate(agent.created_at)}</span>
+                          </TableCell>
+                          <TableCell className="text-right">
+                            <div className="flex items-center justify-end gap-2">
+                              <Button
+                                size="sm"
+                                variant="outline"
+                                className="border-amber-500/40 text-amber-300 hover:bg-amber-500/10 text-xs h-8"
+                                onClick={() => handleOpenResetPassword(agent)}
+                                title="Set / Reset Agent Password"
+                              >
+                                <KeyRound className="h-3.5 w-3.5 mr-1" />
+                                Reset Pass
+                              </Button>
+                              <DropdownMenu>
+                                <DropdownMenuTrigger asChild>
+                                  <Button variant="ghost" size="icon" className="text-slate-400 hover:text-white">
+                                    <MoreVertical className="h-4 w-4" />
+                                  </Button>
+                                </DropdownMenuTrigger>
+                                <DropdownMenuContent className="bg-slate-900 border-slate-800">
+                                  <div className="px-2 py-1.5 text-xs font-semibold text-slate-400 uppercase tracking-wider">Credentials</div>
+                                  <DropdownMenuItem
+                                    className="text-amber-300 focus:bg-slate-800"
+                                    onClick={() => handleOpenResetPassword(agent)}
+                                  >
+                                    <KeyRound className="h-4 w-4 mr-2" />
+                                    Reset / Change Password
+                                  </DropdownMenuItem>
+                                  <div className="h-px bg-slate-800 my-1" />
+                                  <div className="px-2 py-1.5 text-xs font-semibold text-slate-400 uppercase tracking-wider">Subscription</div>
+                                  <DropdownMenuItem
+                                    className="text-slate-300 focus:bg-slate-800"
+                                    onClick={() => handleAgentSubscription(agent.id, 'trial')}
+                                  >
+                                    <Clock className="h-4 w-4 mr-2 text-blue-500" />
+                                    Set Trial
+                                  </DropdownMenuItem>
+                                  <DropdownMenuItem
+                                    className="text-slate-300 focus:bg-slate-800"
+                                    onClick={() => handleAgentSubscription(agent.id, 'active')}
+                                  >
+                                    <CheckCircle2 className="h-4 w-4 mr-2 text-green-500" />
+                                    Set Paid
+                                  </DropdownMenuItem>
+                                  <DropdownMenuItem
+                                    className="text-slate-300 focus:bg-slate-800"
+                                    onClick={() => handleAgentSubscription(agent.id, 'expired')}
+                                  >
+                                    <XCircle className="h-4 w-4 mr-2 text-orange-500" />
+                                    Set Expired
+                                  </DropdownMenuItem>
+                                  <div className="h-px bg-slate-800 my-1" />
+                                  <div className="px-2 py-1.5 text-xs font-semibold text-slate-400 uppercase tracking-wider">Danger Zone</div>
+                                  <DropdownMenuItem
+                                    className="text-red-400 focus:bg-red-500/10 focus:text-red-300"
+                                    onClick={() => setConfirmDialog({
+                                      type: 'agent',
+                                      id: agent.id,
+                                      title: 'Delete Agent',
+                                      description: `Are you sure you want to delete ${agent.name}? This will permanently delete their account, all their properties, portfolio leads, and data. This action cannot be undone.`,
+                                      endpoint: `/api/admin/agents/${agent.id}`
+                                    })}
+                                  >
+                                    <Trash2 className="h-4 w-4 mr-2" />
+                                    Delete Agent
+                                  </DropdownMenuItem>
+                                </DropdownMenuContent>
+                              </DropdownMenu>
+                            </div>
+                          </TableCell>
+                        </TableRow>
+                      ))
+                    )}
                   </TableBody>
                 </Table>
               </CardContent>
@@ -1769,16 +2042,31 @@ export default function AdminDashboardPage() {
                 </div>
 
                 {/* Filter Controls */}
-                <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-3 pt-4 border-t border-slate-700 mt-4">
+                <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-5 gap-3 pt-4 border-t border-slate-700 mt-4">
                   <div className="relative">
                     <Search className="absolute left-3 top-3 h-4 w-4 text-slate-500" />
                     <Input
-                      placeholder="Search title, location, VDA no..."
+                      placeholder="Search title, agent, location..."
                       className="pl-9 bg-slate-800 border-slate-700 text-white"
                       value={searchTerm}
                       onChange={(e) => setSearchTerm(e.target.value)}
                     />
                   </div>
+
+                  <Select value={agentFilter} onValueChange={setAgentFilter}>
+                    <SelectTrigger className="bg-slate-800 border-slate-700 text-white">
+                      <SelectValue placeholder="Added By (Agent)" />
+                    </SelectTrigger>
+                    <SelectContent className="bg-slate-900 border-slate-800 text-white max-h-[280px]">
+                      <SelectItem value="all">All Agents &amp; Admin</SelectItem>
+                      <SelectItem value="admin">Admin Direct</SelectItem>
+                      {agents.map(ag => (
+                        <SelectItem key={ag.id} value={ag.id}>
+                          {ag.name || ag.email} {ag.phone ? `(${ag.phone})` : ''}
+                        </SelectItem>
+                      ))}
+                    </SelectContent>
+                  </Select>
 
                   <Select value={propertyTypeFilter} onValueChange={setPropertyTypeFilter}>
                     <SelectTrigger className="bg-slate-800 border-slate-700 text-white">
@@ -1833,6 +2121,7 @@ export default function AdminDashboardPage() {
                   <TableHeader>
                     <TableRow className="border-slate-700">
                       <TableHead className="text-slate-400">Property & Location</TableHead>
+                      <TableHead className="text-slate-400">Added By (Agent)</TableHead>
                       <TableHead className="text-slate-400">Type & Locality</TableHead>
                       <TableHead className="text-slate-400">Price & Size</TableHead>
                       <TableHead className="text-slate-400">VDA / Docs</TableHead>
@@ -1843,7 +2132,7 @@ export default function AdminDashboardPage() {
                   <TableBody>
                     {filteredProperties.length === 0 ? (
                       <TableRow className="border-slate-700">
-                        <TableCell colSpan={6} className="text-center text-slate-500 py-8">
+                        <TableCell colSpan={7} className="text-center text-slate-500 py-8">
                           No properties found matching your filters. Click "Upload New Plot / Flat" to add one!
                         </TableCell>
                       </TableRow>
@@ -1864,6 +2153,34 @@ export default function AdminDashboardPage() {
                                 <MapPin className="h-3 w-3 text-red-400 flex-shrink-0" />{prop.location}
                               </p>
                             </div>
+                          </TableCell>
+                          <TableCell>
+                            {prop.agent_id === 'admin' ? (
+                              <Badge className="bg-slate-700 text-slate-200 text-[10px]">Admin Direct</Badge>
+                            ) : (
+                              <div className="space-y-0.5">
+                                <p className="text-xs font-bold text-emerald-300">
+                                  {prop.agent_name || 'Unknown Agent'}
+                                </p>
+                                {prop.agent_agency && (
+                                  <p className="text-[10px] text-slate-400">{prop.agent_agency}</p>
+                                )}
+                                {prop.agent_phone && (
+                                  <div className="flex items-center gap-1.5 pt-0.5">
+                                    <span className="text-[11px] font-mono text-cyan-300">{prop.agent_phone}</span>
+                                    <a
+                                      href={`https://wa.me/91${prop.agent_phone.replace(/\D/g, '').slice(-10)}?text=${encodeURIComponent(`Hi ${prop.agent_name || 'Partner'}, update regarding your property listing: ${prop.title} (PP-${prop.id?.substring(0, 8).toUpperCase()})`)}`}
+                                      target="_blank"
+                                      rel="noopener noreferrer"
+                                      className="text-[10px] bg-green-600/20 text-green-400 border border-green-500/30 px-1.5 py-0.5 rounded hover:bg-green-600/30"
+                                      title="WhatsApp Agent"
+                                    >
+                                      WA
+                                    </a>
+                                  </div>
+                                )}
+                              </div>
+                            )}
                           </TableCell>
                           <TableCell>
                             <div className="flex flex-col gap-1">
@@ -1947,6 +2264,7 @@ export default function AdminDashboardPage() {
           <TabsContent value="buyer-leads">
             <BuyerLeadsCRM
               leads={buyerLeads}
+              agents={agents}
               onRefresh={loadBuyerLeads}
               onUpdateLead={handleUpdateBuyerLead}
               onDeleteLead={(lead) => setConfirmDialog({
@@ -2185,6 +2503,7 @@ export default function AdminDashboardPage() {
                       <TableRow className="border-slate-700 hover:bg-slate-900">
                         <TableHead className="text-slate-400 font-black text-[10px] uppercase tracking-widest">Date & Time</TableHead>
                         <TableHead className="text-slate-400 font-black text-[10px] uppercase tracking-widest">Source Page</TableHead>
+                        <TableHead className="text-slate-400 font-black text-[10px] uppercase tracking-widest">Property &amp; Agent</TableHead>
                         <TableHead className="text-slate-400 font-black text-[10px] uppercase tracking-widest">Locality</TableHead>
                         <TableHead className="text-slate-400 font-black text-[10px] uppercase tracking-widest">Intent / Message</TableHead>
                         <TableHead className="text-slate-400 font-black text-[10px] uppercase tracking-widest">Phone</TableHead>
@@ -2200,7 +2519,10 @@ export default function AdminDashboardPage() {
                           const matchSearch = !search || 
                             (lead.phone || '').toLowerCase().includes(search) ||
                             (lead.locality || '').toLowerCase().includes(search) ||
-                            (lead.message || '').toLowerCase().includes(search) ||
+                            (lead.intent_message || lead.message || '').toLowerCase().includes(search) ||
+                            (lead.property_title || '').toLowerCase().includes(search) ||
+                            (lead.agent_name || '').toLowerCase().includes(search) ||
+                            (lead.agent_phone || '').toLowerCase().includes(search) ||
                             (lead.source_page || '').toLowerCase().includes(search)
                           
                           let matchSource = true
@@ -2246,6 +2568,25 @@ export default function AdminDashboardPage() {
                                   {lead.source_page || 'Unknown'}
                                 </Badge>
                               </TableCell>
+                              <TableCell className="max-w-[190px]">
+                                {lead.property_title || lead.agent_name ? (
+                                  <div className="space-y-0.5">
+                                    {lead.property_title && (
+                                      <p className="text-xs font-bold text-white line-clamp-1" title={lead.property_title}>
+                                        {lead.property_title}
+                                      </p>
+                                    )}
+                                    {lead.agent_name && (
+                                      <p className="text-[11px] text-emerald-300 font-semibold">
+                                        Agent: {lead.agent_name}
+                                        {lead.agent_phone ? ` (${lead.agent_phone})` : ''}
+                                      </p>
+                                    )}
+                                  </div>
+                                ) : (
+                                  <span className="text-xs text-slate-500">—</span>
+                                )}
+                              </TableCell>
                               <TableCell>
                                 <div className="flex items-center gap-1 text-xs text-slate-300">
                                   <MapPin className="h-3 w-3 text-green-500 flex-shrink-0" />
@@ -2253,7 +2594,7 @@ export default function AdminDashboardPage() {
                                 </div>
                               </TableCell>
                               <TableCell className="max-w-[200px]">
-                                <p className="text-xs text-slate-300 line-clamp-2">{lead.message || '—'}</p>
+                                <p className="text-xs text-slate-300 line-clamp-2">{lead.intent_message || lead.message || '—'}</p>
                               </TableCell>
                               <TableCell>
                                 {(() => {
@@ -2318,17 +2659,34 @@ export default function AdminDashboardPage() {
                                   const cleanPhone = p.replace(/\D/g, '')
 
                                   return (
-                                    <Button
-                                      size="sm"
-                                      disabled={disabled}
-                                      className={`${disabled ? 'bg-slate-800 text-slate-500 cursor-not-allowed' : 'bg-green-600 hover:bg-green-700 text-white'} h-7 text-[10px] gap-1 font-bold`}
-                                      onClick={() => {
-                                        if (disabled) return
-                                        window.open(`https://wa.me/${cleanPhone.startsWith('91') ? cleanPhone : '91' + cleanPhone}`, '_blank')
-                                      }}
-                                    >
-                                      <MessageCircle className="h-3 w-3" /> Chat
-                                    </Button>
+                                    <div className="flex items-center justify-end gap-1.5">
+                                      {lead.agent_phone && (
+                                        <Button
+                                          size="sm"
+                                          variant="outline"
+                                          className="border-emerald-500/50 text-emerald-300 hover:bg-emerald-500/20 h-7 text-[10px] gap-1 font-bold"
+                                          title={`Forward lead to ${lead.agent_name || 'Agent'}`}
+                                          onClick={() => {
+                                            const agPhone = lead.agent_phone.replace(/\D/g, '').slice(-10)
+                                            const forwardMsg = `Hi ${lead.agent_name || 'Partner'}, new buyer enquiry from PropertyPass for your listing "${lead.property_title || lead.locality}":\nBuyer: ${lead.visitor_name || 'Interested Buyer'}\nPhone: ${lead.phone || 'Enquired via WhatsApp'}\nMessage: ${lead.intent_message || lead.message || 'Wants details'}\nPlease follow up and update status.`
+                                            window.open(`https://wa.me/91${agPhone}?text=${encodeURIComponent(forwardMsg)}`, '_blank')
+                                          }}
+                                        >
+                                          <ExternalLink className="h-3 w-3" /> Send to Agent
+                                        </Button>
+                                      )}
+                                      <Button
+                                        size="sm"
+                                        disabled={disabled}
+                                        className={`${disabled ? 'bg-slate-800 text-slate-500 cursor-not-allowed' : 'bg-green-600 hover:bg-green-700 text-white'} h-7 text-[10px] gap-1 font-bold`}
+                                        onClick={() => {
+                                          if (disabled) return
+                                          window.open(`https://wa.me/${cleanPhone.startsWith('91') ? cleanPhone : '91' + cleanPhone}`, '_blank')
+                                        }}
+                                      >
+                                        <MessageCircle className="h-3 w-3" /> Chat
+                                      </Button>
+                                    </div>
                                   )
                                 })()}
                               </TableCell>
@@ -2337,7 +2695,7 @@ export default function AdminDashboardPage() {
                         })}
                       {whatsappLeads.length === 0 && (
                         <TableRow>
-                          <TableCell colSpan={8} className="text-center py-16">
+                          <TableCell colSpan={9} className="text-center py-16">
                             <MessageSquareText className="h-12 w-12 mx-auto text-slate-600 mb-3" />
                             <p className="text-slate-400 font-bold">No WhatsApp leads yet</p>
                             <p className="text-slate-500 text-xs mt-1">Leads will appear here when users click any WhatsApp CTA on the site</p>
@@ -2525,13 +2883,40 @@ export default function AdminDashboardPage() {
           <div className="space-y-6">
             {/* Property Info */}
             <div className="grid grid-cols-2 gap-4">
-              <div className="p-4 bg-slate-800/50 rounded-lg">
-                <p className="text-sm text-slate-400">Agent</p>
-                <p className="font-medium">{selectedProperty?.agent_name || 'Unknown'}</p>
+              <div className="p-4 bg-slate-800/50 rounded-lg space-y-1">
+                <p className="text-sm text-slate-400">Added By (Agent)</p>
+                <p className="font-bold text-white">{selectedProperty?.agent_name || 'Unknown'}</p>
+                {selectedProperty?.agent_agency && (
+                  <p className="text-xs text-slate-400">{selectedProperty.agent_agency}</p>
+                )}
+                {selectedProperty?.agent_phone && (
+                  <div className="flex items-center gap-2 pt-1">
+                    <a
+                      href={`tel:${selectedProperty.agent_phone}`}
+                      className="text-xs font-mono text-cyan-300 hover:underline flex items-center gap-1"
+                    >
+                      <Phone className="h-3 w-3" /> {selectedProperty.agent_phone}
+                    </a>
+                    <a
+                      href={`https://wa.me/91${selectedProperty.agent_phone.replace(/\D/g, '').slice(-10)}`}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-[10px] bg-green-600/20 text-green-400 border border-green-500/30 px-2 py-0.5 rounded font-bold"
+                    >
+                      WhatsApp Agent
+                    </a>
+                  </div>
+                )}
+                {selectedProperty?.agent_email && (
+                  <p className="text-xs text-slate-400">{selectedProperty.agent_email}</p>
+                )}
               </div>
-              <div className="p-4 bg-slate-800/50 rounded-lg">
-                <p className="text-sm text-slate-400">Created</p>
+              <div className="p-4 bg-slate-800/50 rounded-lg space-y-1">
+                <p className="text-sm text-slate-400">Created &amp; Public Contact</p>
                 <p className="font-medium">{formatDate(selectedProperty?.created_at)}</p>
+                <p className="text-xs text-emerald-400 font-semibold pt-1">
+                  Public Listing Contact: {selectedProperty?.owner_contact || '8400565666'}
+                </p>
               </div>
             </div>
 
@@ -3215,12 +3600,21 @@ export default function AdminDashboardPage() {
               
               {/* File Upload Button */}
               <div className="flex flex-col sm:flex-row gap-3 items-center">
-                <label className="w-full sm:w-auto flex items-center justify-center gap-2 bg-green-600 hover:bg-green-700 text-white font-bold text-xs px-4 py-2.5 rounded-xl cursor-pointer transition-all shadow-md shadow-green-600/20">
-                  <Plus className="h-4 w-4" /> Upload Image Files from Device
+                <label className={`w-full sm:w-auto flex items-center justify-center gap-2 ${uploadingPhotos ? 'bg-green-800 cursor-wait' : 'bg-green-600 hover:bg-green-700 cursor-pointer'} text-white font-bold text-xs px-4 py-2.5 rounded-xl transition-all shadow-md shadow-green-600/20`}>
+                  {uploadingPhotos ? (
+                    <>
+                      <Loader2 className="h-4 w-4 animate-spin" /> Uploading to Cloudflare R2...
+                    </>
+                  ) : (
+                    <>
+                      <Plus className="h-4 w-4" /> Upload Image Files from Device
+                    </>
+                  )}
                   <input
                     type="file"
                     accept="image/*"
                     multiple
+                    disabled={uploadingPhotos}
                     className="hidden"
                     onChange={handlePhotoFileUpload}
                   />
@@ -3341,6 +3735,339 @@ export default function AdminDashboardPage() {
               </Button>
             </DialogFooter>
           </form>
+        </DialogContent>
+      </Dialog>
+
+      {/* Create Agent ID & Password Modal */}
+      <Dialog open={agentModalOpen} onOpenChange={setAgentModalOpen}>
+        <DialogContent className="bg-slate-900 border-slate-800 text-white max-w-lg">
+          <DialogHeader>
+            <DialogTitle className="flex items-center gap-2">
+              <UserPlus className="h-5 w-5 text-green-500" />
+              {createdAgentCredentials ? 'Agent ID & Password Ready' : 'Create Agent ID & Password'}
+            </DialogTitle>
+            <DialogDescription className="text-slate-400">
+              {createdAgentCredentials
+                ? 'Share these login credentials with the agent. They can sign in immediately at /agent/login.'
+                : 'Create an agent account directly without OTP verification and share the login ID & password.'}
+            </DialogDescription>
+          </DialogHeader>
+
+          {createdAgentCredentials ? (
+            <div className="space-y-4 pt-2">
+              <div className="bg-green-500/10 border border-green-500/30 rounded-xl p-4 space-y-3">
+                <div className="flex items-center gap-2 text-green-400 font-semibold text-sm">
+                  <CheckCircle2 className="h-4 w-4" />
+                  Account created for {createdAgentCredentials.name}
+                </div>
+                <div className="space-y-2 text-sm bg-slate-950/70 rounded-lg p-3 border border-slate-800">
+                  <div className="flex items-center justify-between gap-2">
+                    <span className="text-slate-400">Login Portal:</span>
+                    <span className="font-mono text-xs text-blue-300">/agent/login</span>
+                  </div>
+                  <div className="flex items-center justify-between gap-2">
+                    <span className="text-slate-400">Login ID / Email:</span>
+                    <span className="font-mono font-bold text-white select-all">{createdAgentCredentials.email}</span>
+                  </div>
+                  <div className="flex items-center justify-between gap-2">
+                    <span className="text-slate-400">Password:</span>
+                    <span className="font-mono font-bold text-emerald-400 select-all">{createdAgentCredentials.password}</span>
+                  </div>
+                </div>
+              </div>
+
+              <div className="flex flex-col sm:flex-row gap-2">
+                <Button
+                  type="button"
+                  variant="outline"
+                  className="flex-1 border-slate-700 text-slate-200 hover:bg-slate-800"
+                  onClick={() => handleCopyCredentials(createdAgentCredentials, false)}
+                >
+                  <Copy className="h-4 w-4 mr-2" />
+                  {copiedCreds ? 'Copied!' : 'Copy ID & Password'}
+                </Button>
+                <a
+                  href={getWhatsAppCredentialsUrl(createdAgentCredentials)}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex-1 inline-flex items-center justify-center rounded-md text-sm font-bold h-10 px-4 bg-green-600 hover:bg-green-700 text-white"
+                >
+                  <MessageCircle className="h-4 w-4 mr-2" />
+                  Send on WhatsApp
+                </a>
+              </div>
+
+              <DialogFooter className="gap-2 pt-2 border-t border-slate-800">
+                <Button
+                  type="button"
+                  variant="outline"
+                  className="border-slate-700 text-slate-300"
+                  onClick={handleOpenCreateAgentModal}
+                >
+                  Create Another
+                </Button>
+                <Button
+                  type="button"
+                  className="bg-slate-800 hover:bg-slate-700 text-white"
+                  onClick={() => setAgentModalOpen(false)}
+                >
+                  Done
+                </Button>
+              </DialogFooter>
+            </div>
+          ) : (
+            <form onSubmit={handleCreateAgent} className="space-y-4 pt-2">
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div className="space-y-1.5">
+                  <label className="text-xs font-medium text-slate-300">Agent Full Name *</label>
+                  <Input
+                    required
+                    placeholder="e.g. Rajesh Sharma"
+                    className="bg-slate-800 border-slate-700 text-white"
+                    value={agentFormData.name}
+                    onChange={(e) => setAgentFormData(prev => ({ ...prev, name: e.target.value }))}
+                  />
+                </div>
+                <div className="space-y-1.5">
+                  <label className="text-xs font-medium text-slate-300">Mobile / WhatsApp *</label>
+                  <Input
+                    required
+                    placeholder="e.g. 9839123456"
+                    className="bg-slate-800 border-slate-700 text-white"
+                    value={agentFormData.phone}
+                    onChange={(e) => setAgentFormData(prev => ({ ...prev, phone: e.target.value }))}
+                  />
+                </div>
+              </div>
+
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div className="space-y-1.5">
+                  <label className="text-xs font-medium text-slate-300">Agency / Firm Name</label>
+                  <Input
+                    placeholder="e.g. Kashi Properties"
+                    className="bg-slate-800 border-slate-700 text-white"
+                    value={agentFormData.agency_name}
+                    onChange={(e) => setAgentFormData(prev => ({ ...prev, agency_name: e.target.value }))}
+                  />
+                </div>
+                <div className="space-y-1.5">
+                  <label className="text-xs font-medium text-slate-300">Account Plan</label>
+                  <Select
+                    value={agentFormData.subscription_status}
+                    onValueChange={(val) => setAgentFormData(prev => ({ ...prev, subscription_status: val }))}
+                  >
+                    <SelectTrigger className="bg-slate-800 border-slate-700 text-white">
+                      <SelectValue />
+                    </SelectTrigger>
+                    <SelectContent className="bg-slate-900 border-slate-800 text-white">
+                      <SelectItem value="active">Active (Paid)</SelectItem>
+                      <SelectItem value="trial">Trial</SelectItem>
+                      <SelectItem value="expired">Expired</SelectItem>
+                    </SelectContent>
+                  </Select>
+                </div>
+              </div>
+
+              <div className="space-y-1.5">
+                <div className="flex items-center justify-between">
+                  <label className="text-xs font-medium text-slate-300">Agent Login ID / Email *</label>
+                  <button
+                    type="button"
+                    className="text-[11px] text-blue-400 hover:text-blue-300 font-medium"
+                    onClick={() => setAgentFormData(prev => ({ ...prev, email: generateAgentIdFromName(prev.name) }))}
+                  >
+                    Auto-generate ID
+                  </button>
+                </div>
+                <Input
+                  required
+                  placeholder="e.g. rajesh@propertypass.in or rajesh.vns"
+                  className="bg-slate-800 border-slate-700 text-white font-mono"
+                  value={agentFormData.email}
+                  onChange={(e) => setAgentFormData(prev => ({ ...prev, email: e.target.value }))}
+                />
+              </div>
+
+              <div className="space-y-1.5">
+                <div className="flex items-center justify-between">
+                  <label className="text-xs font-medium text-slate-300">Password (min 6 chars) *</label>
+                  <button
+                    type="button"
+                    className="text-[11px] text-green-400 hover:text-green-300 font-medium flex items-center gap-1"
+                    onClick={() => setAgentFormData(prev => ({ ...prev, password: generateRandomPassword() }))}
+                  >
+                    <RefreshCw className="h-3 w-3" /> Generate Password
+                  </button>
+                </div>
+                <div className="relative">
+                  <Input
+                    required
+                    minLength={6}
+                    type={showAgentPassword ? 'text' : 'password'}
+                    placeholder="Enter password (min 6 chars)"
+                    className="bg-slate-800 border-slate-700 text-white font-mono pr-10"
+                    value={agentFormData.password}
+                    onChange={(e) => setAgentFormData(prev => ({ ...prev, password: e.target.value }))}
+                  />
+                  <button
+                    type="button"
+                    className="absolute right-3 top-2.5 text-slate-400 hover:text-white"
+                    onClick={() => setShowAgentPassword(prev => !prev)}
+                  >
+                    {showAgentPassword ? <EyeOff className="h-4 w-4" /> : <Eye className="h-4 w-4" />}
+                  </button>
+                </div>
+              </div>
+
+              {agentFormError && (
+                <div className="bg-red-500/15 border border-red-500/30 text-red-400 p-3 rounded-lg text-xs flex items-center gap-2">
+                  <AlertCircle className="h-4 w-4 shrink-0" />
+                  <span>{agentFormError}</span>
+                </div>
+              )}
+
+              <DialogFooter className="gap-2 pt-2 border-t border-slate-800">
+                <Button
+                  type="button"
+                  variant="outline"
+                  className="border-slate-700 text-slate-300"
+                  onClick={() => setAgentModalOpen(false)}
+                >
+                  Cancel
+                </Button>
+                <Button
+                  type="submit"
+                  className="bg-green-600 hover:bg-green-700 text-white font-bold"
+                  disabled={agentLoading}
+                >
+                  {agentLoading && <Loader2 className="h-4 w-4 mr-2 animate-spin" />}
+                  Create Agent ID &amp; Password
+                </Button>
+              </DialogFooter>
+            </form>
+          )}
+        </DialogContent>
+      </Dialog>
+
+      {/* Reset Agent Password Modal */}
+      <Dialog open={!!resetPasswordAgent} onOpenChange={(open) => !open && setResetPasswordAgent(null)}>
+        <DialogContent className="bg-slate-900 border-slate-800 text-white max-w-md">
+          <DialogHeader>
+            <DialogTitle className="flex items-center gap-2">
+              <KeyRound className="h-5 w-5 text-amber-400" />
+              {resetPasswordSuccess ? 'Agent Password Updated' : 'Reset Agent Password'}
+            </DialogTitle>
+            <DialogDescription className="text-slate-400">
+              {resetPasswordSuccess
+                ? 'Share the updated login password with the agent.'
+                : `Set a new password for ${resetPasswordAgent?.name || 'Agent'} (${resetPasswordAgent?.email || ''}).`}
+            </DialogDescription>
+          </DialogHeader>
+
+          {resetPasswordSuccess ? (
+            <div className="space-y-4 pt-2">
+              <div className="bg-amber-500/10 border border-amber-500/30 rounded-xl p-4 space-y-2 text-sm">
+                <div className="flex items-center justify-between gap-2">
+                  <span className="text-slate-400">Login ID:</span>
+                  <span className="font-mono font-bold text-white select-all">{resetPasswordSuccess.email}</span>
+                </div>
+                <div className="flex items-center justify-between gap-2">
+                  <span className="text-slate-400">New Password:</span>
+                  <span className="font-mono font-bold text-amber-300 select-all">{resetPasswordSuccess.password}</span>
+                </div>
+              </div>
+
+              <div className="flex flex-col sm:flex-row gap-2">
+                <Button
+                  type="button"
+                  variant="outline"
+                  className="flex-1 border-slate-700 text-slate-200 hover:bg-slate-800"
+                  onClick={() => handleCopyCredentials(resetPasswordSuccess, true)}
+                >
+                  <Copy className="h-4 w-4 mr-2" />
+                  {copiedResetCreds ? 'Copied!' : 'Copy Credentials'}
+                </Button>
+                <a
+                  href={getWhatsAppCredentialsUrl(resetPasswordSuccess)}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex-1 inline-flex items-center justify-center rounded-md text-sm font-bold h-10 px-4 bg-green-600 hover:bg-green-700 text-white"
+                >
+                  <MessageCircle className="h-4 w-4 mr-2" />
+                  Send on WhatsApp
+                </a>
+              </div>
+
+              <DialogFooter className="pt-2 border-t border-slate-800">
+                <Button
+                  type="button"
+                  className="bg-slate-800 hover:bg-slate-700 text-white"
+                  onClick={() => setResetPasswordAgent(null)}
+                >
+                  Done
+                </Button>
+              </DialogFooter>
+            </div>
+          ) : (
+            <form onSubmit={handleResetAgentPassword} className="space-y-4 pt-2">
+              <div className="space-y-1.5">
+                <div className="flex items-center justify-between">
+                  <label className="text-xs font-medium text-slate-300">New Password (min 6 chars) *</label>
+                  <button
+                    type="button"
+                    className="text-[11px] text-green-400 hover:text-green-300 font-medium flex items-center gap-1"
+                    onClick={() => setResetPasswordValue(generateRandomPassword())}
+                  >
+                    <RefreshCw className="h-3 w-3" /> Generate Password
+                  </button>
+                </div>
+                <div className="relative">
+                  <Input
+                    required
+                    minLength={6}
+                    type={showResetPassword ? 'text' : 'password'}
+                    placeholder="Enter new password"
+                    className="bg-slate-800 border-slate-700 text-white font-mono pr-10"
+                    value={resetPasswordValue}
+                    onChange={(e) => setResetPasswordValue(e.target.value)}
+                  />
+                  <button
+                    type="button"
+                    className="absolute right-3 top-2.5 text-slate-400 hover:text-white"
+                    onClick={() => setShowResetPassword(prev => !prev)}
+                  >
+                    {showResetPassword ? <EyeOff className="h-4 w-4" /> : <Eye className="h-4 w-4" />}
+                  </button>
+                </div>
+              </div>
+
+              {resetPasswordError && (
+                <div className="bg-red-500/15 border border-red-500/30 text-red-400 p-3 rounded-lg text-xs flex items-center gap-2">
+                  <AlertCircle className="h-4 w-4 shrink-0" />
+                  <span>{resetPasswordError}</span>
+                </div>
+              )}
+
+              <DialogFooter className="gap-2 pt-2 border-t border-slate-800">
+                <Button
+                  type="button"
+                  variant="outline"
+                  className="border-slate-700 text-slate-300"
+                  onClick={() => setResetPasswordAgent(null)}
+                >
+                  Cancel
+                </Button>
+                <Button
+                  type="submit"
+                  className="bg-amber-600 hover:bg-amber-700 text-white font-bold"
+                  disabled={resetPasswordLoading}
+                >
+                  {resetPasswordLoading && <Loader2 className="h-4 w-4 mr-2 animate-spin" />}
+                  Save New Password
+                </Button>
+              </DialogFooter>
+            </form>
+          )}
         </DialogContent>
       </Dialog>
 

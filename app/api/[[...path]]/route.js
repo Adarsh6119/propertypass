@@ -6,6 +6,13 @@ import { createServerClient } from '@supabase/ssr'
 import nodemailer from 'nodemailer'
 import { getBlogPosts } from '@/app/data/blog-posts'
 import { staticFeaturedProperties } from '@/app/data/properties-data'
+import {
+  getMediaStorage,
+  buildMediaKey,
+  dataUrlToBytes,
+  extractMediaKeyFromUrl,
+  sanitizeFolder,
+} from '@/lib/r2'
 
 // ─── In-Memory Store Fallback for high-availability ───────────────────────────
 const inMemoryStore = {
@@ -526,6 +533,44 @@ export async function OPTIONS() {
   return handleCORS(new NextResponse(null, { status: 200 }))
 }
 
+// ─── Platform Contact & Public Sanitization ──────────────────────────────────
+const PLATFORM_CONTACT_NUMBER = '8400565666'
+
+function sanitizePublicProperty(prop) {
+  if (!prop) return prop
+  const { _id, docs, agent_phone, agent_email, ...rest } = prop
+  return {
+    ...rest,
+    owner_contact: PLATFORM_CONTACT_NUMBER,
+  }
+}
+
+async function resolvePropertyAndAgentAttribution(db, propertyId) {
+  if (!propertyId) return null
+  let prop = await db.collection('properties').findOne({ id: propertyId })
+  if (!prop) {
+    prop = staticFeaturedProperties.find((p) => String(p.id) === String(propertyId)) || null
+  }
+  if (!prop) return null
+
+  let agent = null
+  if (prop.agent_id && prop.agent_id !== 'admin') {
+    try {
+      agent = await db.collection('users').findOne({ id: prop.agent_id })
+    } catch { }
+  }
+
+  return {
+    property_id: prop.id,
+    property_title: prop.title || '',
+    property_locality: prop.locality || prop.location || '',
+    agent_id: prop.agent_id || 'admin',
+    agent_name: agent?.name || prop.agent_name || (prop.agent_id === 'admin' ? 'Admin' : 'Unknown'),
+    agent_phone: agent?.phone || prop.agent_phone || '',
+    agent_agency: agent?.agency_name || prop.agent_agency || '',
+  }
+}
+
 // ─── Verification logic ─────────────────────────────────────────────────────
 function verifyProperty(docs) {
   const uploadedDocs = docs?.filter((d) => d.uploaded) || []
@@ -582,6 +627,69 @@ async function resolveUser(cookieStore, db) {
   return getDemoUser(cookieStore, db)
 }
 
+// ─── R2 Media Helpers ────────────────────────────────────────────────────────
+const MAX_UPLOAD_BYTES = 10 * 1024 * 1024 // 10MB
+const ALLOWED_IMAGE_MIME_TYPES = new Set([
+  'image/jpeg',
+  'image/jpg',
+  'image/png',
+  'image/webp',
+  'image/gif',
+  'image/avif',
+])
+const ALLOWED_DOC_MIME_TYPES = new Set([
+  ...ALLOWED_IMAGE_MIME_TYPES,
+  'application/pdf',
+])
+
+async function uploadDataUrlToStorage(value, folder = 'properties', fileName = '') {
+  if (!value || typeof value !== 'string' || !value.startsWith('data:')) {
+    return value
+  }
+  const parsed = dataUrlToBytes(value)
+  if (!parsed) return value
+
+  const storage = await getMediaStorage()
+  const key = buildMediaKey(folder, parsed.contentType, fileName)
+  return await storage.put(key, parsed.bytes, { contentType: parsed.contentType })
+}
+
+async function normalizePhotosForStorage(photos, folder = 'properties') {
+  if (!Array.isArray(photos)) return []
+  const cleaned = photos.filter((p) => typeof p === 'string' && p.trim().length > 0)
+  return await Promise.all(
+    cleaned.map(async (photo) => {
+      const trimmed = photo.trim()
+      if (trimmed.startsWith('data:image/')) {
+        try {
+          return await uploadDataUrlToStorage(trimmed, folder)
+        } catch (err) {
+          console.warn('[R2] Failed to offload data URL photo:', err.message)
+          return trimmed
+        }
+      }
+      return trimmed
+    })
+  )
+}
+
+async function deleteMediaUrlsFromStorage(urls = []) {
+  if (!Array.isArray(urls) || urls.length === 0) return
+  try {
+    const storage = await getMediaStorage()
+    await Promise.all(
+      urls.map(async (url) => {
+        const key = extractMediaKeyFromUrl(url, storage.publicUrlBase)
+        if (key) {
+          await storage.delete(key).catch(() => {})
+        }
+      })
+    )
+  } catch (err) {
+    console.warn('[R2] Cleanup warning:', err.message)
+  }
+}
+
 // ═════════════════════════════════════════════════════════════════════════════
 //  MAIN ROUTE HANDLER
 // ═════════════════════════════════════════════════════════════════════════════
@@ -594,10 +702,35 @@ async function handleRoute(request, { params }) {
   const route = `/${path.join('/')}`
   const method = request.method
 
+  // ═══════ CLOUDFLARE R2 MEDIA SERVING: GET /api/media/[...key] ════════════
+  if (path[0] === 'media' && path.length >= 2 && method === 'GET') {
+    const key = path.slice(1).join('/')
+    if (!key || key.includes('..')) {
+      return handleCORS(NextResponse.json({ error: 'Invalid media key' }, { status: 400 }))
+    }
+    try {
+      const storage = await getMediaStorage()
+      const obj = await storage.get(key)
+      if (!obj) {
+        return handleCORS(NextResponse.json({ error: 'Media not found' }, { status: 404 }))
+      }
+      const headers = new Headers()
+      headers.set('Content-Type', obj.contentType || 'application/octet-stream')
+      headers.set('Cache-Control', obj.cacheControl || 'public, max-age=31536000, immutable')
+      headers.set('Access-Control-Allow-Origin', process.env.CORS_ORIGINS || '*')
+      if (obj.etag) headers.set('ETag', obj.etag)
+      return new NextResponse(obj.body, { status: 200, headers })
+    } catch (err) {
+      console.error('[R2] Media fetch error:', err)
+      return handleCORS(NextResponse.json({ error: 'Failed to load media' }, { status: 500 }))
+    }
+  }
+
   // ═══════ FAST DIAGNOSTIC ROUTE: /api/mongo-status & /api/db-status ═════════
   if ((route === '/mongo-status' || route === '/admin/mongo-status' || route === '/db-status') && method === 'GET') {
     const { getAppDatabase } = await import('@/lib/db')
     const db = await getAppDatabase()
+    const storage = await getMediaStorage()
     const cols = await db.listCollections()
     const counts = {}
     for (const c of cols) {
@@ -609,7 +742,9 @@ async function handleRoute(request, { params }) {
     return handleCORS(NextResponse.json({
       success: true,
       engine: db.engine,
-      message: `Database connected via ${db.engine === 'd1' ? 'Cloudflare D1 (Native)' : db.engine}!`,
+      r2Engine: storage.engine,
+      r2Bucket: 'propertypass-media',
+      message: `Database connected via ${db.engine === 'd1' ? 'Cloudflare D1 (Native)' : db.engine}! Media via ${storage.engine === 'r2' ? 'Cloudflare R2' : storage.engine}.`,
       d1DatabaseId: 'c578e28a-a884-42b1-a1fe-cde494208d1a',
       collections: counts,
       time: new Date().toISOString()
@@ -650,6 +785,75 @@ async function handleRoute(request, { params }) {
 
   try {
     const db = await connectToMongo()
+
+    // ═══════ CLOUDFLARE R2 UPLOAD ROUTE: POST /api/upload ══════════════════
+    if (route === '/upload' && method === 'POST') {
+      const adminSession = getAdminSession(cookieStore)
+      const user = adminSession ? null : await resolveUser(cookieStore, db)
+      if (!adminSession && !user) {
+        return handleCORS(NextResponse.json({ error: 'Unauthorized' }, { status: 401 }))
+      }
+
+      const contentTypeHeader = (request.headers.get('content-type') || '').toLowerCase()
+      const storage = await getMediaStorage()
+
+      let bytes = null
+      let mimeType = ''
+      let fileName = ''
+      let folder = 'properties'
+
+      if (contentTypeHeader.includes('multipart/form-data')) {
+        const formData = await request.formData()
+        const file = formData.get('file')
+        folder = sanitizeFolder(formData.get('folder') || 'properties')
+
+        if (!file || typeof file === 'string') {
+          return handleCORS(NextResponse.json({ error: 'File is required' }, { status: 400 }))
+        }
+        if (file.size > MAX_UPLOAD_BYTES) {
+          return handleCORS(NextResponse.json({ error: 'File too large (max 10MB)' }, { status: 413 }))
+        }
+
+        mimeType = String(file.type || '').toLowerCase()
+        fileName = file.name || 'upload'
+        const allowedSet = folder === 'documents' ? ALLOWED_DOC_MIME_TYPES : ALLOWED_IMAGE_MIME_TYPES
+        if (!allowedSet.has(mimeType)) {
+          return handleCORS(NextResponse.json({ error: `Unsupported file type: ${mimeType || 'unknown'}` }, { status: 400 }))
+        }
+
+        const buffer = await file.arrayBuffer()
+        bytes = new Uint8Array(buffer)
+      } else {
+        const body = await safeJson(request)
+        folder = sanitizeFolder(body.folder || 'properties')
+        fileName = body.fileName || 'upload'
+        const parsed = dataUrlToBytes(body.fileData)
+        if (!parsed) {
+          return handleCORS(NextResponse.json({ error: 'Invalid fileData or multipart form-data required' }, { status: 400 }))
+        }
+        mimeType = String(body.mimeType || parsed.contentType || '').toLowerCase()
+        bytes = parsed.bytes
+        if (bytes.byteLength > MAX_UPLOAD_BYTES) {
+          return handleCORS(NextResponse.json({ error: 'File too large (max 10MB)' }, { status: 413 }))
+        }
+        const allowedSet = folder === 'documents' ? ALLOWED_DOC_MIME_TYPES : ALLOWED_IMAGE_MIME_TYPES
+        if (!allowedSet.has(mimeType)) {
+          return handleCORS(NextResponse.json({ error: `Unsupported file type: ${mimeType || 'unknown'}` }, { status: 400 }))
+        }
+      }
+
+      const key = buildMediaKey(folder, mimeType, fileName)
+      const url = await storage.put(key, bytes, { contentType: mimeType })
+
+      return handleCORS(NextResponse.json({
+        success: true,
+        url,
+        key,
+        size: bytes.byteLength,
+        contentType: mimeType,
+        engine: storage.engine,
+      }))
+    }
 
     // ═══════ OTP ROUTES ══════════════════════════════════════════════════════
 
@@ -939,7 +1143,12 @@ async function handleRoute(request, { params }) {
         return handleCORS(NextResponse.json({ user, message: 'Signed in successfully' }))
       } else {
         // Demo mode – local auth
-        const user = await db.collection('users').findOne({ email })
+        const trimmedEmail = String(email).trim()
+        const normalizedEmail = trimmedEmail.toLowerCase()
+        let user = await db.collection('users').findOne({ email: normalizedEmail })
+        if (!user && trimmedEmail !== normalizedEmail) {
+          user = await db.collection('users').findOne({ email: trimmedEmail })
+        }
         if (!user || !verifyPassword(password, user.password_hash)) {
           return handleCORS(NextResponse.json({ error: 'Invalid email or password' }, { status: 401 }))
         }
@@ -1112,7 +1321,7 @@ async function handleRoute(request, { params }) {
         return new Date(b.created_at || 0) - new Date(a.created_at || 0)
       })
 
-      return handleCORS(NextResponse.json({ properties: allProperties }))
+      return handleCORS(NextResponse.json({ properties: allProperties.map(sanitizePublicProperty) }))
     }
 
     // GET /api/properties/[id] — Public single property detail
@@ -1124,11 +1333,9 @@ async function handleRoute(request, { params }) {
         return handleCORS(NextResponse.json({ error: 'Property not found' }, { status: 404 }))
       }
 
-      const { _id, ...cleanProp } = property
-      // Remove sensitive internal fields
-      delete cleanProp.docs
+      const cleanProp = sanitizePublicProperty(property)
       const agent = await db.collection('users').findOne({ id: cleanProp.agent_id })
-      cleanProp.agent_name = agent?.name || 'PropertyPass Team'
+      cleanProp.agent_name = agent?.name || property.agent_name || 'PropertyPass Team'
 
       return handleCORS(NextResponse.json({ property: cleanProp }))
     }
@@ -1140,7 +1347,7 @@ async function handleRoute(request, { params }) {
         return handleCORS(NextResponse.json({ error: 'Unauthorized' }, { status: 401 }))
       }
 
-      const { title, location, price, description, docs, photos, locality, size } = await safeJson(request)
+      const { title, location, price, description, docs, photos, locality, size, property_type } = await safeJson(request)
 
       if (!title || !location || !price) {
         return handleCORS(NextResponse.json(
@@ -1151,17 +1358,25 @@ async function handleRoute(request, { params }) {
 
       const propertyId = uuidv4()
       const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || 'http://localhost:3000'
+      const storedPhotos = await normalizePhotosForStorage(photos || [], 'properties')
 
       const property = {
         id: propertyId,
         agent_id: user.id,
+        agent_name: user.name || user.agency_name || 'Agent',
+        agent_phone: user.phone || '',
+        agent_email: user.email || '',
+        agent_agency: user.agency_name || '',
+        added_by_role: 'agent',
+        // Platform number enforced on all agent listings; agent cannot supply custom number
+        owner_contact: PLATFORM_CONTACT_NUMBER,
         title,
         location,
         price: parseInt(price),
         description: description || '',
-        property_type: 'plot',
+        property_type: (property_type || 'plot').toLowerCase(),
         docs: docs || [],
-        photos: photos || [],
+        photos: storedPhotos,
         locality: locality || '',
         size: size || '',
         verification_status: 'pending',
@@ -1197,13 +1412,22 @@ async function handleRoute(request, { params }) {
         ))
       }
 
-      const { docType, fileName, fileData, fileSize, mimeType } = await safeJson(request)
+      const { docType, fileName, fileData, fileUrl, fileSize, mimeType } = await safeJson(request)
 
-      if (!docType || !fileData) {
+      if (!docType || (!fileData && !fileUrl)) {
         return handleCORS(NextResponse.json(
-          { error: 'Document type and file data are required' },
+          { error: 'Document type and file URL or data are required' },
           { status: 400 }
         ))
+      }
+
+      let resolvedFileUrl = fileUrl || fileData
+      if (typeof resolvedFileUrl === 'string' && resolvedFileUrl.startsWith('data:')) {
+        try {
+          resolvedFileUrl = await uploadDataUrlToStorage(resolvedFileUrl, 'documents', fileName)
+        } catch (err) {
+          console.warn('[R2] Failed to offload doc data URL:', err.message)
+        }
       }
 
       const updatedDocs = (property.docs || []).map((doc) => {
@@ -1214,7 +1438,8 @@ async function handleRoute(request, { params }) {
             verified: false,
             flagged: false,
             fileName,
-            fileData,
+            fileUrl: resolvedFileUrl,
+            fileData: resolvedFileUrl,
             fileSize,
             mimeType,
             uploadedAt: new Date(),
@@ -1243,13 +1468,14 @@ async function handleRoute(request, { params }) {
 
       const agent = await db.collection('users').findOne({ id: property.agent_id })
       const { password_hash, _id: _agentId, ...safeAgent } = agent || {}
-      const { _id, ...cleanedProperty } = property
+      const { _id, agent_phone, agent_email, ...cleanedProperty } = property
+      cleanedProperty.owner_contact = PLATFORM_CONTACT_NUMBER
 
       return handleCORS(NextResponse.json({
         property: cleanedProperty,
-        agent: safeAgent
-          ? { name: safeAgent.name, phone: safeAgent.phone, email: safeAgent.email }
-          : null,
+        agent: safeAgent && safeAgent.id
+          ? { name: safeAgent.name, agency_name: safeAgent.agency_name || '', phone: PLATFORM_CONTACT_NUMBER }
+          : { name: property.agent_name || 'PropertyPass Team', phone: PLATFORM_CONTACT_NUMBER },
       }))
     }
 
@@ -1279,7 +1505,7 @@ async function handleRoute(request, { params }) {
 
     // POST /api/buyer-leads
     if (route === '/buyer-leads' && method === 'POST') {
-      const { fullName, mobile, whatsapp, email, sizeBudget, requirement, wantsSiteVisit, locality } = await safeJson(request)
+      const { fullName, mobile, whatsapp, email, sizeBudget, requirement, wantsSiteVisit, locality, property_id, property_title } = await safeJson(request)
 
       if (!fullName || !mobile || !sizeBudget) {
         return handleCORS(NextResponse.json(
@@ -1287,6 +1513,8 @@ async function handleRoute(request, { params }) {
           { status: 400 }
         ))
       }
+
+      const attribution = await resolvePropertyAndAgentAttribution(db, property_id)
 
       const lead = {
         id: uuidv4(),
@@ -1297,7 +1525,14 @@ async function handleRoute(request, { params }) {
         sizeBudget,
         requirement: requirement || '',
         wantsSiteVisit: wantsSiteVisit !== false,
-        locality: locality || '',
+        locality: locality || attribution?.property_locality || '',
+        property_id: attribution?.property_id || property_id || '',
+        property_title: attribution?.property_title || property_title || '',
+        agent_id: attribution?.agent_id || '',
+        agent_name: attribution?.agent_name || '',
+        agent_phone: attribution?.agent_phone || '',
+        agent_agency: attribution?.agent_agency || '',
+        source: attribution?.property_title ? `Listing: ${attribution.property_title}` : 'Website Enquiry Form',
         status: 'new',
         created_at: new Date(),
       }
@@ -1405,6 +1640,111 @@ async function handleRoute(request, { params }) {
       return handleCORS(NextResponse.json({ agents: agentsWithCounts }))
     }
 
+    // POST /api/admin/agents — Create agent ID & password directly from Admin Panel
+    if (route === '/admin/agents' && method === 'POST') {
+      const session = getAdminSession(cookieStore)
+      if (!session) {
+        return handleCORS(NextResponse.json({ error: 'Unauthorized' }, { status: 401 }))
+      }
+
+      const { name, email, password, phone, agency_name, subscription_status } = await safeJson(request)
+      const normalizedEmail = String(email || '').trim().toLowerCase()
+
+      if (!name || !normalizedEmail || !password || !phone) {
+        return handleCORS(NextResponse.json(
+          { error: 'Agent name, email/ID, phone number, and password are required' },
+          { status: 400 }
+        ))
+      }
+
+      if (String(password).length < 6) {
+        return handleCORS(NextResponse.json(
+          { error: 'Password must be at least 6 characters' },
+          { status: 400 }
+        ))
+      }
+
+      const existingUser = await db.collection('users').findOne({ email: normalizedEmail })
+      if (existingUser) {
+        return handleCORS(NextResponse.json(
+          { error: 'This email / login ID is already registered' },
+          { status: 400 }
+        ))
+      }
+
+      if (isSupabaseConfigured()) {
+        const supabase = createSupabaseServer(cookieStore)
+        const { error: sbErr } = await supabase.auth.signUp({
+          email: normalizedEmail,
+          password: String(password),
+          options: { data: { name: String(name).trim(), phone: String(phone).trim() } },
+        })
+        if (sbErr) {
+          return handleCORS(NextResponse.json({ error: sbErr.message }, { status: 400 }))
+        }
+      }
+
+      const statusVal = ['trial', 'active', 'expired'].includes(subscription_status)
+        ? subscription_status
+        : 'active'
+
+      const newAgent = {
+        id: uuidv4(),
+        email: normalizedEmail,
+        password_hash: hashPassword(String(password)),
+        name: String(name).trim(),
+        phone: String(phone).trim(),
+        agency_name: String(agency_name || '').trim(),
+        subscription_status: statusVal,
+        email_verified: true,
+        created_by_admin: true,
+        created_at: new Date(),
+        updated_at: new Date(),
+      }
+
+      await db.collection('users').insertOne(newAgent)
+
+      const { password_hash, _id, ...safeAgent } = newAgent
+      return handleCORS(NextResponse.json({
+        success: true,
+        agent: { ...safeAgent, property_count: 0 },
+        message: 'Agent ID & Password created successfully',
+      }))
+    }
+
+    // POST /api/admin/agents/[id]/reset-password — Reset agent password from Admin Panel
+    if (route.match(/^\/admin\/agents\/[^/]+\/reset-password$/) && method === 'POST') {
+      const session = getAdminSession(cookieStore)
+      if (!session) {
+        return handleCORS(NextResponse.json({ error: 'Unauthorized' }, { status: 401 }))
+      }
+
+      const agentId = path[2]
+      const { password } = await safeJson(request)
+
+      if (!password || String(password).length < 6) {
+        return handleCORS(NextResponse.json(
+          { error: 'Password must be at least 6 characters' },
+          { status: 400 }
+        ))
+      }
+
+      const agent = await db.collection('users').findOne({ id: agentId })
+      if (!agent) {
+        return handleCORS(NextResponse.json({ error: 'Agent not found' }, { status: 404 }))
+      }
+
+      await db.collection('users').updateOne(
+        { id: agentId },
+        { $set: { password_hash: hashPassword(String(password)), updated_at: new Date().toISOString() } }
+      )
+
+      return handleCORS(NextResponse.json({
+        success: true,
+        message: 'Agent password updated successfully',
+      }))
+    }
+
     // POST /api/admin/agents/[id]/activate
     if (route.match(/^\/admin\/agents\/[^/]+\/activate$/) && method === 'POST') {
       const session = getAdminSession(cookieStore)
@@ -1499,11 +1839,19 @@ async function handleRoute(request, { params }) {
       const propertiesWithAgents = await Promise.all(
         properties.map(async (prop) => {
           let agent = null
-          try {
-            agent = await db.collection('users').findOne({ id: prop.agent_id })
-          } catch { }
+          if (prop.agent_id && prop.agent_id !== 'admin') {
+            try {
+              agent = await db.collection('users').findOne({ id: prop.agent_id })
+            } catch { }
+          }
           const { _id, ...cleanProp } = prop
-          return { ...cleanProp, agent_name: agent?.name || 'Unknown' }
+          return {
+            ...cleanProp,
+            agent_name: agent?.name || prop.agent_name || (prop.agent_id === 'admin' ? 'Admin' : 'Unknown'),
+            agent_phone: agent?.phone || prop.agent_phone || '',
+            agent_email: agent?.email || prop.agent_email || '',
+            agent_agency: agent?.agency_name || prop.agent_agency || '',
+          }
         })
       )
 
@@ -1546,6 +1894,8 @@ async function handleRoute(request, { params }) {
 
       const propertyId = uuidv4()
       const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || 'http://localhost:3000'
+      const rawPhotos = Array.isArray(photos) ? photos : (photos ? [photos] : [])
+      const storedPhotos = await normalizePhotosForStorage(rawPhotos, 'properties')
 
       const newProperty = {
         id: propertyId,
@@ -1564,9 +1914,9 @@ async function handleRoute(request, { params }) {
         verification_status,
         is_published: Boolean(is_published),
         is_featured: Boolean(is_featured),
-        photos: Array.isArray(photos) ? photos : (photos ? [photos] : []),
+        photos: storedPhotos,
         docs: Array.isArray(docs) ? docs : [],
-        owner_contact,
+        owner_contact: owner_contact || PLATFORM_CONTACT_NUMBER,
         verified_by_admin: true,
         qr_url: `${baseUrl}/verify/${propertyId}`,
         created_at: new Date(),
@@ -1614,7 +1964,10 @@ async function handleRoute(request, { params }) {
       if (body.verification_status !== undefined) updateData.verification_status = body.verification_status
       if (body.is_published !== undefined) updateData.is_published = Boolean(body.is_published)
       if (body.is_featured !== undefined) updateData.is_featured = Boolean(body.is_featured)
-      if (body.photos !== undefined) updateData.photos = Array.isArray(body.photos) ? body.photos : [body.photos]
+      if (body.photos !== undefined) {
+        const rawPhotos = Array.isArray(body.photos) ? body.photos : (body.photos ? [body.photos] : [])
+        updateData.photos = await normalizePhotosForStorage(rawPhotos, 'properties')
+      }
       if (body.docs !== undefined) updateData.docs = body.docs
       if (body.owner_contact !== undefined) updateData.owner_contact = body.owner_contact
 
@@ -1646,11 +1999,19 @@ async function handleRoute(request, { params }) {
         return handleCORS(NextResponse.json({ error: 'Property not found' }, { status: 404 }))
       }
 
-      const agent = await db.collection('users').findOne({ id: property.agent_id })
+      const agent = (property.agent_id && property.agent_id !== 'admin')
+        ? await db.collection('users').findOne({ id: property.agent_id })
+        : null
       const { _id, ...cleanProp } = property
 
       return handleCORS(NextResponse.json({
-        property: { ...cleanProp, agent_name: agent?.name || 'Unknown' },
+        property: {
+          ...cleanProp,
+          agent_name: agent?.name || property.agent_name || (property.agent_id === 'admin' ? 'Admin' : 'Unknown'),
+          agent_phone: agent?.phone || property.agent_phone || '',
+          agent_email: agent?.email || property.agent_email || '',
+          agent_agency: agent?.agency_name || property.agent_agency || '',
+        },
       }))
     }
 
@@ -1786,10 +2147,19 @@ async function handleRoute(request, { params }) {
 
       const propertiesWithAgents = await Promise.all(
         flaggedProperties.map(async (prop) => {
-          const agent = await db.collection('users').findOne({ id: prop.agent_id })
+          const agent = (prop.agent_id && prop.agent_id !== 'admin')
+            ? await db.collection('users').findOne({ id: prop.agent_id })
+            : null
           const { _id, ...cleanProp } = prop
           const docsWithoutData = (cleanProp.docs || []).map(({ fileData, ...d }) => d)
-          return { ...cleanProp, docs: docsWithoutData, agent_name: agent?.name || 'Unknown' }
+          return {
+            ...cleanProp,
+            docs: docsWithoutData,
+            agent_name: agent?.name || prop.agent_name || (prop.agent_id === 'admin' ? 'Admin' : 'Unknown'),
+            agent_phone: agent?.phone || prop.agent_phone || '',
+            agent_email: agent?.email || prop.agent_email || '',
+            agent_agency: agent?.agency_name || prop.agent_agency || '',
+          }
         })
       )
 
@@ -1810,7 +2180,7 @@ async function handleRoute(request, { params }) {
 
       const format = request.nextUrl.searchParams.get('format')
       if (format === 'csv') {
-        let csv = 'ID,Full Name,Mobile,WhatsApp,Email,Locality,Size & Budget,Requirement,Wants Site Visit,Status,Priority,Call Status,Next Follow-up,Tags,Admin Notes,Created At\n'
+        let csv = 'ID,Full Name,Mobile,WhatsApp,Email,Locality,Property Title,Agent Name,Agent Phone,Size & Budget,Requirement,Wants Site Visit,Status,Priority,Call Status,Next Follow-up,Tags,Admin Notes,Created At\n'
         leads.forEach(l => {
           const row = [
             `"${l.id || ''}"`,
@@ -1819,6 +2189,9 @@ async function handleRoute(request, { params }) {
             `"${l.whatsapp || ''}"`,
             `"${l.email || ''}"`,
             `"${(l.locality || '').replace(/"/g, '""')}"`,
+            `"${(l.property_title || '').replace(/"/g, '""')}"`,
+            `"${(l.agent_name || '').replace(/"/g, '""')}"`,
+            `"${(l.agent_phone || '').replace(/"/g, '""')}"`,
             `"${(l.sizeBudget || '').replace(/"/g, '""')}"`,
             `"${(l.requirement || '').replace(/"/g, '""')}"`,
             `"${l.wantsSiteVisit ? 'Yes' : 'No'}"`,
@@ -1912,6 +2285,12 @@ async function handleRoute(request, { params }) {
       if (body.wantsSiteVisit !== undefined) updateData.wantsSiteVisit = body.wantsSiteVisit
       if (body.admin_guidance !== undefined) updateData.admin_guidance = body.admin_guidance
       if (body.assigned_to !== undefined) updateData.assigned_to = body.assigned_to
+      if (body.agent_id !== undefined) updateData.agent_id = body.agent_id
+      if (body.agent_name !== undefined) updateData.agent_name = body.agent_name
+      if (body.agent_phone !== undefined) updateData.agent_phone = body.agent_phone
+      if (body.agent_agency !== undefined) updateData.agent_agency = body.agent_agency
+      if (body.property_id !== undefined) updateData.property_id = body.property_id
+      if (body.property_title !== undefined) updateData.property_title = body.property_title
       if (body.quoted_rate !== undefined) updateData.quoted_rate = body.quoted_rate
       updateData.updated_at = new Date().toISOString()
 
@@ -1949,8 +2328,17 @@ async function handleRoute(request, { params }) {
         return handleCORS(NextResponse.json({ error: 'Property not found' }, { status: 404 }))
       }
 
+      const urlsToDelete = [
+        ...(Array.isArray(property.photos) ? property.photos : []),
+        ...((property.docs || []).map((d) => d.fileUrl || d.fileData).filter(Boolean)),
+      ]
+      await deleteMediaUrlsFromStorage(urlsToDelete)
+
       await db.collection('properties').deleteOne({ id: propertyId })
-      await db.collection('flag_logs').deleteMany({ propertyId })
+      const flagLogsCol = db.collection('flag_logs')
+      if (typeof flagLogsCol.deleteMany === 'function') {
+        await flagLogsCol.deleteMany({ propertyId })
+      }
 
       return handleCORS(NextResponse.json({ success: true, message: 'Property deleted' }))
     }
@@ -1980,7 +2368,8 @@ async function handleRoute(request, { params }) {
           type: doc.type,
           name: doc.name,
           fileName: doc.fileName,
-          fileData: doc.fileData,
+          fileUrl: doc.fileUrl || doc.fileData,
+          fileData: doc.fileUrl || doc.fileData,
           fileSize: doc.fileSize,
           mimeType: doc.mimeType,
           uploadedAt: doc.uploadedAt,
@@ -2019,6 +2408,15 @@ async function handleRoute(request, { params }) {
       }
 
       const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || 'http://localhost:3000'
+      let storedProfilePhoto = profile_photo || ''
+      if (typeof storedProfilePhoto === 'string' && storedProfilePhoto.startsWith('data:image/')) {
+        try {
+          storedProfilePhoto = await uploadDataUrlToStorage(storedProfilePhoto, 'profiles')
+        } catch (err) {
+          console.warn('[R2] Failed to offload profile photo:', err.message)
+        }
+      }
+
       const portfolioData = {
         agent_id: user.id,
         slug: finalSlug,
@@ -2027,7 +2425,7 @@ async function handleRoute(request, { params }) {
         bio: bio || '',
         whatsapp: whatsapp || user.phone || '',
         office_address: office_address || '',
-        profile_photo: profile_photo || '',
+        profile_photo: storedProfilePhoto,
         testimonials: testimonials || [],
         happy_buyers: parseInt(happy_buyers) || 0,
         years_experience: parseInt(years_experience) || 0,
@@ -2184,13 +2582,22 @@ async function handleRoute(request, { params }) {
       const slugTarget = providedSlug && providedSlug.trim() !== '' ? providedSlug : title
       const slug = slugTarget.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '')
 
+      let storedCoverImage = coverImage || ''
+      if (typeof storedCoverImage === 'string' && storedCoverImage.startsWith('data:image/')) {
+        try {
+          storedCoverImage = await uploadDataUrlToStorage(storedCoverImage, 'blog')
+        } catch (err) {
+          console.warn('[R2] Failed to offload blog coverImage:', err.message)
+        }
+      }
+
       const post = {
         id,
         title,
         slug,
         excerpt: excerpt || '',
         content,
-        coverImage: coverImage || '',
+        coverImage: storedCoverImage,
         category: category || 'General',
         tags: tags || [],
         status: status || 'draft',
@@ -2225,6 +2632,14 @@ async function handleRoute(request, { params }) {
         updates.published_at = new Date()
       }
 
+      if (typeof updates.coverImage === 'string' && updates.coverImage.startsWith('data:image/')) {
+        try {
+          updates.coverImage = await uploadDataUrlToStorage(updates.coverImage, 'blog')
+        } catch (err) {
+          console.warn('[R2] Failed to offload updated blog coverImage:', err.message)
+        }
+      }
+
       updates.updated_at = new Date()
 
       await db.collection('blog_posts').updateOne({ id }, { $set: updates })
@@ -2248,13 +2663,22 @@ async function handleRoute(request, { params }) {
     // POST /api/leads/whatsapp (Public click logging)
     if (route === '/leads/whatsapp' && method === 'POST') {
       const body = await safeJson(request)
+      const targetPropertyId = body.property_id || body.metadata?.propertyId || ''
+      const attribution = await resolvePropertyAndAgentAttribution(db, targetPropertyId)
+
       const lead = {
         id: uuidv4(),
         source_page: body.source_page || 'Website',
         intent_message: body.intent_message || 'WhatsApp Enquiry',
-        locality: body.locality || 'General',
+        locality: body.locality || attribution?.property_locality || 'General',
         phone: body.phone || 'Not Captured',
         visitor_name: body.visitor_name || '',
+        property_id: attribution?.property_id || targetPropertyId || '',
+        property_title: attribution?.property_title || body.metadata?.title || '',
+        agent_id: attribution?.agent_id || '',
+        agent_name: attribution?.agent_name || '',
+        agent_phone: attribution?.agent_phone || '',
+        agent_agency: attribution?.agent_agency || '',
         status: 'new',
         admin_notes: '',
         metadata: body.metadata || {},
@@ -2294,6 +2718,9 @@ async function handleRoute(request, { params }) {
           l.intent_message?.toLowerCase().includes(q) ||
           l.source_page?.toLowerCase().includes(q) ||
           l.locality?.toLowerCase().includes(q) ||
+          l.property_title?.toLowerCase().includes(q) ||
+          l.agent_name?.toLowerCase().includes(q) ||
+          l.agent_phone?.toLowerCase().includes(q) ||
           l.phone?.toLowerCase().includes(q) ||
           l.admin_notes?.toLowerCase().includes(q)
         )
@@ -2301,12 +2728,14 @@ async function handleRoute(request, { params }) {
 
       // If format=csv requested, generate CSV file download
       if (format === 'csv') {
-        let csv = 'ID,Date,Source Page,Locality,Intent Message,Phone,Status,Admin Notes\n'
+        let csv = 'ID,Date,Source Page,Locality,Property Title,Agent Name,Agent Phone,Intent Message,Phone,Status,Admin Notes\n'
         leads.forEach(l => {
           const dateStr = new Date(l.created_at).toLocaleString('en-IN')
           const msg = `"${(l.intent_message || '').replace(/"/g, '""')}"`
           const notes = `"${(l.admin_notes || '').replace(/"/g, '""')}"`
-          csv += `"${l.id}","${dateStr}","${l.source_page || ''}","${l.locality || ''}",${msg},"${l.phone || ''}","${l.status || ''}",${notes}\n`
+          const propTitle = `"${(l.property_title || '').replace(/"/g, '""')}"`
+          const agentName = `"${(l.agent_name || '').replace(/"/g, '""')}"`
+          csv += `"${l.id}","${dateStr}","${l.source_page || ''}","${l.locality || ''}",${propTitle},${agentName},"${l.agent_phone || ''}",${msg},"${l.phone || ''}","${l.status || ''}",${notes}\n`
         })
         return new Response(csv, {
           headers: {

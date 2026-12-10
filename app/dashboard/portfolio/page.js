@@ -11,6 +11,7 @@ import {
 } from 'lucide-react'
 import Navbar from '@/components/Navbar'
 import Footer from '@/components/Footer'
+import { uploadMediaFile } from '@/lib/mediaUpload'
 
 export default function PortfolioSettingsPage() {
     const router = useRouter()
@@ -119,21 +120,23 @@ export default function PortfolioSettingsPage() {
         setTimeout(() => setCopied(false), 2000)
     }
 
-    const handlePhotoUpload = (e) => {
-        const file = e.target.files[0]
+    const handlePhotoUpload = async (e) => {
+        const file = e.target.files?.[0]
         if (!file) return
-        if (file.size > 2 * 1024 * 1024) {
-            alert('Photo must be under 2MB')
+        if (file.size > 5 * 1024 * 1024) {
+            alert('Photo must be under 5MB')
             return
         }
         setPhotoUploading(true)
-        const reader = new FileReader()
-        reader.onloadend = () => {
-            setProfilePhoto(reader.result)
+        try {
+            const url = await uploadMediaFile(file, { folder: 'profiles', maxWidth: 800, maxHeight: 800, quality: 0.85 })
+            setProfilePhoto(url)
+        } catch (err) {
+            alert(err.message || 'Failed to upload photo')
+        } finally {
             setPhotoUploading(false)
+            e.target.value = ''
         }
-        reader.onerror = () => setPhotoUploading(false)
-        reader.readAsDataURL(file)
     }
 
     const removePhoto = () => {

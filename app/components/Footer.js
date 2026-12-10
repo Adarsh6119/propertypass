@@ -138,6 +138,12 @@ export default function Footer() {
                                 </Link>
                             </li>
                             <li>
+                                <Link href="/agent/login" className="hover:text-green-400 transition-colors flex items-center gap-1.5 font-medium text-green-400">
+                                    <ChevronRight className="w-3.5 h-3.5 text-green-500 flex-shrink-0" />
+                                    Agent Login &amp; List Property
+                                </Link>
+                            </li>
+                            <li>
                                 <Link href="/#how-it-works" className="hover:text-white transition-colors flex items-center gap-1.5">
                                     <ChevronRight className="w-3.5 h-3.5 text-gray-600 flex-shrink-0" />
                                     How It Works
