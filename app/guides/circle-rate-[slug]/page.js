@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import { localities } from '@/app/data/localities';
-import { ArrowRight, MapPin, TrendingUp, ShieldCheck, Calculator, HelpCircle, PhoneCall, CheckCircle2, Building2, CalendarDays } from 'lucide-react';
+import { ArrowRight, MapPin, TrendingUp, ShieldCheck, Calculator, HelpCircle, PhoneCall, CheckCircle2, Building2, CalendarDays, AlertTriangle } from 'lucide-react';
 
 // Generate all circle-rate pages at build time
 export async function generateStaticParams() {
@@ -189,11 +189,11 @@ export default function CircleRateAreaPage({ params }) {
                     {/* Risk Facts */}
                     {riskFacts.length > 0 && (
                         <>
-                            <h2 className="text-2xl font-bold text-gray-900 mt-10 mb-4">⚠️ Risk Factors in {areaName}</h2>
+                            <h2 className="text-2xl font-bold text-gray-900 mt-10 mb-4">Risk Factors in {areaName}</h2>
                             <div className="space-y-3">
                                 {riskFacts.map((fact, i) => (
                                     <div key={i} className="p-4 bg-red-50 rounded-2xl border border-red-100 text-sm text-red-900 flex items-start gap-3">
-                                        <span className="text-red-500 font-bold">⚠</span>
+                                        <AlertTriangle className="mt-0.5 h-4 w-4 shrink-0 text-red-500" />
                                         <span>{fact}</span>
                                     </div>
                                 ))}

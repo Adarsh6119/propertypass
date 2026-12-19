@@ -140,7 +140,7 @@ export default async function VDAApprovedHub() {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
             <div className="lg:col-span-7 space-y-6 text-left">
               <Badge className="bg-green-100 text-green-700 px-4 py-2 border-none font-bold text-xs uppercase tracking-wider animate-pulse">
-                🏆 474 New VDA Approvals (2025-2026)
+                474 New VDA Approvals (2025-2026)
               </Badge>
 
               <h1 className="text-4xl md:text-5xl font-bold text-gray-900 leading-tight">

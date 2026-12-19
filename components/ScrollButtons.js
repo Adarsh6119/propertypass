@@ -21,10 +21,10 @@ export function ScrollToHowItWorksButton() {
     <Button
       size="lg"
       variant="outline"
-      className="h-14 px-8 text-lg border-gray-300"
+      className="h-12 px-6 text-sm font-semibold rounded-xl border-white/30 bg-transparent text-white hover:bg-white hover:text-gray-900"
       onClick={() => document.getElementById('how-it-works')?.scrollIntoView({ behavior: 'smooth' })}
     >
-      <Play className="mr-2 h-5 w-5" />
+      <Play className="mr-2 h-4 w-4" />
       See How It Works
     </Button>
   )

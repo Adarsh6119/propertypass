@@ -651,7 +651,7 @@ export default async function NagarNigamPlotsPage() {
 
                         <div className="text-xs md:text-sm text-gray-600 leading-relaxed space-y-2 bg-gray-50 p-5 rounded-2xl border border-gray-100">
                             <p>
-                                💡 <strong>Blood relative concession:</strong> Transfers between blood relatives (father to son/daughter, husband to wife, etc.) are charged a nominal <strong>₹5,000</strong> stamp duty rather than a percentage.
+                                <strong>Blood relative concession:</strong> Transfers between blood relatives (father to son/daughter, husband to wife, etc.) are charged a nominal <strong>₹5,000</strong> stamp duty rather than a percentage.
                             </p>
                             <p className="text-gray-500 italic">
                                 These rates change from time to time, and concessions for women buyers have been revised more than once in recent years. Confirm current figures on the IGRS UP portal or directly at the Sub-Registrar&apos;s office before budgeting for a registry. This section is general information, not legal or financial advice.

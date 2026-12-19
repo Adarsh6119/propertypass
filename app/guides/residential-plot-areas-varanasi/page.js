@@ -2,7 +2,10 @@ import Link from 'next/link'
 import Header from '@/app/components/Header'
 import Footer from '@/app/components/Footer'
 import { Badge } from '@/components/ui/badge'
-import { MapPin, Shield, Home, ChevronRight, CheckCircle2, AlertTriangle, Landmark, Phone, Navigation, HelpCircle, ArrowRight } from 'lucide-react'
+import {
+  MapPin, Shield, Home, ChevronRight, CheckCircle2, AlertTriangle, Landmark, Phone, Navigation, HelpCircle, ArrowRight,
+  Mountain, Trees, Construction, Waves, BarChart3, OctagonAlert, Calculator, FileText, Map as MapIcon
+} from 'lucide-react'
 
 export const metadata = {
   title: 'Best Areas to Buy Residential Plot in Varanasi (2026) — Zone-Wise Guide | PropertyPass',
@@ -38,7 +41,7 @@ const zones = [
   {
     id: 'north-varanasi',
     name: 'North Varanasi Side',
-    icon: '🏔️',
+    icon: Mountain,
     color: 'emerald',
     gradient: 'from-emerald-600 to-teal-700',
     lightBg: 'bg-emerald-50',
@@ -56,7 +59,7 @@ const zones = [
   {
     id: 'shivpur-tarna',
     name: 'Shivpur–Tarna Side',
-    icon: '🏡',
+    icon: Home,
     color: 'blue',
     gradient: 'from-blue-600 to-indigo-700',
     lightBg: 'bg-blue-50',
@@ -74,7 +77,7 @@ const zones = [
   {
     id: 'south-varanasi',
     name: 'South Varanasi Side',
-    icon: '🌿',
+    icon: Trees,
     color: 'amber',
     gradient: 'from-amber-600 to-orange-700',
     lightBg: 'bg-amber-50',
@@ -91,7 +94,7 @@ const zones = [
   {
     id: 'west-southwest-varanasi',
     name: 'West / South-West Varanasi Side',
-    icon: '🏗️',
+    icon: Construction,
     color: 'purple',
     gradient: 'from-purple-600 to-violet-700',
     lightBg: 'bg-purple-50',
@@ -108,7 +111,7 @@ const zones = [
   {
     id: 'ramnagar-mughal-sarai',
     name: 'Ramnagar & Mughal Sarai / Pt. Deen Dayal Nagar Side',
-    icon: '🌉',
+    icon: Waves,
     color: 'rose',
     gradient: 'from-rose-600 to-red-700',
     lightBg: 'bg-rose-50',
@@ -249,7 +252,7 @@ export default function ResidentialPlotAreasVaranasi() {
                 href={`#${zone.id}`}
                 className="bg-white/10 hover:bg-green-600/80 backdrop-blur-sm border border-white/10 hover:border-green-500 transition-all px-4 py-2.5 rounded-xl text-sm font-bold flex items-center gap-2"
               >
-                <span>{zone.icon}</span> {zone.name.split(' /')[0].split(' &')[0]}
+                <zone.icon className="h-4 w-4" /> {zone.name.split(' /')[0].split(' &')[0]}
               </a>
             ))}
           </div>
@@ -262,7 +265,7 @@ export default function ResidentialPlotAreasVaranasi() {
           <div className="flex items-start gap-4 p-5 bg-amber-100/50 rounded-2xl border border-amber-200">
             <AlertTriangle className="w-6 h-6 text-amber-600 flex-shrink-0 mt-0.5" />
             <div>
-              <h3 className="font-bold text-amber-900 text-base mb-1">⚠️ Important — Plot Lene Se Pehle Zaroor Padhein</h3>
+              <h3 className="font-bold text-amber-900 text-base mb-1">Important — Plot Lene Se Pehle Zaroor Padhein</h3>
               <p className="text-sm text-amber-800 leading-relaxed">
                 Neeche di gayi list practically useful areas ki hai jahan residential plots mil sakte hain. Lekin <strong>har area mein har plot residential nahi hota.</strong> Kuch plots green belt, agricultural, ya road-reservation mein ho sakte hain. Isliye final decision se pehle <strong>exact khasra/araazi number ki VDA Master Plan mein verification</strong> zaroori hai.
                 {' '}<Link href="/varanasi-property-verification" className="text-green-700 font-bold underline hover:text-green-600">Free Verification Karwayein →</Link>
@@ -304,7 +307,7 @@ export default function ResidentialPlotAreasVaranasi() {
               {/* Zone Header */}
               <div className={`bg-gradient-to-r ${zone.gradient} rounded-3xl p-6 md:p-8 text-white mb-8 shadow-xl`}>
                 <div className="flex items-center gap-3 mb-3">
-                  <span className="text-3xl">{zone.icon}</span>
+                  <zone.icon className="h-8 w-8" />
                   <div>
                     <Badge className="bg-white/20 text-white border-white/30 text-xs font-bold mb-1">
                       ZONE {zoneIndex + 1} OF 5
@@ -471,42 +474,42 @@ export default function ResidentialPlotAreasVaranasi() {
           </h2>
           <div className="grid sm:grid-cols-2 md:grid-cols-3 gap-4">
             <Link href="/guides/circle-rate-varanasi-2026" className="group p-4 bg-gray-50 rounded-xl border border-gray-100 hover:border-green-300 hover:shadow-md transition-all flex items-center gap-3">
-              <div className="w-10 h-10 bg-green-100 text-green-700 rounded-lg flex items-center justify-center flex-shrink-0 group-hover:bg-green-600 group-hover:text-white transition-colors">📊</div>
+              <div className="w-10 h-10 bg-green-100 text-green-700 rounded-lg flex items-center justify-center flex-shrink-0 group-hover:bg-green-600 group-hover:text-white transition-colors"><BarChart3 className="w-5 h-5" /></div>
               <div>
                 <h3 className="font-bold text-sm text-gray-900 group-hover:text-green-600 transition-colors">Circle Rate Varanasi 2026</h3>
                 <p className="text-xs text-gray-500">Area-wise latest circle rates</p>
               </div>
             </Link>
             <Link href="/guides/illegal-colonies-varanasi" className="group p-4 bg-gray-50 rounded-xl border border-gray-100 hover:border-green-300 hover:shadow-md transition-all flex items-center gap-3">
-              <div className="w-10 h-10 bg-red-100 text-red-700 rounded-lg flex items-center justify-center flex-shrink-0 group-hover:bg-red-600 group-hover:text-white transition-colors">🛑</div>
+              <div className="w-10 h-10 bg-red-100 text-red-700 rounded-lg flex items-center justify-center flex-shrink-0 group-hover:bg-red-600 group-hover:text-white transition-colors"><OctagonAlert className="w-5 h-5" /></div>
               <div>
                 <h3 className="font-bold text-sm text-gray-900 group-hover:text-green-600 transition-colors">Illegal Colonies List</h3>
                 <p className="text-xs text-gray-500">VDA unapproved colony warning</p>
               </div>
             </Link>
             <Link href="/guides/vda-approved-plot-check" className="group p-4 bg-gray-50 rounded-xl border border-gray-100 hover:border-green-300 hover:shadow-md transition-all flex items-center gap-3">
-              <div className="w-10 h-10 bg-blue-100 text-blue-700 rounded-lg flex items-center justify-center flex-shrink-0 group-hover:bg-blue-600 group-hover:text-white transition-colors">✅</div>
+              <div className="w-10 h-10 bg-blue-100 text-blue-700 rounded-lg flex items-center justify-center flex-shrink-0 group-hover:bg-blue-600 group-hover:text-white transition-colors"><CheckCircle2 className="w-5 h-5" /></div>
               <div>
                 <h3 className="font-bold text-sm text-gray-900 group-hover:text-green-600 transition-colors">VDA Approved Plot Check</h3>
                 <p className="text-xs text-gray-500">Verify VDA approval status</p>
               </div>
             </Link>
             <Link href="/tools/stamp-duty-calculator" className="group p-4 bg-gray-50 rounded-xl border border-gray-100 hover:border-green-300 hover:shadow-md transition-all flex items-center gap-3">
-              <div className="w-10 h-10 bg-purple-100 text-purple-700 rounded-lg flex items-center justify-center flex-shrink-0 group-hover:bg-purple-600 group-hover:text-white transition-colors">🧮</div>
+              <div className="w-10 h-10 bg-purple-100 text-purple-700 rounded-lg flex items-center justify-center flex-shrink-0 group-hover:bg-purple-600 group-hover:text-white transition-colors"><Calculator className="w-5 h-5" /></div>
               <div>
                 <h3 className="font-bold text-sm text-gray-900 group-hover:text-green-600 transition-colors">Stamp Duty Calculator</h3>
                 <p className="text-xs text-gray-500">Registry cost estimate karein</p>
               </div>
             </Link>
             <Link href="/guides/registry-cost-varanasi" className="group p-4 bg-gray-50 rounded-xl border border-gray-100 hover:border-green-300 hover:shadow-md transition-all flex items-center gap-3">
-              <div className="w-10 h-10 bg-amber-100 text-amber-700 rounded-lg flex items-center justify-center flex-shrink-0 group-hover:bg-amber-600 group-hover:text-white transition-colors">📝</div>
+              <div className="w-10 h-10 bg-amber-100 text-amber-700 rounded-lg flex items-center justify-center flex-shrink-0 group-hover:bg-amber-600 group-hover:text-white transition-colors"><FileText className="w-5 h-5" /></div>
               <div>
                 <h3 className="font-bold text-sm text-gray-900 group-hover:text-green-600 transition-colors">Registry Cost Guide</h3>
                 <p className="text-xs text-gray-500">Complete registry cost breakdown</p>
               </div>
             </Link>
             <Link href="/varanasi-property-verification" className="group p-4 bg-gray-50 rounded-xl border border-gray-100 hover:border-green-300 hover:shadow-md transition-all flex items-center gap-3">
-              <div className="w-10 h-10 bg-green-100 text-green-700 rounded-lg flex items-center justify-center flex-shrink-0 group-hover:bg-green-600 group-hover:text-white transition-colors">🗺️</div>
+              <div className="w-10 h-10 bg-green-100 text-green-700 rounded-lg flex items-center justify-center flex-shrink-0 group-hover:bg-green-600 group-hover:text-white transition-colors"><MapIcon className="w-5 h-5" /></div>
               <div>
                 <h3 className="font-bold text-sm text-gray-900 group-hover:text-green-600 transition-colors">All 240+ Localities</h3>
                 <p className="text-xs text-gray-500">Full Varanasi coverage</p>

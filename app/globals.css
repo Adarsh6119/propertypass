@@ -5,23 +5,23 @@
 @layer base {
   :root {
     --background: 0 0% 100%;
-    --foreground: 222.2 84% 4.9%;
+    --foreground: 150 35% 10%;
     --card: 0 0% 100%;
-    --card-foreground: 222.2 84% 4.9%;
+    --card-foreground: 150 35% 10%;
     --popover: 0 0% 100%;
-    --popover-foreground: 222.2 84% 4.9%;
+    --popover-foreground: 150 35% 10%;
     --primary: 142.1 76.2% 36.3%;
     --primary-foreground: 355.7 100% 97.3%;
-    --secondary: 210 40% 96.1%;
-    --secondary-foreground: 222.2 47.4% 11.2%;
-    --muted: 210 40% 96.1%;
-    --muted-foreground: 215.4 16.3% 46.9%;
-    --accent: 210 40% 96.1%;
-    --accent-foreground: 222.2 47.4% 11.2%;
+    --secondary: 120 9% 95%;
+    --secondary-foreground: 150 30% 14%;
+    --muted: 120 9% 95%;
+    --muted-foreground: 143 6% 44%;
+    --accent: 120 9% 95%;
+    --accent-foreground: 150 30% 14%;
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 210 40% 98%;
-    --border: 214.3 31.8% 91.4%;
-    --input: 214.3 31.8% 91.4%;
+    --border: 120 7% 89%;
+    --input: 120 7% 89%;
     --ring: 142.1 76.2% 36.3%;
     --radius: 0.5rem;
     --chart-1: 12 76% 61%;
@@ -44,8 +44,101 @@
   * {
     @apply border-border;
   }
+  html {
+    -webkit-text-size-adjust: 100%;
+    scroll-padding-top: 5.5rem;
+  }
   body {
-    @apply bg-background text-foreground;
+    @apply bg-background text-foreground font-sans antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  ::selection {
+    background: #bbf7d0;
+    color: #11231a;
+  }
+}
+
+/* ── Headings ────────────────────────────────────────────────────────────────
+   Page and section headings are bold with slightly tight tracking.
+   Set here, after the utilities, so it applies on every template without
+   editing each one (they all carry their own font-bold / font-black classes). */
+h1,
+h2 {
+  font-weight: 700 !important;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+h1 {
+  line-height: 1.15;
+}
+/* Prices, stats and other large figures. */
+.font-display {
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+h3,
+h4 {
+  letter-spacing: -0.01em;
+}
+p {
+  text-wrap: pretty;
+}
+
+/* Small uppercase labels were set very tight and very heavy. */
+.uppercase {
+  letter-spacing: 0.08em;
+}
+
+/* Decorative bounce / ping read as childish; loaders keep spin and pulse. */
+.animate-bounce,
+.animate-ping {
+  animation: none !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* ── Shared building blocks for the redesigned sections ───────────────────── */
+@layer components {
+  .pp-eyebrow {
+    @apply text-[11px] font-semibold uppercase text-green-700;
+    letter-spacing: 0.16em;
+  }
+  .pp-eyebrow-light {
+    @apply text-[11px] font-semibold uppercase text-green-300;
+    letter-spacing: 0.16em;
+  }
+  .pp-section-title {
+    @apply text-3xl md:text-[2.5rem] text-gray-900;
+    line-height: 1.15;
+  }
+  .pp-lede {
+    @apply text-base md:text-lg text-gray-600 leading-relaxed;
+  }
+  .pp-card {
+    @apply bg-white border border-gray-200 rounded-2xl;
+  }
+  .pp-btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl px-5 h-12 text-sm font-semibold transition-colors;
+  }
+  .pp-btn-primary {
+    @apply pp-btn bg-green-600 text-white hover:bg-green-700;
+  }
+  .pp-btn-dark {
+    @apply pp-btn bg-gray-900 text-white hover:bg-gray-800;
+  }
+  .pp-btn-outline {
+    @apply pp-btn border border-gray-300 bg-white text-gray-900 hover:border-gray-900;
+  }
+  .pp-link {
+    @apply font-semibold text-green-700 underline decoration-green-300 underline-offset-4 hover:decoration-green-700;
   }
 }
 

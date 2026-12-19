@@ -2,7 +2,7 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { localities } from '@/app/data/localities';
 import { extraAreas } from '@/app/data/extra-areas';
-import { ArrowRight, MapPin, Calculator, HelpCircle, PhoneCall, CheckCircle2 } from 'lucide-react';
+import { ArrowRight, MapPin, Calculator, HelpCircle, PhoneCall, CheckCircle2, AlertTriangle } from 'lucide-react';
 import BuyerLeadForm from '@/app/components/BuyerLeadForm';
 import StickyLeadBar from '@/app/components/StickyLeadBar';
 
@@ -238,7 +238,7 @@ export default function CircleRateAreaPage({ params }) {
                         <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
                             <div className="space-y-1">
                                 <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-500/20 text-emerald-400 text-xs font-extrabold uppercase">
-                                    🏡 Looking to Buy Land in {areaName}?
+                                    Looking to Buy Land in {areaName}?
                                 </span>
                                 <h3 className="text-xl font-bold text-white">View Available Verified Plots in {areaName}</h3>
                                 <p className="text-slate-300 text-xs sm:text-sm">VDA approved & document checked listings starting from ₹15 Lakhs.</p>
@@ -273,11 +273,11 @@ export default function CircleRateAreaPage({ params }) {
                     {/* Risk Facts */}
                     {riskFacts.length > 0 && (
                         <>
-                            <h2 className="text-2xl font-bold text-gray-900 mt-10 mb-4">⚠️ Risk Factors in {areaName}</h2>
+                            <h2 className="text-2xl font-bold text-gray-900 mt-10 mb-4">Risk Factors in {areaName}</h2>
                             <div className="space-y-3">
                                 {riskFacts.map((fact, i) => (
                                     <div key={i} className="p-4 bg-red-50 rounded-2xl border border-red-100 text-sm text-red-900 flex items-start gap-3">
-                                        <span className="text-red-500 font-bold">⚠</span>
+                                        <AlertTriangle className="mt-0.5 h-4 w-4 shrink-0 text-red-500" />
                                         <span>{fact}</span>
                                     </div>
                                 ))}

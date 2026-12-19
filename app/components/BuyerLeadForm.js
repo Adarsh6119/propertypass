@@ -92,7 +92,7 @@ export default function BuyerLeadForm({ localityName = 'Varanasi', variant = 'fu
                     <CheckCircle2 className="h-10 w-10 text-green-600" />
                 </div>
                 <h3 className="text-xl font-bold text-gray-900">
-                    Thank You, {formData.fullName}! 🎉
+                    Thank You, {formData.fullName}!
                 </h3>
                 <p className="text-sm text-gray-600">
                     Our Varanasi property expert will contact you on WhatsApp in <span className="font-bold text-green-600">10-15 minutes</span> with verified plot details.
@@ -147,12 +147,12 @@ export default function BuyerLeadForm({ localityName = 'Varanasi', variant = 'fu
                     <div>
                         <label className="block text-xs font-bold text-gray-700 mb-1">Mobile Number (WhatsApp) *</label>
                         <div className="relative">
-                            <span className="absolute left-3.5 top-1/2 -translate-y-1/2 text-xs font-bold text-gray-500">🇮🇳 +91</span>
+                            <span className="absolute left-3.5 top-1/2 -translate-y-1/2 text-xs font-bold text-gray-500">+91</span>
                             <input
                                 type="tel"
                                 placeholder="9876543210"
                                 maxLength={10}
-                                className="w-full pl-16 pr-3 py-2.5 text-sm border border-gray-200 rounded-xl focus:border-green-500 focus:ring-2 focus:ring-green-100 outline-none text-gray-900 font-medium"
+                                className="w-full pl-12 pr-3 py-2.5 text-sm border border-gray-200 rounded-xl focus:border-green-500 focus:ring-2 focus:ring-green-100 outline-none text-gray-900 font-medium"
                                 value={formData.mobile}
                                 onChange={(e) => handleChange('mobile', e.target.value.replace(/\D/g, ''))}
                                 required
@@ -345,13 +345,13 @@ export default function BuyerLeadForm({ localityName = 'Varanasi', variant = 'fu
                             </label>
                             <div className="relative">
                                 <div className="absolute left-4 top-1/2 -translate-y-1/2 flex items-center gap-1 text-gray-500 font-medium text-sm">
-                                    <span className="text-lg">🇮🇳</span> +91
+                                    +91
                                 </div>
                                 <input
                                     type="tel"
                                     placeholder="9876543210"
                                     maxLength={10}
-                                    className="w-full pl-[5.5rem] pr-4 py-3.5 border-2 border-gray-200 rounded-xl focus:border-green-500 focus:ring-2 focus:ring-green-100 outline-none transition-all text-gray-900 font-medium"
+                                    className="w-full pl-14 pr-4 py-3.5 border-2 border-gray-200 rounded-xl focus:border-green-500 focus:ring-2 focus:ring-green-100 outline-none transition-all text-gray-900 font-medium"
                                     value={formData.mobile}
                                     onChange={(e) => handleChange('mobile', e.target.value.replace(/\D/g, ''))}
                                     id="buyer-mobile"
@@ -380,13 +380,13 @@ export default function BuyerLeadForm({ localityName = 'Varanasi', variant = 'fu
                             {!sameAsMobile && (
                                 <div className="relative">
                                     <div className="absolute left-4 top-1/2 -translate-y-1/2 flex items-center gap-1 text-gray-500 font-medium text-sm">
-                                        <span className="text-lg">🇮🇳</span> +91
+                                        +91
                                     </div>
                                     <input
                                         type="tel"
                                         placeholder="9876543210"
                                         maxLength={10}
-                                        className="w-full pl-[5.5rem] pr-4 py-3.5 border-2 border-gray-200 rounded-xl focus:border-green-500 focus:ring-2 focus:ring-green-100 outline-none transition-all text-gray-900 font-medium"
+                                        className="w-full pl-14 pr-4 py-3.5 border-2 border-gray-200 rounded-xl focus:border-green-500 focus:ring-2 focus:ring-green-100 outline-none transition-all text-gray-900 font-medium"
                                         value={formData.whatsapp}
                                         onChange={(e) => handleChange('whatsapp', e.target.value.replace(/\D/g, ''))}
                                         id="buyer-whatsapp"

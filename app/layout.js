@@ -1,6 +1,8 @@
 import Script from 'next/script'
 import './globals.css'
 
+// Self-hosted at build time (no request to Google from the visitor's browser).
+
 export const metadata = {
   metadataBase: new URL('https://propertypass.in'),
   title: 'Plot Verification in Varanasi | RERA & VDA Approved Property Check — PropertyPass',
@@ -53,7 +55,7 @@ export default function RootLayout({ children }) {
           `}
         </Script>
       </head>
-      <body className="bg-gray-50 min-h-screen">
+      <body className="bg-white min-h-screen">
         {children}
       </body>
     </html>

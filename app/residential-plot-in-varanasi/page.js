@@ -13,8 +13,19 @@ import { Badge } from '@/components/ui/badge';
 import { Card, CardContent } from '@/components/ui/card';
 import {
     Shield, CheckCircle2, MapPin, Building2, Home, ArrowRight,
-    IndianRupee, Scale, FileText, ChevronRight, HelpCircle, Award, Sparkles
+    IndianRupee, Scale, FileText, ChevronRight, HelpCircle, Award, Sparkles, Star
 } from 'lucide-react';
+
+// Growth rating in the corridor table, drawn with icons.
+function Stars({ count }) {
+    return (
+        <span className="inline-flex items-center gap-0.5 align-middle" role="img" aria-label={`${count} out of 5 stars`}>
+            {Array.from({ length: count }).map((_, i) => (
+                <Star key={i} className="h-4 w-4 fill-amber-400 text-amber-400" aria-hidden="true" />
+            ))}
+        </span>
+    );
+}
 
 export const revalidate = 3600; // ISR 1 hour
 
@@ -183,35 +194,35 @@ export default async function ResidentialPlotPage() {
                                     <td className="p-4 text-green-700 font-bold">₹1,800 – ₹3,200 / sq.ft</td>
                                     <td className="p-4 text-gray-600">4-Lane Highway & Int’l Airport</td>
                                     <td className="p-4"><Badge className="bg-green-100 text-green-800">High VDA Coverage</Badge></td>
-                                    <td className="p-4 text-emerald-600 font-extrabold">⭐⭐⭐⭐⭐ (18% YoY)</td>
+                                    <td className="p-4 text-emerald-600 font-extrabold"><Stars count={5} /> (18% YoY)</td>
                                 </tr>
                                 <tr className="hover:bg-gray-50">
                                     <td className="p-4 font-bold text-gray-900">Shivpur & Ring Road Phase 1</td>
                                     <td className="p-4 text-green-700 font-bold">₹2,800 – ₹4,500 / sq.m</td>
                                     <td className="p-4 text-gray-600">Jaunpur Highway & Ring Road</td>
                                     <td className="p-4"><Badge className="bg-green-100 text-green-800">Approved Enclaves</Badge></td>
-                                    <td className="p-4 text-emerald-600 font-extrabold">⭐⭐⭐⭐⭐ (15% YoY)</td>
+                                    <td className="p-4 text-emerald-600 font-extrabold"><Stars count={5} /> (15% YoY)</td>
                                 </tr>
                                 <tr className="hover:bg-gray-50">
                                     <td className="p-4 font-bold text-gray-900">Pindra & Airport Expansion Hub</td>
                                     <td className="p-4 text-green-700 font-bold">₹1,200 – ₹2,200 / sq.ft</td>
                                     <td className="p-4 text-gray-600">Upcoming Logistics Belt</td>
                                     <td className="p-4"><Badge className="bg-emerald-100 text-emerald-800">VDA Approved Layouts</Badge></td>
-                                    <td className="p-4 text-emerald-600 font-extrabold">⭐⭐⭐⭐ (16% YoY)</td>
+                                    <td className="p-4 text-emerald-600 font-extrabold"><Stars count={4} /> (16% YoY)</td>
                                 </tr>
                                 <tr className="hover:bg-gray-50">
                                     <td className="p-4 font-bold text-gray-900">Rohania & Rajatalab Belt</td>
                                     <td className="p-4 text-green-700 font-bold">₹1,400 – ₹2,800 / sq.ft</td>
                                     <td className="p-4 text-gray-600">NH-2 GT Road Corridor</td>
                                     <td className="p-4"><Badge className="bg-blue-100 text-blue-800">Private Freehold & VDA</Badge></td>
-                                    <td className="p-4 text-emerald-600 font-extrabold">⭐⭐⭐⭐ (14% YoY)</td>
+                                    <td className="p-4 text-emerald-600 font-extrabold"><Stars count={4} /> (14% YoY)</td>
                                 </tr>
                                 <tr className="hover:bg-gray-50">
                                     <td className="p-4 font-bold text-gray-900">Sigra & Mahmoorganj Enclaves</td>
                                     <td className="p-4 text-green-700 font-bold">₹4,500 – ₹8,500 / sq.ft</td>
                                     <td className="p-4 text-gray-600">Central Varanasi Hub</td>
                                     <td className="p-4"><Badge className="bg-red-100 text-red-800">High Land Value</Badge></td>
-                                    <td className="p-4 text-emerald-600 font-extrabold">⭐⭐⭐⭐⭐ (Premium)</td>
+                                    <td className="p-4 text-emerald-600 font-extrabold"><Stars count={5} /> (Premium)</td>
                                 </tr>
                             </tbody>
                         </table>

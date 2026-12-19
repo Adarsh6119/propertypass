@@ -318,7 +318,7 @@ export default function CircleRateGuidePage() {
 
                     <div className="grid sm:grid-cols-2 gap-4 my-6 not-prose">
                         <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
-                            <h4 className="font-bold text-gray-900 text-sm mb-2">🛣️ Abutting Road Width Bonus</h4>
+                            <h4 className="font-bold text-gray-900 text-sm mb-2">Abutting Road Width Bonus</h4>
                             <ul className="text-xs text-gray-600 space-y-1.5 leading-relaxed">
                                 <li>• <strong>Road &lt; 30 feet:</strong> Baseline Circle Rate (1.0x)</li>
                                 <li>• <strong>Road 30 to 60 feet:</strong> +10% Surcharge on Circle Rate</li>
@@ -327,7 +327,7 @@ export default function CircleRateGuidePage() {
                         </div>
 
                         <div className="p-5 bg-gray-50 rounded-2xl border border-gray-200">
-                            <h4 className="font-bold text-gray-900 text-sm mb-2">📐 Corner Plot & Usage Multipliers</h4>
+                            <h4 className="font-bold text-gray-900 text-sm mb-2">Corner Plot & Usage Multipliers</h4>
                             <ul className="text-xs text-gray-600 space-y-1.5 leading-relaxed">
                                 <li>• <strong>Corner Plot (2+ Sides Open):</strong> +10% Surcharge</li>
                                 <li>• <strong>Commercial Plot / Shop:</strong> 1.5x to 2.0x Residential Rate</li>

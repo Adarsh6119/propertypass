@@ -484,6 +484,18 @@ async function getMongoDb() {
 
 const PLATFORM_CONTACT_NUMBER = '8400565666';
 
+// The uploaded documents themselves stay private. Public pages only get each
+// document's name and whether PropertyPass has verified it.
+function summarizeDocChecks(docs) {
+    if (!Array.isArray(docs) || docs.length === 0) return [];
+    return docs
+        .filter(d => d && (d.name || d.type))
+        .map(d => ({
+            name: d.name || String(d.type).replace(/_/g, ' '),
+            status: d.verified ? 'verified' : d.uploaded ? 'review' : 'missing',
+        }));
+}
+
 function sanitizePropertyPhotos(prop) {
     if (!prop) return prop;
     const { _id, docs, agent_phone, agent_email, ...rest } = prop;
@@ -503,6 +515,7 @@ function sanitizePropertyPhotos(prop) {
     return {
         ...rest,
         photos: cleanPhotos,
+        doc_checks: summarizeDocChecks(docs),
         owner_contact: PLATFORM_CONTACT_NUMBER,
     };
 }

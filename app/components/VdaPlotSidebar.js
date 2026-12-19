@@ -40,7 +40,7 @@ export default function VdaPlotSidebar({ plots = [] }) {
                 <div className="relative z-10 space-y-3">
                     <div className="flex items-center justify-between">
                         <Badge className="bg-green-500/20 text-green-300 border border-green-500/30 px-3 py-1 font-bold text-[10px] uppercase tracking-wider">
-                            🛡️ 100% VDA Approved Only
+                            100% VDA Approved Only
                         </Badge>
                         <span className="text-[10px] font-bold text-amber-300 bg-amber-400/10 px-2.5 py-0.5 rounded-full border border-amber-400/20">
                             Low → High Price

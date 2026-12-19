@@ -79,7 +79,7 @@ export default function PropertyEnquiryActions({ property, formattedPrice }) {
       <button
         type="button"
         onClick={handleWhatsAppClick}
-        className="w-full bg-green-600 hover:bg-green-700 h-14 text-base font-black rounded-2xl gap-3 shadow-lg shadow-green-500/20 flex items-center justify-center text-white transition-colors cursor-pointer"
+        className="w-full bg-green-600 hover:bg-green-700 h-12 text-sm font-semibold rounded-xl gap-2 flex items-center justify-center text-white transition-colors cursor-pointer"
       >
         <MessageCircle className="h-5 w-5" /> WhatsApp Enquiry
       </button>
@@ -87,7 +87,7 @@ export default function PropertyEnquiryActions({ property, formattedPrice }) {
       {/* Secondary CTA — Always 8400565666 */}
       <a
         href={`tel:+91${PLATFORM_PHONE}`}
-        className="w-full border border-gray-200 hover:bg-gray-50 h-12 text-sm font-bold rounded-2xl gap-2 flex items-center justify-center text-gray-700 transition-colors"
+        className="w-full border border-gray-300 hover:border-gray-900 h-12 text-sm font-semibold rounded-xl gap-2 flex items-center justify-center text-gray-900 transition-colors"
       >
         <Phone className="h-4 w-4 text-green-600" /> Call Now — +91 {PLATFORM_PHONE}
       </a>
@@ -104,7 +104,7 @@ export default function PropertyEnquiryActions({ property, formattedPrice }) {
           </div>
         ) : (
           <form onSubmit={handleCallbackSubmit} className="space-y-2.5">
-            <p className="text-xs font-black text-gray-700 uppercase tracking-wider flex items-center gap-1.5">
+            <p className="text-[11px] font-semibold text-gray-900 uppercase flex items-center gap-1.5">
               <Calendar className="h-3.5 w-3.5 text-green-600" /> Request Site Visit / Callback
             </p>
             <input
@@ -131,7 +131,7 @@ export default function PropertyEnquiryActions({ property, formattedPrice }) {
             <button
               type="submit"
               disabled={submitting}
-              className="w-full bg-slate-900 hover:bg-slate-800 text-white text-xs font-bold py-2.5 rounded-xl transition-colors flex items-center justify-center gap-2 disabled:opacity-60 cursor-pointer"
+              className="w-full bg-gray-900 hover:bg-gray-800 text-white text-sm font-semibold h-11 rounded-xl transition-colors flex items-center justify-center gap-2 disabled:opacity-60 cursor-pointer"
             >
               {submitting ? <><Loader2 className="h-3.5 w-3.5 animate-spin" /> Submitting...</> : 'Get Callback for This Property'}
             </button>

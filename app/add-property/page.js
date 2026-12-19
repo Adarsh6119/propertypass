@@ -298,7 +298,7 @@ export default function AddPropertyPage() {
             </p>
             <div className="bg-amber-50 border border-amber-200 rounded-xl px-6 py-4 inline-block">
               <p className="text-amber-800 font-semibold text-lg">
-                ⏳ It will take up to 48 hours to approve.
+                It will take up to 48 hours to approve.
               </p>
             </div>
             <p className="text-lg text-gray-600">

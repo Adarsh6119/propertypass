@@ -56,7 +56,7 @@ export default function IllegalColoniesGuidePage() {
       <section className="pt-28 pb-12 bg-gradient-to-br from-red-950 via-slate-900 to-green-950 text-white">
         <div className="container mx-auto px-4 max-w-5xl text-center">
           <Badge className="bg-red-500/20 text-red-300 border-red-500/30 mb-4 px-4 py-1 text-sm">
-            🛑 VDA Red-Flag Warning Guide
+            VDA Red-Flag Warning Guide
           </Badge>
           <h1 className="text-3xl md:text-5xl font-extrabold mb-4 tracking-tight">
             Illegal Colonies & Unapproved Plotting List Varanasi (2026)

@@ -289,7 +289,7 @@ export default async function DynamicLocalityPage({ params }) {
                 <div className="container mx-auto px-4 flex flex-col md:flex-row items-center justify-between gap-4">
                     <div>
                         <h3 className="text-lg font-bold text-white flex items-center gap-2">
-                            <span>🏡 Looking for Verified Plots for Sale in {data.name}?</span>
+                            <span>Looking for Verified Plots for Sale in {data.name}?</span>
                         </h3>
                         <p className="text-slate-400 text-sm">Explore live plot listings with direct owner contact and zero brokerage.</p>
                     </div>

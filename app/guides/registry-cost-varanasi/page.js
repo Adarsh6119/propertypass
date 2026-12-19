@@ -10,7 +10,7 @@ import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card'
 import { Input } from '@/components/ui/input'
 import {
   Calculator, IndianRupee, ArrowRight, ShieldAlert, HelpCircle,
-  Info, Printer, CheckCircle2, MapPin
+  Info, Printer, CheckCircle2, MapPin, Building2, Wheat
 } from 'lucide-react'
 
 export default function RegistryCostCalculatorPage() {
@@ -73,7 +73,7 @@ export default function RegistryCostCalculatorPage() {
       <section className="pt-28 pb-12 bg-gradient-to-br from-green-900 via-green-800 to-emerald-900 text-white">
         <div className="container mx-auto px-4 max-w-5xl text-center">
           <Badge className="bg-green-500/20 text-green-300 border-green-500/30 mb-4 px-4 py-1 text-sm">
-            🏛️ UP IGRS Registry Cost Calculator (2026)
+            UP IGRS Registry Cost Calculator (2026)
           </Badge>
           <h1 className="text-3xl md:text-5xl font-extrabold mb-4 tracking-tight">
             Varanasi Registry Cost Calculator — Stamp Duty, Registration Fee & Total Charges (2026)
@@ -123,8 +123,8 @@ export default function RegistryCostCalculatorPage() {
                 <div>
                   <label className="block text-sm font-semibold text-gray-700 mb-2">Location Type</label>
                   <div className="grid grid-cols-2 gap-2">
-                    {[{ id: 'urban', label: '🏙️ Urban (Nagar Nigam)' }, { id: 'rural', label: '🌾 Rural (Gram Panchayat)' }].map(opt => (
-                      <button key={opt.id} onClick={() => setLocationType(opt.id)} className={`py-3 px-2 rounded-xl text-sm font-semibold border transition-all ${locationType === opt.id ? 'bg-emerald-700 text-white border-emerald-700 shadow-sm' : 'bg-gray-50 text-gray-700 border-gray-200 hover:bg-gray-100'}`}>{opt.label}</button>
+                    {[{ id: 'urban', icon: Building2, label: 'Urban (Nagar Nigam)' }, { id: 'rural', icon: Wheat, label: 'Rural (Gram Panchayat)' }].map(opt => (
+                      <button key={opt.id} onClick={() => setLocationType(opt.id)} className={`py-3 px-2 rounded-xl text-sm font-semibold border transition-all ${locationType === opt.id ? 'bg-emerald-700 text-white border-emerald-700 shadow-sm' : 'bg-gray-50 text-gray-700 border-gray-200 hover:bg-gray-100'}`}><span className="inline-flex items-center justify-center gap-1.5"><opt.icon className="h-4 w-4" />{opt.label}</span></button>
                     ))}
                   </div>
                 </div>
@@ -134,7 +134,7 @@ export default function RegistryCostCalculatorPage() {
             <div className="bg-amber-50 border border-amber-200 rounded-2xl p-5 flex items-start gap-3.5">
               <ShieldAlert className="w-6 h-6 text-amber-600 flex-shrink-0 mt-0.5" />
               <div className="text-sm text-amber-900 leading-relaxed">
-                <strong className="block font-bold mb-1">⚠️ Important: Registry Se Pehle Verification Zaruri Hai!</strong>
+                <strong className="block font-bold mb-1">Important: Registry Se Pehle Verification Zaruri Hai!</strong>
                 Registry karwane se pehle Sale Deed chain, Khatauni, VDA approval aur Encumbrance Certificate verify karna mandatory hai. Fraud plot par stamp duty waste ho jayegi.
               </div>
             </div>

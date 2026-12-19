@@ -85,7 +85,7 @@ export default async function BlogListingPage() {
                                 </Button>
                             </form>
                             <p className="text-green-200/60 text-sm mt-6 flex items-center justify-center gap-2">
-                                🛡️ No spam, just pure verification insights.
+                                No spam, just pure verification insights.
                             </p>
                         </div>
                     </div>

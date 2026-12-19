@@ -262,7 +262,7 @@ export default async function RootDynamicPage({ params }) {
 
                                 <div className="space-y-5">
                                     <Badge className="bg-amber-100 text-amber-700 border-none px-4 py-1.5 font-bold tracking-widest text-[10px] uppercase rounded-full">
-                                        💰 Budget Search — {data.titleAmount}
+                                        Budget Search — {data.titleAmount}
                                     </Badge>
                                     <h1 className="text-4xl md:text-6xl font-bold text-gray-900 leading-[1.1] tracking-tight">
                                         Verified Plots in Varanasi{' '}<br />
@@ -420,7 +420,7 @@ export default async function RootDynamicPage({ params }) {
                             <div className="flex items-start gap-3">
                                 <AlertTriangle className="h-5 w-5 text-amber-600 shrink-0 mt-0.5" />
                                 <div>
-                                    <p className="font-bold text-amber-800 text-sm">⚠️ Important Warning for Budget Buyers</p>
+                                    <p className="font-bold text-amber-800 text-sm">Important Warning for Budget Buyers</p>
                                     <p className="text-amber-700 text-sm mt-1 leading-relaxed">Varanasi mein ₹{data.titleAmount.toLowerCase()} se kam ke bahut se plots illegal colonies mein hote hain. Hamesha VDA layout approval, Khasra number, aur 30-year sale deed chain verify karein. PropertyPass QR Code se free legal check karwayein — advance payment se pehle.</p>
                                 </div>
                             </div>
@@ -672,7 +672,7 @@ export default async function RootDynamicPage({ params }) {
                             <div className="flex items-start gap-3">
                                 <AlertTriangle className="h-5 w-5 text-red-600 shrink-0 mt-0.5" />
                                 <div>
-                                    <p className="font-bold text-red-800 text-sm">⚠️ Fraud Warning for {localityName} Plot Buyers</p>
+                                    <p className="font-bold text-red-800 text-sm">Fraud Warning for {localityName} Plot Buyers</p>
                                     <p className="text-red-700 text-sm mt-1 leading-relaxed">{localityName} mein kai illegal colonies aur disputed plots bhi bech rahe hain. Kisi bhi advance payment se pehle PropertyPass QR Code se 5-step legal verification zaroor karwayein. Free verification: propertypass.in/tools</p>
                                 </div>
                             </div>
@@ -690,7 +690,7 @@ export default async function RootDynamicPage({ params }) {
                                 const nearName = cleanNear.split('-').map(w => w.charAt(0).toUpperCase() + w.slice(1)).join(' ')
                                 return (
                                     <Link key={nearSlug} href={`/plots-for-sale-in-${cleanNear}-varanasi`} className="px-5 py-3 rounded-xl bg-gray-50 border border-gray-200 text-sm font-bold text-gray-700 hover:border-green-500 hover:bg-green-50 transition-all">
-                                        📍 Plots in {nearName}
+                                        Plots in {nearName}
                                     </Link>
                                 )
                             })}

@@ -9,7 +9,7 @@ import { Input } from '@/components/ui/input';
 import {
     Calculator, CheckCircle2, IndianRupee, ShieldAlert, FileText,
     HelpCircle, ChevronRight, Info, ArrowRight, Printer, AlertTriangle,
-    FileCheck, Scale, ExternalLink, Sparkles, Building2, MapPin
+    FileCheck, Scale, ExternalLink, Sparkles, Building2, MapPin, User, UserRound, Users, Gift
 } from 'lucide-react';
 
 export default function StampDutyCalculatorClient() {
@@ -96,7 +96,7 @@ export default function StampDutyCalculatorClient() {
                 <div className="bg-amber-50 border-l-4 border-amber-500 p-4 rounded-r-2xl text-xs md:text-sm text-amber-950 flex items-start gap-3">
                     <AlertTriangle className="w-5 h-5 text-amber-600 flex-shrink-0 mt-0.5" />
                     <div>
-                        <strong className="font-bold text-amber-900 block mb-0.5">⚠️ Yaad Rakhein:</strong>
+                        <strong className="font-bold text-amber-900 block mb-0.5">Yaad Rakhein:</strong>
                         Stamp duty hamesha <Link href="/guides/circle-rate-varanasi-2026" className="text-amber-950 underline font-bold">Circle Rate</Link> ya Deal Value, jo bhi zyada ho, uspar calculate hoti hai. Agar aap circle rate se kam price pe deal karte hain, tab bhi govt circle rate ke hisaab se hi duty vasool karegi.
                     </div>
                 </div>
@@ -140,10 +140,10 @@ export default function StampDutyCalculatorClient() {
                                 </label>
                                 <div className="grid grid-cols-2 gap-2 text-xs font-semibold">
                                     {[
-                                        { id: 'male', label: '👨 Male (7%)' },
-                                        { id: 'female', label: '👩 Female (6%)' },
-                                        { id: 'joint', label: '👫 Joint (6.5%)' },
-                                        { id: 'blood_relation', label: '🎁 Family Gift (Flat ₹5k)' }
+                                        { id: 'male', icon: User, label: 'Male (7%)' },
+                                        { id: 'female', icon: UserRound, label: 'Female (6%)' },
+                                        { id: 'joint', icon: Users, label: 'Joint (6.5%)' },
+                                        { id: 'blood_relation', icon: Gift, label: 'Family Gift (Flat ₹5k)' }
                                     ].map((opt) => (
                                         <button
                                             key={opt.id}
@@ -154,7 +154,7 @@ export default function StampDutyCalculatorClient() {
                                                     : 'bg-gray-50 text-gray-700 border-gray-200 hover:bg-gray-100'
                                                 }`}
                                         >
-                                            {opt.label}
+                                            <span className="flex items-center gap-2"><opt.icon className="h-4 w-4 shrink-0" />{opt.label}</span>
                                         </button>
                                     ))}
                                 </div>
@@ -465,7 +465,7 @@ export default function StampDutyCalculatorClient() {
             {/* Section 6: Income Tax Angle */}
             <div className="bg-gradient-to-r from-slate-900 via-slate-800 to-green-950 text-white rounded-3xl p-6 md:p-8 shadow-xl space-y-4">
                 <div className="inline-flex items-center gap-2 bg-green-500/20 text-green-300 border border-green-500/30 px-3 py-1 rounded-full text-xs font-bold uppercase">
-                    ⚖️ Income Tax Act Compliance
+                    <Scale className="h-3.5 w-3.5" /> Income Tax Act Compliance
                 </div>
                 <h2 className="text-xl md:text-3xl font-extrabold text-white">
                     Income Tax Angle: Circle Rate Rules You Must Know

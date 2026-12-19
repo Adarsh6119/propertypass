@@ -47,6 +47,7 @@ export default async function sitemap() {
         entry('/verified-properties-under-50-lakh-varanasi', 'weekly', 0.9),
         entry('/vda-approved-hub', 'weekly', 0.9),
         entry('/blog', 'weekly', 0.8),
+        entry('/for-agents', 'monthly', 0.7),
         entry('/about', 'monthly', 0.6),
         entry('/contact', 'monthly', 0.6),
         entry('/add-property', 'monthly', 0.5),

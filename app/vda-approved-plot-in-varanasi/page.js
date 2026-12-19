@@ -12,7 +12,7 @@ import { Badge } from '@/components/ui/badge';
 import { Card } from '@/components/ui/card';
 import {
     Shield, CheckCircle2, MapPin, Scale, HelpCircle,
-    Award, ArrowRight, ChevronRight, AlertTriangle, ExternalLink
+    Award, ArrowRight, ChevronRight, AlertTriangle, ExternalLink, XCircle
 } from 'lucide-react';
 
 export const revalidate = 3600; // ISR 1 hour
@@ -169,8 +169,8 @@ export default async function VDAApprovedPlotPage() {
                             <thead>
                                 <tr className="bg-slate-900 text-white">
                                     <th className="p-4 font-bold">Feature / Parameter</th>
-                                    <th className="p-4 font-bold text-green-400">VDA Approved Plot ✅</th>
-                                    <th className="p-4 font-bold text-red-400">Unapproved Colony Plot ❌</th>
+                                    <th className="p-4 font-bold text-green-400"><span className="inline-flex items-center gap-1.5">VDA Approved Plot <CheckCircle2 className="h-4 w-4" /></span></th>
+                                    <th className="p-4 font-bold text-red-400"><span className="inline-flex items-center gap-1.5">Unapproved Colony Plot <XCircle className="h-4 w-4" /></span></th>
                                 </tr>
                             </thead>
                             <tbody className="divide-y divide-gray-200 font-medium">

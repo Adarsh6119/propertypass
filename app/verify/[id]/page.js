@@ -117,7 +117,7 @@ export default function VerifyPropertyPage() {
                 <CheckCircle2 className="h-14 w-14 text-white" />
               </div>
               <Badge className="bg-green-500 text-white text-lg px-6 py-2 shadow-md">
-                ✓ VERIFIED PROPERTY
+                VERIFIED PROPERTY
               </Badge>
               <p className="text-green-700 mt-2 text-sm font-medium">
                 This property has been verified by PropertyPass

@@ -26,7 +26,12 @@ import {
     UserCheck,
     Scale,
     Sparkles,
-    PhoneCall
+    PhoneCall,
+    User,
+    UserRound,
+    Users,
+    Gift,
+    Check
 } from 'lucide-react';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
@@ -231,7 +236,7 @@ export default function RegistryProcessClient() {
                     <a href="#tehsils" className="hover:text-green-600 transition-colors flex-shrink-0">2. Tehsils & SRO List</a>
                     <a href="#circle-rates" className="hover:text-green-600 transition-colors flex-shrink-0">3. Circle Rates</a>
                     <a href="#stamp-duty" className="hover:text-green-600 transition-colors flex-shrink-0">4. Stamp Duty 2026</a>
-                    <a href="#calculator" className="hover:text-green-600 transition-colors text-green-700 font-bold flex-shrink-0">🧮 Cost Calculator</a>
+                    <a href="#calculator" className="hover:text-green-600 transition-colors text-green-700 font-bold flex-shrink-0">Cost Calculator</a>
                     <a href="#checklist" className="hover:text-green-600 transition-colors flex-shrink-0">5. Checklist</a>
                     <a href="#process-steps" className="hover:text-green-600 transition-colors flex-shrink-0">6. 7-Step Guide</a>
                     <a href="#dakhil-kharij" className="hover:text-green-600 transition-colors flex-shrink-0">7. Dakhil Kharij</a>
@@ -248,7 +253,7 @@ export default function RegistryProcessClient() {
                             Verified Legal Guide 2026
                         </Badge>
                         <Badge className="bg-amber-500/20 text-amber-300 border-amber-500/40 px-3 py-1 text-xs font-semibold">
-                            ⚡ UP Cabinet July 2025 Stamp Duty Rebate Updated
+                            UP Cabinet July 2025 Stamp Duty Rebate Updated
                         </Badge>
                     </div>
 
@@ -295,7 +300,7 @@ export default function RegistryProcessClient() {
                 <AlertTriangle className="w-6 h-6 text-amber-600 flex-shrink-0 mt-1" />
                 <div className="text-xs md:text-sm text-amber-950 leading-relaxed">
                     <strong className="font-bold text-amber-900 block mb-1 text-sm md:text-base">
-                        📌 Important Official Note on Stamp Duty & Circle Rates (September 2026 Status)
+                        Important Official Note on Stamp Duty & Circle Rates (September 2026 Status)
                     </strong>
                     Stamp duty rates, registration fee caps, and circle rates are subject to updates by the Uttar Pradesh State Government. The details provided below reflect public notifications and official guidelines available up to September 2026 (including the landmark July 2025 Cabinet policy update for female buyers). Prior to executing your Sale Deed, always confirm exact rates on the official Uttar Pradesh Stamp & Registration Portal at <a href="https://igrsup.gov.in" target="_blank" rel="noopener noreferrer" className="underline font-bold text-amber-900 hover:text-green-700">igrsup.gov.in</a> or at your designated Sub-Registrar Office.
                 </div>
@@ -475,7 +480,7 @@ export default function RegistryProcessClient() {
                                         <p className="mt-0.5 text-gray-700">{sro.jurisdiction}</p>
                                     </div>
                                     <div className="border-t pt-2 flex justify-between text-gray-500">
-                                        <span>⏰ {sro.timings}</span>
+                                        <span className="flex items-center gap-1.5"><Clock className="h-3.5 w-3.5" /> {sro.timings}</span>
                                     </div>
                                 </CardContent>
                             </Card>
@@ -510,7 +515,7 @@ export default function RegistryProcessClient() {
 
                     <div className="bg-amber-50 p-5 rounded-2xl border border-amber-200 text-sm md:text-base text-amber-950 space-y-2">
                         <strong className="font-bold text-amber-900 block text-base">
-                            ⚠️ Income Tax Risk on Under-Valuation (Section 50C & Section 56(2)(x)):
+                            Income Tax Risk on Under-Valuation (Section 50C & Section 56(2)(x)):
                         </strong>
                         In high-demand Varanasi belts like Sigra, Lanka, or Babatpur Highway, actual market rates are often 1.5x to 3x higher than circle rates. Under Section 50C of the Income Tax Act (for seller capital gains) and Section 56(2)(x) (for buyer tax on undervalued purchases), registering below government evaluation creates severe income tax penalties and audit notices.
                     </div>
@@ -645,7 +650,7 @@ export default function RegistryProcessClient() {
                 {/* Major Cabinet Policy Update Highlight */}
                 <div className="bg-gradient-to-r from-emerald-900 to-green-900 text-white rounded-3xl p-6 md:p-8 shadow-xl space-y-4">
                     <div className="inline-flex items-center gap-2 bg-emerald-500/20 text-emerald-300 border border-emerald-500/40 px-3 py-1 rounded-full text-xs font-bold uppercase">
-                        ⭐ Major Policy Update (July 2025 Cabinet Decision)
+                        <Sparkles className="h-3.5 w-3.5" /> Major Policy Update (July 2025 Cabinet Decision)
                     </div>
                     <h3 className="text-xl md:text-2xl font-bold">
                         1% Stamp Duty Discount Extended for Female Buyers up to ₹1 Crore!
@@ -738,12 +743,12 @@ export default function RegistryProcessClient() {
                                 </label>
                                 <div className="grid grid-cols-2 gap-2 text-xs font-semibold">
                                     {[
-                                        { id: 'male', label: '👨 Sole Male (7%)' },
-                                        { id: 'female', label: '👩 Sole Female (6%)' },
-                                        { id: 'joint_mf', label: '👫 Joint Male + Female (6.5%)' },
-                                        { id: 'joint_ff', label: '👭 Joint Female + Female (6%)' },
-                                        { id: 'joint_mm', label: '👬 Joint Male + Male (7%)' },
-                                        { id: 'blood_relation', label: '🎁 Family Gift Deed (Flat ₹5,000)' }
+                                        { id: 'male', icon: User, label: 'Sole Male (7%)' },
+                                        { id: 'female', icon: UserRound, label: 'Sole Female (6%)' },
+                                        { id: 'joint_mf', icon: Users, label: 'Joint Male + Female (6.5%)' },
+                                        { id: 'joint_ff', icon: Users, label: 'Joint Female + Female (6%)' },
+                                        { id: 'joint_mm', icon: Users, label: 'Joint Male + Male (7%)' },
+                                        { id: 'blood_relation', icon: Gift, label: 'Family Gift Deed (Flat ₹5,000)' }
                                     ].map((opt) => (
                                         <button
                                             key={opt.id}
@@ -754,7 +759,7 @@ export default function RegistryProcessClient() {
                                                     : 'bg-gray-50 text-gray-700 border-gray-200 hover:bg-gray-100'
                                                 }`}
                                         >
-                                            {opt.label}
+                                            <span className="flex items-center gap-2"><opt.icon className="h-4 w-4 shrink-0" />{opt.label}</span>
                                         </button>
                                     ))}
                                 </div>
@@ -786,7 +791,7 @@ export default function RegistryProcessClient() {
                                             className={`w-full h-10 px-3 rounded-lg border text-xs font-bold transition-all ${isCornerPlot ? 'bg-amber-600 text-white border-amber-600' : 'bg-gray-50 text-gray-700 border-gray-200'
                                                 }`}
                                         >
-                                            {isCornerPlot ? '✓ Corner Plot (+10%)' : '+ Add Corner Surcharge (+10%)'}
+                                            {isCornerPlot ? <><Check className="mr-1 inline-block h-3.5 w-3.5 align-[-2px]" />Corner Plot (+10%)</> : '+ Add Corner Surcharge (+10%)'}
                                         </button>
                                     </div>
                                 </div>
@@ -832,7 +837,7 @@ export default function RegistryProcessClient() {
 
                                 {calcResult.femaleRebate > 0 && (
                                     <div className="flex justify-between text-xs text-emerald-700 font-bold px-2">
-                                        <span>🎉 Female Buyer Concession Applied:</span>
+                                        <span>Female Buyer Concession Applied:</span>
                                         <span>- {formatCurrency(calcResult.femaleRebate)}</span>
                                     </div>
                                 )}

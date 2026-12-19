@@ -115,7 +115,7 @@ export default function PrintQRPage() {
           <div className="mb-6 no-print">
             <Card>
               <CardContent className="pt-6">
-                <h3 className="font-semibold text-gray-900 mb-2">🖨️ Print Instructions</h3>
+                <h3 className="font-semibold text-gray-900 mb-2 flex items-center gap-2"><Printer className="h-4 w-4" /> Print Instructions</h3>
                 <ul className="text-sm text-gray-600 space-y-1">
                   <li>• Use A4 size paper (recommended: glossy or sticker paper)</li>
                   <li>• Set print quality to "High" for best QR scan results</li>
@@ -178,7 +178,7 @@ export default function PrintQRPage() {
                   )}
                 </div>
                 <div className="mt-2 sm:mt-4 print:mt-[32px] text-center w-full">
-                  <p className="text-lg sm:text-xl print:text-[32px] font-bold text-gray-800 print:mb-[8px]">📱 SCAN TO VERIFY</p>
+                  <p className="text-lg sm:text-xl print:text-[32px] font-bold text-gray-800 print:mb-[8px]">SCAN TO VERIFY</p>
                   <p className="text-gray-500 text-xs sm:text-sm print:text-[20px]">Point your phone camera at the QR code</p>
                 </div>
               </div>

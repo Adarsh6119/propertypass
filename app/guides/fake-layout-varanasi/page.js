@@ -56,7 +56,7 @@ export default function FakeLayoutGuidePage() {
       <section className="pt-28 pb-12 bg-gradient-to-br from-green-950 via-slate-900 to-green-900 text-white">
         <div className="container mx-auto px-4 max-w-5xl text-center">
           <Badge className="bg-green-500/20 text-green-300 border-green-500/30 mb-4 px-4 py-1 text-sm">
-            🗺️ VDA Layout Map Authentication Guide
+            VDA Layout Map Authentication Guide
           </Badge>
           <h1 className="text-3xl md:text-5xl font-extrabold mb-4 tracking-tight">
             How to Spot Fake VDA Layout Maps in Varanasi (2026)

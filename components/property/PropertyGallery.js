@@ -27,7 +27,7 @@ export default function PropertyGallery({ photos = [], title = '', verificationS
     return (
         <div className="space-y-4">
             {/* Photo Gallery Box */}
-            <div className="bg-white rounded-3xl overflow-hidden shadow-sm border border-gray-100">
+            <div className="overflow-hidden rounded-2xl border border-gray-200 bg-white">
                 {hasPhotos ? (
                     <div className="relative">
                         <div className="aspect-[16/10] overflow-hidden bg-gray-100">
@@ -55,23 +55,23 @@ export default function PropertyGallery({ photos = [], title = '', verificationS
                             </>
                         )}
                         {/* Photo Counter */}
-                        <div className="absolute bottom-4 right-4 bg-black/60 backdrop-blur text-white text-xs font-bold px-3 py-1.5 rounded-full">
+                        <div className="absolute bottom-4 right-4 rounded-full bg-gray-900/70 px-3 py-1.5 text-xs font-medium text-white backdrop-blur-sm">
                             {activePhoto + 1} / {photos.length}
                         </div>
                         {/* Status Badges */}
                         <div className="absolute top-4 left-4 flex gap-2">
                             {verificationStatus === 'verified' && (
-                                <Badge className="bg-green-600 text-white border-none px-3 py-1 font-bold text-xs shadow-lg">
-                                    <CheckCircle2 className="h-3 w-3 mr-1" /> VERIFIED
-                                </Badge>
+                                <span className="inline-flex items-center gap-1 rounded-full bg-white px-2.5 py-1 text-[11px] font-semibold text-green-800 shadow-sm">
+                                    <CheckCircle2 className="h-3.5 w-3.5 text-green-600" /> Verified
+                                </span>
                             )}
-                            <Badge className="bg-white/90 backdrop-blur text-gray-900 border-none px-3 py-1 font-bold text-xs shadow-lg uppercase">
+                            <span className="rounded-full bg-gray-900/70 px-2.5 py-1 text-[11px] font-medium capitalize text-white backdrop-blur-sm">
                                 {propertyType}
-                            </Badge>
+                            </span>
                         </div>
                     </div>
                 ) : (
-                    <div className="aspect-[16/10] bg-gradient-to-br from-green-50 to-emerald-100 flex items-center justify-center">
+                    <div className="aspect-[16/10] bg-gray-100 flex items-center justify-center">
                         {propertyType === 'flat' || propertyType === 'house' ? (
                             <Building2 className="h-24 w-24 text-green-300" />
                         ) : (
@@ -87,9 +87,9 @@ export default function PropertyGallery({ photos = [], title = '', verificationS
                             <button
                                 key={idx}
                                 onClick={() => setActivePhoto(idx)}
-                                className={`w-16 h-16 rounded-xl overflow-hidden flex-shrink-0 border-2 transition-all ${
+                                className={`h-16 w-20 flex-shrink-0 overflow-hidden rounded-lg border-2 transition-opacity ${
                                     activePhoto === idx
-                                        ? 'border-green-500 shadow-md scale-105'
+                                        ? 'border-green-600'
                                         : 'border-transparent opacity-60 hover:opacity-100'
                                 }`}
                             >
@@ -104,10 +104,10 @@ export default function PropertyGallery({ photos = [], title = '', verificationS
             <div className="flex justify-end">
                 <button
                     onClick={handleShare}
-                    className="p-3 rounded-xl bg-white border border-gray-200 hover:bg-gray-50 transition-colors flex items-center gap-2 text-xs font-bold text-gray-600 shadow-sm"
+                    className="flex items-center gap-2 rounded-lg border border-gray-300 bg-white px-3.5 py-2 text-xs font-semibold text-gray-700 transition-colors hover:border-gray-900"
                 >
                     <Share2 className="h-4 w-4 text-gray-500" />
-                    {copied ? <span className="text-green-600 font-bold">✓ Link Copied!</span> : <span>Share Property</span>}
+                    {copied ? <span className="text-green-700">Link Copied</span> : <span>Share Property</span>}
                 </button>
             </div>
         </div>

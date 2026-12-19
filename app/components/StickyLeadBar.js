@@ -9,31 +9,26 @@ export default function StickyLeadBar({ localityName = 'Varanasi' }) {
 
     return (
         <>
-            {/* Sticky Floating Lead Trigger Bar */}
-            <div className="fixed bottom-0 left-0 right-0 z-40 bg-slate-900/95 backdrop-blur-md text-white border-t border-slate-800 shadow-2xl py-3 px-4 transition-all">
-                <div className="container mx-auto max-w-5xl flex items-center justify-between gap-4">
-                    {/* Left Info */}
-                    <div className="flex items-center gap-3 min-w-0">
-                        <div className="w-10 h-10 bg-green-500/20 text-green-400 rounded-full flex items-center justify-center flex-shrink-0 border border-green-500/30">
-                            <Sparkles className="h-5 w-5 animate-pulse" />
-                        </div>
-                        <div className="min-w-0">
-                            <p className="text-xs sm:text-sm font-bold text-white truncate">
-                                Get Verified VDA Plot Deals in <span className="text-green-400">{localityName}</span>
-                            </p>
-                            <p className="text-[10px] sm:text-xs text-slate-400 hidden sm:block">
-                                Free 5-Step Legal Verification & Direct Builder Contact • 0% Brokerage
-                            </p>
-                        </div>
-                    </div>
-
-                    {/* Right CTA Button */}
+            {/* One sticky call-to-action per page: this bar on phones, the floating
+                WhatsApp button (FloatingWhatsAppCTA) on larger screens. */}
+            <div className="fixed inset-x-0 bottom-0 z-40 border-t border-gray-200 bg-white/95 px-4 py-2.5 backdrop-blur md:hidden">
+                <div className="flex items-center gap-2.5">
+                    <p className="min-w-0 flex-1 truncate text-xs font-medium text-gray-700">
+                        Get Verified VDA Plot Deals in <span className="font-semibold text-green-700">{localityName}</span>
+                    </p>
+                    <a
+                        href="tel:+918400565666"
+                        aria-label="Call PropertyPass"
+                        className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-gray-300 text-gray-900"
+                    >
+                        <Phone className="h-4 w-4" />
+                    </a>
                     <button
                         onClick={() => setIsModalOpen(true)}
-                        className="bg-green-500 hover:bg-green-600 active:scale-95 text-slate-950 font-black px-5 py-2.5 rounded-xl text-xs sm:text-sm transition-all shadow-lg shadow-green-500/20 flex items-center gap-2 flex-shrink-0 cursor-pointer"
+                        className="flex h-11 shrink-0 cursor-pointer items-center gap-2 rounded-xl bg-green-600 px-4 text-sm font-semibold text-white"
                     >
-                        <MessageCircle className="h-4 w-4 fill-slate-950" />
-                        <span>Get Plot List →</span>
+                        <MessageCircle className="h-4 w-4" />
+                        <span>Get Plot List</span>
                     </button>
                 </div>
             </div>

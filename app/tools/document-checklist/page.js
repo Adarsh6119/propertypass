@@ -63,7 +63,7 @@ export default function DocumentChecklistPage() {
       <section className="pt-28 pb-12 bg-gradient-to-br from-green-900 via-green-800 to-emerald-900 text-white">
         <div className="container mx-auto px-4 max-w-5xl text-center">
           <Badge className="bg-green-500/20 text-green-300 border-green-500/30 mb-4 px-4 py-1 text-sm">
-            📋 Varanasi Buyer Protection Tool
+            Varanasi Buyer Protection Tool
           </Badge>
           <h1 className="text-3xl md:text-5xl font-extrabold mb-4 tracking-tight">
             Property Document Checklist Generator (Varanasi 2026)

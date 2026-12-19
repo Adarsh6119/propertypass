@@ -86,7 +86,7 @@ export default function PropertyScamDatabasePage() {
       <section className="pt-28 pb-12 bg-gradient-to-br from-red-950 via-slate-900 to-green-950 text-white">
         <div className="container mx-auto px-4 max-w-5xl text-center">
           <Badge className="bg-red-500/20 text-red-300 border-red-500/30 mb-4 px-4 py-1 text-sm">
-            🚨 Public Fraud Awareness Database 2026
+            Public Fraud Awareness Database 2026
           </Badge>
           <h1 className="text-3xl md:text-5xl font-extrabold mb-4 tracking-tight">
             Varanasi Property Scam & Land Fraud Database (2026)
@@ -113,7 +113,7 @@ export default function PropertyScamDatabasePage() {
                 </div>
                 <p className="text-sm text-gray-600 leading-relaxed">{scam.desc}</p>
                 <div className="bg-white p-4 rounded-xl border border-gray-200">
-                  <span className="text-xs font-bold text-red-700 uppercase tracking-wider block mb-2">🚩 Key Red Flags to Watch:</span>
+                  <span className="text-xs font-bold text-red-700 uppercase tracking-wider block mb-2">Key Red Flags to Watch:</span>
                   <ul className="space-y-1">
                     {scam.redFlags.map((flag, idx) => (
                       <li key={idx} className="text-xs text-gray-700 flex items-center gap-2">

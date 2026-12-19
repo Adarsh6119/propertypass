@@ -270,7 +270,7 @@ export default async function BlogPostDetail({ params }) {
                     <div className="max-w-5xl mx-auto flex flex-col lg:flex-row items-center gap-12">
                         <div className="flex-1 space-y-6 text-center lg:text-left">
                             <Badge className="bg-green-500/20 text-green-400 border-green-500/30 px-4 py-1.5 font-bold uppercase tracking-wider text-xs">
-                                🛡️ Official PropertyPass Legal Desk
+                                Official PropertyPass Legal Desk
                             </Badge>
                             <h2 className="text-3xl md:text-5xl font-extrabold text-white tracking-tight leading-tight">
                                 Varanasi Mein Property Fraud Se Bacho. Legal Check Karwao!
@@ -280,7 +280,7 @@ export default async function BlogPostDetail({ params }) {
                             </p>
                             <div className="flex flex-wrap items-center justify-center lg:justify-start gap-4 pt-2">
                                 <a href="https://wa.me/918400565666?text=Hi%20PropertyPass%20Legal%20Desk,%20please%20verify%20my%20property%20documents." target="_blank" rel="noopener noreferrer" className="bg-green-600 hover:bg-green-700 text-white font-bold h-14 px-8 rounded-xl flex items-center justify-center gap-2 shadow-xl shadow-green-900/30 transition-all">
-                                    💬 WhatsApp Legal Desk (+91 8400565666)
+                                    <MessageSquare className="h-5 w-5" /> WhatsApp Legal Desk (+91 8400565666)
                                 </a>
                             </div>
                         </div>

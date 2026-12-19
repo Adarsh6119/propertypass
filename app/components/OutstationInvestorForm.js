@@ -95,7 +95,7 @@ export default function OutstationInvestorForm({ variant = 'full', id = 'investo
                     <CheckCircle2 className="h-10 w-10 text-green-600" />
                 </div>
                 <h3 className="text-2xl font-black text-gray-900">
-                    Request Received, {formData.fullName}! 🎉
+                    Request Received, {formData.fullName}!
                 </h3>
                 <p className="text-sm text-gray-600 max-w-md mx-auto">
                     Our Senior Land Acquisition & Due Diligence team will connect with you directly. We will prepare a personalized shortlist of verified <strong>{formData.landRequirement}</strong> land parcels matching your <strong>{formData.purpose}</strong> requirement.
@@ -230,12 +230,12 @@ export default function OutstationInvestorForm({ variant = 'full', id = 'investo
                             Mobile / WhatsApp Number <span className="text-red-500">*</span>
                         </label>
                         <div className="relative">
-                            <span className="absolute left-4 top-1/2 -translate-y-1/2 text-xs font-bold text-gray-500">🇮🇳 +91</span>
+                            <span className="absolute left-4 top-1/2 -translate-y-1/2 text-xs font-bold text-gray-500">+91</span>
                             <input
                                 type="tel"
                                 placeholder="9876543210"
                                 maxLength={10}
-                                className="w-full pl-16 pr-4 py-3 text-sm font-medium border-2 border-slate-200 rounded-2xl focus:border-green-600 outline-none"
+                                className="w-full pl-12 pr-4 py-3 text-sm font-medium border-2 border-slate-200 rounded-2xl focus:border-green-600 outline-none"
                                 value={formData.mobile}
                                 onChange={(e) => handleChange('mobile', e.target.value.replace(/\D/g, ''))}
                                 required

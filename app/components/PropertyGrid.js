@@ -3,7 +3,7 @@
 import { useState, useEffect } from 'react';
 import Link from 'next/link';
 import { MapPin, IndianRupee, Ruler, Eye, Loader2, MessageCircle } from 'lucide-react';
-import { getDefaultPropertyImage } from '@/lib/utils';
+import PropertyCard from '@/app/components/PropertyCard';
 import { trackAndOpenWhatsApp } from '@/app/components/WhatsAppTracker';
 
 export default function PropertyGrid({ localityName, localitySlug }) {
@@ -37,19 +37,20 @@ export default function PropertyGrid({ localityName, localitySlug }) {
     }
 
     return (
-        <section className="py-16 bg-gray-50">
-            <div className="container mx-auto px-6">
-                <div className="flex justify-between items-end mb-10">
+        <section className="border-t border-gray-200 bg-gray-50 py-16">
+            <div className="container mx-auto">
+                <div className="mb-10 flex items-end justify-between gap-6">
                     <div>
-                        <h2 className="text-3xl font-bold text-gray-900 mb-2">Available Plots in {localityName}</h2>
-                        <p className="text-gray-600">Handpicked and verified listings for you.</p>
+                        <span className="pp-eyebrow">Verified Listings</span>
+                        <h2 className="pp-section-title mt-3">Available Plots in {localityName}</h2>
+                        <p className="mt-2 text-gray-600">Handpicked and verified listings for you.</p>
                     </div>
-                    <button className="text-blue-600 font-semibold flex items-center gap-1 hover:underline">
-                        View All <Eye className="h-4 w-4" />
-                    </button>
+                    <Link href="/residential-plot-in-varanasi" className="pp-link hidden shrink-0 text-sm sm:inline">
+                        View All
+                    </Link>
                 </div>
 
-                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
                     {loading ? (
                         <div className="col-span-full flex flex-col items-center justify-center py-20 grayscale opacity-50">
                             <Loader2 className="h-10 w-10 animate-spin text-gray-400 mb-4" />
@@ -75,61 +76,17 @@ export default function PropertyGrid({ localityName, localitySlug }) {
                         </div>
                     ) : (
                         properties.map((prop) => (
-                            <div key={prop.id} className="bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all border border-gray-100 group flex flex-col justify-between">
-                                <Link href={`/property/${prop.id}`}>
-                                    <div className="relative aspect-video overflow-hidden bg-gray-100 cursor-pointer">
-                                        <img
-                                            src={(prop.photos && prop.photos.length > 0) ? prop.photos[0] : getDefaultPropertyImage(prop.locality || prop.property_type)}
-                                            alt={prop.title}
-                                            className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                                        />
-                                        <div className="absolute top-4 left-4 bg-green-500 text-white text-xs font-bold px-2.5 py-1 rounded-md shadow-md">
-                                            VERIFIED
-                                        </div>
-                                        <div className="absolute top-4 right-4 bg-white/90 backdrop-blur px-2 py-1 rounded text-xs font-bold text-gray-900">
-                                            {prop.property_type ? prop.property_type.toUpperCase() : 'PLOT'}
-                                        </div>
-                                    </div>
-
-                                    <div className="p-5">
-                                        <h3 className="font-bold text-gray-900 mb-3 truncate group-hover:text-green-600 transition-colors">{prop.title}</h3>
-                                        <div className="flex items-center gap-4 text-gray-500 text-sm mb-4">
-                                            <div className="flex items-center gap-1 font-extrabold text-gray-900">
-                                                <IndianRupee className="h-4 w-4 text-green-600" /> {formatPrice(prop.price)}
-                                            </div>
-                                            <div className="flex items-center gap-1 font-bold">
-                                                <Ruler className="h-4 w-4 text-slate-400" /> {prop.size} {prop.size && !prop.size.toLowerCase().includes('sq') ? 'sq.ft' : ''}
-                                            </div>
-                                        </div>
-                                        <div className="flex items-center gap-1 text-gray-400 text-xs mb-5">
-                                            <MapPin className="h-3.5 w-3.5 text-red-500 flex-shrink-0" /> {prop.location || 'Varanasi'}
-                                        </div>
-                                    </div>
-                                </Link>
-
-                                <div className="p-5 pt-0 flex gap-2">
-                                    <Link href={`/property/${prop.id}`} className="flex-1">
-                                        <button className="w-full bg-slate-900 hover:bg-slate-800 text-white py-3 rounded-xl font-bold flex items-center justify-center gap-2 transition-all shadow-md active:scale-95 cursor-pointer text-xs">
-                                            <Eye className="h-4 w-4 text-green-400" /> View Details
-                                        </button>
-                                    </Link>
-                                    <button
-                                        onClick={() => {
-                                            const msg = `Hi PropertyPass, I want details & site visit for: ${prop.title} (Rs.${formatPrice(prop.price)}) in ${localityName || prop.location || 'Varanasi'}`
-                                            trackAndOpenWhatsApp({
-                                                sourcePage: `Locality Grid (${localityName || 'Public'})`,
-                                                message: msg,
-                                                locality: prop.locality || localitySlug || 'General',
-                                                metadata: { propertyId: prop.id, title: prop.title, price: prop.price }
-                                            })
-                                        }}
-                                        className="bg-green-50 hover:bg-green-100 text-green-700 p-3 rounded-xl font-bold flex items-center justify-center transition-all cursor-pointer"
-                                        title="Quick WhatsApp"
-                                    >
-                                        <MessageCircle className="h-4 w-4" />
-                                    </button>
-                                </div>
-                            </div>
+                            <PropertyCard
+                                key={prop.id}
+                                prop={prop}
+                                headingLevel="h3"
+                                onWhatsApp={(item, message) => trackAndOpenWhatsApp({
+                                    sourcePage: `Locality Grid (${localityName || 'Public'})`,
+                                    message,
+                                    locality: item.locality || localitySlug || 'General',
+                                    metadata: { propertyId: item.id, title: item.title, price: item.price }
+                                })}
+                            />
                         ))
                     )}
                 </div>

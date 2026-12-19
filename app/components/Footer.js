@@ -1,5 +1,5 @@
-'use client'
-
+// Server component: the locality list is rendered into HTML on the server instead of
+// shipping the 700 KB localities data file to every visitor's browser.
 import React from 'react'
 import Link from 'next/link'
 import { Shield, Mail, Phone, MapPin, ExternalLink, ChevronRight } from 'lucide-react'
@@ -18,7 +18,7 @@ export default function Footer() {
                             <div className="w-11 h-11 bg-green-600 rounded-xl flex items-center justify-center shadow-lg shadow-green-900/30 group-hover:bg-green-500 transition-colors">
                                 <Shield className="h-6 w-6 text-white" />
                             </div>
-                            <span className="text-2xl font-black tracking-tight text-white">PropertyPass<span className="text-green-500">.in</span></span>
+                            <span className="font-display text-2xl font-medium tracking-tight text-white">PropertyPass<span className="text-green-500">.in</span></span>
                         </Link>
                         <p className="text-gray-400 text-sm leading-relaxed">
                             Varanasi's leading property verification platform. We bridge the trust gap between buyers and sellers with 100% verified legal documentation.
@@ -132,7 +132,7 @@ export default function Footer() {
                                 </Link>
                             </li>
                             <li>
-                                <Link href="/#features" className="hover:text-white transition-colors flex items-center gap-1.5">
+                                <Link href="/for-agents#features" className="hover:text-white transition-colors flex items-center gap-1.5">
                                     <ChevronRight className="w-3.5 h-3.5 text-gray-600 flex-shrink-0" />
                                     Verification Features
                                 </Link>
@@ -144,7 +144,7 @@ export default function Footer() {
                                 </Link>
                             </li>
                             <li>
-                                <Link href="/#how-it-works" className="hover:text-white transition-colors flex items-center gap-1.5">
+                                <Link href="/for-agents#how-it-works" className="hover:text-white transition-colors flex items-center gap-1.5">
                                     <ChevronRight className="w-3.5 h-3.5 text-gray-600 flex-shrink-0" />
                                     How It Works
                                 </Link>

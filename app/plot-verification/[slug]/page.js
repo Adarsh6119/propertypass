@@ -221,7 +221,7 @@ export default function LocalityPage({ params }) {
                     <div className="p-6 bg-slate-900 text-white rounded-3xl border border-slate-800 shadow-xl flex flex-col md:flex-row items-center justify-between gap-4">
                         <div>
                             <span className="text-xs font-bold text-green-400 uppercase tracking-widest bg-green-500/10 px-3 py-1 rounded-full border border-green-500/20">
-                                🏠 Verified Land for Sale
+                                Verified Land for Sale
                             </span>
                             <h3 className="text-xl font-bold text-white mt-2">Looking for Plots for Sale in {locality.name}?</h3>
                             <p className="text-sm text-slate-300">Explore 100% VDA approved plots listed by direct owners with zero legal risk.</p>
