@@ -214,6 +214,8 @@ export default function Footer() {
                         <span>All rights reserved.</span>
                     </div>
                     <div className="flex items-center gap-6 text-xs text-gray-400">
+                        <Link href="/about" className="hover:text-white uppercase tracking-wider">About</Link>
+                        <Link href="/contact" className="hover:text-white uppercase tracking-wider">Contact</Link>
                         <Link href="/terms" className="hover:text-white uppercase tracking-wider">Terms</Link>
                         <Link href="/privacy" className="hover:text-white uppercase tracking-wider">Privacy</Link>
                         <Link href="/vda-approved-hub" className="font-bold text-green-500 hover:text-green-400 flex items-center gap-1">

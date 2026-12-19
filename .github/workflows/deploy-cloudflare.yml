@@ -23,6 +23,28 @@ jobs:
       - name: Install Dependencies
         run: npm install --legacy-peer-deps
 
+      # .env is no longer committed (it held live credentials in a public repo).
+      # OpenNext bundles .env into the worker at build time, so the site's runtime
+      # settings are written here from repository secrets instead.
+      - name: Write .env from GitHub secrets
+        run: |
+          {
+            echo "NEXT_PUBLIC_BASE_URL=\"${NEXT_PUBLIC_BASE_URL}\""
+            echo "CORS_ORIGINS=\"${CORS_ORIGINS}\""
+            echo "GMAIL_USER=\"${GMAIL_USER}\""
+            echo "GMAIL_APP_PASSWORD=\"${GMAIL_APP_PASSWORD}\""
+            if [ -n "${ADMIN_PASSWORD_HASH}" ]; then echo "ADMIN_PASSWORD_HASH=\"${ADMIN_PASSWORD_HASH}\""; fi
+          } > .env
+          if [ -z "${GMAIL_USER}" ] || [ -z "${GMAIL_APP_PASSWORD}" ]; then
+            echo "::warning::GMAIL_USER / GMAIL_APP_PASSWORD secrets are not set - OTP and welcome emails will not be sent."
+          fi
+        env:
+          NEXT_PUBLIC_BASE_URL: ${{ secrets.NEXT_PUBLIC_BASE_URL || 'https://propertypass.in' }}
+          CORS_ORIGINS: ${{ secrets.CORS_ORIGINS || '*' }}
+          GMAIL_USER: ${{ secrets.GMAIL_USER }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          ADMIN_PASSWORD_HASH: ${{ secrets.ADMIN_PASSWORD_HASH }}
+
       - name: Build with OpenNext for Cloudflare
         run: npx --yes @opennextjs/cloudflare@0.6.6 build
         env:

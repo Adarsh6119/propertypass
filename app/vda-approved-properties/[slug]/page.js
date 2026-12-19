@@ -74,13 +74,16 @@ function getVdaLocalityData(rawSlug) {
         return c === clean || loc.slug === rawSlug
     })
 
-    const name = found ? found.name : clean.split('-').map(w => w.charAt(0).toUpperCase() + w.slice(1)).join(' ')
+    // Unknown localities must 404 instead of rendering a generic page for any URL.
+    if (!found) return null
+
+    const name = found.name
 
     return {
         slug: rawSlug,
         name: name,
         tagline: `VDA APPROVED PLOTS IN ${name.toUpperCase()}`,
-        heroSubtitle: "100% Legal & Approved",
+        heroSubtitle: "VDA Approved Plots in",
         airportDistance: "15-25 Mins",
         newTownships: "8",
         roiStats: {
@@ -158,7 +161,12 @@ export async function generateMetadata({ params }) {
     const data = getVdaLocalityData(params.slug)
     if (!data) return {}
 
+    // One canonical URL per locality: /vda-approved-properties/sarnath (no -varanasi suffix).
+    const canonicalSlug = vdaLocalities[params.slug] ? params.slug : params.slug.toLowerCase().replace('-varanasi', '').trim()
+    const canonicalUrl = `https://propertypass.in/vda-approved-properties/${canonicalSlug}`
+
     return {
+        alternates: { canonical: canonicalUrl },
         title: `Verified VDA Plots in ${data.name} Varanasi 2026 | Approved Land & Houses`,
         description: `Looking for VDA approved plots in ${data.name} Varanasi? Browse 100% VDA verified residential layouts, check approval numbers, RERA registration & buy directly.`,
         keywords: [
@@ -168,7 +176,7 @@ export async function generateMetadata({ params }) {
             `plots for sale in ${data.name} varanasi`
         ],
         robots: { index: true, follow: true, 'max-image-preview': 'large', 'max-snippet': -1, 'max-video-preview': -1 },
-        openGraph: { images: [{ url: `/og/vda-${params.slug}.png` }] },
+        openGraph: { url: canonicalUrl, images: [{ url: '/og-image.jpg', width: 1200, height: 630 }] },
     }
 }
 
@@ -198,7 +206,7 @@ export default async function DynamicLocalityPage({ params }) {
                                     {data.tagline}
                                 </Badge>
                                 <h1 className="text-5xl md:text-7xl font-bold text-gray-900 leading-[1.1] tracking-tight">
-                                    {data.heroSubtitle} <br />Verified VDA Layouts in <span className="text-green-600 underline decoration-green-100 underline-offset-8">{data.name}</span>
+                                    {data.heroSubtitle}{' '}<span className="text-green-600 underline decoration-green-100 underline-offset-8">{data.name}</span>
                                 </h1>
                                 <div className="space-y-3 pt-2">
                                     <h2 className="text-xl font-bold text-gray-800">

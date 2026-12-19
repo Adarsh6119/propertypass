@@ -1,4 +1,5 @@
 import { localities } from './localities.js';
+import { toPublicPhotoUrl } from '../../lib/publicPhotos.js';
 import dns from 'dns';
 
 try {
@@ -488,9 +489,10 @@ function sanitizePropertyPhotos(prop) {
     const { _id, docs, agent_phone, agent_email, ...rest } = prop;
     let cleanPhotos = [];
     if (Array.isArray(rest.photos) && rest.photos.length > 0) {
-        cleanPhotos = rest.photos.map(p => {
+        // Keep the original index so /api/property-photo/[id]/[index] resolves the same photo.
+        cleanPhotos = rest.photos.map((p, index) => {
             if (typeof p === 'string' && p.trim().length > 0) {
-                return p.trim();
+                return toPublicPhotoUrl(rest.id, index, p.trim());
             }
             return null;
         }).filter(Boolean);

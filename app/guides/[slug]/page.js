@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { localities } from '@/app/data/localities';
+import { extraAreas } from '@/app/data/extra-areas';
 import { ArrowRight, MapPin, Calculator, HelpCircle, PhoneCall, CheckCircle2 } from 'lucide-react';
 import BuyerLeadForm from '@/app/components/BuyerLeadForm';
 import StickyLeadBar from '@/app/components/StickyLeadBar';
@@ -25,8 +26,19 @@ function findLocality(areaSlug) {
         const normSlug = l.slug.replace('-varanasi', '').replace(/iya/g, 'ia').replace(/ya/g, 'ia');
         return normName === normalized || normSlug === normalized;
     });
+    if (found) return found;
 
-    return found;
+    // 4. Known areas without a full localities.js entry get a generic page.
+    const extraName = extraAreas[clean];
+    if (!extraName) return null;
+    return {
+        name: extraName,
+        displayName: `${extraName}, Varanasi`,
+        slug: `${clean}-varanasi`,
+        priceTrend: { avgPrice: 3800, priceRange: '₹2,800 - ₹5,500 / sq.ft', yearlyGrowth: '12.5' },
+        riskFacts: [`Always verify VDA master plan 2031 approval & Khatauni before buying plot in ${extraName}.`],
+        nearby: ['sigra-varanasi', 'lanka-varanasi', 'shivpur-varanasi']
+    };
 }
 
 // Generate all circle-rate-{area} pages at build time
@@ -53,8 +65,11 @@ export async function generateMetadata({ params }) {
     if (!slug.startsWith('circle-rate-')) return {};
     const areaSlug = slug.replace('circle-rate-', '');
     const locality = findLocality(areaSlug);
-    const areaName = locality?.name || areaSlug.replace(/-/g, ' ').replace(/\b\w/g, l => l.toUpperCase());
-    
+    if (!locality) return {};
+    const areaName = locality.name;
+    // Spelling variants (rohaniya, sigra-varanasi…) all point at the one canonical URL.
+    const canonicalUrl = `https://propertypass.in/guides/circle-rate-${locality.name.toLowerCase().replace(/\s+/g, '-')}`;
+
     return {
         title: `Circle Rate ${areaName} Varanasi 2026 — Per Sq.Ft Government Rate & Stamp Duty | PropertyPass`,
         description: `Check official ${areaName} Varanasi circle rate 2026. Know residential & commercial per sq.ft government land rate, stamp duty and registry cost before buying plot in ${areaName}.`,
@@ -65,12 +80,12 @@ export async function generateMetadata({ params }) {
             `stamp duty ${areaName.toLowerCase()} varanasi`,
         ],
         alternates: {
-            canonical: `https://propertypass.in/guides/${slug}`,
+            canonical: canonicalUrl,
         },
         openGraph: {
             title: `Circle Rate ${areaName} Varanasi (2026) | PropertyPass`,
             description: `Official government circle rate for ${areaName}, Varanasi. Check residential & commercial per sq.ft rates.`,
-            url: `https://propertypass.in/guides/${slug}`,
+            url: canonicalUrl,
             siteName: 'PropertyPass India',
             locale: 'en_IN',
             type: 'article',
@@ -85,8 +100,12 @@ export default function CircleRateAreaPage({ params }) {
     }
     const areaSlug = slug.replace('circle-rate-', '');
     
-    // Find matching locality or fallback gracefully so no page ever 404s
+    // Unknown areas 404: rendering a made-up rate page for any URL created
+    // unlimited thin duplicate pages (soft 404s).
     const matchedLocality = findLocality(areaSlug);
+    if (!matchedLocality) {
+        notFound();
+    }
     const areaName = matchedLocality?.name || areaSlug.replace(/-/g, ' ').replace(/\b\w/g, l => l.toUpperCase());
 
     const locality = matchedLocality || {

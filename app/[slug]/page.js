@@ -11,6 +11,7 @@ import {
 import { Button } from '@/components/ui/button'
 import { Badge } from '@/components/ui/badge'
 import { localities } from '@/app/data/localities'
+import { extraAreas } from '@/app/data/extra-areas'
 import Navbar from '@/components/Navbar'
 import Footer from '@/components/Footer'
 import BuyerLeadForm from '@/app/components/BuyerLeadForm'
@@ -97,15 +98,14 @@ function getLocalityData(rawSlug) {
 
     if (found) return found
 
-    const formattedName = clean
-        .split('-')
-        .map(w => w.charAt(0).toUpperCase() + w.slice(1))
-        .join(' ')
+    // Unknown localities 404 (previously any made-up URL rendered a generic page).
+    const extraName = extraAreas[clean]
+    if (!extraName) return null
 
     return {
         slug: `${clean}-varanasi`,
-        name: formattedName || 'Varanasi',
-        displayName: `${formattedName}, Varanasi`,
+        name: extraName,
+        displayName: `${extraName}, Varanasi`,
         priceTrend: {
             avgPrice: 4500,
             priceRange: "₹3,500 - ₹6,500 / sq.ft",
@@ -114,6 +114,18 @@ function getLocalityData(rawSlug) {
         },
         nearby: ['sigra-varanasi', 'lanka-varanasi', 'pindra-varanasi', 'shivpur-varanasi']
     }
+}
+
+// Every spelling of a page (plot-/plots-, with or without -varanasi, lakh/lakhs)
+// declares the same canonical URL so Google consolidates them into one.
+function canonicalLocalitySlug(locality) {
+    return `plots-for-sale-in-${locality.slug.toLowerCase().replace('-varanasi', '').trim()}-varanasi`
+}
+
+function canonicalBudgetSlug(slug) {
+    let clean = slug.toLowerCase().replace(/^plots-under-/, '').replace(/^plot-under-/, '').replace('-varanasi', '').trim()
+    if (clean.endsWith('-lakhs')) clean = clean.slice(0, -1)
+    return `plots-under-${clean}-varanasi`
 }
 
 export async function generateStaticParams() {
@@ -167,7 +179,7 @@ export async function generateMetadata({ params }) {
             description: `${data.description} Direct owner listings, zero fraud risk & bank loan assistance.`,
             keywords: [`plots under ${data.titleAmount.toLowerCase()} in varanasi`, `cheap plots in varanasi under ${data.titleAmount.toLowerCase()}`, `budget plots in varanasi`, `plots for sale in varanasi under ${data.titleAmount.toLowerCase()}`],
             robots: { index: true, follow: true, 'max-image-preview': 'large', 'max-snippet': -1, 'max-video-preview': -1 },
-            alternates: { canonical: `https://propertypass.in/${slug}` }
+            alternates: { canonical: `https://propertypass.in/${canonicalBudgetSlug(slug)}` }
         }
     }
 
@@ -181,11 +193,11 @@ export async function generateMetadata({ params }) {
             description: `Looking for land or property in ${localityName}, Varanasi? Browse verified residential plots for sale, VDA layout approvals & current circle rates with zero brokerage.`,
             keywords: [`plots for sale in ${localityName} varanasi`, `property in ${localityName} varanasi`, `buy plot in ${localityName} varanasi`, `land for sale in ${localityName}`, `vda approved plots in ${localityName}`],
             robots: { index: true, follow: true, 'max-image-preview': 'large', 'max-snippet': -1, 'max-video-preview': -1 },
-            alternates: { canonical: `https://propertypass.in/${slug}` },
+            alternates: { canonical: `https://propertypass.in/${canonicalLocalitySlug(data)}` },
             openGraph: {
                 title: `Plots & Land Property in ${localityName} Varanasi | Verified Listings`,
                 description: `Browse 100% document-checked residential plots & land property for sale in ${localityName}, Varanasi. Direct owner contacts & zero brokerage.`,
-                url: `https://propertypass.in/${slug}`,
+                url: `https://propertypass.in/${canonicalLocalitySlug(data)}`,
                 images: [{ url: '/og-image.jpg', width: 1200, height: 630 }]
             }
         }
@@ -253,7 +265,7 @@ export default async function RootDynamicPage({ params }) {
                                         💰 Budget Search — {data.titleAmount}
                                     </Badge>
                                     <h1 className="text-4xl md:text-6xl font-bold text-gray-900 leading-[1.1] tracking-tight">
-                                        Verified Plots in Varanasi<br />
+                                        Verified Plots in Varanasi{' '}<br />
                                         <span className="text-green-600 underline decoration-green-200 underline-offset-8">Under {data.displayBudget}</span>
                                     </h1>
                                     <p className="text-lg text-gray-600 font-medium max-w-xl leading-relaxed">
@@ -526,7 +538,7 @@ export default async function RootDynamicPage({ params }) {
                                         PLOTS FOR SALE IN {localityName.toUpperCase()}
                                     </Badge>
                                     <h1 className="text-4xl md:text-6xl font-bold text-gray-900 leading-[1.1] tracking-tight">
-                                        Verified Plots & Land<br />for Sale in <span className="text-green-600 underline decoration-green-200 underline-offset-8">{localityName}</span>
+                                        Verified Plots & Land{' '}<br />for Sale in <span className="text-green-600 underline decoration-green-200 underline-offset-8">{localityName}</span>
                                     </h1>
                                     <p className="text-lg text-gray-600 font-medium max-w-xl leading-relaxed">
                                         Looking to buy a plot in <strong className="text-gray-900">{localityName}, Varanasi</strong>? Browse document-verified residential plots with clear title deeds, VDA layout approval, and <strong className="text-gray-900">direct owner pricing — zero brokerage.</strong>

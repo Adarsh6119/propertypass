@@ -6,6 +6,7 @@ import Footer from '@/components/Footer';
 export const metadata = {
   title: 'Terms and Conditions | PropertyPass',
   description: 'Terms and conditions for using PropertyPass services, an online document verification and trust-building tool for the real estate sector.',
+  alternates: { canonical: 'https://propertypass.in/terms' },
 };
 
 export default function TermsAndConditions() {

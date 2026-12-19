@@ -30,9 +30,9 @@ export const metadata = {
     description: 'Varanasi\'s most trusted property verification service. 500+ plots verified. First check FREE.',
     images: ['/og-image.jpg'],
   },
-  alternates: {
-    canonical: 'https://propertypass.in',
-  },
+  // No canonical here on purpose: Next.js passes layout metadata down to every
+  // page that does not set its own, which pointed 240+ pages at the homepage.
+  // Each page sets its own canonical (the homepage does so in app/page.js).
 }
 
 export default function RootLayout({ children }) {

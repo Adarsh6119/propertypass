@@ -13,6 +13,14 @@ import {
   extractMediaKeyFromUrl,
   sanitizeFolder,
 } from '@/lib/r2'
+import { isInlinePhoto, withPublicPhotoUrls } from '@/lib/publicPhotos'
+import {
+  ADMIN_SESSION_TTL_SECONDS,
+  verifyAdminPassword,
+  createAdminSession,
+  readAdminSession,
+  destroyAdminSession,
+} from '@/lib/adminAuth.mjs'
 
 // ─── In-Memory Store Fallback for high-availability ───────────────────────────
 const inMemoryStore = {
@@ -539,10 +547,10 @@ const PLATFORM_CONTACT_NUMBER = '8400565666'
 function sanitizePublicProperty(prop) {
   if (!prop) return prop
   const { _id, docs, agent_phone, agent_email, ...rest } = prop
-  return {
+  return withPublicPhotoUrls({
     ...rest,
     owner_contact: PLATFORM_CONTACT_NUMBER,
-  }
+  })
 }
 
 async function resolvePropertyAndAgentAttribution(db, propertyId) {
@@ -599,17 +607,25 @@ async function safeJson(request) {
 // ─── Admin helpers ───────────────────────────────────────────────────────────
 const ADMIN_SESSION_COOKIE = 'propertypass_admin_session'
 const ADMIN_EMAIL = 'admin@propertypass.in'
-const ADMIN_PASSWORD = 'admin123'
+// Salted PBKDF2 hash of the admin password. The password itself is not in the
+// repo. To change it, run `node scripts/hash-admin-password.mjs "<new password>"`
+// and set the output as ADMIN_PASSWORD_HASH (or replace this default).
+const DEFAULT_ADMIN_PASSWORD_HASH = 'pbkdf2:10000:c79a60cb507c3a2a76188f0b98025632:af8d40ab94448555f0ded82aca7f8375975762837f989ee8e12543c07f92725b'
 
-function getAdminSession(cookieStore) {
+function adminPasswordHash() {
+  return process.env.ADMIN_PASSWORD_HASH || DEFAULT_ADMIN_PASSWORD_HASH
+}
+
+// The cookie holds a random session token that is looked up in the database.
+// (It used to be plain JSON, which anyone could write by hand to become admin.)
+async function getAdminSession(cookieStore, db) {
   try {
     const adminCookie = cookieStore.get(ADMIN_SESSION_COOKIE)
     if (!adminCookie) return null
-
-    const session = JSON.parse(adminCookie.value)
-    if (session.isAdmin && session.email === ADMIN_EMAIL) return session
+    const session = await readAdminSession(db, adminCookie.value)
+    if (session && session.email === ADMIN_EMAIL) return session
   } catch {
-    // malformed cookie – treat as unauthenticated
+    // unreadable cookie or lookup failure – treat as unauthenticated
   }
   return null
 }
@@ -786,9 +802,43 @@ async function handleRoute(request, { params }) {
   try {
     const db = await connectToMongo()
 
+    // ═══════ LEGACY INLINE PHOTOS: GET /api/property-photo/[id]/[index] ════
+    // Older properties store photos as base64 data URLs in the row itself.
+    // Public pages link here instead of inlining megabytes of base64 in HTML.
+    if (path[0] === 'property-photo' && path.length === 3 && method === 'GET') {
+      const index = Number.parseInt(path[2], 10)
+      if (!Number.isInteger(index) || index < 0) {
+        return handleCORS(NextResponse.json({ error: 'Invalid photo index' }, { status: 400 }))
+      }
+      const property = await db.collection('properties').findOne({ id: path[1] })
+      const photo = Array.isArray(property?.photos) ? property.photos[index] : null
+      if (typeof photo !== 'string' || !photo.trim() || property.verification_status === 'rejected') {
+        return handleCORS(NextResponse.json({ error: 'Photo not found' }, { status: 404 }))
+      }
+      if (!isInlinePhoto(photo)) {
+        // Already a hosted URL (photo was re-uploaded since the page was cached).
+        if (photo.includes('/api/property-photo/')) {
+          return handleCORS(NextResponse.json({ error: 'Photo not found' }, { status: 404 }))
+        }
+        return NextResponse.redirect(new URL(photo.trim(), request.url), 302)
+      }
+      const parsed = dataUrlToBytes(photo.trim())
+      if (!parsed) {
+        return handleCORS(NextResponse.json({ error: 'Photo not found' }, { status: 404 }))
+      }
+      const headers = new Headers()
+      headers.set('Content-Type', parsed.contentType || 'image/jpeg')
+      // The ?v= fingerprint changes with the photo, so a versioned URL never goes stale.
+      headers.set('Cache-Control', new URL(request.url).searchParams.has('v')
+        ? 'public, max-age=31536000, immutable'
+        : 'public, max-age=3600')
+      headers.set('Access-Control-Allow-Origin', process.env.CORS_ORIGINS || '*')
+      return new NextResponse(parsed.bytes, { status: 200, headers })
+    }
+
     // ═══════ CLOUDFLARE R2 UPLOAD ROUTE: POST /api/upload ══════════════════
     if (route === '/upload' && method === 'POST') {
-      const adminSession = getAdminSession(cookieStore)
+      const adminSession = await getAdminSession(cookieStore, db)
       const user = adminSession ? null : await resolveUser(cookieStore, db)
       if (!adminSession && !user) {
         return handleCORS(NextResponse.json({ error: 'Unauthorized' }, { status: 401 }))
@@ -1472,7 +1522,7 @@ async function handleRoute(request, { params }) {
       cleanedProperty.owner_contact = PLATFORM_CONTACT_NUMBER
 
       return handleCORS(NextResponse.json({
-        property: cleanedProperty,
+        property: withPublicPhotoUrls(cleanedProperty),
         agent: safeAgent && safeAgent.id
           ? { name: safeAgent.name, agency_name: safeAgent.agency_name || '', phone: PLATFORM_CONTACT_NUMBER }
           : { name: property.agent_name || 'PropertyPass Team', phone: PLATFORM_CONTACT_NUMBER },
@@ -1553,16 +1603,15 @@ async function handleRoute(request, { params }) {
     if (route === '/admin/login' && method === 'POST') {
       const { email, password } = await safeJson(request)
 
-      if (email === ADMIN_EMAIL && password === ADMIN_PASSWORD) {
-        cookieStore.set(ADMIN_SESSION_COOKIE, JSON.stringify({
-          isAdmin: true,
-          email: ADMIN_EMAIL,
-          loginAt: new Date().toISOString(),
-        }), {
+      // Always run the hash check so a wrong email and a wrong password take the same time.
+      const passwordOk = await verifyAdminPassword(typeof password === 'string' ? password : '', adminPasswordHash())
+      if (email === ADMIN_EMAIL && passwordOk) {
+        const token = await createAdminSession(db, ADMIN_EMAIL)
+        cookieStore.set(ADMIN_SESSION_COOKIE, token, {
           httpOnly: true,
           secure: process.env.NODE_ENV === 'production',
           sameSite: 'lax',
-          maxAge: 60 * 60 * 24,
+          maxAge: ADMIN_SESSION_TTL_SECONDS,
         })
         return handleCORS(NextResponse.json({ success: true, message: 'Admin logged in' }))
       }
@@ -1572,7 +1621,7 @@ async function handleRoute(request, { params }) {
 
     // GET /api/admin/auth
     if (route === '/admin/auth' && method === 'GET') {
-      const session = getAdminSession(cookieStore)
+      const session = await getAdminSession(cookieStore, db)
       if (!session) {
         return handleCORS(NextResponse.json({ error: 'Not authenticated' }, { status: 401 }))
       }
@@ -1581,13 +1630,14 @@ async function handleRoute(request, { params }) {
 
     // POST /api/admin/logout
     if (route === '/admin/logout' && method === 'POST') {
+      await destroyAdminSession(db, cookieStore.get(ADMIN_SESSION_COOKIE)?.value)
       cookieStore.delete(ADMIN_SESSION_COOKIE)
       return handleCORS(NextResponse.json({ success: true }))
     }
 
     // GET /api/admin/stats
     if (route === '/admin/stats' && method === 'GET') {
-      const session = getAdminSession(cookieStore)
+      const session = await getAdminSession(cookieStore, db)
       if (!session) {
         return handleCORS(NextResponse.json({ error: 'Unauthorized' }, { status: 401 }))
       }
@@ -1622,7 +1672,7 @@ async function handleRoute(request, { params }) {
 
     // GET /api/admin/agents
     if (route === '/admin/agents' && method === 'GET') {
-      const session = getAdminSession(cookieStore)
+      const session = await getAdminSession(cookieStore, db)
       if (!session) {
         return handleCORS(NextResponse.json({ error: 'Unauthorized' }, { status: 401 }))
       }
@@ -1642,7 +1692,7 @@ async function handleRoute(request, { params }) {
 
     // POST /api/admin/agents — Create agent ID & password directly from Admin Panel
     if (route === '/admin/agents' && method === 'POST') {
-      const session = getAdminSession(cookieStore)
+      const session = await getAdminSession(cookieStore, db)
       if (!session) {
         return handleCORS(NextResponse.json({ error: 'Unauthorized' }, { status: 401 }))
       }
@@ -1714,7 +1764,7 @@ async function handleRoute(request, { params }) {
 
     // POST /api/admin/agents/[id]/reset-password — Reset agent password from Admin Panel
     if (route.match(/^\/admin\/agents\/[^/]+\/reset-password$/) && method === 'POST') {
-      const session = getAdminSession(cookieStore)
+      const session = await getAdminSession(cookieStore, db)
       if (!session) {
         return handleCORS(NextResponse.json({ error: 'Unauthorized' }, { status: 401 }))
       }
@@ -1747,7 +1797,7 @@ async function handleRoute(request, { params }) {
 
     // POST /api/admin/agents/[id]/activate
     if (route.match(/^\/admin\/agents\/[^/]+\/activate$/) && method === 'POST') {
-      const session = getAdminSession(cookieStore)
+      const session = await getAdminSession(cookieStore, db)
       if (!session) {
         return handleCORS(NextResponse.json({ error: 'Unauthorized' }, { status: 401 }))
       }
@@ -1759,7 +1809,7 @@ async function handleRoute(request, { params }) {
 
     // POST /api/admin/agents/[id]/deactivate
     if (route.match(/^\/admin\/agents\/[^/]+\/deactivate$/) && method === 'POST') {
-      const session = getAdminSession(cookieStore)
+      const session = await getAdminSession(cookieStore, db)
       if (!session) {
         return handleCORS(NextResponse.json({ error: 'Unauthorized' }, { status: 401 }))
       }
@@ -1771,7 +1821,7 @@ async function handleRoute(request, { params }) {
 
     // POST /api/admin/agents/[id]/subscription — set subscription status
     if (route.match(/^\/admin\/agents\/[^/]+\/subscription$/) && method === 'POST') {
-      const session = getAdminSession(cookieStore)
+      const session = await getAdminSession(cookieStore, db)
       if (!session) {
         return handleCORS(NextResponse.json({ error: 'Unauthorized' }, { status: 401 }))
       }
@@ -1797,7 +1847,7 @@ async function handleRoute(request, { params }) {
 
     // DELETE /api/admin/agents/[id] — delete agent and all their data
     if (route.match(/^\/admin\/agents\/[^/]+$/) && method === 'DELETE') {
-      const session = getAdminSession(cookieStore)
+      const session = await getAdminSession(cookieStore, db)
       if (!session) {
         return handleCORS(NextResponse.json({ error: 'Unauthorized' }, { status: 401 }))
       }
@@ -1822,7 +1872,7 @@ async function handleRoute(request, { params }) {
 
     // GET /api/admin/properties
     if (route === '/admin/properties' && method === 'GET') {
-      const session = getAdminSession(cookieStore)
+      const session = await getAdminSession(cookieStore, db)
       if (!session) {
         return handleCORS(NextResponse.json({ error: 'Unauthorized' }, { status: 401 }))
       }
@@ -1860,7 +1910,7 @@ async function handleRoute(request, { params }) {
 
     // POST /api/admin/properties — Direct Admin creation of plots & flats
     if (route === '/admin/properties' && method === 'POST') {
-      const session = getAdminSession(cookieStore)
+      const session = await getAdminSession(cookieStore, db)
       if (!session) {
         return handleCORS(NextResponse.json({ error: 'Unauthorized' }, { status: 401 }))
       }
@@ -1934,7 +1984,7 @@ async function handleRoute(request, { params }) {
 
     // PUT /api/admin/properties/[id] — Admin edit/update property
     if (route.match(/^\/admin\/properties\/[^/]+$/) && method === 'PUT') {
-      const session = getAdminSession(cookieStore)
+      const session = await getAdminSession(cookieStore, db)
       if (!session) {
         return handleCORS(NextResponse.json({ error: 'Unauthorized' }, { status: 401 }))
       }
@@ -1987,7 +2037,7 @@ async function handleRoute(request, { params }) {
 
     // GET /api/admin/properties/[id]
     if (route.match(/^\/admin\/properties\/[^/]+$/) && method === 'GET') {
-      const session = getAdminSession(cookieStore)
+      const session = await getAdminSession(cookieStore, db)
       if (!session) {
         return handleCORS(NextResponse.json({ error: 'Unauthorized' }, { status: 401 }))
       }
@@ -2017,7 +2067,7 @@ async function handleRoute(request, { params }) {
 
     // POST /api/admin/properties/[id]/verify
     if (route.match(/^\/admin\/properties\/[^/]+\/verify$/) && method === 'POST') {
-      const session = getAdminSession(cookieStore)
+      const session = await getAdminSession(cookieStore, db)
       if (!session) {
         return handleCORS(NextResponse.json({ error: 'Unauthorized' }, { status: 401 }))
       }
@@ -2042,7 +2092,7 @@ async function handleRoute(request, { params }) {
 
     // POST /api/admin/properties/[id]/verify-doc
     if (route.match(/^\/admin\/properties\/[^/]+\/verify-doc$/) && method === 'POST') {
-      const session = getAdminSession(cookieStore)
+      const session = await getAdminSession(cookieStore, db)
       if (!session) {
         return handleCORS(NextResponse.json({ error: 'Unauthorized' }, { status: 401 }))
       }
@@ -2087,7 +2137,7 @@ async function handleRoute(request, { params }) {
 
     // POST /api/admin/properties/[id]/flag-doc
     if (route.match(/^\/admin\/properties\/[^/]+\/flag-doc$/) && method === 'POST') {
-      const session = getAdminSession(cookieStore)
+      const session = await getAdminSession(cookieStore, db)
       if (!session) {
         return handleCORS(NextResponse.json({ error: 'Unauthorized' }, { status: 401 }))
       }
@@ -2135,7 +2185,7 @@ async function handleRoute(request, { params }) {
 
     // GET /api/admin/flagged-properties
     if (route === '/admin/flagged-properties' && method === 'GET') {
-      const session = getAdminSession(cookieStore)
+      const session = await getAdminSession(cookieStore, db)
       if (!session) {
         return handleCORS(NextResponse.json({ error: 'Unauthorized' }, { status: 401 }))
       }
@@ -2168,7 +2218,7 @@ async function handleRoute(request, { params }) {
 
     // GET /api/admin/buyer-leads
     if (route === '/admin/buyer-leads' && method === 'GET') {
-      const session = getAdminSession(cookieStore)
+      const session = await getAdminSession(cookieStore, db)
       if (!session) {
         return handleCORS(NextResponse.json({ error: 'Unauthorized' }, { status: 401 }))
       }
@@ -2220,7 +2270,7 @@ async function handleRoute(request, { params }) {
 
     // POST /api/admin/buyer-leads — create new buyer lead directly from admin panel
     if (route === '/admin/buyer-leads' && method === 'POST') {
-      const session = getAdminSession(cookieStore)
+      const session = await getAdminSession(cookieStore, db)
       if (!session) {
         return handleCORS(NextResponse.json({ error: 'Unauthorized' }, { status: 401 }))
       }
@@ -2259,7 +2309,7 @@ async function handleRoute(request, { params }) {
 
     // PUT /api/admin/buyer-leads/[id] — update buyer lead status, priority, notes & full details
     if (route.match(/^\/admin\/buyer-leads\/[^/]+$/) && method === 'PUT') {
-      const session = getAdminSession(cookieStore)
+      const session = await getAdminSession(cookieStore, db)
       if (!session) {
         return handleCORS(NextResponse.json({ error: 'Unauthorized' }, { status: 401 }))
       }
@@ -2305,7 +2355,7 @@ async function handleRoute(request, { params }) {
 
     // DELETE /api/admin/buyer-leads/[id]
     if (route.match(/^\/admin\/buyer-leads\/[^/]+$/) && method === 'DELETE') {
-      const session = getAdminSession(cookieStore)
+      const session = await getAdminSession(cookieStore, db)
       if (!session) {
         return handleCORS(NextResponse.json({ error: 'Unauthorized' }, { status: 401 }))
       }
@@ -2317,7 +2367,7 @@ async function handleRoute(request, { params }) {
 
     // DELETE /api/admin/properties/[id] — delete a property
     if (route.match(/^\/admin\/properties\/[^/]+$/) && method === 'DELETE') {
-      const session = getAdminSession(cookieStore)
+      const session = await getAdminSession(cookieStore, db)
       if (!session) {
         return handleCORS(NextResponse.json({ error: 'Unauthorized' }, { status: 401 }))
       }
@@ -2345,7 +2395,7 @@ async function handleRoute(request, { params }) {
 
     // GET /api/admin/properties/[id]/doc/[docType]
     if (route.match(/^\/admin\/properties\/[^/]+\/doc\/[^/]+$/) && method === 'GET') {
-      const session = getAdminSession(cookieStore)
+      const session = await getAdminSession(cookieStore, db)
       if (!session) {
         return handleCORS(NextResponse.json({ error: 'Unauthorized' }, { status: 401 }))
       }
@@ -2487,7 +2537,7 @@ async function handleRoute(request, { params }) {
         .sort({ created_at: -1 })
         .toArray()
 
-      const cleanedProperties = properties.map(({ _id, ...rest }) => rest)
+      const cleanedProperties = properties.map(({ _id, ...rest }) => withPublicPhotoUrls(rest))
       const { _id: _pId, ...cleanedPortfolio } = portfolio
       const { password_hash, _id: _aId, ...safeAgent } = agent
 
@@ -2555,7 +2605,7 @@ async function handleRoute(request, { params }) {
 
     // GET /api/admin/blog/posts (Admin only)
     if (route === '/admin/blog/posts' && method === 'GET') {
-      const session = getAdminSession(cookieStore)
+      const session = await getAdminSession(cookieStore, db)
       if (!session) {
         return handleCORS(NextResponse.json({ error: 'Unauthorized' }, { status: 401 }))
       }
@@ -2567,7 +2617,7 @@ async function handleRoute(request, { params }) {
 
     // POST /api/admin/blog/posts
     if (route === '/admin/blog/posts' && method === 'POST') {
-      const session = getAdminSession(cookieStore)
+      const session = await getAdminSession(cookieStore, db)
       if (!session) {
         return handleCORS(NextResponse.json({ error: 'Unauthorized' }, { status: 401 }))
       }
@@ -2614,7 +2664,7 @@ async function handleRoute(request, { params }) {
 
     // PUT /api/admin/blog/posts/[id]
     if (route.match(/^\/admin\/blog\/posts\/[^/]+$/) && method === 'PUT') {
-      const session = getAdminSession(cookieStore)
+      const session = await getAdminSession(cookieStore, db)
       if (!session) {
         return handleCORS(NextResponse.json({ error: 'Unauthorized' }, { status: 401 }))
       }
@@ -2648,7 +2698,7 @@ async function handleRoute(request, { params }) {
 
     // DELETE /api/admin/blog/posts/[id]
     if (route.match(/^\/admin\/blog\/posts\/[^/]+$/) && method === 'DELETE') {
-      const session = getAdminSession(cookieStore)
+      const session = await getAdminSession(cookieStore, db)
       if (!session) {
         return handleCORS(NextResponse.json({ error: 'Unauthorized' }, { status: 401 }))
       }
@@ -2692,7 +2742,7 @@ async function handleRoute(request, { params }) {
 
     // GET /api/admin/whatsapp-leads (Admin lead monitoring)
     if (route === '/admin/whatsapp-leads' && method === 'GET') {
-      const session = getAdminSession(cookieStore)
+      const session = await getAdminSession(cookieStore, db)
       if (!session) {
         return handleCORS(NextResponse.json({ error: 'Unauthorized' }, { status: 401 }))
       }
@@ -2752,7 +2802,7 @@ async function handleRoute(request, { params }) {
 
     // PUT /api/admin/whatsapp-leads/[id] (Update status & notes)
     if (route.match(/^\/admin\/whatsapp-leads\/[^/]+$/) && method === 'PUT') {
-      const session = getAdminSession(cookieStore)
+      const session = await getAdminSession(cookieStore, db)
       if (!session) {
         return handleCORS(NextResponse.json({ error: 'Unauthorized' }, { status: 401 }))
       }

@@ -6,6 +6,21 @@ import { staticFeaturedProperties, getInitialProperties } from './data/propertie
 export const revalidate = 3600;
 export const dynamic = 'force-dynamic';
 
+const BASE = 'https://propertypass.in';
+
+// lastModified is only sent where we actually know the date (blog posts and
+// listings). Stamping every URL with "now" on every request teaches Google to
+// ignore the field for the whole site.
+function entry(path, changeFrequency, priority, lastModified) {
+    const item = { url: `${BASE}${path}`, changeFrequency, priority };
+    if (lastModified && !Number.isNaN(lastModified.getTime())) item.lastModified = lastModified;
+    return item;
+}
+
+function toDate(value) {
+    return value ? new Date(value) : null;
+}
+
 export default async function sitemap() {
     let dbProperties = [];
     try {
@@ -17,65 +32,35 @@ export default async function sitemap() {
     [...staticFeaturedProperties, ...(dbProperties || [])].forEach(p => {
         if (p && p.id) propertyMap.set(p.id, p);
     });
-    const allPropertiesList = Array.from(propertyMap.values());
 
-    const commercialPlotRoutes = localities.map((loc) => {
-        const cleanSlug = loc.slug.replace('-varanasi', '').trim();
-        return {
-            url: `https://propertypass.in/plots-for-sale-in-${cleanSlug}-varanasi`,
-            lastModified: new Date(),
-            changeFrequency: 'daily',
-            priority: 0.9,
-        };
-    });
+    const cleanSlugs = localities.map(loc => loc.slug.replace('-varanasi', '').trim()).filter(Boolean);
 
-    const localityRoutes = localities.map((loc) => ({
-        url: `https://propertypass.in/plot-verification/${loc.slug}`,
-        lastModified: new Date(),
-        changeFrequency: 'weekly',
-        priority: 0.9,
-    }));
+    const staticRoutes = [
+        entry('', 'daily', 1),
+        entry('/residential-plot-in-varanasi', 'daily', 1),
+        entry('/commercial-plot-in-varanasi', 'daily', 1),
+        entry('/vda-approved-plot-in-varanasi', 'daily', 1),
+        entry('/nagar-nigam-plots-in-varanasi', 'daily', 1),
+        entry('/invest-in-land-in-varanasi', 'weekly', 1),
+        entry('/registry-process-in-varanasi', 'weekly', 1),
+        entry('/varanasi-property-verification', 'weekly', 1),
+        entry('/verified-properties-under-50-lakh-varanasi', 'weekly', 0.9),
+        entry('/vda-approved-hub', 'weekly', 0.9),
+        entry('/blog', 'weekly', 0.8),
+        entry('/about', 'monthly', 0.6),
+        entry('/contact', 'monthly', 0.6),
+        entry('/add-property', 'monthly', 0.5),
+        entry('/privacy', 'yearly', 0.3),
+        entry('/terms', 'yearly', 0.3),
+    ];
 
-    const propertyInLocalityRoutes = localities.map((loc) => {
-        const cleanSlug = loc.slug.replace('-varanasi', '').trim();
-        return {
-            url: `https://propertypass.in/property-in-${cleanSlug}-varanasi`,
-            lastModified: new Date(),
-            changeFrequency: 'weekly',
-            priority: 0.9,
-        };
-    });
+    // Only the canonical spelling of each page is listed (no "-lakhs" duplicates,
+    // and no /property-in-* URLs, which never existed and returned 404).
+    const budgetRoutes = ['10-lakh', '20-lakh', '30-lakh', '50-lakh', '1-crore']
+        .map(b => entry(`/plots-under-${b}-varanasi`, 'daily', 0.9));
 
-    const vdaRoutes = localities.map((loc) => {
-        const cleanSlug = loc.slug.replace('-varanasi', '').trim();
-        return {
-            url: `https://propertypass.in/vda-approved-properties/${cleanSlug}`,
-            lastModified: new Date(),
-            changeFrequency: 'weekly',
-            priority: 0.9,
-        };
-    });
-
-    const budgetRoutes = [
-        '10-lakh',
-        '20-lakh',
-        '30-lakh',
-        '50-lakh',
-        '1-crore'
-    ].flatMap((b) => [
-        {
-            url: `https://propertypass.in/plots-under-${b}-varanasi`,
-            lastModified: new Date(),
-            changeFrequency: 'daily',
-            priority: 0.9,
-        },
-        ...(b.endsWith('-lakh') ? [{
-            url: `https://propertypass.in/plots-under-${b}s-varanasi`,
-            lastModified: new Date(),
-            changeFrequency: 'daily',
-            priority: 0.9,
-        }] : [])
-    ]);
+    const toolRoutes = ['stamp-duty-calculator', 'circle-rate-finder', 'document-checklist']
+        .map(slug => entry(`/tools/${slug}`, 'weekly', 0.9));
 
     const guideRoutes = [
         'circle-rate-varanasi-2026',
@@ -86,70 +71,36 @@ export default async function sitemap() {
         'vda-approved-plot-check',
         'up-rera-verification',
         'sale-deed-vs-agreement',
-        'residential-plot-areas-varanasi'
-    ].map((slug) => ({
-        url: `https://propertypass.in/guides/${slug}`,
-        lastModified: new Date(),
-        changeFrequency: 'monthly',
-        priority: 0.8,
-    }));
+        'residential-plot-areas-varanasi',
+    ].map(slug => entry(`/guides/${slug}`, 'monthly', 0.8));
 
-    const colonyCircleRateRoutes = localities.map((loc) => ({
-        url: `https://propertypass.in/guides/circle-rate-${loc.name.toLowerCase().replace(/\s+/g, '-')}`,
-        lastModified: new Date(),
-        changeFrequency: 'weekly',
-        priority: 0.9,
-    }));
+    const blogRoutes = staticBlogPosts.map(post =>
+        entry(`/blog/${post.slug}`, 'weekly', 0.8, toDate(post.updated_at || post.published_at || post.created_at || post.date)));
 
-    const toolRoutes = [
-        'stamp-duty-calculator',
-        'circle-rate-finder',
-        'document-checklist'
-    ].map((slug) => ({
-        url: `https://propertypass.in/tools/${slug}`,
-        lastModified: new Date(),
-        changeFrequency: 'weekly',
-        priority: 0.9,
-    }));
+    const propertyDetailRoutes = Array.from(propertyMap.values()).map(prop =>
+        entry(`/property/${prop.id}`, 'daily', 0.9, toDate(prop.updated_at || prop.createdAt || prop.created_at)));
 
-    const blogRoutes = staticBlogPosts.map((post) => ({
-        url: `https://propertypass.in/blog/${post.slug}`,
-        lastModified: new Date(post.date || Date.now()),
-        changeFrequency: 'weekly',
-        priority: 0.8,
-    }));
+    const plotsForSaleRoutes = cleanSlugs.map(slug => entry(`/plots-for-sale-in-${slug}-varanasi`, 'weekly', 0.7));
+    const circleRateRoutes = localities.map(loc =>
+        entry(`/guides/circle-rate-${loc.name.toLowerCase().replace(/\s+/g, '-')}`, 'weekly', 0.7));
+    const vdaRoutes = [...new Set([...Object.keys(vdaLocalities), ...cleanSlugs])]
+        .map(slug => entry(`/vda-approved-properties/${slug}`, 'weekly', 0.7));
+    const plotVerificationRoutes = localities.map(loc => entry(`/plot-verification/${loc.slug}`, 'weekly', 0.7));
 
-    const propertyDetailRoutes = allPropertiesList.map((prop) => ({
-        url: `https://propertypass.in/property/${prop.id}`,
-        lastModified: new Date(prop.createdAt || prop.created_at || Date.now()),
-        changeFrequency: 'daily',
-        priority: 0.9,
-    }));
-
-    return [
-        { url: 'https://propertypass.in', lastModified: new Date(), changeFrequency: 'daily', priority: 1 },
-        { url: 'https://propertypass.in/residential-plot-in-varanasi', lastModified: new Date(), changeFrequency: 'daily', priority: 1 },
-        { url: 'https://propertypass.in/commercial-plot-in-varanasi', lastModified: new Date(), changeFrequency: 'daily', priority: 1 },
-        { url: 'https://propertypass.in/vda-approved-plot-in-varanasi', lastModified: new Date(), changeFrequency: 'daily', priority: 1 },
-        { url: 'https://propertypass.in/nagar-nigam-plots-in-varanasi', lastModified: new Date(), changeFrequency: 'daily', priority: 1 },
-        { url: 'https://propertypass.in/invest-in-land-in-varanasi', lastModified: new Date(), changeFrequency: 'daily', priority: 1 },
-        { url: 'https://propertypass.in/registry-process-in-varanasi', lastModified: new Date(), changeFrequency: 'daily', priority: 1 },
-        { url: 'https://propertypass.in/varanasi-property-verification', lastModified: new Date(), changeFrequency: 'weekly', priority: 1 },
-        { url: 'https://propertypass.in/verified-properties-under-50-lakh-varanasi', lastModified: new Date(), changeFrequency: 'weekly', priority: 0.9 },
-        { url: 'https://propertypass.in/vda-approved-hub', lastModified: new Date(), changeFrequency: 'weekly', priority: 0.9 },
-        { url: 'https://propertypass.in/add-property', lastModified: new Date(), changeFrequency: 'monthly', priority: 0.7 },
-        { url: 'https://propertypass.in/blog', lastModified: new Date(), changeFrequency: 'weekly', priority: 0.8 },
-        { url: 'https://propertypass.in/privacy', lastModified: new Date(), changeFrequency: 'yearly', priority: 0.3 },
-        { url: 'https://propertypass.in/terms', lastModified: new Date(), changeFrequency: 'yearly', priority: 0.3 },
-        ...commercialPlotRoutes,
-        ...propertyInLocalityRoutes,
+    const all = [
+        ...staticRoutes,
         ...budgetRoutes,
         ...toolRoutes,
+        ...guideRoutes,
         ...blogRoutes,
         ...propertyDetailRoutes,
-        ...guideRoutes,
-        ...colonyCircleRateRoutes,
+        ...plotsForSaleRoutes,
+        ...circleRateRoutes,
         ...vdaRoutes,
-        ...localityRoutes,
+        ...plotVerificationRoutes,
     ];
+
+    // Guard against the same URL being emitted twice.
+    const seen = new Set();
+    return all.filter(item => (seen.has(item.url) ? false : seen.add(item.url)));
 }

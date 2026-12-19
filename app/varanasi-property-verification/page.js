@@ -8,6 +8,7 @@ import { Shield, MapPin, Building2, ChevronRight, CheckCircle2 } from 'lucide-re
 export const metadata = {
     title: 'Varanasi Property Verification Hub | All Localities',
     description: 'Explore 100% verified properties across 240+ localities in Varanasi. Find secure plots and check legal documents by area.',
+    alternates: { canonical: 'https://propertypass.in/varanasi-property-verification' },
 };
 
 export default function VerificationHubPage() {

@@ -6,6 +6,7 @@ import Footer from '@/components/Footer';
 export const metadata = {
   title: 'Privacy Policy | PropertyPass',
   description: 'Privacy Policy for PropertyPass, detailing how we process personal data in compliance with the Digital Personal Data Protection Act (DPDPA) 2023.',
+  alternates: { canonical: 'https://propertypass.in/privacy' },
 };
 
 export default function PrivacyPolicy() {
