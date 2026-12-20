@@ -605,6 +605,8 @@ async function safeJson(request) {
 }
 
 // ─── Admin helpers ───────────────────────────────────────────────────────────
+// How many leads the admin lists load at once.
+const ADMIN_LEAD_LIST_LIMIT = 2000
 const ADMIN_SESSION_COOKIE = 'propertypass_admin_session'
 const ADMIN_EMAIL = 'admin@propertypass.in'
 // Salted PBKDF2 hash of the admin password. The password itself is not in the
@@ -2226,6 +2228,7 @@ async function handleRoute(request, { params }) {
       const leads = await db.collection('buyer_leads')
         .find({})
         .sort({ created_at: -1 })
+        .limit(ADMIN_LEAD_LIST_LIMIT)
         .toArray()
 
       const format = request.nextUrl.searchParams.get('format')
@@ -2753,7 +2756,9 @@ async function handleRoute(request, { params }) {
       const search = url.searchParams.get('search')
       const format = url.searchParams.get('format')
 
-      let leads = await db.collection('whatsapp_leads').find({}).sort({ created_at: -1 }).toArray()
+      // The D1 adapter returns only the newest 50 rows unless a limit is given,
+      // which silently hid older leads from the admin list and its totals.
+      let leads = await db.collection('whatsapp_leads').find({}).sort({ created_at: -1 }).limit(ADMIN_LEAD_LIST_LIMIT).toArray()
 
       // Filter in memory for maximum reliability
       if (sourceFilter && sourceFilter !== 'all') {

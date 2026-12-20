@@ -1,5 +1,6 @@
 import Script from 'next/script'
 import './globals.css'
+import WhatsAppClickLogger from '@/components/WhatsAppClickLogger'
 
 // Self-hosted at build time (no request to Google from the visitor's browser).
 
@@ -57,6 +58,8 @@ export default function RootLayout({ children }) {
       </head>
       <body className="bg-white min-h-screen">
         {children}
+        {/* Logs a lead in the admin panel for every WhatsApp link clicked, on any page. */}
+        <WhatsAppClickLogger />
       </body>
     </html>
   )

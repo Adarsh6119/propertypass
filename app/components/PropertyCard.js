@@ -131,6 +131,9 @@ export default function PropertyCard({ prop, headingLevel = 'h3', onWhatsApp }) 
                             target="_blank"
                             rel="noopener noreferrer"
                             aria-label="Enquire on WhatsApp"
+                            data-wa-property={prop.id}
+                            data-wa-title={prop.title}
+                            data-wa-locality={prop.locality || prop.location || 'General'}
                             className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-gray-300 text-green-700 transition-colors hover:border-green-600 hover:bg-green-50"
                         >
                             <MessageCircle className="h-5 w-5" />

@@ -173,7 +173,7 @@ export default function FloatingWhatsAppCTA() {
                                         </svg>
                                     </div>
                                     <p className="font-bold text-gray-900 text-lg">Opening WhatsApp...</p>
-                                    <p className="text-sm text-gray-500">WhatsApp chat is opening. If it doesn't open, <a href="https://wa.me/918400565666" target="_blank" rel="noopener noreferrer" className="text-green-600 font-semibold underline">click here</a>.</p>
+                                    <p className="text-sm text-gray-500">WhatsApp chat is opening. If it doesn't open, <a data-wa-notrack href="https://wa.me/918400565666" target="_blank" rel="noopener noreferrer" className="text-green-600 font-semibold underline">click here</a>.</p>
                                 </div>
                             )}
                         </div>
