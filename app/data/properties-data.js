@@ -9,7 +9,6 @@ try {
 }
 
 const VARIED_PLOT_PHOTOS = [
-    '/images/plots/5b241077-1652-48de-9806-068144868be6-0.jpg',
     '/images/plots/6defbbd7-3b7c-4e00-9752-7019a9361598-0.jpg',
     '/images/plots/7145e3cb-8d57-4877-bea5-06d6f0445b32-0.jpg',
     '/images/plots/c3827703-882b-4f39-9d37-239ac475b784-0.jpg',
@@ -17,37 +16,10 @@ const VARIED_PLOT_PHOTOS = [
     '/images/plots/7d965e9b-de1f-4376-b072-db9cd0700189-0.jpg',
     '/images/plots/53111dad-f6e1-47a1-bf34-6dc4c299e088-0.jpg',
     '/images/plots/4375f6dd-e3f4-4db5-a613-079bca59bf13-0.jpg',
-    '/images/plots/4f32920f-d49b-42cc-92f9-b87797fd2aeb-0.jpg',
-    '/images/plots/907e5eae-0efd-4be3-9239-a175d472acb7-0.jpg'
+    '/images/plots/4f32920f-d49b-42cc-92f9-b87797fd2aeb-0.jpg'
 ];
 
 export const staticFeaturedProperties = [
-  {
-    "id": "5b241077-1652-48de-9806-068144868be6",
-    "agent_id": "admin",
-    "agent_name": "Admin",
-    "title": "Plot in Markandey Mahadev Temple",
-    "property_type": "plot",
-    "price": 1500000,
-    "size": "1000",
-    "location": "Near Markandey Mahadev Temple ",
-    "locality": "sarnath",
-    "description": "Markandey Mahadev Dham, Kaithi, is being developed as a major spiritual destination with a proposed investment of around ₹200 crore. Its location near the Ganga–Gomati Sangam and connectivity with Varanasi make the area attractive for long-term plot investment.",
-    "bedrooms": "",
-    "bathrooms": "",
-    "vda_approval_number": "",
-    "verification_status": "verified",
-    "is_published": true,
-    "is_featured": true,
-    "photos": [
-      "/images/plots/5b241077-1652-48de-9806-068144868be6-0.jpg"
-    ],
-    "owner_contact": "8400565666",
-    "verified_by_admin": true,
-    "qr_url": "https://www.propertypass.in/verify/5b241077-1652-48de-9806-068144868be6",
-    "created_at": "2026-09-19T10:49:42.840Z",
-    "updated_at": "2026-09-19T10:49:42.840Z"
-  },
   {
     "id": "6defbbd7-3b7c-4e00-9752-7019a9361598",
     "agent_id": "admin",
@@ -234,35 +206,6 @@ export const staticFeaturedProperties = [
     "qr_url": "https://www.propertypass.in/verify/4f32920f-d49b-42cc-92f9-b87797fd2aeb",
     "created_at": "2026-08-12T11:40:21.440Z",
     "updated_at": "2026-08-12T11:40:21.440Z"
-  },
-  {
-    "id": "907e5eae-0efd-4be3-9239-a175d472acb7",
-    "agent_id": "admin",
-    "agent_name": "Admin",
-    "title": "Duplex in Chitaipur",
-    "property_type": "house",
-    "price": 7200000,
-    "size": "744",
-    "location": "Chitaipur, Varanasi",
-    "locality": "chitaipur",
-    "description": "3 Bedroom, 3 Balcony, 2 Kitchen, 2 Washroom, 2 Hall, 1 Parking",
-    "bedrooms": "3",
-    "bathrooms": "",
-    "vda_approval_number": "",
-    "verification_status": "verified",
-    "is_published": true,
-    "is_featured": true,
-    "photos": [
-      "/images/plots/907e5eae-0efd-4be3-9239-a175d472acb7-0.jpg",
-      "/images/plots/907e5eae-0efd-4be3-9239-a175d472acb7-1.jpg",
-      "/images/plots/907e5eae-0efd-4be3-9239-a175d472acb7-2.jpg",
-      "/images/plots/907e5eae-0efd-4be3-9239-a175d472acb7-3.jpg"
-    ],
-    "owner_contact": "8400565666",
-    "verified_by_admin": true,
-    "qr_url": "https://www.propertypass.in/verify/907e5eae-0efd-4be3-9239-a175d472acb7",
-    "created_at": "2026-08-10T11:33:15.425Z",
-    "updated_at": "2026-08-10T17:00:55.820Z"
   },
    {
     "id": "80fa09e4-af2f-4e72-92b4-a74e8f901fac",
